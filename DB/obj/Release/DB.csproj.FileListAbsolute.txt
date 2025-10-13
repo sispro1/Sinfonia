@@ -1,0 +1,28 @@
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\DB\bin\Release\DB.exe.config
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\DB\bin\Release\DB.exe
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\DB\bin\Release\DB.pdb
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\DB\bin\Release\dbup-core.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\DB\bin\Release\dbup-sqlserver.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\DB\bin\Release\Microsoft.VisualStudio.QualityTools.UnitTestFramework.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\DB\obj\Release\DB.csprojResolveAssemblyReference.cache
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\DB\obj\Release\DB.exe
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\DB\obj\Release\DB.pdb
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\DB\bin\Release\DB.exe.config
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\DB\bin\Release\DB.exe
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\DB\bin\Release\DB.pdb
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\DB\bin\Release\dbup-core.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\DB\bin\Release\dbup-sqlserver.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\DB\bin\Release\Microsoft.VisualStudio.QualityTools.UnitTestFramework.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\DB\obj\Release\DB.csprojResolveAssemblyReference.cache
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\DB\obj\Release\DB.exe
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\DB\obj\Release\DB.pdb
+C:\Source\Sinfonia 1.9.4_SANTANDER\DB\bin\Release\DB.exe.config
+C:\Source\Sinfonia 1.9.4_SANTANDER\DB\bin\Release\DB.exe
+C:\Source\Sinfonia 1.9.4_SANTANDER\DB\bin\Release\DB.pdb
+C:\Source\Sinfonia 1.9.4_SANTANDER\DB\bin\Release\dbup-core.dll
+C:\Source\Sinfonia 1.9.4_SANTANDER\DB\bin\Release\dbup-sqlserver.dll
+C:\Source\Sinfonia 1.9.4_SANTANDER\DB\obj\Release\DB.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.9.4_SANTANDER\DB\obj\Release\DB.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.9.4_SANTANDER\DB\obj\Release\DB.csproj.CopyComplete
+C:\Source\Sinfonia 1.9.4_SANTANDER\DB\obj\Release\DB.exe
+C:\Source\Sinfonia 1.9.4_SANTANDER\DB\obj\Release\DB.pdb

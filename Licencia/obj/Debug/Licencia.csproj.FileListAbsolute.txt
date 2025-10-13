@@ -1,0 +1,167 @@
+C:\Users\Carolina Franco\Documents\Visual Studio 2013\Projects\CV-Sinfonia\Licencia\bin\Debug\Licencia.dll
+C:\Users\Carolina Franco\Documents\Visual Studio 2013\Projects\CV-Sinfonia\Licencia\bin\Debug\Licencia.pdb
+C:\Users\Carolina Franco\Documents\Visual Studio 2013\Projects\CV-Sinfonia\Licencia\bin\Debug\Core.dll
+C:\Users\Carolina Franco\Documents\Visual Studio 2013\Projects\CV-Sinfonia\Licencia\bin\Debug\Core.pdb
+C:\Users\Carolina Franco\Documents\Visual Studio 2013\Projects\CV-Sinfonia\Licencia\obj\Debug\Licencia.csprojResolveAssemblyReference.cache
+C:\Users\Carolina Franco\Documents\Visual Studio 2013\Projects\CV-Sinfonia\Licencia\obj\Debug\Licencia.dll
+C:\Users\Carolina Franco\Documents\Visual Studio 2013\Projects\CV-Sinfonia\Licencia\obj\Debug\Licencia.pdb
+D:\SInfonia\Codigo\CV-Sinfonia\Licencia\bin\Debug\Licencia.dll
+D:\SInfonia\Codigo\CV-Sinfonia\Licencia\bin\Debug\Licencia.pdb
+D:\SInfonia\Codigo\CV-Sinfonia\Licencia\bin\Debug\Core.dll
+D:\SInfonia\Codigo\CV-Sinfonia\Licencia\bin\Debug\DPUruNet.dll
+D:\SInfonia\Codigo\CV-Sinfonia\Licencia\bin\Debug\Core.pdb
+D:\SInfonia\Codigo\CV-Sinfonia\Licencia\obj\Debug\Licencia.csprojResolveAssemblyReference.cache
+D:\SInfonia\Codigo\CV-Sinfonia\Licencia\obj\Debug\Licencia.dll
+D:\SInfonia\Codigo\CV-Sinfonia\Licencia\obj\Debug\Licencia.pdb
+D:\Codigo_Sinfonia\Licencia\bin\Debug\Licencia.dll
+D:\Codigo_Sinfonia\Licencia\bin\Debug\Licencia.pdb
+D:\Codigo_Sinfonia\Licencia\bin\Debug\Core.dll
+D:\Codigo_Sinfonia\Licencia\bin\Debug\DPUruNet.dll
+D:\Codigo_Sinfonia\Licencia\bin\Debug\Core.pdb
+D:\Codigo_Sinfonia\Licencia\obj\Debug\Licencia.csprojResolveAssemblyReference.cache
+D:\Codigo_Sinfonia\Licencia\obj\Debug\Licencia.dll
+D:\Codigo_Sinfonia\Licencia\obj\Debug\Licencia.pdb
+D:\Sinfonia\Licencia\bin\Debug\Licencia.dll
+D:\Sinfonia\Licencia\bin\Debug\Licencia.pdb
+D:\Sinfonia\Licencia\bin\Debug\Core.dll
+D:\Sinfonia\Licencia\bin\Debug\DPUruNet.dll
+D:\Sinfonia\Licencia\bin\Debug\Core.pdb
+D:\Sinfonia\Licencia\obj\Debug\Licencia.csprojResolveAssemblyReference.cache
+D:\Sinfonia\Licencia\obj\Debug\Licencia.dll
+D:\Sinfonia\Licencia\obj\Debug\Licencia.pdb
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Licencia\bin\Debug\Licencia.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Licencia\bin\Debug\Licencia.pdb
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Licencia\bin\Debug\Core.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Licencia\bin\Debug\DPUruNet.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Licencia\bin\Debug\Core.pdb
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Licencia\obj\Debug\Licencia.csprojResolveAssemblyReference.cache
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Licencia\obj\Debug\Licencia.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Licencia\obj\Debug\Licencia.pdb
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Licencia\bin\Debug\Licencia.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Licencia\bin\Debug\Licencia.pdb
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Licencia\bin\Debug\Core.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Licencia\bin\Debug\DPUruNet.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Licencia\bin\Debug\Core.pdb
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Licencia\obj\Debug\Licencia.csprojResolveAssemblyReference.cache
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Licencia\obj\Debug\Licencia.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Licencia\obj\Debug\Licencia.pdb
+C:\Source\Sinfonia_Antes Modificaciones\Licencia\bin\Debug\Licencia.dll
+C:\Source\Sinfonia_Antes Modificaciones\Licencia\bin\Debug\Licencia.pdb
+C:\Source\Sinfonia_Antes Modificaciones\Licencia\bin\Debug\Core.dll
+C:\Source\Sinfonia_Antes Modificaciones\Licencia\bin\Debug\DPUruNet.dll
+C:\Source\Sinfonia_Antes Modificaciones\Licencia\bin\Debug\Core.pdb
+C:\Source\Sinfonia_Antes Modificaciones\Licencia\obj\Debug\Licencia.csproj.AssemblyReference.cache
+C:\Source\Sinfonia_Antes Modificaciones\Licencia\obj\Debug\Licencia.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia_Antes Modificaciones\Licencia\obj\Debug\Licencia.csproj.CopyComplete
+C:\Source\Sinfonia_Antes Modificaciones\Licencia\obj\Debug\Licencia.dll
+C:\Source\Sinfonia_Antes Modificaciones\Licencia\obj\Debug\Licencia.pdb
+C:\Source\Sinfonia 1.8.2\Licencia\bin\Debug\Licencia.dll
+C:\Source\Sinfonia 1.8.2\Licencia\bin\Debug\Licencia.pdb
+C:\Source\Sinfonia 1.8.2\Licencia\bin\Debug\Core.dll
+C:\Source\Sinfonia 1.8.2\Licencia\bin\Debug\DPUruNet.dll
+C:\Source\Sinfonia 1.8.2\Licencia\bin\Debug\Core.pdb
+C:\Source\Sinfonia 1.8.2\Licencia\obj\Debug\Licencia.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.8.2\Licencia\obj\Debug\Licencia.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.8.2\Licencia\obj\Debug\Licencia.csproj.CopyComplete
+C:\Source\Sinfonia 1.8.2\Licencia\obj\Debug\Licencia.dll
+C:\Source\Sinfonia 1.8.2\Licencia\obj\Debug\Licencia.pdb
+C:\Source\Sinfonia 1.8.3 Modificado\Licencia\bin\Debug\Licencia.dll
+C:\Source\Sinfonia 1.8.3 Modificado\Licencia\bin\Debug\Licencia.pdb
+C:\Source\Sinfonia 1.8.3 Modificado\Licencia\bin\Debug\Core.dll
+C:\Source\Sinfonia 1.8.3 Modificado\Licencia\bin\Debug\DPUruNet.dll
+C:\Source\Sinfonia 1.8.3 Modificado\Licencia\bin\Debug\Core.pdb
+C:\Source\Sinfonia 1.8.3 Modificado\Licencia\obj\Debug\Licencia.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.8.3 Modificado\Licencia\obj\Debug\Licencia.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.8.3 Modificado\Licencia\obj\Debug\Licencia.csproj.CopyComplete
+C:\Source\Sinfonia 1.8.3 Modificado\Licencia\obj\Debug\Licencia.dll
+C:\Source\Sinfonia 1.8.3 Modificado\Licencia\obj\Debug\Licencia.pdb
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Licencia\bin\Debug\Licencia.dll
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Licencia\bin\Debug\Licencia.pdb
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Licencia\bin\Debug\Core.dll
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Licencia\bin\Debug\DPUruNet.dll
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Licencia\bin\Debug\Core.pdb
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Licencia\obj\Debug\Licencia.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Licencia\obj\Debug\Licencia.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Licencia\obj\Debug\Licencia.csproj.CopyComplete
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Licencia\obj\Debug\Licencia.dll
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Licencia\obj\Debug\Licencia.pdb
+C:\Source\Sinfonia 1.8.4 ACTUAL\Licencia\bin\Debug\Licencia.dll
+C:\Source\Sinfonia 1.8.4 ACTUAL\Licencia\bin\Debug\Licencia.pdb
+C:\Source\Sinfonia 1.8.4 ACTUAL\Licencia\bin\Debug\Core.dll
+C:\Source\Sinfonia 1.8.4 ACTUAL\Licencia\bin\Debug\DPUruNet.dll
+C:\Source\Sinfonia 1.8.4 ACTUAL\Licencia\bin\Debug\Core.pdb
+C:\Source\Sinfonia 1.8.4 ACTUAL\Licencia\obj\Debug\Licencia.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.8.4 ACTUAL\Licencia\obj\Debug\Licencia.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.8.4 ACTUAL\Licencia\obj\Debug\Licencia.csproj.CopyComplete
+C:\Source\Sinfonia 1.8.4 ACTUAL\Licencia\obj\Debug\Licencia.dll
+C:\Source\Sinfonia 1.8.4 ACTUAL\Licencia\obj\Debug\Licencia.pdb
+C:\Source\Sinfonia 1.8.5\Licencia\bin\Debug\Licencia.dll
+C:\Source\Sinfonia 1.8.5\Licencia\bin\Debug\Licencia.pdb
+C:\Source\Sinfonia 1.8.5\Licencia\bin\Debug\Core.dll
+C:\Source\Sinfonia 1.8.5\Licencia\bin\Debug\DPUruNet.dll
+C:\Source\Sinfonia 1.8.5\Licencia\bin\Debug\Core.pdb
+C:\Source\Sinfonia 1.8.5\Licencia\obj\Debug\Licencia.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.8.5\Licencia\obj\Debug\Licencia.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.8.5\Licencia\obj\Debug\Licencia.csproj.CopyComplete
+C:\Source\Sinfonia 1.8.5\Licencia\obj\Debug\Licencia.dll
+C:\Source\Sinfonia 1.8.5\Licencia\obj\Debug\Licencia.pdb
+C:\Source\Sinfonia 1.9 Original\Licencia\bin\Debug\Licencia.dll
+C:\Source\Sinfonia 1.9 Original\Licencia\bin\Debug\Licencia.pdb
+C:\Source\Sinfonia 1.9 Original\Licencia\bin\Debug\Core.dll
+C:\Source\Sinfonia 1.9 Original\Licencia\bin\Debug\DPUruNet.dll
+C:\Source\Sinfonia 1.9 Original\Licencia\bin\Debug\Core.pdb
+C:\Source\Sinfonia 1.9 Original\Licencia\obj\Debug\Licencia.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.9 Original\Licencia\obj\Debug\Licencia.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.9 Original\Licencia\obj\Debug\Licencia.csproj.CopyComplete
+C:\Source\Sinfonia 1.9 Original\Licencia\obj\Debug\Licencia.dll
+C:\Source\Sinfonia 1.9 Original\Licencia\obj\Debug\Licencia.pdb
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Licencia\bin\Debug\Licencia.dll
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Licencia\bin\Debug\Licencia.pdb
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Licencia\bin\Debug\Core.dll
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Licencia\bin\Debug\DPUruNet.dll
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Licencia\bin\Debug\Core.pdb
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Licencia\obj\Debug\Licencia.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Licencia\obj\Debug\Licencia.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Licencia\obj\Debug\Licencia.csproj.CopyComplete
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Licencia\obj\Debug\Licencia.dll
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Licencia\obj\Debug\Licencia.pdb
+C:\Source\Sinfonia 1.9.4_SANTANDER\Licencia\bin\Debug\Licencia.dll
+C:\Source\Sinfonia 1.9.4_SANTANDER\Licencia\bin\Debug\Licencia.pdb
+C:\Source\Sinfonia 1.9.4_SANTANDER\Licencia\bin\Debug\Core.dll
+C:\Source\Sinfonia 1.9.4_SANTANDER\Licencia\bin\Debug\DPUruNet.dll
+C:\Source\Sinfonia 1.9.4_SANTANDER\Licencia\bin\Debug\Core.pdb
+C:\Source\Sinfonia 1.9.4_SANTANDER\Licencia\obj\Debug\Licencia.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.9.4_SANTANDER\Licencia\obj\Debug\Licencia.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.9.4_SANTANDER\Licencia\obj\Debug\Licencia.csproj.CopyComplete
+C:\Source\Sinfonia 1.9.4_SANTANDER\Licencia\obj\Debug\Licencia.dll
+C:\Source\Sinfonia 1.9.4_SANTANDER\Licencia\obj\Debug\Licencia.pdb
+C:\Source\Sinfonia 1.9.6\Licencia\bin\Debug\Licencia.dll
+C:\Source\Sinfonia 1.9.6\Licencia\bin\Debug\Licencia.pdb
+C:\Source\Sinfonia 1.9.6\Licencia\bin\Debug\Core.dll
+C:\Source\Sinfonia 1.9.6\Licencia\bin\Debug\DPUruNet.dll
+C:\Source\Sinfonia 1.9.6\Licencia\bin\Debug\Core.pdb
+C:\Source\Sinfonia 1.9.6\Licencia\obj\Debug\Licencia.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.9.6\Licencia\obj\Debug\Licencia.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.9.6\Licencia\obj\Debug\Licencia.csproj.CopyComplete
+C:\Source\Sinfonia 1.9.6\Licencia\obj\Debug\Licencia.dll
+C:\Source\Sinfonia 1.9.6\Licencia\obj\Debug\Licencia.pdb
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Licencia\bin\Debug\Licencia.dll
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Licencia\bin\Debug\Licencia.pdb
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Licencia\bin\Debug\Core.dll
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Licencia\bin\Debug\DPUruNet.dll
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Licencia\bin\Debug\Core.pdb
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Licencia\obj\Debug\Licencia.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Licencia\obj\Debug\Licencia.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Licencia\obj\Debug\Licencia.csproj.CopyComplete
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Licencia\obj\Debug\Licencia.dll
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Licencia\obj\Debug\Licencia.pdb
+C:\Sinfonia 1.9.7 Ban-Santander\Licencia\bin\Debug\Licencia.dll
+C:\Sinfonia 1.9.7 Ban-Santander\Licencia\bin\Debug\Licencia.pdb
+C:\Sinfonia 1.9.7 Ban-Santander\Licencia\bin\Debug\Core.dll
+C:\Sinfonia 1.9.7 Ban-Santander\Licencia\bin\Debug\DPUruNet.dll
+C:\Sinfonia 1.9.7 Ban-Santander\Licencia\bin\Debug\Core.pdb
+C:\Sinfonia 1.9.7 Ban-Santander\Licencia\obj\Debug\Licencia.csproj.AssemblyReference.cache
+C:\Sinfonia 1.9.7 Ban-Santander\Licencia\obj\Debug\Licencia.csproj.CoreCompileInputs.cache
+C:\Sinfonia 1.9.7 Ban-Santander\Licencia\obj\Debug\Licencia.dll
+C:\Sinfonia 1.9.7 Ban-Santander\Licencia\obj\Debug\Licencia.pdb
+C:\Sinfonia 1.9.7 Ban-Santander\Licencia\obj\Debug\Licencia.csproj.Up2Date

@@ -1,0 +1,1 @@
+ALTER TABLE configuracion_facturacion ADD url_correo nvarchar(100);

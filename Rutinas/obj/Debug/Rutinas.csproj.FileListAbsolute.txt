@@ -1,0 +1,60 @@
+C:\Users\Carolina Franco\Documents\Visual Studio 2013\Projects\CV-Sinfonia\Rutinas\bin\Debug\Rutinas.exe
+C:\Users\Carolina Franco\Documents\Visual Studio 2013\Projects\CV-Sinfonia\Rutinas\bin\Debug\Rutinas.pdb
+C:\Users\Carolina Franco\Documents\Visual Studio 2013\Projects\CV-Sinfonia\Rutinas\bin\Debug\Topshelf.dll
+C:\Users\Carolina Franco\Documents\Visual Studio 2013\Projects\CV-Sinfonia\Rutinas\obj\Debug\Rutinas.csprojResolveAssemblyReference.cache
+C:\Users\Carolina Franco\Documents\Visual Studio 2013\Projects\CV-Sinfonia\Rutinas\obj\Debug\Rutinas.exe
+C:\Users\Carolina Franco\Documents\Visual Studio 2013\Projects\CV-Sinfonia\Rutinas\obj\Debug\Rutinas.pdb
+D:\SInfonia\Codigo\CV-Sinfonia\Rutinas\bin\Debug\Rutinas.exe
+D:\SInfonia\Codigo\CV-Sinfonia\Rutinas\bin\Debug\Rutinas.pdb
+D:\SInfonia\Codigo\CV-Sinfonia\Rutinas\bin\Debug\Topshelf.dll
+D:\SInfonia\Codigo\CV-Sinfonia\Rutinas\obj\Debug\Rutinas.csprojResolveAssemblyReference.cache
+D:\SInfonia\Codigo\CV-Sinfonia\Rutinas\obj\Debug\Rutinas.exe
+D:\SInfonia\Codigo\CV-Sinfonia\Rutinas\obj\Debug\Rutinas.pdb
+D:\Codigo_Sinfonia\Rutinas\bin\Debug\Rutinas.exe
+D:\Codigo_Sinfonia\Rutinas\bin\Debug\Rutinas.pdb
+D:\Codigo_Sinfonia\Rutinas\bin\Debug\Topshelf.dll
+D:\Codigo_Sinfonia\Rutinas\obj\Debug\Rutinas.csprojResolveAssemblyReference.cache
+D:\Codigo_Sinfonia\Rutinas\obj\Debug\Rutinas.exe
+D:\Codigo_Sinfonia\Rutinas\obj\Debug\Rutinas.pdb
+D:\Sinfonia\Rutinas\bin\Debug\Rutinas.exe
+D:\Sinfonia\Rutinas\bin\Debug\Rutinas.pdb
+D:\Sinfonia\Rutinas\bin\Debug\Topshelf.dll
+D:\Sinfonia\Rutinas\obj\Debug\Rutinas.csprojResolveAssemblyReference.cache
+D:\Sinfonia\Rutinas\obj\Debug\Rutinas.exe
+D:\Sinfonia\Rutinas\obj\Debug\Rutinas.pdb
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Rutinas\bin\Debug\Rutinas.exe
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Rutinas\bin\Debug\Rutinas.pdb
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Rutinas\bin\Debug\Topshelf.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Rutinas\obj\Debug\Rutinas.csprojResolveAssemblyReference.cache
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Rutinas\obj\Debug\Rutinas.exe
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Rutinas\obj\Debug\Rutinas.pdb
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Rutinas\bin\Debug\Rutinas.exe
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Rutinas\bin\Debug\Rutinas.pdb
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Rutinas\bin\Debug\Topshelf.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Rutinas\obj\Debug\Rutinas.csprojResolveAssemblyReference.cache
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Rutinas\obj\Debug\Rutinas.exe
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Rutinas\obj\Debug\Rutinas.pdb
+C:\Source\Sinfonia_Antes Modificaciones\Rutinas\bin\Debug\Rutinas.exe
+C:\Source\Sinfonia_Antes Modificaciones\Rutinas\bin\Debug\Rutinas.pdb
+C:\Source\Sinfonia_Antes Modificaciones\Rutinas\bin\Debug\Topshelf.dll
+C:\Source\Sinfonia_Antes Modificaciones\Rutinas\obj\Debug\Rutinas.csproj.AssemblyReference.cache
+C:\Source\Sinfonia_Antes Modificaciones\Rutinas\obj\Debug\Rutinas.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia_Antes Modificaciones\Rutinas\obj\Debug\Rutinas.csproj.CopyComplete
+C:\Source\Sinfonia_Antes Modificaciones\Rutinas\obj\Debug\Rutinas.exe
+C:\Source\Sinfonia_Antes Modificaciones\Rutinas\obj\Debug\Rutinas.pdb
+C:\Source\Sinfonia 1.8.3 Modificado\Rutinas\bin\Debug\Rutinas.exe
+C:\Source\Sinfonia 1.8.3 Modificado\Rutinas\bin\Debug\Rutinas.pdb
+C:\Source\Sinfonia 1.8.3 Modificado\Rutinas\bin\Debug\Topshelf.dll
+C:\Source\Sinfonia 1.8.3 Modificado\Rutinas\obj\Debug\Rutinas.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.8.3 Modificado\Rutinas\obj\Debug\Rutinas.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.8.3 Modificado\Rutinas\obj\Debug\Rutinas.csproj.CopyComplete
+C:\Source\Sinfonia 1.8.3 Modificado\Rutinas\obj\Debug\Rutinas.exe
+C:\Source\Sinfonia 1.8.3 Modificado\Rutinas\obj\Debug\Rutinas.pdb
+C:\Sinfonia 1.9.7 Ban-Santander\Rutinas\bin\Debug\Rutinas.exe
+C:\Sinfonia 1.9.7 Ban-Santander\Rutinas\bin\Debug\Rutinas.pdb
+C:\Sinfonia 1.9.7 Ban-Santander\Rutinas\bin\Debug\Topshelf.dll
+C:\Sinfonia 1.9.7 Ban-Santander\Rutinas\obj\Debug\Rutinas.csproj.AssemblyReference.cache
+C:\Sinfonia 1.9.7 Ban-Santander\Rutinas\obj\Debug\Rutinas.csproj.CoreCompileInputs.cache
+C:\Sinfonia 1.9.7 Ban-Santander\Rutinas\obj\Debug\Rutinas.csproj.Up2Date
+C:\Sinfonia 1.9.7 Ban-Santander\Rutinas\obj\Debug\Rutinas.exe
+C:\Sinfonia 1.9.7 Ban-Santander\Rutinas\obj\Debug\Rutinas.pdb

@@ -1,0 +1,362 @@
+D:\Codigo_Sinfonia\GeneradorFormatos\bin\Release\logSinfonia.config
+D:\Codigo_Sinfonia\GeneradorFormatos\bin\Release\GeneradorFormatos.dll
+D:\Codigo_Sinfonia\GeneradorFormatos\bin\Release\GeneradorFormatos.pdb
+D:\Codigo_Sinfonia\GeneradorFormatos\bin\Release\Core.dll
+D:\Codigo_Sinfonia\GeneradorFormatos\bin\Release\itextsharp.dll
+D:\Codigo_Sinfonia\GeneradorFormatos\bin\Release\Repositorio.dll
+D:\Codigo_Sinfonia\GeneradorFormatos\bin\Release\System.Net.Http.dll
+D:\Codigo_Sinfonia\GeneradorFormatos\bin\Release\DPUruNet.dll
+D:\Codigo_Sinfonia\GeneradorFormatos\bin\Release\Bitacora.dll
+D:\Codigo_Sinfonia\GeneradorFormatos\bin\Release\log4net.dll
+D:\Codigo_Sinfonia\GeneradorFormatos\bin\Release\Core.pdb
+D:\Codigo_Sinfonia\GeneradorFormatos\bin\Release\Repositorio.pdb
+D:\Codigo_Sinfonia\GeneradorFormatos\bin\Release\itextsharp.xml
+D:\Codigo_Sinfonia\GeneradorFormatos\bin\Release\System.Net.Http.xml
+D:\Codigo_Sinfonia\GeneradorFormatos\bin\Release\Bitacora.pdb
+D:\Codigo_Sinfonia\GeneradorFormatos\bin\Release\log4net.xml
+D:\Codigo_Sinfonia\GeneradorFormatos\obj\Release\GeneradorFormatos.csprojResolveAssemblyReference.cache
+D:\Codigo_Sinfonia\GeneradorFormatos\obj\Release\GeneradorFormatos.dll
+D:\Codigo_Sinfonia\GeneradorFormatos\obj\Release\GeneradorFormatos.pdb
+D:\Sinfonia\GeneradorFormatos\bin\Release\logSinfonia.config
+D:\Sinfonia\GeneradorFormatos\bin\Release\GeneradorFormatos.dll
+D:\Sinfonia\GeneradorFormatos\bin\Release\GeneradorFormatos.pdb
+D:\Sinfonia\GeneradorFormatos\bin\Release\Core.dll
+D:\Sinfonia\GeneradorFormatos\bin\Release\itextsharp.dll
+D:\Sinfonia\GeneradorFormatos\bin\Release\Repositorio.dll
+D:\Sinfonia\GeneradorFormatos\bin\Release\System.Net.Http.dll
+D:\Sinfonia\GeneradorFormatos\bin\Release\DPUruNet.dll
+D:\Sinfonia\GeneradorFormatos\bin\Release\Bitacora.dll
+D:\Sinfonia\GeneradorFormatos\bin\Release\log4net.dll
+D:\Sinfonia\GeneradorFormatos\bin\Release\Core.pdb
+D:\Sinfonia\GeneradorFormatos\bin\Release\Repositorio.pdb
+D:\Sinfonia\GeneradorFormatos\bin\Release\itextsharp.xml
+D:\Sinfonia\GeneradorFormatos\bin\Release\System.Net.Http.xml
+D:\Sinfonia\GeneradorFormatos\bin\Release\Bitacora.pdb
+D:\Sinfonia\GeneradorFormatos\bin\Release\log4net.xml
+D:\Sinfonia\GeneradorFormatos\obj\Release\GeneradorFormatos.csprojResolveAssemblyReference.cache
+D:\Sinfonia\GeneradorFormatos\obj\Release\GeneradorFormatos.dll
+D:\Sinfonia\GeneradorFormatos\obj\Release\GeneradorFormatos.pdb
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\GeneradorFormatos\bin\Release\logSinfonia.config
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\GeneradorFormatos\bin\Release\GeneradorFormatos.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\GeneradorFormatos\bin\Release\GeneradorFormatos.pdb
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\GeneradorFormatos\bin\Release\Core.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\GeneradorFormatos\bin\Release\itextsharp.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\GeneradorFormatos\bin\Release\Repositorio.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\GeneradorFormatos\bin\Release\System.Net.Http.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\GeneradorFormatos\bin\Release\DPUruNet.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\GeneradorFormatos\bin\Release\Bitacora.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\GeneradorFormatos\bin\Release\log4net.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\GeneradorFormatos\bin\Release\Core.pdb
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\GeneradorFormatos\bin\Release\Repositorio.pdb
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\GeneradorFormatos\bin\Release\itextsharp.xml
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\GeneradorFormatos\bin\Release\System.Net.Http.xml
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\GeneradorFormatos\bin\Release\Bitacora.pdb
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\GeneradorFormatos\bin\Release\log4net.xml
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\GeneradorFormatos\obj\Release\GeneradorFormatos.csprojResolveAssemblyReference.cache
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\GeneradorFormatos\obj\Release\GeneradorFormatos.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\GeneradorFormatos\obj\Release\GeneradorFormatos.pdb
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\GeneradorFormatos\bin\Release\logSinfonia.config
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\GeneradorFormatos\bin\Release\GeneradorFormatos.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\GeneradorFormatos\bin\Release\GeneradorFormatos.pdb
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\GeneradorFormatos\bin\Release\Core.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\GeneradorFormatos\bin\Release\itextsharp.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\GeneradorFormatos\bin\Release\Repositorio.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\GeneradorFormatos\bin\Release\System.Net.Http.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\GeneradorFormatos\bin\Release\DPUruNet.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\GeneradorFormatos\bin\Release\Bitacora.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\GeneradorFormatos\bin\Release\log4net.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\GeneradorFormatos\bin\Release\Core.pdb
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\GeneradorFormatos\bin\Release\Repositorio.pdb
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\GeneradorFormatos\bin\Release\itextsharp.xml
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\GeneradorFormatos\bin\Release\System.Net.Http.xml
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\GeneradorFormatos\bin\Release\Bitacora.pdb
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\GeneradorFormatos\bin\Release\log4net.xml
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\GeneradorFormatos\obj\Release\GeneradorFormatos.csprojResolveAssemblyReference.cache
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\GeneradorFormatos\obj\Release\GeneradorFormatos.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\GeneradorFormatos\obj\Release\GeneradorFormatos.pdb
+C:\Source\Sinfonia_Antes Modificaciones\GeneradorFormatos\bin\Release\logSinfonia.config
+C:\Source\Sinfonia_Antes Modificaciones\GeneradorFormatos\bin\Release\GeneradorFormatos.dll
+C:\Source\Sinfonia_Antes Modificaciones\GeneradorFormatos\bin\Release\GeneradorFormatos.pdb
+C:\Source\Sinfonia_Antes Modificaciones\GeneradorFormatos\bin\Release\Core.dll
+C:\Source\Sinfonia_Antes Modificaciones\GeneradorFormatos\bin\Release\itextsharp.dll
+C:\Source\Sinfonia_Antes Modificaciones\GeneradorFormatos\bin\Release\Repositorio.dll
+C:\Source\Sinfonia_Antes Modificaciones\GeneradorFormatos\bin\Release\System.Net.Http.dll
+C:\Source\Sinfonia_Antes Modificaciones\GeneradorFormatos\bin\Release\DPUruNet.dll
+C:\Source\Sinfonia_Antes Modificaciones\GeneradorFormatos\bin\Release\Bitacora.dll
+C:\Source\Sinfonia_Antes Modificaciones\GeneradorFormatos\bin\Release\log4net.dll
+C:\Source\Sinfonia_Antes Modificaciones\GeneradorFormatos\bin\Release\Core.pdb
+C:\Source\Sinfonia_Antes Modificaciones\GeneradorFormatos\bin\Release\Repositorio.pdb
+C:\Source\Sinfonia_Antes Modificaciones\GeneradorFormatos\bin\Release\itextsharp.xml
+C:\Source\Sinfonia_Antes Modificaciones\GeneradorFormatos\bin\Release\System.Net.Http.xml
+C:\Source\Sinfonia_Antes Modificaciones\GeneradorFormatos\bin\Release\Bitacora.pdb
+C:\Source\Sinfonia_Antes Modificaciones\GeneradorFormatos\bin\Release\Bitacora.dll.config
+C:\Source\Sinfonia_Antes Modificaciones\GeneradorFormatos\bin\Release\log4net.xml
+C:\Source\Sinfonia_Antes Modificaciones\GeneradorFormatos\obj\Release\GeneradorFormatos.csproj.AssemblyReference.cache
+C:\Source\Sinfonia_Antes Modificaciones\GeneradorFormatos\obj\Release\GeneradorFormatos.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia_Antes Modificaciones\GeneradorFormatos\obj\Release\GeneradorFormatos.csproj.CopyComplete
+C:\Source\Sinfonia_Antes Modificaciones\GeneradorFormatos\obj\Release\GeneradorFormatos.dll
+C:\Source\Sinfonia_Antes Modificaciones\GeneradorFormatos\obj\Release\GeneradorFormatos.pdb
+C:\Source\Sinfonia 1.8.2\GeneradorFormatos\bin\Release\logSinfonia.config
+C:\Source\Sinfonia 1.8.2\GeneradorFormatos\bin\Release\GeneradorFormatos.dll
+C:\Source\Sinfonia 1.8.2\GeneradorFormatos\bin\Release\GeneradorFormatos.pdb
+C:\Source\Sinfonia 1.8.2\GeneradorFormatos\bin\Release\Core.dll
+C:\Source\Sinfonia 1.8.2\GeneradorFormatos\bin\Release\itextsharp.dll
+C:\Source\Sinfonia 1.8.2\GeneradorFormatos\bin\Release\Repositorio.dll
+C:\Source\Sinfonia 1.8.2\GeneradorFormatos\bin\Release\System.Net.Http.dll
+C:\Source\Sinfonia 1.8.2\GeneradorFormatos\bin\Release\DPUruNet.dll
+C:\Source\Sinfonia 1.8.2\GeneradorFormatos\bin\Release\Bitacora.dll
+C:\Source\Sinfonia 1.8.2\GeneradorFormatos\bin\Release\log4net.dll
+C:\Source\Sinfonia 1.8.2\GeneradorFormatos\bin\Release\Core.pdb
+C:\Source\Sinfonia 1.8.2\GeneradorFormatos\bin\Release\Repositorio.pdb
+C:\Source\Sinfonia 1.8.2\GeneradorFormatos\bin\Release\itextsharp.xml
+C:\Source\Sinfonia 1.8.2\GeneradorFormatos\bin\Release\System.Net.Http.xml
+C:\Source\Sinfonia 1.8.2\GeneradorFormatos\bin\Release\Bitacora.pdb
+C:\Source\Sinfonia 1.8.2\GeneradorFormatos\bin\Release\Bitacora.dll.config
+C:\Source\Sinfonia 1.8.2\GeneradorFormatos\bin\Release\log4net.xml
+C:\Source\Sinfonia 1.8.2\GeneradorFormatos\obj\Release\GeneradorFormatos.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.8.2\GeneradorFormatos\obj\Release\GeneradorFormatos.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.8.2\GeneradorFormatos\obj\Release\GeneradorFormatos.csproj.CopyComplete
+C:\Source\Sinfonia 1.8.2\GeneradorFormatos\obj\Release\GeneradorFormatos.dll
+C:\Source\Sinfonia 1.8.2\GeneradorFormatos\obj\Release\GeneradorFormatos.pdb
+C:\Source\Sinfonia 1.8.3 ORIGINAL\GeneradorFormatos\bin\Release\logSinfonia.config
+C:\Source\Sinfonia 1.8.3 ORIGINAL\GeneradorFormatos\bin\Release\GeneradorFormatos.dll
+C:\Source\Sinfonia 1.8.3 ORIGINAL\GeneradorFormatos\bin\Release\GeneradorFormatos.pdb
+C:\Source\Sinfonia 1.8.3 ORIGINAL\GeneradorFormatos\bin\Release\Core.dll
+C:\Source\Sinfonia 1.8.3 ORIGINAL\GeneradorFormatos\bin\Release\itextsharp.dll
+C:\Source\Sinfonia 1.8.3 ORIGINAL\GeneradorFormatos\bin\Release\Repositorio.dll
+C:\Source\Sinfonia 1.8.3 ORIGINAL\GeneradorFormatos\bin\Release\System.Net.Http.dll
+C:\Source\Sinfonia 1.8.3 ORIGINAL\GeneradorFormatos\bin\Release\DPUruNet.dll
+C:\Source\Sinfonia 1.8.3 ORIGINAL\GeneradorFormatos\bin\Release\Bitacora.dll
+C:\Source\Sinfonia 1.8.3 ORIGINAL\GeneradorFormatos\bin\Release\log4net.dll
+C:\Source\Sinfonia 1.8.3 ORIGINAL\GeneradorFormatos\bin\Release\Core.pdb
+C:\Source\Sinfonia 1.8.3 ORIGINAL\GeneradorFormatos\bin\Release\Repositorio.pdb
+C:\Source\Sinfonia 1.8.3 ORIGINAL\GeneradorFormatos\bin\Release\itextsharp.xml
+C:\Source\Sinfonia 1.8.3 ORIGINAL\GeneradorFormatos\bin\Release\System.Net.Http.xml
+C:\Source\Sinfonia 1.8.3 ORIGINAL\GeneradorFormatos\bin\Release\Bitacora.pdb
+C:\Source\Sinfonia 1.8.3 ORIGINAL\GeneradorFormatos\bin\Release\Bitacora.dll.config
+C:\Source\Sinfonia 1.8.3 ORIGINAL\GeneradorFormatos\bin\Release\log4net.xml
+C:\Source\Sinfonia 1.8.3 ORIGINAL\GeneradorFormatos\obj\Release\GeneradorFormatos.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.8.3 ORIGINAL\GeneradorFormatos\obj\Release\GeneradorFormatos.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.8.3 ORIGINAL\GeneradorFormatos\obj\Release\GeneradorFormatos.csproj.CopyComplete
+C:\Source\Sinfonia 1.8.3 ORIGINAL\GeneradorFormatos\obj\Release\GeneradorFormatos.dll
+C:\Source\Sinfonia 1.8.3 ORIGINAL\GeneradorFormatos\obj\Release\GeneradorFormatos.pdb
+C:\Source\Sinfonia 1.8.3 Modificado\GeneradorFormatos\bin\Release\logSinfonia.config
+C:\Source\Sinfonia 1.8.3 Modificado\GeneradorFormatos\bin\Release\GeneradorFormatos.dll
+C:\Source\Sinfonia 1.8.3 Modificado\GeneradorFormatos\bin\Release\GeneradorFormatos.pdb
+C:\Source\Sinfonia 1.8.3 Modificado\GeneradorFormatos\bin\Release\Core.dll
+C:\Source\Sinfonia 1.8.3 Modificado\GeneradorFormatos\bin\Release\itextsharp.dll
+C:\Source\Sinfonia 1.8.3 Modificado\GeneradorFormatos\bin\Release\Repositorio.dll
+C:\Source\Sinfonia 1.8.3 Modificado\GeneradorFormatos\bin\Release\System.Net.Http.dll
+C:\Source\Sinfonia 1.8.3 Modificado\GeneradorFormatos\bin\Release\DPUruNet.dll
+C:\Source\Sinfonia 1.8.3 Modificado\GeneradorFormatos\bin\Release\Bitacora.dll
+C:\Source\Sinfonia 1.8.3 Modificado\GeneradorFormatos\bin\Release\log4net.dll
+C:\Source\Sinfonia 1.8.3 Modificado\GeneradorFormatos\bin\Release\Core.pdb
+C:\Source\Sinfonia 1.8.3 Modificado\GeneradorFormatos\bin\Release\Repositorio.pdb
+C:\Source\Sinfonia 1.8.3 Modificado\GeneradorFormatos\bin\Release\itextsharp.xml
+C:\Source\Sinfonia 1.8.3 Modificado\GeneradorFormatos\bin\Release\System.Net.Http.xml
+C:\Source\Sinfonia 1.8.3 Modificado\GeneradorFormatos\bin\Release\Bitacora.pdb
+C:\Source\Sinfonia 1.8.3 Modificado\GeneradorFormatos\bin\Release\Bitacora.dll.config
+C:\Source\Sinfonia 1.8.3 Modificado\GeneradorFormatos\bin\Release\log4net.xml
+C:\Source\Sinfonia 1.8.3 Modificado\GeneradorFormatos\obj\Release\GeneradorFormatos.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.8.3 Modificado\GeneradorFormatos\obj\Release\GeneradorFormatos.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.8.3 Modificado\GeneradorFormatos\obj\Release\GeneradorFormatos.csproj.CopyComplete
+C:\Source\Sinfonia 1.8.3 Modificado\GeneradorFormatos\obj\Release\GeneradorFormatos.dll
+C:\Source\Sinfonia 1.8.3 Modificado\GeneradorFormatos\obj\Release\GeneradorFormatos.pdb
+C:\Source\Sinfonia 1.8.4\GeneradorFormatos\bin\Release\logSinfonia.config
+C:\Source\Sinfonia 1.8.4\GeneradorFormatos\bin\Release\GeneradorFormatos.dll
+C:\Source\Sinfonia 1.8.4\GeneradorFormatos\bin\Release\GeneradorFormatos.pdb
+C:\Source\Sinfonia 1.8.4\GeneradorFormatos\bin\Release\Core.dll
+C:\Source\Sinfonia 1.8.4\GeneradorFormatos\bin\Release\itextsharp.dll
+C:\Source\Sinfonia 1.8.4\GeneradorFormatos\bin\Release\Repositorio.dll
+C:\Source\Sinfonia 1.8.4\GeneradorFormatos\bin\Release\System.Net.Http.dll
+C:\Source\Sinfonia 1.8.4\GeneradorFormatos\bin\Release\DPUruNet.dll
+C:\Source\Sinfonia 1.8.4\GeneradorFormatos\bin\Release\Bitacora.dll
+C:\Source\Sinfonia 1.8.4\GeneradorFormatos\bin\Release\log4net.dll
+C:\Source\Sinfonia 1.8.4\GeneradorFormatos\bin\Release\Core.pdb
+C:\Source\Sinfonia 1.8.4\GeneradorFormatos\bin\Release\Repositorio.pdb
+C:\Source\Sinfonia 1.8.4\GeneradorFormatos\bin\Release\itextsharp.xml
+C:\Source\Sinfonia 1.8.4\GeneradorFormatos\bin\Release\System.Net.Http.xml
+C:\Source\Sinfonia 1.8.4\GeneradorFormatos\bin\Release\Bitacora.pdb
+C:\Source\Sinfonia 1.8.4\GeneradorFormatos\bin\Release\Bitacora.dll.config
+C:\Source\Sinfonia 1.8.4\GeneradorFormatos\bin\Release\log4net.xml
+C:\Source\Sinfonia 1.8.4\GeneradorFormatos\obj\Release\GeneradorFormatos.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.8.4\GeneradorFormatos\obj\Release\GeneradorFormatos.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.8.4\GeneradorFormatos\obj\Release\GeneradorFormatos.csproj.CopyComplete
+C:\Source\Sinfonia 1.8.4\GeneradorFormatos\obj\Release\GeneradorFormatos.dll
+C:\Source\Sinfonia 1.8.4\GeneradorFormatos\obj\Release\GeneradorFormatos.pdb
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\GeneradorFormatos\bin\Release\logSinfonia.config
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\GeneradorFormatos\bin\Release\GeneradorFormatos.dll
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\GeneradorFormatos\bin\Release\GeneradorFormatos.pdb
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\GeneradorFormatos\bin\Release\Core.dll
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\GeneradorFormatos\bin\Release\itextsharp.dll
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\GeneradorFormatos\bin\Release\Repositorio.dll
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\GeneradorFormatos\bin\Release\System.Net.Http.dll
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\GeneradorFormatos\bin\Release\DPUruNet.dll
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\GeneradorFormatos\bin\Release\Bitacora.dll
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\GeneradorFormatos\bin\Release\log4net.dll
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\GeneradorFormatos\bin\Release\Core.pdb
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\GeneradorFormatos\bin\Release\Repositorio.pdb
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\GeneradorFormatos\bin\Release\itextsharp.xml
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\GeneradorFormatos\bin\Release\System.Net.Http.xml
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\GeneradorFormatos\bin\Release\Bitacora.pdb
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\GeneradorFormatos\bin\Release\Bitacora.dll.config
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\GeneradorFormatos\bin\Release\log4net.xml
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\GeneradorFormatos\obj\Release\GeneradorFormatos.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\GeneradorFormatos\obj\Release\GeneradorFormatos.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\GeneradorFormatos\obj\Release\GeneradorFormatos.csproj.CopyComplete
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\GeneradorFormatos\obj\Release\GeneradorFormatos.dll
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\GeneradorFormatos\obj\Release\GeneradorFormatos.pdb
+C:\Source\Sinfonia 1.8.4 ACTUAL\GeneradorFormatos\bin\Release\logSinfonia.config
+C:\Source\Sinfonia 1.8.4 ACTUAL\GeneradorFormatos\bin\Release\GeneradorFormatos.dll
+C:\Source\Sinfonia 1.8.4 ACTUAL\GeneradorFormatos\bin\Release\GeneradorFormatos.pdb
+C:\Source\Sinfonia 1.8.4 ACTUAL\GeneradorFormatos\bin\Release\Core.dll
+C:\Source\Sinfonia 1.8.4 ACTUAL\GeneradorFormatos\bin\Release\itextsharp.dll
+C:\Source\Sinfonia 1.8.4 ACTUAL\GeneradorFormatos\bin\Release\Repositorio.dll
+C:\Source\Sinfonia 1.8.4 ACTUAL\GeneradorFormatos\bin\Release\System.Net.Http.dll
+C:\Source\Sinfonia 1.8.4 ACTUAL\GeneradorFormatos\bin\Release\DPUruNet.dll
+C:\Source\Sinfonia 1.8.4 ACTUAL\GeneradorFormatos\bin\Release\Bitacora.dll
+C:\Source\Sinfonia 1.8.4 ACTUAL\GeneradorFormatos\bin\Release\log4net.dll
+C:\Source\Sinfonia 1.8.4 ACTUAL\GeneradorFormatos\bin\Release\Core.pdb
+C:\Source\Sinfonia 1.8.4 ACTUAL\GeneradorFormatos\bin\Release\Repositorio.pdb
+C:\Source\Sinfonia 1.8.4 ACTUAL\GeneradorFormatos\bin\Release\itextsharp.xml
+C:\Source\Sinfonia 1.8.4 ACTUAL\GeneradorFormatos\bin\Release\System.Net.Http.xml
+C:\Source\Sinfonia 1.8.4 ACTUAL\GeneradorFormatos\bin\Release\Bitacora.pdb
+C:\Source\Sinfonia 1.8.4 ACTUAL\GeneradorFormatos\bin\Release\Bitacora.dll.config
+C:\Source\Sinfonia 1.8.4 ACTUAL\GeneradorFormatos\bin\Release\log4net.xml
+C:\Source\Sinfonia 1.8.4 ACTUAL\GeneradorFormatos\obj\Release\GeneradorFormatos.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.8.4 ACTUAL\GeneradorFormatos\obj\Release\GeneradorFormatos.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.8.4 ACTUAL\GeneradorFormatos\obj\Release\GeneradorFormatos.csproj.CopyComplete
+C:\Source\Sinfonia 1.8.4 ACTUAL\GeneradorFormatos\obj\Release\GeneradorFormatos.dll
+C:\Source\Sinfonia 1.8.4 ACTUAL\GeneradorFormatos\obj\Release\GeneradorFormatos.pdb
+C:\Source\Sinfonia 1.8.5\GeneradorFormatos\bin\Release\logSinfonia.config
+C:\Source\Sinfonia 1.8.5\GeneradorFormatos\bin\Release\GeneradorFormatos.dll
+C:\Source\Sinfonia 1.8.5\GeneradorFormatos\bin\Release\GeneradorFormatos.pdb
+C:\Source\Sinfonia 1.8.5\GeneradorFormatos\bin\Release\Core.dll
+C:\Source\Sinfonia 1.8.5\GeneradorFormatos\bin\Release\itextsharp.dll
+C:\Source\Sinfonia 1.8.5\GeneradorFormatos\bin\Release\Repositorio.dll
+C:\Source\Sinfonia 1.8.5\GeneradorFormatos\bin\Release\System.Net.Http.dll
+C:\Source\Sinfonia 1.8.5\GeneradorFormatos\bin\Release\DPUruNet.dll
+C:\Source\Sinfonia 1.8.5\GeneradorFormatos\bin\Release\Bitacora.dll
+C:\Source\Sinfonia 1.8.5\GeneradorFormatos\bin\Release\log4net.dll
+C:\Source\Sinfonia 1.8.5\GeneradorFormatos\bin\Release\Core.pdb
+C:\Source\Sinfonia 1.8.5\GeneradorFormatos\bin\Release\Repositorio.pdb
+C:\Source\Sinfonia 1.8.5\GeneradorFormatos\bin\Release\itextsharp.xml
+C:\Source\Sinfonia 1.8.5\GeneradorFormatos\bin\Release\System.Net.Http.xml
+C:\Source\Sinfonia 1.8.5\GeneradorFormatos\bin\Release\Bitacora.pdb
+C:\Source\Sinfonia 1.8.5\GeneradorFormatos\bin\Release\Bitacora.dll.config
+C:\Source\Sinfonia 1.8.5\GeneradorFormatos\bin\Release\log4net.xml
+C:\Source\Sinfonia 1.8.5\GeneradorFormatos\obj\Release\GeneradorFormatos.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.8.5\GeneradorFormatos\obj\Release\GeneradorFormatos.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.8.5\GeneradorFormatos\obj\Release\GeneradorFormatos.csproj.CopyComplete
+C:\Source\Sinfonia 1.8.5\GeneradorFormatos\obj\Release\GeneradorFormatos.dll
+C:\Source\Sinfonia 1.8.5\GeneradorFormatos\obj\Release\GeneradorFormatos.pdb
+C:\Source\Sinfonia 1.9 Original\GeneradorFormatos\bin\Release\logSinfonia.config
+C:\Source\Sinfonia 1.9 Original\GeneradorFormatos\bin\Release\GeneradorFormatos.dll
+C:\Source\Sinfonia 1.9 Original\GeneradorFormatos\bin\Release\GeneradorFormatos.pdb
+C:\Source\Sinfonia 1.9 Original\GeneradorFormatos\bin\Release\Core.dll
+C:\Source\Sinfonia 1.9 Original\GeneradorFormatos\bin\Release\itextsharp.dll
+C:\Source\Sinfonia 1.9 Original\GeneradorFormatos\bin\Release\Repositorio.dll
+C:\Source\Sinfonia 1.9 Original\GeneradorFormatos\bin\Release\System.Net.Http.dll
+C:\Source\Sinfonia 1.9 Original\GeneradorFormatos\bin\Release\DPUruNet.dll
+C:\Source\Sinfonia 1.9 Original\GeneradorFormatos\bin\Release\Bitacora.dll
+C:\Source\Sinfonia 1.9 Original\GeneradorFormatos\bin\Release\log4net.dll
+C:\Source\Sinfonia 1.9 Original\GeneradorFormatos\bin\Release\Core.pdb
+C:\Source\Sinfonia 1.9 Original\GeneradorFormatos\bin\Release\Repositorio.pdb
+C:\Source\Sinfonia 1.9 Original\GeneradorFormatos\bin\Release\itextsharp.xml
+C:\Source\Sinfonia 1.9 Original\GeneradorFormatos\bin\Release\System.Net.Http.xml
+C:\Source\Sinfonia 1.9 Original\GeneradorFormatos\bin\Release\Bitacora.pdb
+C:\Source\Sinfonia 1.9 Original\GeneradorFormatos\bin\Release\Bitacora.dll.config
+C:\Source\Sinfonia 1.9 Original\GeneradorFormatos\bin\Release\log4net.xml
+C:\Source\Sinfonia 1.9 Original\GeneradorFormatos\obj\Release\GeneradorFormatos.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.9 Original\GeneradorFormatos\obj\Release\GeneradorFormatos.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.9 Original\GeneradorFormatos\obj\Release\GeneradorFormatos.csproj.CopyComplete
+C:\Source\Sinfonia 1.9 Original\GeneradorFormatos\obj\Release\GeneradorFormatos.dll
+C:\Source\Sinfonia 1.9 Original\GeneradorFormatos\obj\Release\GeneradorFormatos.pdb
+C:\Source\Sinfonia 1.9.1 ORIGINAL\GeneradorFormatos\bin\Release\logSinfonia.config
+C:\Source\Sinfonia 1.9.1 ORIGINAL\GeneradorFormatos\bin\Release\GeneradorFormatos.dll
+C:\Source\Sinfonia 1.9.1 ORIGINAL\GeneradorFormatos\bin\Release\GeneradorFormatos.pdb
+C:\Source\Sinfonia 1.9.1 ORIGINAL\GeneradorFormatos\bin\Release\Core.dll
+C:\Source\Sinfonia 1.9.1 ORIGINAL\GeneradorFormatos\bin\Release\itextsharp.dll
+C:\Source\Sinfonia 1.9.1 ORIGINAL\GeneradorFormatos\bin\Release\Repositorio.dll
+C:\Source\Sinfonia 1.9.1 ORIGINAL\GeneradorFormatos\bin\Release\System.Net.Http.dll
+C:\Source\Sinfonia 1.9.1 ORIGINAL\GeneradorFormatos\bin\Release\DPUruNet.dll
+C:\Source\Sinfonia 1.9.1 ORIGINAL\GeneradorFormatos\bin\Release\Bitacora.dll
+C:\Source\Sinfonia 1.9.1 ORIGINAL\GeneradorFormatos\bin\Release\log4net.dll
+C:\Source\Sinfonia 1.9.1 ORIGINAL\GeneradorFormatos\bin\Release\Core.pdb
+C:\Source\Sinfonia 1.9.1 ORIGINAL\GeneradorFormatos\bin\Release\Repositorio.pdb
+C:\Source\Sinfonia 1.9.1 ORIGINAL\GeneradorFormatos\bin\Release\itextsharp.xml
+C:\Source\Sinfonia 1.9.1 ORIGINAL\GeneradorFormatos\bin\Release\System.Net.Http.xml
+C:\Source\Sinfonia 1.9.1 ORIGINAL\GeneradorFormatos\bin\Release\Bitacora.pdb
+C:\Source\Sinfonia 1.9.1 ORIGINAL\GeneradorFormatos\bin\Release\Bitacora.dll.config
+C:\Source\Sinfonia 1.9.1 ORIGINAL\GeneradorFormatos\bin\Release\log4net.xml
+C:\Source\Sinfonia 1.9.1 ORIGINAL\GeneradorFormatos\obj\Release\GeneradorFormatos.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.9.1 ORIGINAL\GeneradorFormatos\obj\Release\GeneradorFormatos.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.9.1 ORIGINAL\GeneradorFormatos\obj\Release\GeneradorFormatos.csproj.CopyComplete
+C:\Source\Sinfonia 1.9.1 ORIGINAL\GeneradorFormatos\obj\Release\GeneradorFormatos.dll
+C:\Source\Sinfonia 1.9.1 ORIGINAL\GeneradorFormatos\obj\Release\GeneradorFormatos.pdb
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\GeneradorFormatos\bin\Release\logSinfonia.config
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\GeneradorFormatos\bin\Release\GeneradorFormatos.dll
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\GeneradorFormatos\bin\Release\GeneradorFormatos.pdb
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\GeneradorFormatos\bin\Release\Core.dll
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\GeneradorFormatos\bin\Release\itextsharp.dll
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\GeneradorFormatos\bin\Release\Repositorio.dll
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\GeneradorFormatos\bin\Release\System.Net.Http.dll
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\GeneradorFormatos\bin\Release\DPUruNet.dll
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\GeneradorFormatos\bin\Release\Bitacora.dll
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\GeneradorFormatos\bin\Release\log4net.dll
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\GeneradorFormatos\bin\Release\Core.pdb
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\GeneradorFormatos\bin\Release\Repositorio.pdb
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\GeneradorFormatos\bin\Release\itextsharp.xml
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\GeneradorFormatos\bin\Release\System.Net.Http.xml
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\GeneradorFormatos\bin\Release\Bitacora.pdb
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\GeneradorFormatos\bin\Release\Bitacora.dll.config
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\GeneradorFormatos\bin\Release\log4net.xml
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\GeneradorFormatos\obj\Release\GeneradorFormatos.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\GeneradorFormatos\obj\Release\GeneradorFormatos.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\GeneradorFormatos\obj\Release\GeneradorFormatos.csproj.CopyComplete
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\GeneradorFormatos\obj\Release\GeneradorFormatos.dll
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\GeneradorFormatos\obj\Release\GeneradorFormatos.pdb
+C:\Source\Sinfonia 1.9.4_SANTANDER\GeneradorFormatos\bin\Release\logSinfonia.config
+C:\Source\Sinfonia 1.9.4_SANTANDER\GeneradorFormatos\bin\Release\GeneradorFormatos.dll
+C:\Source\Sinfonia 1.9.4_SANTANDER\GeneradorFormatos\bin\Release\GeneradorFormatos.pdb
+C:\Source\Sinfonia 1.9.4_SANTANDER\GeneradorFormatos\bin\Release\Core.dll
+C:\Source\Sinfonia 1.9.4_SANTANDER\GeneradorFormatos\bin\Release\itextsharp.dll
+C:\Source\Sinfonia 1.9.4_SANTANDER\GeneradorFormatos\bin\Release\Repositorio.dll
+C:\Source\Sinfonia 1.9.4_SANTANDER\GeneradorFormatos\bin\Release\System.Net.Http.dll
+C:\Source\Sinfonia 1.9.4_SANTANDER\GeneradorFormatos\bin\Release\DPUruNet.dll
+C:\Source\Sinfonia 1.9.4_SANTANDER\GeneradorFormatos\bin\Release\Bitacora.dll
+C:\Source\Sinfonia 1.9.4_SANTANDER\GeneradorFormatos\bin\Release\log4net.dll
+C:\Source\Sinfonia 1.9.4_SANTANDER\GeneradorFormatos\bin\Release\Core.pdb
+C:\Source\Sinfonia 1.9.4_SANTANDER\GeneradorFormatos\bin\Release\Repositorio.pdb
+C:\Source\Sinfonia 1.9.4_SANTANDER\GeneradorFormatos\bin\Release\itextsharp.xml
+C:\Source\Sinfonia 1.9.4_SANTANDER\GeneradorFormatos\bin\Release\System.Net.Http.xml
+C:\Source\Sinfonia 1.9.4_SANTANDER\GeneradorFormatos\bin\Release\Bitacora.pdb
+C:\Source\Sinfonia 1.9.4_SANTANDER\GeneradorFormatos\bin\Release\Bitacora.dll.config
+C:\Source\Sinfonia 1.9.4_SANTANDER\GeneradorFormatos\bin\Release\log4net.xml
+C:\Source\Sinfonia 1.9.4_SANTANDER\GeneradorFormatos\obj\Release\GeneradorFormatos.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.9.4_SANTANDER\GeneradorFormatos\obj\Release\GeneradorFormatos.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.9.4_SANTANDER\GeneradorFormatos\obj\Release\GeneradorFormatos.csproj.CopyComplete
+C:\Source\Sinfonia 1.9.4_SANTANDER\GeneradorFormatos\obj\Release\GeneradorFormatos.dll
+C:\Source\Sinfonia 1.9.4_SANTANDER\GeneradorFormatos\obj\Release\GeneradorFormatos.pdb
+C:\Source\Sinfonia 1.9.7 Ban-Santander\GeneradorFormatos\bin\Release\logSinfonia.config
+C:\Source\Sinfonia 1.9.7 Ban-Santander\GeneradorFormatos\bin\Release\GeneradorFormatos.dll
+C:\Source\Sinfonia 1.9.7 Ban-Santander\GeneradorFormatos\bin\Release\GeneradorFormatos.pdb
+C:\Source\Sinfonia 1.9.7 Ban-Santander\GeneradorFormatos\bin\Release\Core.dll
+C:\Source\Sinfonia 1.9.7 Ban-Santander\GeneradorFormatos\bin\Release\itextsharp.dll
+C:\Source\Sinfonia 1.9.7 Ban-Santander\GeneradorFormatos\bin\Release\Repositorio.dll
+C:\Source\Sinfonia 1.9.7 Ban-Santander\GeneradorFormatos\bin\Release\System.Net.Http.dll
+C:\Source\Sinfonia 1.9.7 Ban-Santander\GeneradorFormatos\bin\Release\DPUruNet.dll
+C:\Source\Sinfonia 1.9.7 Ban-Santander\GeneradorFormatos\bin\Release\Bitacora.dll
+C:\Source\Sinfonia 1.9.7 Ban-Santander\GeneradorFormatos\bin\Release\log4net.dll
+C:\Source\Sinfonia 1.9.7 Ban-Santander\GeneradorFormatos\bin\Release\Core.pdb
+C:\Source\Sinfonia 1.9.7 Ban-Santander\GeneradorFormatos\bin\Release\Repositorio.pdb
+C:\Source\Sinfonia 1.9.7 Ban-Santander\GeneradorFormatos\bin\Release\itextsharp.xml
+C:\Source\Sinfonia 1.9.7 Ban-Santander\GeneradorFormatos\bin\Release\System.Net.Http.xml
+C:\Source\Sinfonia 1.9.7 Ban-Santander\GeneradorFormatos\bin\Release\Bitacora.pdb
+C:\Source\Sinfonia 1.9.7 Ban-Santander\GeneradorFormatos\bin\Release\Bitacora.dll.config
+C:\Source\Sinfonia 1.9.7 Ban-Santander\GeneradorFormatos\bin\Release\log4net.xml
+C:\Source\Sinfonia 1.9.7 Ban-Santander\GeneradorFormatos\obj\Release\GeneradorFormatos.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.9.7 Ban-Santander\GeneradorFormatos\obj\Release\GeneradorFormatos.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.9.7 Ban-Santander\GeneradorFormatos\obj\Release\GeneradorFormatos.csproj.CopyComplete
+C:\Source\Sinfonia 1.9.7 Ban-Santander\GeneradorFormatos\obj\Release\GeneradorFormatos.dll
+C:\Source\Sinfonia 1.9.7 Ban-Santander\GeneradorFormatos\obj\Release\GeneradorFormatos.pdb

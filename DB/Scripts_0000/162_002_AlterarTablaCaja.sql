@@ -1,0 +1,1 @@
+﻿update caja set sesion_abierta = 0 

@@ -1,0 +1,1 @@
+Alter Table articulo_existencia add existencia_inicial decimal(18,4) NULL

@@ -1,0 +1,104 @@
+D:\Codigo_Sinfonia\Core\bin\Release\Core.dll
+D:\Codigo_Sinfonia\Core\bin\Release\Core.pdb
+D:\Codigo_Sinfonia\Core\bin\Release\DPUruNet.dll
+D:\Codigo_Sinfonia\Core\obj\Release\Core.csprojResolveAssemblyReference.cache
+D:\Codigo_Sinfonia\Core\obj\Release\Core.dll
+D:\Codigo_Sinfonia\Core\obj\Release\Core.pdb
+D:\Sinfonia\Core\bin\Release\Core.dll
+D:\Sinfonia\Core\bin\Release\Core.pdb
+D:\Sinfonia\Core\bin\Release\DPUruNet.dll
+D:\Sinfonia\Core\obj\Release\Core.csprojResolveAssemblyReference.cache
+D:\Sinfonia\Core\obj\Release\Core.dll
+D:\Sinfonia\Core\obj\Release\Core.pdb
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Core\bin\Release\Core.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Core\bin\Release\Core.pdb
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Core\bin\Release\DPUruNet.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Core\obj\Release\Core.csprojResolveAssemblyReference.cache
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Core\obj\Release\Core.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Core\obj\Release\Core.pdb
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Core\bin\Release\Core.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Core\bin\Release\Core.pdb
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Core\bin\Release\DPUruNet.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Core\obj\Release\Core.csprojResolveAssemblyReference.cache
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Core\obj\Release\Core.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Core\obj\Release\Core.pdb
+C:\Source\Sinfonia_Antes Modificaciones\Core\bin\Release\Core.dll
+C:\Source\Sinfonia_Antes Modificaciones\Core\bin\Release\Core.pdb
+C:\Source\Sinfonia_Antes Modificaciones\Core\bin\Release\DPUruNet.dll
+C:\Source\Sinfonia_Antes Modificaciones\Core\obj\Release\Core.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia_Antes Modificaciones\Core\obj\Release\Core.csproj.CopyComplete
+C:\Source\Sinfonia_Antes Modificaciones\Core\obj\Release\Core.dll
+C:\Source\Sinfonia_Antes Modificaciones\Core\obj\Release\Core.pdb
+C:\Source\Sinfonia_Antes Modificaciones\Core\obj\Release\Core.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.8.2\Core\bin\Release\Core.dll
+C:\Source\Sinfonia 1.8.2\Core\bin\Release\Core.pdb
+C:\Source\Sinfonia 1.8.2\Core\bin\Release\DPUruNet.dll
+C:\Source\Sinfonia 1.8.2\Core\obj\Release\Core.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.8.2\Core\obj\Release\Core.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.8.2\Core\obj\Release\Core.csproj.CopyComplete
+C:\Source\Sinfonia 1.8.2\Core\obj\Release\Core.dll
+C:\Source\Sinfonia 1.8.2\Core\obj\Release\Core.pdb
+C:\Source\Sinfonia 1.8.3 Modificado\Core\bin\Release\Core.dll
+C:\Source\Sinfonia 1.8.3 Modificado\Core\bin\Release\Core.pdb
+C:\Source\Sinfonia 1.8.3 Modificado\Core\bin\Release\DPUruNet.dll
+C:\Source\Sinfonia 1.8.3 Modificado\Core\obj\Release\Core.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.8.3 Modificado\Core\obj\Release\Core.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.8.3 Modificado\Core\obj\Release\Core.csproj.CopyComplete
+C:\Source\Sinfonia 1.8.3 Modificado\Core\obj\Release\Core.dll
+C:\Source\Sinfonia 1.8.3 Modificado\Core\obj\Release\Core.pdb
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Core\bin\Release\Core.dll
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Core\bin\Release\Core.pdb
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Core\bin\Release\DPUruNet.dll
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Core\obj\Release\Core.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Core\obj\Release\Core.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Core\obj\Release\Core.csproj.CopyComplete
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Core\obj\Release\Core.dll
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Core\obj\Release\Core.pdb
+C:\Source\Sinfonia 1.8.4 ACTUAL\Core\bin\Release\Core.dll
+C:\Source\Sinfonia 1.8.4 ACTUAL\Core\bin\Release\Core.pdb
+C:\Source\Sinfonia 1.8.4 ACTUAL\Core\bin\Release\DPUruNet.dll
+C:\Source\Sinfonia 1.8.4 ACTUAL\Core\obj\Release\Core.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.8.4 ACTUAL\Core\obj\Release\Core.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.8.4 ACTUAL\Core\obj\Release\Core.csproj.CopyComplete
+C:\Source\Sinfonia 1.8.4 ACTUAL\Core\obj\Release\Core.dll
+C:\Source\Sinfonia 1.8.4 ACTUAL\Core\obj\Release\Core.pdb
+C:\Source\Sinfonia 1.8.5\Core\bin\Release\Core.dll
+C:\Source\Sinfonia 1.8.5\Core\bin\Release\Core.pdb
+C:\Source\Sinfonia 1.8.5\Core\bin\Release\DPUruNet.dll
+C:\Source\Sinfonia 1.8.5\Core\obj\Release\Core.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.8.5\Core\obj\Release\Core.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.8.5\Core\obj\Release\Core.csproj.CopyComplete
+C:\Source\Sinfonia 1.8.5\Core\obj\Release\Core.dll
+C:\Source\Sinfonia 1.8.5\Core\obj\Release\Core.pdb
+C:\Source\Sinfonia 1.9 Original\Core\bin\Release\Core.dll
+C:\Source\Sinfonia 1.9 Original\Core\bin\Release\Core.pdb
+C:\Source\Sinfonia 1.9 Original\Core\bin\Release\DPUruNet.dll
+C:\Source\Sinfonia 1.9 Original\Core\obj\Release\Core.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.9 Original\Core\obj\Release\Core.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.9 Original\Core\obj\Release\Core.csproj.CopyComplete
+C:\Source\Sinfonia 1.9 Original\Core\obj\Release\Core.dll
+C:\Source\Sinfonia 1.9 Original\Core\obj\Release\Core.pdb
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Core\bin\Release\Core.dll
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Core\bin\Release\Core.pdb
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Core\bin\Release\DPUruNet.dll
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Core\obj\Release\Core.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Core\obj\Release\Core.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Core\obj\Release\Core.csproj.CopyComplete
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Core\obj\Release\Core.dll
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Core\obj\Release\Core.pdb
+C:\Source\Sinfonia 1.9.4_SANTANDER\Core\bin\Release\Core.dll
+C:\Source\Sinfonia 1.9.4_SANTANDER\Core\bin\Release\Core.pdb
+C:\Source\Sinfonia 1.9.4_SANTANDER\Core\bin\Release\DPUruNet.dll
+C:\Source\Sinfonia 1.9.4_SANTANDER\Core\obj\Release\Core.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.9.4_SANTANDER\Core\obj\Release\Core.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.9.4_SANTANDER\Core\obj\Release\Core.csproj.CopyComplete
+C:\Source\Sinfonia 1.9.4_SANTANDER\Core\obj\Release\Core.dll
+C:\Source\Sinfonia 1.9.4_SANTANDER\Core\obj\Release\Core.pdb
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Core\bin\Release\Core.dll
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Core\bin\Release\Core.pdb
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Core\bin\Release\DPUruNet.dll
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Core\obj\Release\Core.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Core\obj\Release\Core.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Core\obj\Release\Core.csproj.CopyComplete
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Core\obj\Release\Core.dll
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Core\obj\Release\Core.pdb

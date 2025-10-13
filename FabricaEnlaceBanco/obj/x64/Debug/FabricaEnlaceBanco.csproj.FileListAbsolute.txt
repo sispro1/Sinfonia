@@ -1,0 +1,69 @@
+C:\Source\Sinfonia 1.8.3 ORIGINAL\FabricaEnlaceBanco\bin\x64\Debug\logSinfonia.config
+C:\Source\Sinfonia 1.8.3 ORIGINAL\FabricaEnlaceBanco\bin\x64\Debug\FabricaEnlaceBanco.dll.config
+C:\Source\Sinfonia 1.8.3 ORIGINAL\FabricaEnlaceBanco\bin\x64\Debug\FabricaEnlaceBanco.dll
+C:\Source\Sinfonia 1.8.3 ORIGINAL\FabricaEnlaceBanco\bin\x64\Debug\FabricaEnlaceBanco.pdb
+C:\Source\Sinfonia 1.8.3 ORIGINAL\FabricaEnlaceBanco\bin\x64\Debug\Core.dll
+C:\Source\Sinfonia 1.8.3 ORIGINAL\FabricaEnlaceBanco\bin\x64\Debug\cpIntegracionEMV.dll
+C:\Source\Sinfonia 1.8.3 ORIGINAL\FabricaEnlaceBanco\bin\x64\Debug\EglobalBBVA.dll
+C:\Source\Sinfonia 1.8.3 ORIGINAL\FabricaEnlaceBanco\bin\x64\Debug\Repositorio.dll
+C:\Source\Sinfonia 1.8.3 ORIGINAL\FabricaEnlaceBanco\bin\x64\Debug\DPUruNet.dll
+C:\Source\Sinfonia 1.8.3 ORIGINAL\FabricaEnlaceBanco\bin\x64\Debug\Bitacora.dll
+C:\Source\Sinfonia 1.8.3 ORIGINAL\FabricaEnlaceBanco\bin\x64\Debug\log4net.dll
+C:\Source\Sinfonia 1.8.3 ORIGINAL\FabricaEnlaceBanco\bin\x64\Debug\Core.pdb
+C:\Source\Sinfonia 1.8.3 ORIGINAL\FabricaEnlaceBanco\bin\x64\Debug\Repositorio.pdb
+C:\Source\Sinfonia 1.8.3 ORIGINAL\FabricaEnlaceBanco\bin\x64\Debug\Bitacora.pdb
+C:\Source\Sinfonia 1.8.3 ORIGINAL\FabricaEnlaceBanco\bin\x64\Debug\Bitacora.dll.config
+C:\Source\Sinfonia 1.8.3 ORIGINAL\FabricaEnlaceBanco\bin\x64\Debug\log4net.xml
+C:\Source\Sinfonia 1.8.3 ORIGINAL\FabricaEnlaceBanco\obj\x64\Debug\FabricaEnlaceBanco.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.8.3 ORIGINAL\FabricaEnlaceBanco\obj\x64\Debug\FabricaEnlaceBanco.Properties.Resources.resources
+C:\Source\Sinfonia 1.8.3 ORIGINAL\FabricaEnlaceBanco\obj\x64\Debug\FabricaEnlaceBanco.csproj.GenerateResource.cache
+C:\Source\Sinfonia 1.8.3 ORIGINAL\FabricaEnlaceBanco\obj\x64\Debug\FabricaEnlaceBanco.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.8.3 ORIGINAL\FabricaEnlaceBanco\obj\x64\Debug\FabricaEnlaceBanco.csproj.CopyComplete
+C:\Source\Sinfonia 1.8.3 ORIGINAL\FabricaEnlaceBanco\obj\x64\Debug\FabricaEnlaceBanco.dll
+C:\Source\Sinfonia 1.8.3 ORIGINAL\FabricaEnlaceBanco\obj\x64\Debug\FabricaEnlaceBanco.pdb
+C:\Source\Sinfonia 1.8.3 sin modificaciones\FabricaEnlaceBanco\bin\x64\Debug\logSinfonia.config
+C:\Source\Sinfonia 1.8.3 sin modificaciones\FabricaEnlaceBanco\bin\x64\Debug\FabricaEnlaceBanco.dll.config
+C:\Source\Sinfonia 1.8.3 sin modificaciones\FabricaEnlaceBanco\bin\x64\Debug\FabricaEnlaceBanco.dll
+C:\Source\Sinfonia 1.8.3 sin modificaciones\FabricaEnlaceBanco\bin\x64\Debug\FabricaEnlaceBanco.pdb
+C:\Source\Sinfonia 1.8.3 sin modificaciones\FabricaEnlaceBanco\bin\x64\Debug\Core.dll
+C:\Source\Sinfonia 1.8.3 sin modificaciones\FabricaEnlaceBanco\bin\x64\Debug\cpIntegracionEMV.dll
+C:\Source\Sinfonia 1.8.3 sin modificaciones\FabricaEnlaceBanco\bin\x64\Debug\EglobalBBVA.dll
+C:\Source\Sinfonia 1.8.3 sin modificaciones\FabricaEnlaceBanco\bin\x64\Debug\Repositorio.dll
+C:\Source\Sinfonia 1.8.3 sin modificaciones\FabricaEnlaceBanco\bin\x64\Debug\DPUruNet.dll
+C:\Source\Sinfonia 1.8.3 sin modificaciones\FabricaEnlaceBanco\bin\x64\Debug\Bitacora.dll
+C:\Source\Sinfonia 1.8.3 sin modificaciones\FabricaEnlaceBanco\bin\x64\Debug\log4net.dll
+C:\Source\Sinfonia 1.8.3 sin modificaciones\FabricaEnlaceBanco\bin\x64\Debug\Core.pdb
+C:\Source\Sinfonia 1.8.3 sin modificaciones\FabricaEnlaceBanco\bin\x64\Debug\Repositorio.pdb
+C:\Source\Sinfonia 1.8.3 sin modificaciones\FabricaEnlaceBanco\bin\x64\Debug\Bitacora.pdb
+C:\Source\Sinfonia 1.8.3 sin modificaciones\FabricaEnlaceBanco\bin\x64\Debug\Bitacora.dll.config
+C:\Source\Sinfonia 1.8.3 sin modificaciones\FabricaEnlaceBanco\bin\x64\Debug\log4net.xml
+C:\Source\Sinfonia 1.8.3 sin modificaciones\FabricaEnlaceBanco\obj\x64\Debug\FabricaEnlaceBanco.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.8.3 sin modificaciones\FabricaEnlaceBanco\obj\x64\Debug\FabricaEnlaceBanco.Properties.Resources.resources
+C:\Source\Sinfonia 1.8.3 sin modificaciones\FabricaEnlaceBanco\obj\x64\Debug\FabricaEnlaceBanco.csproj.GenerateResource.cache
+C:\Source\Sinfonia 1.8.3 sin modificaciones\FabricaEnlaceBanco\obj\x64\Debug\FabricaEnlaceBanco.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.8.3 sin modificaciones\FabricaEnlaceBanco\obj\x64\Debug\FabricaEnlaceBanco.csproj.CopyComplete
+C:\Source\Sinfonia 1.8.3 sin modificaciones\FabricaEnlaceBanco\obj\x64\Debug\FabricaEnlaceBanco.dll
+C:\Source\Sinfonia 1.8.3 sin modificaciones\FabricaEnlaceBanco\obj\x64\Debug\FabricaEnlaceBanco.pdb
+C:\Source\Sinfonia 1.8.3 Modificado\FabricaEnlaceBanco\bin\x64\Debug\logSinfonia.config
+C:\Source\Sinfonia 1.8.3 Modificado\FabricaEnlaceBanco\bin\x64\Debug\FabricaEnlaceBanco.dll.config
+C:\Source\Sinfonia 1.8.3 Modificado\FabricaEnlaceBanco\bin\x64\Debug\FabricaEnlaceBanco.dll
+C:\Source\Sinfonia 1.8.3 Modificado\FabricaEnlaceBanco\bin\x64\Debug\FabricaEnlaceBanco.pdb
+C:\Source\Sinfonia 1.8.3 Modificado\FabricaEnlaceBanco\bin\x64\Debug\Core.dll
+C:\Source\Sinfonia 1.8.3 Modificado\FabricaEnlaceBanco\bin\x64\Debug\cpIntegracionEMV.dll
+C:\Source\Sinfonia 1.8.3 Modificado\FabricaEnlaceBanco\bin\x64\Debug\EglobalBBVA.dll
+C:\Source\Sinfonia 1.8.3 Modificado\FabricaEnlaceBanco\bin\x64\Debug\Repositorio.dll
+C:\Source\Sinfonia 1.8.3 Modificado\FabricaEnlaceBanco\bin\x64\Debug\DPUruNet.dll
+C:\Source\Sinfonia 1.8.3 Modificado\FabricaEnlaceBanco\bin\x64\Debug\Bitacora.dll
+C:\Source\Sinfonia 1.8.3 Modificado\FabricaEnlaceBanco\bin\x64\Debug\log4net.dll
+C:\Source\Sinfonia 1.8.3 Modificado\FabricaEnlaceBanco\bin\x64\Debug\Core.pdb
+C:\Source\Sinfonia 1.8.3 Modificado\FabricaEnlaceBanco\bin\x64\Debug\Repositorio.pdb
+C:\Source\Sinfonia 1.8.3 Modificado\FabricaEnlaceBanco\bin\x64\Debug\Bitacora.pdb
+C:\Source\Sinfonia 1.8.3 Modificado\FabricaEnlaceBanco\bin\x64\Debug\Bitacora.dll.config
+C:\Source\Sinfonia 1.8.3 Modificado\FabricaEnlaceBanco\bin\x64\Debug\log4net.xml
+C:\Source\Sinfonia 1.8.3 Modificado\FabricaEnlaceBanco\obj\x64\Debug\FabricaEnlaceBanco.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.8.3 Modificado\FabricaEnlaceBanco\obj\x64\Debug\FabricaEnlaceBanco.Properties.Resources.resources
+C:\Source\Sinfonia 1.8.3 Modificado\FabricaEnlaceBanco\obj\x64\Debug\FabricaEnlaceBanco.csproj.GenerateResource.cache
+C:\Source\Sinfonia 1.8.3 Modificado\FabricaEnlaceBanco\obj\x64\Debug\FabricaEnlaceBanco.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.8.3 Modificado\FabricaEnlaceBanco\obj\x64\Debug\FabricaEnlaceBanco.csproj.CopyComplete
+C:\Source\Sinfonia 1.8.3 Modificado\FabricaEnlaceBanco\obj\x64\Debug\FabricaEnlaceBanco.dll
+C:\Source\Sinfonia 1.8.3 Modificado\FabricaEnlaceBanco\obj\x64\Debug\FabricaEnlaceBanco.pdb

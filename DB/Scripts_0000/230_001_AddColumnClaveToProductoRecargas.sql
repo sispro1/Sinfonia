@@ -1,0 +1,1 @@
+ALTER TABLE producto_recargas add clave nvarchar(13)

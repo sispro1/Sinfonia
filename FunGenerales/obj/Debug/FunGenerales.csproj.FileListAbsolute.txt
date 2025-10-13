@@ -1,0 +1,282 @@
+C:\Users\EGLona\DESARROLLO\ACVARGAS\FunGenerales\bin\Debug\FunGenerales.dll
+C:\Users\EGLona\DESARROLLO\ACVARGAS\FunGenerales\bin\Debug\FunGenerales.pdb
+C:\Users\EGLona\DESARROLLO\ACVARGAS\FunGenerales\bin\Debug\itextsharp.dll
+C:\Users\EGLona\DESARROLLO\ACVARGAS\FunGenerales\obj\Debug\FunGenerales.csprojResolveAssemblyReference.cache
+C:\Users\EGLona\DESARROLLO\ACVARGAS\FunGenerales\obj\Debug\FunGenerales.Calendario.resources
+C:\Users\EGLona\DESARROLLO\ACVARGAS\FunGenerales\obj\Debug\FunGenerales.Comentario.resources
+C:\Users\EGLona\DESARROLLO\ACVARGAS\FunGenerales\obj\Debug\FunGenerales.Properties.Resources.resources
+C:\Users\EGLona\DESARROLLO\ACVARGAS\FunGenerales\obj\Debug\FunGenerales.csproj.GenerateResource.Cache
+C:\Users\EGLona\DESARROLLO\ACVARGAS\FunGenerales\obj\Debug\FunGenerales.dll
+C:\Users\EGLona\DESARROLLO\ACVARGAS\FunGenerales\obj\Debug\FunGenerales.pdb
+C:\Users\ANIUSR\Documents\A_EGL\ACVARGAS\FunGenerales\bin\Debug\FunGenerales.dll
+C:\Users\ANIUSR\Documents\A_EGL\ACVARGAS\FunGenerales\bin\Debug\FunGenerales.pdb
+C:\Users\ANIUSR\Documents\A_EGL\ACVARGAS\FunGenerales\obj\Debug\FunGenerales.csprojResolveAssemblyReference.cache
+C:\Users\ANIUSR\Documents\A_EGL\ACVARGAS\FunGenerales\obj\Debug\FunGenerales.Calendario.resources
+C:\Users\ANIUSR\Documents\A_EGL\ACVARGAS\FunGenerales\obj\Debug\FunGenerales.Comentario.resources
+C:\Users\ANIUSR\Documents\A_EGL\ACVARGAS\FunGenerales\obj\Debug\FunGenerales.Properties.Resources.resources
+C:\Users\ANIUSR\Documents\A_EGL\ACVARGAS\FunGenerales\obj\Debug\FunGenerales.csproj.GenerateResource.Cache
+C:\Users\ANIUSR\Documents\A_EGL\ACVARGAS\FunGenerales\obj\Debug\FunGenerales.dll
+C:\Users\ANIUSR\Documents\A_EGL\ACVARGAS\FunGenerales\obj\Debug\FunGenerales.pdb
+C:\Users\EGLona\DESARROLLO\ACVARGAS\FunGenerales\obj\Debug\FunGenerales.csproj.ResolveComReference.cache
+C:\Users\EGLona\DESARROLLO\ACVSUCURSAL\FunGenerales\bin\Debug\FunGenerales.dll
+C:\Users\EGLona\DESARROLLO\ACVSUCURSAL\FunGenerales\bin\Debug\FunGenerales.pdb
+C:\Users\EGLona\DESARROLLO\ACVSUCURSAL\FunGenerales\bin\Debug\itextsharp.dll
+C:\Users\EGLona\DESARROLLO\ACVSUCURSAL\FunGenerales\obj\Debug\FunGenerales.csprojResolveAssemblyReference.cache
+C:\Users\EGLona\DESARROLLO\ACVSUCURSAL\FunGenerales\obj\Debug\FunGenerales.csproj.ResolveComReference.cache
+C:\Users\EGLona\DESARROLLO\ACVSUCURSAL\FunGenerales\obj\Debug\FunGenerales.Calendario.resources
+C:\Users\EGLona\DESARROLLO\ACVSUCURSAL\FunGenerales\obj\Debug\FunGenerales.Comentario.resources
+C:\Users\EGLona\DESARROLLO\ACVSUCURSAL\FunGenerales\obj\Debug\FunGenerales.Properties.Resources.resources
+C:\Users\EGLona\DESARROLLO\ACVSUCURSAL\FunGenerales\obj\Debug\FunGenerales.csproj.GenerateResource.Cache
+C:\Users\EGLona\DESARROLLO\ACVSUCURSAL\FunGenerales\obj\Debug\FunGenerales.dll
+C:\Users\EGLona\DESARROLLO\ACVSUCURSAL\FunGenerales\obj\Debug\FunGenerales.pdb
+C:\DESARROLLO\ACVSUCURSAL\FunGenerales\bin\Debug\FunGenerales.dll
+C:\DESARROLLO\ACVSUCURSAL\FunGenerales\bin\Debug\FunGenerales.pdb
+C:\DESARROLLO\ACVSUCURSAL\FunGenerales\obj\Debug\FunGenerales.csprojResolveAssemblyReference.cache
+C:\DESARROLLO\ACVSUCURSAL\FunGenerales\obj\Debug\FunGenerales.csproj.ResolveComReference.cache
+C:\DESARROLLO\ACVSUCURSAL\FunGenerales\obj\Debug\FunGenerales.Calendario.resources
+C:\DESARROLLO\ACVSUCURSAL\FunGenerales\obj\Debug\FunGenerales.Comentario.resources
+C:\DESARROLLO\ACVSUCURSAL\FunGenerales\obj\Debug\FunGenerales.Properties.Resources.resources
+C:\DESARROLLO\ACVSUCURSAL\FunGenerales\obj\Debug\FunGenerales.csproj.GenerateResource.Cache
+C:\DESARROLLO\ACVSUCURSAL\FunGenerales\obj\Debug\FunGenerales.dll
+C:\DESARROLLO\ACVSUCURSAL\FunGenerales\obj\Debug\FunGenerales.pdb
+C:\Users\PROGRAMAS\DESARROLLO\ACVSUCURSAL\FunGenerales\bin\Debug\FunGenerales.dll
+C:\Users\PROGRAMAS\DESARROLLO\ACVSUCURSAL\FunGenerales\bin\Debug\FunGenerales.pdb
+C:\Users\PROGRAMAS\DESARROLLO\ACVSUCURSAL\FunGenerales\obj\Debug\FunGenerales.csprojResolveAssemblyReference.cache
+C:\Users\PROGRAMAS\DESARROLLO\ACVSUCURSAL\FunGenerales\obj\Debug\FunGenerales.csproj.ResolveComReference.cache
+C:\Users\PROGRAMAS\DESARROLLO\ACVSUCURSAL\FunGenerales\obj\Debug\FunGenerales.Calendario.resources
+C:\Users\PROGRAMAS\DESARROLLO\ACVSUCURSAL\FunGenerales\obj\Debug\FunGenerales.Comentario.resources
+C:\Users\PROGRAMAS\DESARROLLO\ACVSUCURSAL\FunGenerales\obj\Debug\FunGenerales.Properties.Resources.resources
+C:\Users\PROGRAMAS\DESARROLLO\ACVSUCURSAL\FunGenerales\obj\Debug\FunGenerales.csproj.GenerateResource.Cache
+C:\Users\PROGRAMAS\DESARROLLO\ACVSUCURSAL\FunGenerales\obj\Debug\FunGenerales.dll
+C:\Users\PROGRAMAS\DESARROLLO\ACVSUCURSAL\FunGenerales\obj\Debug\FunGenerales.pdb
+C:\Users\PROGRAMADOR\DESARROLLO\ACVSUCURSAL\FunGenerales\bin\Debug\FunGenerales.dll
+C:\Users\PROGRAMADOR\DESARROLLO\ACVSUCURSAL\FunGenerales\bin\Debug\FunGenerales.pdb
+C:\Users\PROGRAMADOR\DESARROLLO\ACVSUCURSAL\FunGenerales\obj\Debug\FunGenerales.Calendario.resources
+C:\Users\PROGRAMADOR\DESARROLLO\ACVSUCURSAL\FunGenerales\obj\Debug\FunGenerales.Comentario.resources
+C:\Users\PROGRAMADOR\DESARROLLO\ACVSUCURSAL\FunGenerales\obj\Debug\FunGenerales.Properties.Resources.resources
+C:\Users\PROGRAMADOR\DESARROLLO\ACVSUCURSAL\FunGenerales\obj\Debug\FunGenerales.csproj.GenerateResource.Cache
+C:\Users\PROGRAMADOR\DESARROLLO\ACVSUCURSAL\FunGenerales\obj\Debug\FunGenerales.dll
+C:\Users\PROGRAMADOR\DESARROLLO\ACVSUCURSAL\FunGenerales\obj\Debug\FunGenerales.pdb
+C:\Users\PROGRAMADOR\DESARROLLO\ACVSUCURSAL\FunGenerales\obj\Debug\FunGenerales.csprojAssemblyReference.cache
+C:\Users\PROGRAMADOR\DESARROLLO\ACVSUCURSAL\FunGenerales\obj\Debug\FunGenerales.csproj.CopyComplete
+C:\Users\PROGRAMADOR\DESARROLLO\Sinfonia\FunGenerales\bin\Debug\FunGenerales.dll
+C:\Users\PROGRAMADOR\DESARROLLO\Sinfonia\FunGenerales\bin\Debug\FunGenerales.pdb
+C:\Users\PROGRAMADOR\DESARROLLO\Sinfonia\FunGenerales\obj\Debug\FunGenerales.csprojAssemblyReference.cache
+C:\Users\PROGRAMADOR\DESARROLLO\Sinfonia\FunGenerales\obj\Debug\FunGenerales.Calendario.resources
+C:\Users\PROGRAMADOR\DESARROLLO\Sinfonia\FunGenerales\obj\Debug\FunGenerales.Comentario.resources
+C:\Users\PROGRAMADOR\DESARROLLO\Sinfonia\FunGenerales\obj\Debug\FunGenerales.Properties.Resources.resources
+C:\Users\PROGRAMADOR\DESARROLLO\Sinfonia\FunGenerales\obj\Debug\FunGenerales.csproj.GenerateResource.cache
+C:\Users\PROGRAMADOR\DESARROLLO\Sinfonia\FunGenerales\obj\Debug\FunGenerales.csproj.CopyComplete
+C:\Users\PROGRAMADOR\DESARROLLO\Sinfonia\FunGenerales\obj\Debug\FunGenerales.dll
+C:\Users\PROGRAMADOR\DESARROLLO\Sinfonia\FunGenerales\obj\Debug\FunGenerales.pdb
+C:\Users\PROGRAMADOR\DESARROLLO\Sinfonia\FunGenerales\obj\Debug\FunGenerales.csproj.CoreCompileInputs.cache
+C:\Users\Asus\Documents\Proyectos\Sinfonia\FunGenerales\bin\Debug\FunGenerales.dll
+C:\Users\Asus\Documents\Proyectos\Sinfonia\FunGenerales\bin\Debug\FunGenerales.pdb
+C:\Users\Asus\Documents\Proyectos\Sinfonia\FunGenerales\obj\Debug\FunGenerales.csprojResolveAssemblyReference.cache
+C:\Users\Asus\Documents\Proyectos\Sinfonia\FunGenerales\obj\Debug\FunGenerales.Calendario.resources
+C:\Users\Asus\Documents\Proyectos\Sinfonia\FunGenerales\obj\Debug\FunGenerales.Comentario.resources
+C:\Users\Asus\Documents\Proyectos\Sinfonia\FunGenerales\obj\Debug\FunGenerales.Properties.Resources.resources
+C:\Users\Asus\Documents\Proyectos\Sinfonia\FunGenerales\obj\Debug\FunGenerales.csproj.GenerateResource.Cache
+C:\Users\Asus\Documents\Proyectos\Sinfonia\FunGenerales\obj\Debug\FunGenerales.dll
+C:\Users\Asus\Documents\Proyectos\Sinfonia\FunGenerales\obj\Debug\FunGenerales.pdb
+D:\Sinfonia\FunGenerales\bin\Debug\FunGenerales.dll
+D:\Sinfonia\FunGenerales\bin\Debug\FunGenerales.pdb
+D:\Sinfonia\FunGenerales\obj\Debug\FunGenerales.csprojResolveAssemblyReference.cache
+D:\Sinfonia\FunGenerales\obj\Debug\FunGenerales.Calendario.resources
+D:\Sinfonia\FunGenerales\obj\Debug\FunGenerales.Comentario.resources
+D:\Sinfonia\FunGenerales\obj\Debug\FunGenerales.Properties.Resources.resources
+D:\Sinfonia\FunGenerales\obj\Debug\FunGenerales.csproj.GenerateResource.Cache
+D:\Sinfonia\FunGenerales\obj\Debug\FunGenerales.dll
+D:\Sinfonia\FunGenerales\obj\Debug\FunGenerales.pdb
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\FunGenerales\bin\Debug\FunGenerales.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\FunGenerales\bin\Debug\FunGenerales.pdb
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\FunGenerales\bin\Debug\Core.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\FunGenerales\bin\Debug\DPUruNet.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\FunGenerales\bin\Debug\Core.pdb
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\FunGenerales\obj\Debug\FunGenerales.csprojResolveAssemblyReference.cache
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\FunGenerales\obj\Debug\FunGenerales.Calendario.resources
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\FunGenerales\obj\Debug\FunGenerales.Comentario.resources
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\FunGenerales\obj\Debug\FunGenerales.Properties.Resources.resources
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\FunGenerales\obj\Debug\FunGenerales.csproj.GenerateResource.Cache
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\FunGenerales\obj\Debug\FunGenerales.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\FunGenerales\obj\Debug\FunGenerales.pdb
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\FunGenerales\bin\Debug\FunGenerales.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\FunGenerales\bin\Debug\FunGenerales.pdb
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\FunGenerales\bin\Debug\Core.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\FunGenerales\bin\Debug\DPUruNet.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\FunGenerales\bin\Debug\Core.pdb
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\FunGenerales\obj\Debug\FunGenerales.csprojResolveAssemblyReference.cache
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\FunGenerales\obj\Debug\FunGenerales.Calendario.resources
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\FunGenerales\obj\Debug\FunGenerales.Comentario.resources
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\FunGenerales\obj\Debug\FunGenerales.Properties.Resources.resources
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\FunGenerales\obj\Debug\FunGenerales.csproj.GenerateResource.Cache
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\FunGenerales\obj\Debug\FunGenerales.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\FunGenerales\obj\Debug\FunGenerales.pdb
+C:\Source\Sinfonia_Antes Modificaciones\FunGenerales\bin\Debug\FunGenerales.dll
+C:\Source\Sinfonia_Antes Modificaciones\FunGenerales\bin\Debug\FunGenerales.pdb
+C:\Source\Sinfonia_Antes Modificaciones\FunGenerales\bin\Debug\Core.dll
+C:\Source\Sinfonia_Antes Modificaciones\FunGenerales\bin\Debug\DPUruNet.dll
+C:\Source\Sinfonia_Antes Modificaciones\FunGenerales\bin\Debug\Core.pdb
+C:\Source\Sinfonia_Antes Modificaciones\FunGenerales\obj\Debug\FunGenerales.csproj.AssemblyReference.cache
+C:\Source\Sinfonia_Antes Modificaciones\FunGenerales\obj\Debug\FunGenerales.Calendario.resources
+C:\Source\Sinfonia_Antes Modificaciones\FunGenerales\obj\Debug\FunGenerales.Comentario.resources
+C:\Source\Sinfonia_Antes Modificaciones\FunGenerales\obj\Debug\FunGenerales.Properties.Resources.resources
+C:\Source\Sinfonia_Antes Modificaciones\FunGenerales\obj\Debug\FunGenerales.csproj.GenerateResource.cache
+C:\Source\Sinfonia_Antes Modificaciones\FunGenerales\obj\Debug\FunGenerales.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia_Antes Modificaciones\FunGenerales\obj\Debug\FunGenerales.csproj.CopyComplete
+C:\Source\Sinfonia_Antes Modificaciones\FunGenerales\obj\Debug\FunGenerales.dll
+C:\Source\Sinfonia_Antes Modificaciones\FunGenerales\obj\Debug\FunGenerales.pdb
+C:\Source\Sinfonia 1.8.2\FunGenerales\bin\Debug\FunGenerales.dll
+C:\Source\Sinfonia 1.8.2\FunGenerales\bin\Debug\FunGenerales.pdb
+C:\Source\Sinfonia 1.8.2\FunGenerales\bin\Debug\Core.dll
+C:\Source\Sinfonia 1.8.2\FunGenerales\bin\Debug\DPUruNet.dll
+C:\Source\Sinfonia 1.8.2\FunGenerales\bin\Debug\Core.pdb
+C:\Source\Sinfonia 1.8.2\FunGenerales\obj\Debug\FunGenerales.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.8.2\FunGenerales\obj\Debug\FunGenerales.Calendario.resources
+C:\Source\Sinfonia 1.8.2\FunGenerales\obj\Debug\FunGenerales.Comentario.resources
+C:\Source\Sinfonia 1.8.2\FunGenerales\obj\Debug\FunGenerales.Properties.Resources.resources
+C:\Source\Sinfonia 1.8.2\FunGenerales\obj\Debug\FunGenerales.csproj.GenerateResource.cache
+C:\Source\Sinfonia 1.8.2\FunGenerales\obj\Debug\FunGenerales.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.8.2\FunGenerales\obj\Debug\FunGenerales.csproj.CopyComplete
+C:\Source\Sinfonia 1.8.2\FunGenerales\obj\Debug\FunGenerales.dll
+C:\Source\Sinfonia 1.8.2\FunGenerales\obj\Debug\FunGenerales.pdb
+C:\Source\Sinfonia 1.8.3 Modificado\FunGenerales\bin\Debug\FunGenerales.dll
+C:\Source\Sinfonia 1.8.3 Modificado\FunGenerales\bin\Debug\FunGenerales.pdb
+C:\Source\Sinfonia 1.8.3 Modificado\FunGenerales\bin\Debug\Core.dll
+C:\Source\Sinfonia 1.8.3 Modificado\FunGenerales\bin\Debug\DPUruNet.dll
+C:\Source\Sinfonia 1.8.3 Modificado\FunGenerales\bin\Debug\Core.pdb
+C:\Source\Sinfonia 1.8.3 Modificado\FunGenerales\obj\Debug\FunGenerales.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.8.3 Modificado\FunGenerales\obj\Debug\FunGenerales.Calendario.resources
+C:\Source\Sinfonia 1.8.3 Modificado\FunGenerales\obj\Debug\FunGenerales.Comentario.resources
+C:\Source\Sinfonia 1.8.3 Modificado\FunGenerales\obj\Debug\FunGenerales.Properties.Resources.resources
+C:\Source\Sinfonia 1.8.3 Modificado\FunGenerales\obj\Debug\FunGenerales.csproj.GenerateResource.cache
+C:\Source\Sinfonia 1.8.3 Modificado\FunGenerales\obj\Debug\FunGenerales.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.8.3 Modificado\FunGenerales\obj\Debug\FunGenerales.csproj.CopyComplete
+C:\Source\Sinfonia 1.8.3 Modificado\FunGenerales\obj\Debug\FunGenerales.dll
+C:\Source\Sinfonia 1.8.3 Modificado\FunGenerales\obj\Debug\FunGenerales.pdb
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\FunGenerales\bin\Debug\FunGenerales.dll
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\FunGenerales\bin\Debug\FunGenerales.pdb
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\FunGenerales\bin\Debug\Core.dll
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\FunGenerales\bin\Debug\DPUruNet.dll
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\FunGenerales\bin\Debug\Core.pdb
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\FunGenerales\obj\Debug\FunGenerales.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\FunGenerales\obj\Debug\FunGenerales.Calendario.resources
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\FunGenerales\obj\Debug\FunGenerales.Comentario.resources
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\FunGenerales\obj\Debug\FunGenerales.Properties.Resources.resources
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\FunGenerales\obj\Debug\FunGenerales.csproj.GenerateResource.cache
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\FunGenerales\obj\Debug\FunGenerales.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\FunGenerales\obj\Debug\FunGenerales.csproj.CopyComplete
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\FunGenerales\obj\Debug\FunGenerales.dll
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\FunGenerales\obj\Debug\FunGenerales.pdb
+C:\Source\Sinfonia 1.8.4 ACTUAL\FunGenerales\bin\Debug\FunGenerales.dll
+C:\Source\Sinfonia 1.8.4 ACTUAL\FunGenerales\bin\Debug\FunGenerales.pdb
+C:\Source\Sinfonia 1.8.4 ACTUAL\FunGenerales\bin\Debug\Core.dll
+C:\Source\Sinfonia 1.8.4 ACTUAL\FunGenerales\bin\Debug\DPUruNet.dll
+C:\Source\Sinfonia 1.8.4 ACTUAL\FunGenerales\bin\Debug\Core.pdb
+C:\Source\Sinfonia 1.8.4 ACTUAL\FunGenerales\obj\Debug\FunGenerales.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.8.4 ACTUAL\FunGenerales\obj\Debug\FunGenerales.Calendario.resources
+C:\Source\Sinfonia 1.8.4 ACTUAL\FunGenerales\obj\Debug\FunGenerales.Comentario.resources
+C:\Source\Sinfonia 1.8.4 ACTUAL\FunGenerales\obj\Debug\FunGenerales.Properties.Resources.resources
+C:\Source\Sinfonia 1.8.4 ACTUAL\FunGenerales\obj\Debug\FunGenerales.csproj.GenerateResource.cache
+C:\Source\Sinfonia 1.8.4 ACTUAL\FunGenerales\obj\Debug\FunGenerales.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.8.4 ACTUAL\FunGenerales\obj\Debug\FunGenerales.csproj.CopyComplete
+C:\Source\Sinfonia 1.8.4 ACTUAL\FunGenerales\obj\Debug\FunGenerales.dll
+C:\Source\Sinfonia 1.8.4 ACTUAL\FunGenerales\obj\Debug\FunGenerales.pdb
+C:\Source\Sinfonia 1.8.5\FunGenerales\bin\Debug\FunGenerales.dll
+C:\Source\Sinfonia 1.8.5\FunGenerales\bin\Debug\FunGenerales.pdb
+C:\Source\Sinfonia 1.8.5\FunGenerales\bin\Debug\Core.dll
+C:\Source\Sinfonia 1.8.5\FunGenerales\bin\Debug\DPUruNet.dll
+C:\Source\Sinfonia 1.8.5\FunGenerales\bin\Debug\Core.pdb
+C:\Source\Sinfonia 1.8.5\FunGenerales\obj\Debug\FunGenerales.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.8.5\FunGenerales\obj\Debug\FunGenerales.Calendario.resources
+C:\Source\Sinfonia 1.8.5\FunGenerales\obj\Debug\FunGenerales.Comentario.resources
+C:\Source\Sinfonia 1.8.5\FunGenerales\obj\Debug\FunGenerales.Properties.Resources.resources
+C:\Source\Sinfonia 1.8.5\FunGenerales\obj\Debug\FunGenerales.csproj.GenerateResource.cache
+C:\Source\Sinfonia 1.8.5\FunGenerales\obj\Debug\FunGenerales.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.8.5\FunGenerales\obj\Debug\FunGenerales.csproj.CopyComplete
+C:\Source\Sinfonia 1.8.5\FunGenerales\obj\Debug\FunGenerales.dll
+C:\Source\Sinfonia 1.8.5\FunGenerales\obj\Debug\FunGenerales.pdb
+C:\Source\Sinfonia 1.9 Original\FunGenerales\bin\Debug\FunGenerales.dll
+C:\Source\Sinfonia 1.9 Original\FunGenerales\bin\Debug\FunGenerales.pdb
+C:\Source\Sinfonia 1.9 Original\FunGenerales\bin\Debug\Core.dll
+C:\Source\Sinfonia 1.9 Original\FunGenerales\bin\Debug\DPUruNet.dll
+C:\Source\Sinfonia 1.9 Original\FunGenerales\bin\Debug\Core.pdb
+C:\Source\Sinfonia 1.9 Original\FunGenerales\obj\Debug\FunGenerales.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.9 Original\FunGenerales\obj\Debug\FunGenerales.Calendario.resources
+C:\Source\Sinfonia 1.9 Original\FunGenerales\obj\Debug\FunGenerales.Comentario.resources
+C:\Source\Sinfonia 1.9 Original\FunGenerales\obj\Debug\FunGenerales.Properties.Resources.resources
+C:\Source\Sinfonia 1.9 Original\FunGenerales\obj\Debug\FunGenerales.csproj.GenerateResource.cache
+C:\Source\Sinfonia 1.9 Original\FunGenerales\obj\Debug\FunGenerales.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.9 Original\FunGenerales\obj\Debug\FunGenerales.csproj.CopyComplete
+C:\Source\Sinfonia 1.9 Original\FunGenerales\obj\Debug\FunGenerales.dll
+C:\Source\Sinfonia 1.9 Original\FunGenerales\obj\Debug\FunGenerales.pdb
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\FunGenerales\bin\Debug\FunGenerales.dll
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\FunGenerales\bin\Debug\FunGenerales.pdb
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\FunGenerales\bin\Debug\Core.dll
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\FunGenerales\bin\Debug\DPUruNet.dll
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\FunGenerales\bin\Debug\Core.pdb
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\FunGenerales\obj\Debug\FunGenerales.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\FunGenerales\obj\Debug\FunGenerales.Calendario.resources
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\FunGenerales\obj\Debug\FunGenerales.Comentario.resources
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\FunGenerales\obj\Debug\FunGenerales.Properties.Resources.resources
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\FunGenerales\obj\Debug\FunGenerales.csproj.GenerateResource.cache
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\FunGenerales\obj\Debug\FunGenerales.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\FunGenerales\obj\Debug\FunGenerales.csproj.CopyComplete
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\FunGenerales\obj\Debug\FunGenerales.dll
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\FunGenerales\obj\Debug\FunGenerales.pdb
+C:\Source\Sinfonia 1.9.4_SANTANDER\FunGenerales\bin\Debug\FunGenerales.dll
+C:\Source\Sinfonia 1.9.4_SANTANDER\FunGenerales\bin\Debug\FunGenerales.pdb
+C:\Source\Sinfonia 1.9.4_SANTANDER\FunGenerales\bin\Debug\Core.dll
+C:\Source\Sinfonia 1.9.4_SANTANDER\FunGenerales\bin\Debug\DPUruNet.dll
+C:\Source\Sinfonia 1.9.4_SANTANDER\FunGenerales\bin\Debug\Core.pdb
+C:\Source\Sinfonia 1.9.4_SANTANDER\FunGenerales\obj\Debug\FunGenerales.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.9.4_SANTANDER\FunGenerales\obj\Debug\FunGenerales.Calendario.resources
+C:\Source\Sinfonia 1.9.4_SANTANDER\FunGenerales\obj\Debug\FunGenerales.Comentario.resources
+C:\Source\Sinfonia 1.9.4_SANTANDER\FunGenerales\obj\Debug\FunGenerales.Properties.Resources.resources
+C:\Source\Sinfonia 1.9.4_SANTANDER\FunGenerales\obj\Debug\FunGenerales.csproj.GenerateResource.cache
+C:\Source\Sinfonia 1.9.4_SANTANDER\FunGenerales\obj\Debug\FunGenerales.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.9.4_SANTANDER\FunGenerales\obj\Debug\FunGenerales.csproj.CopyComplete
+C:\Source\Sinfonia 1.9.4_SANTANDER\FunGenerales\obj\Debug\FunGenerales.dll
+C:\Source\Sinfonia 1.9.4_SANTANDER\FunGenerales\obj\Debug\FunGenerales.pdb
+C:\Source\Sinfonia 1.9.6\FunGenerales\bin\Debug\FunGenerales.dll
+C:\Source\Sinfonia 1.9.6\FunGenerales\bin\Debug\FunGenerales.pdb
+C:\Source\Sinfonia 1.9.6\FunGenerales\bin\Debug\Core.dll
+C:\Source\Sinfonia 1.9.6\FunGenerales\bin\Debug\DPUruNet.dll
+C:\Source\Sinfonia 1.9.6\FunGenerales\bin\Debug\Core.pdb
+C:\Source\Sinfonia 1.9.6\FunGenerales\obj\Debug\FunGenerales.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.9.6\FunGenerales\obj\Debug\FunGenerales.Calendario.resources
+C:\Source\Sinfonia 1.9.6\FunGenerales\obj\Debug\FunGenerales.Comentario.resources
+C:\Source\Sinfonia 1.9.6\FunGenerales\obj\Debug\FunGenerales.Properties.Resources.resources
+C:\Source\Sinfonia 1.9.6\FunGenerales\obj\Debug\FunGenerales.csproj.GenerateResource.cache
+C:\Source\Sinfonia 1.9.6\FunGenerales\obj\Debug\FunGenerales.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.9.6\FunGenerales\obj\Debug\FunGenerales.csproj.CopyComplete
+C:\Source\Sinfonia 1.9.6\FunGenerales\obj\Debug\FunGenerales.dll
+C:\Source\Sinfonia 1.9.6\FunGenerales\obj\Debug\FunGenerales.pdb
+C:\Source\Sinfonia 1.9.7 Ban-Santander\FunGenerales\bin\Debug\FunGenerales.dll
+C:\Source\Sinfonia 1.9.7 Ban-Santander\FunGenerales\bin\Debug\FunGenerales.pdb
+C:\Source\Sinfonia 1.9.7 Ban-Santander\FunGenerales\bin\Debug\Core.dll
+C:\Source\Sinfonia 1.9.7 Ban-Santander\FunGenerales\bin\Debug\DPUruNet.dll
+C:\Source\Sinfonia 1.9.7 Ban-Santander\FunGenerales\bin\Debug\Core.pdb
+C:\Source\Sinfonia 1.9.7 Ban-Santander\FunGenerales\obj\Debug\FunGenerales.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.9.7 Ban-Santander\FunGenerales\obj\Debug\FunGenerales.Calendario.resources
+C:\Source\Sinfonia 1.9.7 Ban-Santander\FunGenerales\obj\Debug\FunGenerales.Comentario.resources
+C:\Source\Sinfonia 1.9.7 Ban-Santander\FunGenerales\obj\Debug\FunGenerales.Properties.Resources.resources
+C:\Source\Sinfonia 1.9.7 Ban-Santander\FunGenerales\obj\Debug\FunGenerales.csproj.GenerateResource.cache
+C:\Source\Sinfonia 1.9.7 Ban-Santander\FunGenerales\obj\Debug\FunGenerales.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.9.7 Ban-Santander\FunGenerales\obj\Debug\FunGenerales.csproj.CopyComplete
+C:\Source\Sinfonia 1.9.7 Ban-Santander\FunGenerales\obj\Debug\FunGenerales.dll
+C:\Source\Sinfonia 1.9.7 Ban-Santander\FunGenerales\obj\Debug\FunGenerales.pdb
+C:\Sinfonia 1.9.7 Ban-Santander\FunGenerales\bin\Debug\FunGenerales.dll
+C:\Sinfonia 1.9.7 Ban-Santander\FunGenerales\bin\Debug\FunGenerales.pdb
+C:\Sinfonia 1.9.7 Ban-Santander\FunGenerales\bin\Debug\Core.dll
+C:\Sinfonia 1.9.7 Ban-Santander\FunGenerales\bin\Debug\DPUruNet.dll
+C:\Sinfonia 1.9.7 Ban-Santander\FunGenerales\bin\Debug\Core.pdb
+C:\Sinfonia 1.9.7 Ban-Santander\FunGenerales\obj\Debug\FunGenerales.csproj.AssemblyReference.cache
+C:\Sinfonia 1.9.7 Ban-Santander\FunGenerales\obj\Debug\FunGenerales.Calendario.resources
+C:\Sinfonia 1.9.7 Ban-Santander\FunGenerales\obj\Debug\FunGenerales.Comentario.resources
+C:\Sinfonia 1.9.7 Ban-Santander\FunGenerales\obj\Debug\FunGenerales.Properties.Resources.resources
+C:\Sinfonia 1.9.7 Ban-Santander\FunGenerales\obj\Debug\FunGenerales.csproj.GenerateResource.cache
+C:\Sinfonia 1.9.7 Ban-Santander\FunGenerales\obj\Debug\FunGenerales.csproj.CoreCompileInputs.cache
+C:\Sinfonia 1.9.7 Ban-Santander\FunGenerales\obj\Debug\FunGenerales.dll
+C:\Sinfonia 1.9.7 Ban-Santander\FunGenerales\obj\Debug\FunGenerales.pdb
+C:\Sinfonia 1.9.7 Ban-Santander\FunGenerales\obj\Debug\FunGener.0220B5D9.Up2Date

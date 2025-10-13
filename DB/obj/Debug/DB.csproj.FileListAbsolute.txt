@@ -1,0 +1,73 @@
+C:\Users\Carolina Franco\Documents\Visual Studio 2013\Projects\CV-Sinfonia\DB\bin\Debug\DB.exe.config
+C:\Users\Carolina Franco\Documents\Visual Studio 2013\Projects\CV-Sinfonia\DB\bin\Debug\DB.exe
+C:\Users\Carolina Franco\Documents\Visual Studio 2013\Projects\CV-Sinfonia\DB\bin\Debug\DB.pdb
+C:\Users\Carolina Franco\Documents\Visual Studio 2013\Projects\CV-Sinfonia\DB\bin\Debug\dbup-core.dll
+C:\Users\Carolina Franco\Documents\Visual Studio 2013\Projects\CV-Sinfonia\DB\bin\Debug\dbup-sqlserver.dll
+C:\Users\Carolina Franco\Documents\Visual Studio 2013\Projects\CV-Sinfonia\DB\obj\Debug\DB.csprojResolveAssemblyReference.cache
+C:\Users\Carolina Franco\Documents\Visual Studio 2013\Projects\CV-Sinfonia\DB\obj\Debug\DB.exe
+C:\Users\Carolina Franco\Documents\Visual Studio 2013\Projects\CV-Sinfonia\DB\obj\Debug\DB.pdb
+D:\SInfonia\Codigo\CV-Sinfonia\DB\bin\Debug\DB.exe.config
+D:\SInfonia\Codigo\CV-Sinfonia\DB\bin\Debug\DB.exe
+D:\SInfonia\Codigo\CV-Sinfonia\DB\bin\Debug\DB.pdb
+D:\SInfonia\Codigo\CV-Sinfonia\DB\bin\Debug\dbup-core.dll
+D:\SInfonia\Codigo\CV-Sinfonia\DB\bin\Debug\dbup-sqlserver.dll
+D:\SInfonia\Codigo\CV-Sinfonia\DB\bin\Debug\Microsoft.VisualStudio.QualityTools.UnitTestFramework.dll
+D:\SInfonia\Codigo\CV-Sinfonia\DB\obj\Debug\DB.csprojResolveAssemblyReference.cache
+D:\SInfonia\Codigo\CV-Sinfonia\DB\obj\Debug\DB.exe
+D:\SInfonia\Codigo\CV-Sinfonia\DB\obj\Debug\DB.pdb
+D:\Codigo_Sinfonia\DB\bin\Debug\DB.exe.config
+D:\Codigo_Sinfonia\DB\bin\Debug\DB.exe
+D:\Codigo_Sinfonia\DB\bin\Debug\DB.pdb
+D:\Codigo_Sinfonia\DB\bin\Debug\dbup-core.dll
+D:\Codigo_Sinfonia\DB\bin\Debug\dbup-sqlserver.dll
+D:\Codigo_Sinfonia\DB\bin\Debug\Microsoft.VisualStudio.QualityTools.UnitTestFramework.dll
+D:\Codigo_Sinfonia\DB\obj\Debug\DB.csprojResolveAssemblyReference.cache
+D:\Codigo_Sinfonia\DB\obj\Debug\DB.exe
+D:\Codigo_Sinfonia\DB\obj\Debug\DB.pdb
+D:\Sinfonia\DB\bin\Debug\DB.exe.config
+D:\Sinfonia\DB\bin\Debug\DB.exe
+D:\Sinfonia\DB\bin\Debug\DB.pdb
+D:\Sinfonia\DB\bin\Debug\dbup-core.dll
+D:\Sinfonia\DB\bin\Debug\dbup-sqlserver.dll
+D:\Sinfonia\DB\bin\Debug\Microsoft.VisualStudio.QualityTools.UnitTestFramework.dll
+D:\Sinfonia\DB\obj\Debug\DB.csprojResolveAssemblyReference.cache
+D:\Sinfonia\DB\obj\Debug\DB.exe
+D:\Sinfonia\DB\obj\Debug\DB.pdb
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\DB\bin\Debug\DB.exe.config
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\DB\bin\Debug\DB.exe
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\DB\bin\Debug\DB.pdb
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\DB\bin\Debug\dbup-core.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\DB\bin\Debug\dbup-sqlserver.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\DB\bin\Debug\Microsoft.VisualStudio.QualityTools.UnitTestFramework.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\DB\obj\Debug\DB.csprojResolveAssemblyReference.cache
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\DB\obj\Debug\DB.exe
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\DB\obj\Debug\DB.pdb
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\DB\bin\Debug\DB.exe.config
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\DB\bin\Debug\DB.exe
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\DB\bin\Debug\DB.pdb
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\DB\bin\Debug\dbup-core.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\DB\bin\Debug\dbup-sqlserver.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\DB\bin\Debug\Microsoft.VisualStudio.QualityTools.UnitTestFramework.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\DB\obj\Debug\DB.csprojResolveAssemblyReference.cache
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\DB\obj\Debug\DB.exe
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\DB\obj\Debug\DB.pdb
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\DB\bin\Debug\DB.exe.config
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\DB\bin\Debug\DB.exe
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\DB\bin\Debug\DB.pdb
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\DB\bin\Debug\dbup-core.dll
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\DB\bin\Debug\dbup-sqlserver.dll
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\DB\obj\Debug\DB.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\DB\obj\Debug\DB.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\DB\obj\Debug\DB.csproj.CopyComplete
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\DB\obj\Debug\DB.exe
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\DB\obj\Debug\DB.pdb
+C:\Sinfonia 1.9.7 Ban-Santander\DB\bin\Debug\DB.exe.config
+C:\Sinfonia 1.9.7 Ban-Santander\DB\bin\Debug\DB.exe
+C:\Sinfonia 1.9.7 Ban-Santander\DB\bin\Debug\DB.pdb
+C:\Sinfonia 1.9.7 Ban-Santander\DB\bin\Debug\dbup-core.dll
+C:\Sinfonia 1.9.7 Ban-Santander\DB\bin\Debug\dbup-sqlserver.dll
+C:\Sinfonia 1.9.7 Ban-Santander\DB\obj\Debug\DB.csproj.AssemblyReference.cache
+C:\Sinfonia 1.9.7 Ban-Santander\DB\obj\Debug\DB.csproj.CoreCompileInputs.cache
+C:\Sinfonia 1.9.7 Ban-Santander\DB\obj\Debug\DB.csproj.Up2Date
+C:\Sinfonia 1.9.7 Ban-Santander\DB\obj\Debug\DB.exe
+C:\Sinfonia 1.9.7 Ban-Santander\DB\obj\Debug\DB.pdb

@@ -1,0 +1,9 @@
+C:\Source\Sinfonia 1.8.3 ORIGINAL\Camara\bin\x64\Debug\Camara.dll
+C:\Source\Sinfonia 1.8.3 ORIGINAL\Camara\bin\x64\Debug\Camara.pdb
+C:\Source\Sinfonia 1.8.3 ORIGINAL\Camara\bin\x64\Debug\AForge.Video.DirectShow.dll
+C:\Source\Sinfonia 1.8.3 ORIGINAL\Camara\bin\x64\Debug\AForge.Video.dll
+C:\Source\Sinfonia 1.8.3 ORIGINAL\Camara\obj\x64\Debug\Camara.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.8.3 ORIGINAL\Camara\obj\x64\Debug\Camara.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.8.3 ORIGINAL\Camara\obj\x64\Debug\Camara.csproj.CopyComplete
+C:\Source\Sinfonia 1.8.3 ORIGINAL\Camara\obj\x64\Debug\Camara.dll
+C:\Source\Sinfonia 1.8.3 ORIGINAL\Camara\obj\x64\Debug\Camara.pdb

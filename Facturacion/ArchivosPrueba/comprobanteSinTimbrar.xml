@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<cfdi:Comprobante xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.sat.gob.mx/cfd/3 http://www.sat.gob.mx/sitio_internet/cfd/3/cfdv33.xsd" CondicionesDePago="Condiciones de Pago" Descuento="0" Fecha="2017-05-22T10:28:45" Folio="1" FormaPago="01" LugarExpedicion="55764" MetodoPago="PUE" Moneda="MXN" Serie="F" SubTotal="100" TipoCambio="1" TipoDeComprobante="I" Total="116" Version="3.3" xmlns:cfdi="http://www.sat.gob.mx/cfd/3">
+  <cfdi:Emisor Nombre="Empresa de pruebas SA de CV" RegimenFiscal="601" Rfc="AAA010101AAA" />
+  <cfdi:Receptor Nombre="Cliente de prueba SA de CV" Rfc="AAA010101AAA" UsoCFDI="G01" />
+  <cfdi:Conceptos>
+    <cfdi:Concepto Cantidad="2" ClaveProdServ="10131508" ClaveUnidad="C81" Descripcion="Prueba concepto 1" Descuento="0" Importe="100" Unidad="PZA" ValorUnitario="50">
+      <cfdi:Impuestos>
+        <cfdi:Traslados>
+          <cfdi:Traslado Base="100" Importe="16" Impuesto="002" TasaOCuota="0.160000" TipoFactor="Tasa" />
+        </cfdi:Traslados>
+      </cfdi:Impuestos>
+    </cfdi:Concepto>
+  </cfdi:Conceptos>
+  <cfdi:Impuestos TotalImpuestosTrasladados="16">
+    <cfdi:Traslados>
+      <cfdi:Traslado Importe="16" Impuesto="002" TasaOCuota="0.160000" TipoFactor="Tasa" />
+    </cfdi:Traslados>
+  </cfdi:Impuestos>
+</cfdi:Comprobante>

@@ -1,0 +1,374 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="12.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{2CD205FC-CA1F-4AF2-9C05-9077135BA209}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>Core</RootNamespace>
+    <AssemblyName>Core</AssemblyName>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <SolutionDir Condition="$(SolutionDir) == '' Or $(SolutionDir) == '*Undefined*'">..\</SolutionDir>
+    <RestorePackages>true</RestorePackages>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|x64'">
+    <DebugSymbols>true</DebugSymbols>
+    <OutputPath>bin\x64\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <DebugType>full</DebugType>
+    <PlatformTarget>x64</PlatformTarget>
+    <LangVersion>7.3</LangVersion>
+    <ErrorReport>prompt</ErrorReport>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|x64'">
+    <OutputPath>bin\x64\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <Optimize>true</Optimize>
+    <DebugType>pdbonly</DebugType>
+    <PlatformTarget>x64</PlatformTarget>
+    <LangVersion>7.3</LangVersion>
+    <ErrorReport>prompt</ErrorReport>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="DPUruNet, Version=1.0.0.1, Culture=neutral, PublicKeyToken=7f32ef930fec5e5f, processorArchitecture=MSIL">
+      <Private>True</Private>
+      <HintPath>..\packages\DPUruNet.1.0.0.1\lib\DPUruNet.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.configuration" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Runtime.Serialization" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Auxiliares\AesEncryption.cs" />
+    <Compile Include="Auxiliares\BancosEnlace.cs" />
+    <Compile Include="Auxiliares\DatosSantander.cs" />
+    <Compile Include="Auxiliares\EsquemaCapturaResultado.cs" />
+    <Compile Include="Auxiliares\EsquemaCodigoRespuesta.cs" />
+    <Compile Include="Auxiliares\EsquemaEstadoDetetctorHuella.cs" />
+    <Compile Include="Auxiliares\EsquemaImpresion.cs" />
+    <Compile Include="Auxiliares\CadenaConexionBD.cs" />
+    <Compile Include="Auxiliares\CollectionHelper.cs" />
+    <Compile Include="Auxiliares\EsquemaImpuesto.cs" />
+    <Compile Include="Auxiliares\EsquemaMensajesPV.cs" />
+    <Compile Include="Auxiliares\EsquemaMovimientoCajaConcepto.cs" />
+    <Compile Include="Auxiliares\EsquemaMovimientoCajaTipo.cs" />
+    <Compile Include="Auxiliares\EsquemaMovimientosAlmacen.cs" />
+    <Compile Include="Auxiliares\Errores.cs" />
+    <Compile Include="Auxiliares\EsquemaTipoCaja.cs" />
+    <Compile Include="Auxiliares\EsquemaTipoVenta.cs" />
+    <Compile Include="Auxiliares\FormatoTXT.cs" />
+    <Compile Include="Auxiliares\ModulosUtils.cs" />
+    <Compile Include="Auxiliares\StringsMensajes.cs" />
+    <Compile Include="Extensiones\Herramientas.cs" />
+    <Compile Include="Auxiliares\Validador.cs" />
+    <Compile Include="Extensiones\ArchivoMovimientoSerializador.cs" />
+    <Compile Include="Extensiones\ExtensionString.cs" />
+    <Compile Include="Interfaces\Articulo\IArticuloExistenciaABC.cs" />
+    <Compile Include="Interfaces\Articulo\IArticuloOfertaABC.cs" />
+    <Compile Include="Interfaces\Articulo\IArticuloAdicionalesABC.cs" />
+    <Compile Include="Interfaces\Articulo\IArticuloSucursalMayoreoABC.cs" />
+    <Compile Include="Interfaces\Articulo\ICodigo.cs" />
+    <Compile Include="Interfaces\Catalogo\IBusquedaAvanzadaArticulo.cs" />
+    <Compile Include="Interfaces\Dinamicas\IDinamicas.cs" />
+    <Compile Include="Interfaces\Facturas\IFacturas.cs" />
+    <Compile Include="Interfaces\EnlaceBanco\IConexionPVBanco.cs" />
+    <Compile Include="Interfaces\CierreBase\ICierreBase.cs" />
+    <Compile Include="Interfaces\EnlaceBanco\ITransaccionBanco.cs" />
+    <Compile Include="Interfaces\EnlaceBanco\IUsuarioSantander.cs" />
+    <Compile Include="Interfaces\EnlaceBanco\IValeDevolucionTransaccion.cs" />
+    <Compile Include="Interfaces\Configuraciones\IRecargasConfig.cs" />
+    <Compile Include="Interfaces\Facturas\IConfiguracionFacturacion.cs" />
+    <Compile Include="Interfaces\Consolidacion\IConsolidacion.cs" />
+    <Compile Include="Interfaces\Monitoreo\IConfiguracionSeguridad.cs" />
+    <Compile Include="Interfaces\Monitoreo\IEvMon.cs" />
+    <Compile Include="Interfaces\Monitoreo\IModuloNivelSeguridad.cs" />
+    <Compile Include="Interfaces\Monitoreo\IEvMoniDetalle.cs" />
+    <Compile Include="Interfaces\Monitoreo\INivelSeguridad.cs" />
+    <Compile Include="Interfaces\MovimientoAlmacen\IFolioFiscal.cs" />
+    <Compile Include="Interfaces\MovimientoAlmacen\IGuardarMovimientoAlmacen.cs" />
+    <Compile Include="Interfaces\MovimientoAlmacen\IMovimientoAlmacenDetalle.cs" />
+    <Compile Include="Interfaces\Configuraciones\IVariablesConfiguracion.cs" />
+    <Compile Include="Interfaces\MovimientoAlmacen\IMovimientoAlmacenDetalleArticulo.cs" />
+    <Compile Include="Interfaces\MovimientoCaja\IGuardarMovimientoCaja.cs" />
+    <Compile Include="Interfaces\Permisos\IDetectorHuella.cs" />
+    <Compile Include="Interfaces\Permisos\IPermisos.cs" />
+    <Compile Include="Interfaces\Premio\IPremio.cs" />
+    <Compile Include="Interfaces\Promocion\ICombo.cs" />
+    <Compile Include="Interfaces\Promocion\IPromocion.cs" />
+    <Compile Include="Interfaces\Foliador\IGestorFoliador.cs" />
+    <Compile Include="Interfaces\Logger\ILogger.cs" />
+    <Compile Include="Interfaces\GeneradorFormatos\IGeneradorFormatos.cs" />
+    <Compile Include="Interfaces\MovimientoAlmacen\IMovimientoAlmacenEncabezado.cs" />
+    <Compile Include="Interfaces\MovimientoAlmacen\IMovimientoAlmacenReglas.cs" />
+    <Compile Include="Interfaces\MovimientoAlmacen\IPretransferenciaDetalle.cs" />
+    <Compile Include="Interfaces\MovimientoAlmacen\IMovimientoAlmacenTipo.cs" />
+    <Compile Include="Interfaces\MovimientoAlmacen\IOrdenCompraABC.cs" />
+    <Compile Include="Interfaces\MovimientoAlmacen\IOrdenCompraDetalle.cs" />
+    <Compile Include="Interfaces\MovimientoAlmacen\IPretransferenciaABC.cs" />
+    <Compile Include="Interfaces\MovimientoAlmacen\IPretransferenciaDetalleABC.cs" />
+    <Compile Include="Interfaces\PuntoDeVenta\ICorte.cs" />
+    <Compile Include="Interfaces\PuntoDeVenta\IRecarga.cs" />
+    <Compile Include="Interfaces\PuntoDeVenta\IRecetaVenta.cs" />
+    <Compile Include="Interfaces\MovimientoAlmacen\IValeDevolucion.cs" />
+    <Compile Include="Interfaces\PuntoDeVenta\ITicketBancomer.cs" />
+    <Compile Include="Interfaces\PuntoDeVenta\ITiraBanco.cs" />
+    <Compile Include="Interfaces\PuntoDeVenta\IVenta.cs" />
+    <Compile Include="Interfaces\Repositorio\IMovimientoCategoria.cs" />
+    <Compile Include="Interfaces\Repositorio\IBitacoraImpresionDAO.cs" />
+    <Compile Include="Interfaces\Repositorio\IFacturacionABC.cs" />
+    <Compile Include="Interfaces\Repositorio\IMovimientoCajaConcepto.cs" />
+    <Compile Include="Interfaces\Repositorio\IProductoRecargas.cs" />
+    <Compile Include="Interfaces\Repositorio\IUsuario.cs" />
+    <Compile Include="Interfaces\Repositorio\ICajaRepositorio.cs" />
+    <Compile Include="Auxiliares\EsquemaAutorizaciones.cs" />
+    <Compile Include="Interfaces\Articulo\IArticuloInfoGeneralABC.cs" />
+    <Compile Include="Interfaces\Articulo\IArticuloCodigoEquivalente.cs" />
+    <Compile Include="Interfaces\Articulo\IArticuloPrecioABC.cs" />
+    <Compile Include="Interfaces\Articulo\IArticuloProveedorABC.cs" />
+    <Compile Include="Interfaces\Repositorio\ICategoriaRepositorio.cs" />
+    <Compile Include="Interfaces\Repositorio\ICliente.cs" />
+    <Compile Include="Interfaces\Auditoria\IAuditoria.cs" />
+    <Compile Include="Interfaces\Repositorio\IUsuarioHuella.cs" />
+    <Compile Include="Interfaces\ServiciosSQL\IJobDesapartado.cs" />
+    <Compile Include="ModelosWebServices\ClienteCRM.cs" />
+    <Compile Include="ModelosWebServices\TicketsClientesCRM.cs" />
+    <Compile Include="Modelos\AplicaPromocion - Copia.cs" />
+    <Compile Include="Modelos\Basculas.cs" />
+    <Compile Include="Modelos\CFDI - Copia.cs" />
+    <Compile Include="Modelos\ArticulosGanaGana.cs" />
+    <Compile Include="Modelos\ClienteJardines.cs" />
+    <Compile Include="Modelos\Combo.cs" />
+    <Compile Include="Modelos\ConcursoNestle.cs" />
+    <Compile Include="Modelos\infoPagoServicios.cs" />
+    <Compile Include="Modelos\MovimientoAlmacenCategoria.cs" />
+    <Compile Include="Modelos\Arqueo.cs" />
+    <Compile Include="Modelos\ArqueoDesgloce.cs" />
+    <Compile Include="Modelos\ArticuloAgrupadorCantidad.cs" />
+    <Compile Include="Modelos\ArticuloCantidades.cs" />
+    <Compile Include="Modelos\AplicaPromocion.cs" />
+    <Compile Include="Modelos\ArchivoArticulo.cs" />
+    <Compile Include="Modelos\ArchivoOrdenCompra.cs" />
+    <Compile Include="Modelos\ArchivoPretransferencia.cs" />
+    <Compile Include="Modelos\ArticuloOferta.cs" />
+    <Compile Include="Modelos\ArticuloPorMovimiento.cs" />
+    <Compile Include="Modelos\ArticuloPremioCantidad.cs" />
+    <Compile Include="Modelos\ArticuloPrecioCantidad.cs" />
+    <Compile Include="Modelos\ArticuloProveedorCosto.cs" />
+    <Compile Include="Modelos\ArticuloPuntoVenta.cs" />
+    <Compile Include="Modelos\ArticulosExistencia.cs" />
+    <Compile Include="Modelos\ArticuloAdicionales.cs" />
+    <Compile Include="Modelos\ArticuloSucursalMayoreo.cs" />
+    <Compile Include="Modelos\AuditoriaRegistrada.cs" />
+    <Compile Include="Modelos\AWS\AlmacenAws.cs" />
+    <Compile Include="Modelos\AWS\Articulo.cs" />
+    <Compile Include="Modelos\AWS\ArticuloAdd.cs" />
+    <Compile Include="Modelos\AWS\ArticuloEquivalenteAdd.cs" />
+    <Compile Include="Modelos\AWS\ArticulosExistentes.cs" />
+    <Compile Include="Modelos\AWS\Auditoria.cs" />
+    <Compile Include="Modelos\AWS\FamiliaAdd.cs" />
+    <Compile Include="Modelos\AWS\FamiliasExistentes.cs" />
+    <Compile Include="Modelos\AWS\LineaAdd.cs" />
+    <Compile Include="Modelos\AWS\LineasExistentes.cs" />
+    <Compile Include="Modelos\AWS\RecepcionAuditoria.cs" />
+    <Compile Include="Modelos\BitacoraImpresion.cs" />
+    <Compile Include="Modelos\Cierre.cs" />
+    <Compile Include="Modelos\Cliente.cs" />
+    <Compile Include="Interfaces\Repositorio\IDatosFacturacion.cs" />
+    <Compile Include="Interfaces\Repositorio\IProveedorRepositorio.cs" />
+    <Compile Include="Interfaces\Autorizaciones\IAutorizacion.cs" />
+    <Compile Include="Interfaces\Repositorio\IPerfilRepositorio.cs" />
+    <Compile Include="Modelos\CodigoRespuesta.cs" />
+    <Compile Include="Modelos\Concurso.cs" />
+    <Compile Include="Modelos\ConfiguracionFacturacion.cs" />
+    <Compile Include="Modelos\ConfiguracionSeguridad.cs" />
+    <Compile Include="Modelos\Cotizacion.cs" />
+    <Compile Include="Modelos\CotizacionDetalle.cs" />
+    <Compile Include="Modelos\EvMon.cs" />
+    <Compile Include="Modelos\EvMonDetalle.cs" />
+    <Compile Include="Modelos\FacturacionPendiente.cs" />
+    <Compile Include="Modelos\FacturacionTicket.cs" />
+    <Compile Include="Modelos\FolioFiscal.cs" />
+    <Compile Include="Modelos\FormaPagoPuntoVenta.cs" />
+    <Compile Include="Modelos\FormatoAjuste.cs" />
+    <Compile Include="Modelos\FormatoCorteCaja.cs" />
+    <Compile Include="Modelos\FormatoDesgloce.cs" />
+    <Compile Include="Modelos\FormatoFactura.cs" />
+    <Compile Include="Modelos\FormatoFacturaConcepto.cs" />
+    <Compile Include="Modelos\FormatoFacturaTraslado.cs" />
+    <Compile Include="Modelos\FormatoRetiro.cs" />
+    <Compile Include="Modelos\FormatoTicketBancomer.cs" />
+    <Compile Include="Modelos\FormatoTiraBanco.cs" />
+    <Compile Include="Modelos\ListaIdCantidadAuditoria.cs" />
+    <Compile Include="Modelos\ListaIDs.cs" />
+    <Compile Include="Modelos\ListaIDsCantidad.cs" />
+    <Compile Include="Modelos\ListArticulosPorAuditar.cs" />
+    <Compile Include="Modelos\ModuloNivelSeguridad.cs" />
+    <Compile Include="Modelos\MovimientoAlmacen.cs" />
+    <Compile Include="Modelos\MovimientoAlmacenDetalleCombo.cs" />
+    <Compile Include="Modelos\MovimientoAlmacenDetalleArticulo.cs" />
+    <Compile Include="Modelos\MovimientoAlmacenReglas.cs" />
+    <Compile Include="Modelos\MovimientoAlmacenTotales.cs" />
+    <Compile Include="Modelos\MovimientoCaja.cs" />
+    <Compile Include="Modelos\MovimientoDesgloce.cs" />
+    <Compile Include="Modelos\NivelSeguridad.cs" />
+    <Compile Include="Modelos\FormatoPromociones.cs" />
+    <Compile Include="Modelos\ParametrosBanamex.cs" />
+    <Compile Include="Modelos\ParametrosSantander.cs" />
+    <Compile Include="Modelos\PermisoVerMovAlmacen.cs" />
+    <Compile Include="Modelos\PreOrden.cs" />
+    <Compile Include="Modelos\Premovimiento.cs" />
+    <Compile Include="Modelos\ProductoRecargas.cs" />
+    <Compile Include="Modelos\Promocion.cs" />
+    <Compile Include="Modelos\PromocionCompra.cs" />
+    <Compile Include="Interfaces\Repositorio\ICotizacion.cs" />
+    <Compile Include="Modelos\Consolidacion.cs" />
+    <Compile Include="Modelos\Facturacion.cs" />
+    <Compile Include="Modelos\FormatoMovimientoAlmacen.cs" />
+    <Compile Include="Modelos\FormatoMovimientoAlmacenDetalle.cs" />
+    <Compile Include="Modelos\FormatoVenta.cs" />
+    <Compile Include="Modelos\FormatoVentaDetalle.cs" />
+    <Compile Include="Modelos\MovimientoAlmacenDetalle.cs" />
+    <Compile Include="Modelos\MovimientoAlmacenEncabezado.cs" />
+    <Compile Include="Modelos\MovimientoAlmacenTipo.cs" />
+    <Compile Include="Modelos\MovimientoCajaConcepto.cs" />
+    <Compile Include="Modelos\OrdenCompra.cs" />
+    <Compile Include="Modelos\OrdenCompraDetalle.cs" />
+    <Compile Include="Modelos\Perfil.cs" />
+    <Compile Include="Interfaces\Repositorio\ICatalogosEstaticos.cs" />
+    <Compile Include="Modelos\Pretransferencia.cs" />
+    <Compile Include="Modelos\PretransferenciaDetalle.cs" />
+    <Compile Include="Modelos\PromocionVenta.cs" />
+    <Compile Include="Modelos\PuntosBancomer.cs" />
+    <Compile Include="Modelos\Recarga.cs" />
+    <Compile Include="Modelos\RecargasConfig.cs" />
+    <Compile Include="Modelos\Receta.cs" />
+    <Compile Include="Modelos\RecetaVentaType.cs" />
+    <Compile Include="Modelos\ResultBancos.cs" />
+    <Compile Include="Modelos\ResumenCorte.cs" />
+    <Compile Include="Modelos\ServicioPago.cs" />
+    <Compile Include="Modelos\Sesion.cs" />
+    <Compile Include="Interfaces\Repositorio\ISubmarca.cs" />
+    <Compile Include="Interfaces\Repositorio\IUnidadesDeMedida.cs" />
+    <Compile Include="Modelos\Caja.cs" />
+    <Compile Include="Modelos\ArticuloProveedor.cs" />
+    <Compile Include="Modelos\DatosFacturacion.cs" />
+    <Compile Include="Modelos\Proveedor.cs" />
+    <Compile Include="Modelos\CFDI.cs" />
+    <Compile Include="Modelos\CodigoPostal.cs" />
+    <Compile Include="Modelos\Colonia.cs" />
+    <Compile Include="Modelos\Estado.cs" />
+    <Compile Include="Modelos\Modulo.cs" />
+    <Compile Include="Modelos\Municipio.cs" />
+    <Compile Include="Modelos\PerfilModuloPermiso.cs" />
+    <Compile Include="Modelos\Permiso.cs" />
+    <Compile Include="Interfaces\Repositorio\IPrecioAgrupador.cs" />
+    <Compile Include="Modelos\PrecioAgrupador.cs" />
+    <Compile Include="Interfaces\Repositorio\IImpuestoRespositorio.cs" />
+    <Compile Include="Modelos\Impuesto.cs" />
+    <Compile Include="Modelos\Articulo.cs" />
+    <Compile Include="Modelos\ArticuloCodigoEquivalente.cs" />
+    <Compile Include="Modelos\ArticuloPrecio.cs" />
+    <Compile Include="Modelos\Submarca.cs" />
+    <Compile Include="Interfaces\Repositorio\IMarca.cs" />
+    <Compile Include="Modelos\Marca.cs" />
+    <Compile Include="Interfaces\Repositorio\IFamilia.cs" />
+    <Compile Include="Modelos\Familia.cs" />
+    <Compile Include="Interfaces\Repositorio\IBancoABC.cs" />
+    <Compile Include="Interfaces\Repositorio\IAgrupadorArticulo.cs" />
+    <Compile Include="Interfaces\Repositorio\IDenominacion.cs" />
+    <Compile Include="Interfaces\Repositorio\ILineaNegocioABC.cs" />
+    <Compile Include="Auxiliares\EsquemaBusqueda.cs" />
+    <Compile Include="Interfaces\Repositorio\ISucursal.cs" />
+    <Compile Include="Interfaces\Catalogo\IRealizaBusquedaCatalogo.cs" />
+    <Compile Include="Interfaces\Repositorio\IAlmacenABC.cs" />
+    <Compile Include="Interfaces\Repositorio\ISubcategoriaABC.cs" />
+    <Compile Include="Interfaces\Repositorio\IFormaDePagoRepositorio.cs" />
+    <Compile Include="Exceptiones\DatabaseExtensionException.cs" />
+    <Compile Include="Modelos\Almacen.cs" />
+    <Compile Include="Extensiones\StringBuilderExtension.cs" />
+    <Compile Include="Modelos\LineaNegocio.cs" />
+    <Compile Include="IAltaCambioConsulta.cs" />
+    <Compile Include="Modelos\AgrupadorArticulo.cs" />
+    <Compile Include="Modelos\Banco.cs" />
+    <Compile Include="Modelos\Denominacion.cs" />
+    <Compile Include="Modelos\Categoria.cs" />
+    <Compile Include="Modelos\Subcategoria.cs" />
+    <Compile Include="Modelos\FormaDePago.cs" />
+    <Compile Include="Interfaces\Catalogo\IRealizaBusquedaAvanzadaCatalogos.cs" />
+    <Compile Include="Modelos\CatalogoGenerico.cs" />
+    <Compile Include="Modelos\Autorizacion.cs" />
+    <Compile Include="Modelos\Sucursal.cs" />
+    <Compile Include="Modelos\Respuesta.cs" />
+    <Compile Include="Modelos\Error.cs" />
+    <Compile Include="Modelos\Result.cs" />
+    <Compile Include="Modelos\TerminalConfiguracionBanamex.cs" />
+    <Compile Include="Modelos\TerminalConfiguracion.cs" />
+    <Compile Include="Modelos\TipoOferta.cs" />
+    <Compile Include="Modelos\TipoPromocion.cs" />
+    <Compile Include="Modelos\TipVenta.cs" />
+    <Compile Include="Modelos\TiraBanco.cs" />
+    <Compile Include="Modelos\TotalesPV.cs" />
+    <Compile Include="Modelos\TransaccionBanco.cs" />
+    <Compile Include="Modelos\TransaccionesClip.cs" />
+    <Compile Include="Modelos\UltimoArticuloAgregado.cs" />
+    <Compile Include="Modelos\UnidadDeMedida.cs" />
+    <Compile Include="Modelos\Usuario.cs" />
+    <Compile Include="Modelos\TipoCaja.cs" />
+    <Compile Include="Modelos\UsuarioHuella.cs" />
+    <Compile Include="Modelos\UsuarioSantander.cs" />
+    <Compile Include="Modelos\ValeDevolucion.cs" />
+    <Compile Include="Modelos\ValeDevolucionTransaccion.cs" />
+    <Compile Include="Modelos\VariableConfiguracion.cs" />
+    <Compile Include="Modelos\Zona.cs" />
+    <Compile Include="Modelos\CondicionPromocion.cs" />
+    <Compile Include="Modelos\Auditoria.cs" />
+    <Compile Include="Modelos\AuditoriaTipo.cs" />
+    <Compile Include="Modelos\ConteoAuditoria.cs" />
+    <Compile Include="Modelos\ProductoAuditoria.cs" />
+    <Compile Include="Modelos\ArticuloNoAgregadoConteoAuditoria.cs" />
+    <Compile Include="Modelos\AuditoriaDetalle.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <WCFMetadata Include="Service References\" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="packages.config" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <Import Project="$(SolutionDir)\.nuget\NuGet.targets" Condition="Exists('$(SolutionDir)\.nuget\NuGet.targets')" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

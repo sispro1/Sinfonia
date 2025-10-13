@@ -1,0 +1,28 @@
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Rutinas\bin\Release\Rutinas.exe
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Rutinas\bin\Release\Rutinas.pdb
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Rutinas\bin\Release\Topshelf.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Rutinas\obj\Release\Rutinas.csprojResolveAssemblyReference.cache
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Rutinas\obj\Release\Rutinas.exe
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Rutinas\obj\Release\Rutinas.pdb
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Rutinas\bin\Release\Rutinas.exe
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Rutinas\bin\Release\Rutinas.pdb
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Rutinas\bin\Release\Topshelf.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Rutinas\obj\Release\Rutinas.csprojResolveAssemblyReference.cache
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Rutinas\obj\Release\Rutinas.exe
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Rutinas\obj\Release\Rutinas.pdb
+C:\Source\Sinfonia_Antes Modificaciones\Rutinas\bin\Release\Rutinas.exe
+C:\Source\Sinfonia_Antes Modificaciones\Rutinas\bin\Release\Rutinas.pdb
+C:\Source\Sinfonia_Antes Modificaciones\Rutinas\bin\Release\Topshelf.dll
+C:\Source\Sinfonia_Antes Modificaciones\Rutinas\obj\Release\Rutinas.csproj.AssemblyReference.cache
+C:\Source\Sinfonia_Antes Modificaciones\Rutinas\obj\Release\Rutinas.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia_Antes Modificaciones\Rutinas\obj\Release\Rutinas.csproj.CopyComplete
+C:\Source\Sinfonia_Antes Modificaciones\Rutinas\obj\Release\Rutinas.exe
+C:\Source\Sinfonia_Antes Modificaciones\Rutinas\obj\Release\Rutinas.pdb
+C:\Source\Sinfonia 1.8.3 Modificado\Rutinas\bin\Release\Rutinas.exe
+C:\Source\Sinfonia 1.8.3 Modificado\Rutinas\bin\Release\Rutinas.pdb
+C:\Source\Sinfonia 1.8.3 Modificado\Rutinas\bin\Release\Topshelf.dll
+C:\Source\Sinfonia 1.8.3 Modificado\Rutinas\obj\Release\Rutinas.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.8.3 Modificado\Rutinas\obj\Release\Rutinas.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.8.3 Modificado\Rutinas\obj\Release\Rutinas.csproj.CopyComplete
+C:\Source\Sinfonia 1.8.3 Modificado\Rutinas\obj\Release\Rutinas.exe
+C:\Source\Sinfonia 1.8.3 Modificado\Rutinas\obj\Release\Rutinas.pdb

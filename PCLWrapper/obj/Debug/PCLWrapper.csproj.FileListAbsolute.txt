@@ -1,0 +1,35 @@
+C:\Users\hrojas\Documents\HugoRojas\VisualStudioProjects\PCLDemoFirstData\PCLWrapper\bin\Debug\PCLWrapper.dll
+C:\Users\hrojas\Documents\HugoRojas\VisualStudioProjects\PCLDemoFirstData\PCLWrapper\bin\Debug\PCLWrapper.pdb
+C:\Users\hrojas\Documents\HugoRojas\VisualStudioProjects\PCLDemoFirstData\PCLWrapper\obj\Debug\PCLWrapper.csprojAssemblyReference.cache
+C:\Users\hrojas\Documents\HugoRojas\VisualStudioProjects\PCLDemoFirstData\PCLWrapper\obj\Debug\PCLWrapper.dll
+C:\Users\hrojas\Documents\HugoRojas\VisualStudioProjects\PCLDemoFirstData\PCLWrapper\obj\Debug\PCLWrapper.pdb
+C:\Users\hrojas\Documents\HugoRojas\VisualStudioProjects\PCLDemoFirstData\PCLWrapper\obj\Debug\PCLWrapper.csproj.CoreCompileInputs.cache
+C:\Users\rguzman\Documents\PCL\PCLDemoFirstData\PCLWrapper\bin\Debug\PCLWrapper.dll
+C:\Users\rguzman\Documents\PCL\PCLDemoFirstData\PCLWrapper\bin\Debug\PCLWrapper.pdb
+C:\Users\rguzman\Documents\PCL\PCLDemoFirstData\PCLWrapper\obj\Debug\PCLWrapper.csproj.CoreCompileInputs.cache
+C:\Users\rguzman\Documents\PCL\PCLDemoFirstData\PCLWrapper\obj\Debug\PCLWrapper.dll
+C:\Users\rguzman\Documents\PCL\PCLDemoFirstData\PCLWrapper\obj\Debug\PCLWrapper.pdb
+C:\Users\rguzman\Documents\PCL\PCLDemoFirstData\PCLWrapper\obj\Debug\PCLWrapper.csproj.AssemblyReference.cache
+C:\Users\rguzman\Documents\PCL\PCLDemoBBVARetail\PCLWrapper\bin\Debug\PCLWrapper.dll
+C:\Users\rguzman\Documents\PCL\PCLDemoBBVARetail\PCLWrapper\bin\Debug\PCLWrapper.pdb
+C:\Users\rguzman\Documents\PCL\PCLDemoBBVARetail\PCLWrapper\obj\Debug\PCLWrapper.csproj.CoreCompileInputs.cache
+C:\Users\rguzman\Documents\PCL\PCLDemoBBVARetail\PCLWrapper\obj\Debug\PCLWrapper.dll
+C:\Users\rguzman\Documents\PCL\PCLDemoBBVARetail\PCLWrapper\obj\Debug\PCLWrapper.pdb
+C:\Users\rguzman\Documents\PCL Windows\PCLDemoBBVARetail\PCLWrapper\bin\Debug\PCLWrapper.dll
+C:\Users\rguzman\Documents\PCL Windows\PCLDemoBBVARetail\PCLWrapper\bin\Debug\PCLWrapper.pdb
+C:\Users\rguzman\Documents\PCL Windows\PCLDemoBBVARetail\PCLWrapper\obj\Debug\PCLWrapper.csproj.AssemblyReference.cache
+C:\Users\rguzman\Documents\PCL Windows\PCLDemoBBVARetail\PCLWrapper\obj\Debug\PCLWrapper.csproj.CoreCompileInputs.cache
+C:\Users\rguzman\Documents\PCL Windows\PCLDemoBBVARetail\PCLWrapper\obj\Debug\PCLWrapper.dll
+C:\Users\rguzman\Documents\PCL Windows\PCLDemoBBVARetail\PCLWrapper\obj\Debug\PCLWrapper.pdb
+C:\Users\rguzman\Documents\PCL Windows\PCLDemoRetail\PCLWrapper\bin\Debug\PCLWrapper.dll
+C:\Users\rguzman\Documents\PCL Windows\PCLDemoRetail\PCLWrapper\bin\Debug\PCLWrapper.pdb
+C:\Users\rguzman\Documents\PCL Windows\PCLDemoRetail\PCLWrapper\obj\Debug\PCLWrapper.csproj.AssemblyReference.cache
+C:\Users\rguzman\Documents\PCL Windows\PCLDemoRetail\PCLWrapper\obj\Debug\PCLWrapper.csproj.CoreCompileInputs.cache
+C:\Users\rguzman\Documents\PCL Windows\PCLDemoRetail\PCLWrapper\obj\Debug\PCLWrapper.dll
+C:\Users\rguzman\Documents\PCL Windows\PCLDemoRetail\PCLWrapper\obj\Debug\PCLWrapper.pdb
+C:\Users\juan_\Downloads\PCLDemoRetail29082022\PCLDemoRetail\PCLWrapper\bin\Debug\PCLWrapper.dll
+C:\Users\juan_\Downloads\PCLDemoRetail29082022\PCLDemoRetail\PCLWrapper\bin\Debug\PCLWrapper.pdb
+C:\Users\juan_\Downloads\PCLDemoRetail29082022\PCLDemoRetail\PCLWrapper\obj\Debug\PCLWrapper.csproj.AssemblyReference.cache
+C:\Users\juan_\Downloads\PCLDemoRetail29082022\PCLDemoRetail\PCLWrapper\obj\Debug\PCLWrapper.csproj.CoreCompileInputs.cache
+C:\Users\juan_\Downloads\PCLDemoRetail29082022\PCLDemoRetail\PCLWrapper\obj\Debug\PCLWrapper.dll
+C:\Users\juan_\Downloads\PCLDemoRetail29082022\PCLDemoRetail\PCLWrapper\obj\Debug\PCLWrapper.pdb

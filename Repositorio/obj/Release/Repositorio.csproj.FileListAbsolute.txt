@@ -1,0 +1,260 @@
+D:\Codigo_Sinfonia\Repositorio\bin\Release\logSinfonia.config
+D:\Codigo_Sinfonia\Repositorio\bin\Release\Repositorio.dll
+D:\Codigo_Sinfonia\Repositorio\bin\Release\Repositorio.pdb
+D:\Codigo_Sinfonia\Repositorio\bin\Release\Bitacora.dll
+D:\Codigo_Sinfonia\Repositorio\bin\Release\Core.dll
+D:\Codigo_Sinfonia\Repositorio\bin\Release\DPUruNet.dll
+D:\Codigo_Sinfonia\Repositorio\bin\Release\log4net.dll
+D:\Codigo_Sinfonia\Repositorio\bin\Release\Bitacora.pdb
+D:\Codigo_Sinfonia\Repositorio\bin\Release\Core.pdb
+D:\Codigo_Sinfonia\Repositorio\bin\Release\log4net.xml
+D:\Codigo_Sinfonia\Repositorio\obj\Release\Repositorio.csprojResolveAssemblyReference.cache
+D:\Codigo_Sinfonia\Repositorio\obj\Release\Repositorio.dll
+D:\Codigo_Sinfonia\Repositorio\obj\Release\Repositorio.pdb
+D:\Sinfonia\Repositorio\bin\Release\logSinfonia.config
+D:\Sinfonia\Repositorio\bin\Release\Repositorio.dll
+D:\Sinfonia\Repositorio\bin\Release\Repositorio.pdb
+D:\Sinfonia\Repositorio\bin\Release\Bitacora.dll
+D:\Sinfonia\Repositorio\bin\Release\Core.dll
+D:\Sinfonia\Repositorio\bin\Release\DPUruNet.dll
+D:\Sinfonia\Repositorio\bin\Release\log4net.dll
+D:\Sinfonia\Repositorio\bin\Release\Bitacora.pdb
+D:\Sinfonia\Repositorio\bin\Release\Core.pdb
+D:\Sinfonia\Repositorio\bin\Release\log4net.xml
+D:\Sinfonia\Repositorio\obj\Release\Repositorio.csprojResolveAssemblyReference.cache
+D:\Sinfonia\Repositorio\obj\Release\Repositorio.dll
+D:\Sinfonia\Repositorio\obj\Release\Repositorio.pdb
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Repositorio\bin\Release\logSinfonia.config
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Repositorio\bin\Release\Repositorio.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Repositorio\bin\Release\Repositorio.pdb
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Repositorio\bin\Release\Bitacora.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Repositorio\bin\Release\Core.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Repositorio\bin\Release\DPUruNet.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Repositorio\bin\Release\log4net.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Repositorio\bin\Release\Bitacora.pdb
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Repositorio\bin\Release\Core.pdb
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Repositorio\bin\Release\log4net.xml
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Repositorio\obj\Release\Repositorio.csprojResolveAssemblyReference.cache
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Repositorio\obj\Release\Repositorio.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Repositorio\obj\Release\Repositorio.pdb
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Repositorio\bin\Release\logSinfonia.config
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Repositorio\bin\Release\Repositorio.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Repositorio\bin\Release\Repositorio.pdb
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Repositorio\bin\Release\Bitacora.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Repositorio\bin\Release\Core.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Repositorio\bin\Release\DPUruNet.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Repositorio\bin\Release\log4net.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Repositorio\bin\Release\Bitacora.pdb
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Repositorio\bin\Release\Core.pdb
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Repositorio\bin\Release\log4net.xml
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Repositorio\obj\Release\Repositorio.csprojResolveAssemblyReference.cache
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Repositorio\obj\Release\Repositorio.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Repositorio\obj\Release\Repositorio.pdb
+C:\Source\Sinfonia_Antes Modificaciones\Repositorio\bin\Release\logSinfonia.config
+C:\Source\Sinfonia_Antes Modificaciones\Repositorio\bin\Release\Repositorio.dll
+C:\Source\Sinfonia_Antes Modificaciones\Repositorio\bin\Release\Repositorio.pdb
+C:\Source\Sinfonia_Antes Modificaciones\Repositorio\bin\Release\Bitacora.dll
+C:\Source\Sinfonia_Antes Modificaciones\Repositorio\bin\Release\Core.dll
+C:\Source\Sinfonia_Antes Modificaciones\Repositorio\bin\Release\DPUruNet.dll
+C:\Source\Sinfonia_Antes Modificaciones\Repositorio\bin\Release\log4net.dll
+C:\Source\Sinfonia_Antes Modificaciones\Repositorio\bin\Release\Bitacora.pdb
+C:\Source\Sinfonia_Antes Modificaciones\Repositorio\bin\Release\Bitacora.dll.config
+C:\Source\Sinfonia_Antes Modificaciones\Repositorio\bin\Release\Core.pdb
+C:\Source\Sinfonia_Antes Modificaciones\Repositorio\bin\Release\log4net.xml
+C:\Source\Sinfonia_Antes Modificaciones\Repositorio\obj\Release\Repositorio.csproj.AssemblyReference.cache
+C:\Source\Sinfonia_Antes Modificaciones\Repositorio\obj\Release\Repositorio.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia_Antes Modificaciones\Repositorio\obj\Release\Repositorio.csproj.CopyComplete
+C:\Source\Sinfonia_Antes Modificaciones\Repositorio\obj\Release\Repositorio.dll
+C:\Source\Sinfonia_Antes Modificaciones\Repositorio\obj\Release\Repositorio.pdb
+C:\Source\Sinfonia 1.8.2\Repositorio\bin\Release\logSinfonia.config
+C:\Source\Sinfonia 1.8.2\Repositorio\bin\Release\Repositorio.dll
+C:\Source\Sinfonia 1.8.2\Repositorio\bin\Release\Repositorio.pdb
+C:\Source\Sinfonia 1.8.2\Repositorio\bin\Release\Bitacora.dll
+C:\Source\Sinfonia 1.8.2\Repositorio\bin\Release\Core.dll
+C:\Source\Sinfonia 1.8.2\Repositorio\bin\Release\DPUruNet.dll
+C:\Source\Sinfonia 1.8.2\Repositorio\bin\Release\log4net.dll
+C:\Source\Sinfonia 1.8.2\Repositorio\bin\Release\Bitacora.pdb
+C:\Source\Sinfonia 1.8.2\Repositorio\bin\Release\Bitacora.dll.config
+C:\Source\Sinfonia 1.8.2\Repositorio\bin\Release\Core.pdb
+C:\Source\Sinfonia 1.8.2\Repositorio\bin\Release\log4net.xml
+C:\Source\Sinfonia 1.8.2\Repositorio\obj\Release\Repositorio.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.8.2\Repositorio\obj\Release\Repositorio.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.8.2\Repositorio\obj\Release\Repositorio.csproj.CopyComplete
+C:\Source\Sinfonia 1.8.2\Repositorio\obj\Release\Repositorio.dll
+C:\Source\Sinfonia 1.8.2\Repositorio\obj\Release\Repositorio.pdb
+C:\Source\Sinfonia 1.8.3 ORIGINAL\Repositorio\bin\Release\logSinfonia.config
+C:\Source\Sinfonia 1.8.3 ORIGINAL\Repositorio\bin\Release\Repositorio.dll
+C:\Source\Sinfonia 1.8.3 ORIGINAL\Repositorio\bin\Release\Repositorio.pdb
+C:\Source\Sinfonia 1.8.3 ORIGINAL\Repositorio\bin\Release\Bitacora.dll
+C:\Source\Sinfonia 1.8.3 ORIGINAL\Repositorio\bin\Release\Core.dll
+C:\Source\Sinfonia 1.8.3 ORIGINAL\Repositorio\bin\Release\DPUruNet.dll
+C:\Source\Sinfonia 1.8.3 ORIGINAL\Repositorio\bin\Release\log4net.dll
+C:\Source\Sinfonia 1.8.3 ORIGINAL\Repositorio\bin\Release\Bitacora.pdb
+C:\Source\Sinfonia 1.8.3 ORIGINAL\Repositorio\bin\Release\Bitacora.dll.config
+C:\Source\Sinfonia 1.8.3 ORIGINAL\Repositorio\bin\Release\Core.pdb
+C:\Source\Sinfonia 1.8.3 ORIGINAL\Repositorio\bin\Release\log4net.xml
+C:\Source\Sinfonia 1.8.3 ORIGINAL\Repositorio\obj\Release\Repositorio.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.8.3 ORIGINAL\Repositorio\obj\Release\Repositorio.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.8.3 ORIGINAL\Repositorio\obj\Release\Repositorio.csproj.CopyComplete
+C:\Source\Sinfonia 1.8.3 ORIGINAL\Repositorio\obj\Release\Repositorio.dll
+C:\Source\Sinfonia 1.8.3 ORIGINAL\Repositorio\obj\Release\Repositorio.pdb
+C:\Source\Sinfonia 1.8.3 Modificado\Repositorio\bin\Release\logSinfonia.config
+C:\Source\Sinfonia 1.8.3 Modificado\Repositorio\bin\Release\Repositorio.dll
+C:\Source\Sinfonia 1.8.3 Modificado\Repositorio\bin\Release\Repositorio.pdb
+C:\Source\Sinfonia 1.8.3 Modificado\Repositorio\bin\Release\Bitacora.dll
+C:\Source\Sinfonia 1.8.3 Modificado\Repositorio\bin\Release\Core.dll
+C:\Source\Sinfonia 1.8.3 Modificado\Repositorio\bin\Release\DPUruNet.dll
+C:\Source\Sinfonia 1.8.3 Modificado\Repositorio\bin\Release\log4net.dll
+C:\Source\Sinfonia 1.8.3 Modificado\Repositorio\bin\Release\Bitacora.pdb
+C:\Source\Sinfonia 1.8.3 Modificado\Repositorio\bin\Release\Bitacora.dll.config
+C:\Source\Sinfonia 1.8.3 Modificado\Repositorio\bin\Release\Core.pdb
+C:\Source\Sinfonia 1.8.3 Modificado\Repositorio\bin\Release\log4net.xml
+C:\Source\Sinfonia 1.8.3 Modificado\Repositorio\obj\Release\Repositorio.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.8.3 Modificado\Repositorio\obj\Release\Repositorio.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.8.3 Modificado\Repositorio\obj\Release\Repositorio.csproj.CopyComplete
+C:\Source\Sinfonia 1.8.3 Modificado\Repositorio\obj\Release\Repositorio.dll
+C:\Source\Sinfonia 1.8.3 Modificado\Repositorio\obj\Release\Repositorio.pdb
+C:\Source\Sinfonia 1.8.4\Repositorio\bin\Release\logSinfonia.config
+C:\Source\Sinfonia 1.8.4\Repositorio\bin\Release\Repositorio.dll
+C:\Source\Sinfonia 1.8.4\Repositorio\bin\Release\Repositorio.pdb
+C:\Source\Sinfonia 1.8.4\Repositorio\bin\Release\Bitacora.dll
+C:\Source\Sinfonia 1.8.4\Repositorio\bin\Release\Core.dll
+C:\Source\Sinfonia 1.8.4\Repositorio\bin\Release\DPUruNet.dll
+C:\Source\Sinfonia 1.8.4\Repositorio\bin\Release\log4net.dll
+C:\Source\Sinfonia 1.8.4\Repositorio\bin\Release\Bitacora.pdb
+C:\Source\Sinfonia 1.8.4\Repositorio\bin\Release\Bitacora.dll.config
+C:\Source\Sinfonia 1.8.4\Repositorio\bin\Release\Core.pdb
+C:\Source\Sinfonia 1.8.4\Repositorio\bin\Release\log4net.xml
+C:\Source\Sinfonia 1.8.4\Repositorio\obj\Release\Repositorio.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.8.4\Repositorio\obj\Release\Repositorio.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.8.4\Repositorio\obj\Release\Repositorio.csproj.CopyComplete
+C:\Source\Sinfonia 1.8.4\Repositorio\obj\Release\Repositorio.dll
+C:\Source\Sinfonia 1.8.4\Repositorio\obj\Release\Repositorio.pdb
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Repositorio\bin\Release\logSinfonia.config
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Repositorio\bin\Release\Repositorio.dll
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Repositorio\bin\Release\Repositorio.pdb
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Repositorio\bin\Release\Bitacora.dll
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Repositorio\bin\Release\Core.dll
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Repositorio\bin\Release\DPUruNet.dll
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Repositorio\bin\Release\log4net.dll
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Repositorio\bin\Release\Bitacora.pdb
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Repositorio\bin\Release\Bitacora.dll.config
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Repositorio\bin\Release\Core.pdb
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Repositorio\bin\Release\log4net.xml
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Repositorio\obj\Release\Repositorio.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Repositorio\obj\Release\Repositorio.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Repositorio\obj\Release\Repositorio.csproj.CopyComplete
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Repositorio\obj\Release\Repositorio.dll
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Repositorio\obj\Release\Repositorio.pdb
+C:\Source\Sinfonia 1.8.4 ACTUAL\Repositorio\bin\Release\logSinfonia.config
+C:\Source\Sinfonia 1.8.4 ACTUAL\Repositorio\bin\Release\Repositorio.dll
+C:\Source\Sinfonia 1.8.4 ACTUAL\Repositorio\bin\Release\Repositorio.pdb
+C:\Source\Sinfonia 1.8.4 ACTUAL\Repositorio\bin\Release\Bitacora.dll
+C:\Source\Sinfonia 1.8.4 ACTUAL\Repositorio\bin\Release\Core.dll
+C:\Source\Sinfonia 1.8.4 ACTUAL\Repositorio\bin\Release\DPUruNet.dll
+C:\Source\Sinfonia 1.8.4 ACTUAL\Repositorio\bin\Release\log4net.dll
+C:\Source\Sinfonia 1.8.4 ACTUAL\Repositorio\bin\Release\Bitacora.pdb
+C:\Source\Sinfonia 1.8.4 ACTUAL\Repositorio\bin\Release\Bitacora.dll.config
+C:\Source\Sinfonia 1.8.4 ACTUAL\Repositorio\bin\Release\Core.pdb
+C:\Source\Sinfonia 1.8.4 ACTUAL\Repositorio\bin\Release\log4net.xml
+C:\Source\Sinfonia 1.8.4 ACTUAL\Repositorio\obj\Release\Repositorio.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.8.4 ACTUAL\Repositorio\obj\Release\Repositorio.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.8.4 ACTUAL\Repositorio\obj\Release\Repositorio.csproj.CopyComplete
+C:\Source\Sinfonia 1.8.4 ACTUAL\Repositorio\obj\Release\Repositorio.dll
+C:\Source\Sinfonia 1.8.4 ACTUAL\Repositorio\obj\Release\Repositorio.pdb
+C:\Source\Sinfonia 1.8.5\Repositorio\bin\Release\logSinfonia.config
+C:\Source\Sinfonia 1.8.5\Repositorio\bin\Release\Repositorio.dll
+C:\Source\Sinfonia 1.8.5\Repositorio\bin\Release\Repositorio.pdb
+C:\Source\Sinfonia 1.8.5\Repositorio\bin\Release\Bitacora.dll
+C:\Source\Sinfonia 1.8.5\Repositorio\bin\Release\Core.dll
+C:\Source\Sinfonia 1.8.5\Repositorio\bin\Release\DPUruNet.dll
+C:\Source\Sinfonia 1.8.5\Repositorio\bin\Release\log4net.dll
+C:\Source\Sinfonia 1.8.5\Repositorio\bin\Release\Bitacora.pdb
+C:\Source\Sinfonia 1.8.5\Repositorio\bin\Release\Bitacora.dll.config
+C:\Source\Sinfonia 1.8.5\Repositorio\bin\Release\Core.pdb
+C:\Source\Sinfonia 1.8.5\Repositorio\bin\Release\log4net.xml
+C:\Source\Sinfonia 1.8.5\Repositorio\obj\Release\Repositorio.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.8.5\Repositorio\obj\Release\Repositorio.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.8.5\Repositorio\obj\Release\Repositorio.csproj.CopyComplete
+C:\Source\Sinfonia 1.8.5\Repositorio\obj\Release\Repositorio.dll
+C:\Source\Sinfonia 1.8.5\Repositorio\obj\Release\Repositorio.pdb
+C:\Source\Sinfonia 1.9 Original\Repositorio\bin\Release\logSinfonia.config
+C:\Source\Sinfonia 1.9 Original\Repositorio\bin\Release\Repositorio.dll
+C:\Source\Sinfonia 1.9 Original\Repositorio\bin\Release\Repositorio.pdb
+C:\Source\Sinfonia 1.9 Original\Repositorio\bin\Release\Bitacora.dll
+C:\Source\Sinfonia 1.9 Original\Repositorio\bin\Release\Core.dll
+C:\Source\Sinfonia 1.9 Original\Repositorio\bin\Release\DPUruNet.dll
+C:\Source\Sinfonia 1.9 Original\Repositorio\bin\Release\log4net.dll
+C:\Source\Sinfonia 1.9 Original\Repositorio\bin\Release\Bitacora.pdb
+C:\Source\Sinfonia 1.9 Original\Repositorio\bin\Release\Bitacora.dll.config
+C:\Source\Sinfonia 1.9 Original\Repositorio\bin\Release\Core.pdb
+C:\Source\Sinfonia 1.9 Original\Repositorio\bin\Release\log4net.xml
+C:\Source\Sinfonia 1.9 Original\Repositorio\obj\Release\Repositorio.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.9 Original\Repositorio\obj\Release\Repositorio.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.9 Original\Repositorio\obj\Release\Repositorio.csproj.CopyComplete
+C:\Source\Sinfonia 1.9 Original\Repositorio\obj\Release\Repositorio.dll
+C:\Source\Sinfonia 1.9 Original\Repositorio\obj\Release\Repositorio.pdb
+C:\Source\Sinfonia 1.9.1 ORIGINAL\Repositorio\bin\Release\logSinfonia.config
+C:\Source\Sinfonia 1.9.1 ORIGINAL\Repositorio\bin\Release\Repositorio.dll
+C:\Source\Sinfonia 1.9.1 ORIGINAL\Repositorio\bin\Release\Repositorio.pdb
+C:\Source\Sinfonia 1.9.1 ORIGINAL\Repositorio\bin\Release\Bitacora.dll
+C:\Source\Sinfonia 1.9.1 ORIGINAL\Repositorio\bin\Release\Core.dll
+C:\Source\Sinfonia 1.9.1 ORIGINAL\Repositorio\bin\Release\DPUruNet.dll
+C:\Source\Sinfonia 1.9.1 ORIGINAL\Repositorio\bin\Release\log4net.dll
+C:\Source\Sinfonia 1.9.1 ORIGINAL\Repositorio\bin\Release\Bitacora.pdb
+C:\Source\Sinfonia 1.9.1 ORIGINAL\Repositorio\bin\Release\Bitacora.dll.config
+C:\Source\Sinfonia 1.9.1 ORIGINAL\Repositorio\bin\Release\Core.pdb
+C:\Source\Sinfonia 1.9.1 ORIGINAL\Repositorio\bin\Release\log4net.xml
+C:\Source\Sinfonia 1.9.1 ORIGINAL\Repositorio\obj\Release\Repositorio.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.9.1 ORIGINAL\Repositorio\obj\Release\Repositorio.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.9.1 ORIGINAL\Repositorio\obj\Release\Repositorio.csproj.CopyComplete
+C:\Source\Sinfonia 1.9.1 ORIGINAL\Repositorio\obj\Release\Repositorio.dll
+C:\Source\Sinfonia 1.9.1 ORIGINAL\Repositorio\obj\Release\Repositorio.pdb
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Repositorio\bin\Release\logSinfonia.config
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Repositorio\bin\Release\Repositorio.dll
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Repositorio\bin\Release\Repositorio.pdb
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Repositorio\bin\Release\Bitacora.dll
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Repositorio\bin\Release\Core.dll
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Repositorio\bin\Release\DPUruNet.dll
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Repositorio\bin\Release\log4net.dll
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Repositorio\bin\Release\Bitacora.pdb
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Repositorio\bin\Release\Bitacora.dll.config
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Repositorio\bin\Release\Core.pdb
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Repositorio\bin\Release\log4net.xml
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Repositorio\obj\Release\Repositorio.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Repositorio\obj\Release\Repositorio.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Repositorio\obj\Release\Repositorio.csproj.CopyComplete
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Repositorio\obj\Release\Repositorio.dll
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Repositorio\obj\Release\Repositorio.pdb
+C:\Source\Sinfonia 1.9.4_SANTANDER\Repositorio\obj\Release\Repositorio.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.9.4_SANTANDER\Repositorio\obj\Release\Repositorio.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.9.4_SANTANDER\Repositorio\obj\Release\Repositorio.dll
+C:\Source\Sinfonia 1.9.4_SANTANDER\Repositorio\obj\Release\Repositorio.pdb
+C:\Source\Sinfonia 1.9.4_SANTANDER\Repositorio\bin\Release\logSinfonia.config
+C:\Source\Sinfonia 1.9.4_SANTANDER\Repositorio\bin\Release\Repositorio.dll
+C:\Source\Sinfonia 1.9.4_SANTANDER\Repositorio\bin\Release\Repositorio.pdb
+C:\Source\Sinfonia 1.9.4_SANTANDER\Repositorio\bin\Release\Bitacora.dll
+C:\Source\Sinfonia 1.9.4_SANTANDER\Repositorio\bin\Release\Core.dll
+C:\Source\Sinfonia 1.9.4_SANTANDER\Repositorio\bin\Release\DPUruNet.dll
+C:\Source\Sinfonia 1.9.4_SANTANDER\Repositorio\bin\Release\log4net.dll
+C:\Source\Sinfonia 1.9.4_SANTANDER\Repositorio\bin\Release\Bitacora.pdb
+C:\Source\Sinfonia 1.9.4_SANTANDER\Repositorio\bin\Release\Bitacora.dll.config
+C:\Source\Sinfonia 1.9.4_SANTANDER\Repositorio\bin\Release\Core.pdb
+C:\Source\Sinfonia 1.9.4_SANTANDER\Repositorio\bin\Release\log4net.xml
+C:\Source\Sinfonia 1.9.4_SANTANDER\Repositorio\obj\Release\Repositorio.csproj.CopyComplete
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Repositorio\bin\Release\logSinfonia.config
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Repositorio\bin\Release\Repositorio.dll
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Repositorio\bin\Release\Repositorio.pdb
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Repositorio\bin\Release\Bitacora.dll
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Repositorio\bin\Release\Core.dll
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Repositorio\bin\Release\DPUruNet.dll
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Repositorio\bin\Release\log4net.dll
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Repositorio\bin\Release\Bitacora.pdb
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Repositorio\bin\Release\Bitacora.dll.config
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Repositorio\bin\Release\Core.pdb
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Repositorio\bin\Release\log4net.xml
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Repositorio\obj\Release\Repositorio.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Repositorio\obj\Release\Repositorio.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Repositorio\obj\Release\Repositorio.csproj.CopyComplete
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Repositorio\obj\Release\Repositorio.dll
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Repositorio\obj\Release\Repositorio.pdb

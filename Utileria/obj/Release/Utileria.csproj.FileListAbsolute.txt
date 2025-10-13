@@ -1,0 +1,431 @@
+D:\Sinfonia\Utileria\bin\Release\Utileria.dll
+D:\Sinfonia\Utileria\bin\Release\Utileria.pdb
+D:\Sinfonia\Utileria\bin\Release\Core.dll
+D:\Sinfonia\Utileria\bin\Release\Microsoft.ReportViewer.WinForms.dll
+D:\Sinfonia\Utileria\bin\Release\MySql.Data.dll
+D:\Sinfonia\Utileria\bin\Release\DPUruNet.dll
+D:\Sinfonia\Utileria\bin\Release\Microsoft.SqlServer.Types.dll
+D:\Sinfonia\Utileria\bin\Release\Google.Protobuf.dll
+D:\Sinfonia\Utileria\bin\Release\BouncyCastle.Crypto.dll
+D:\Sinfonia\Utileria\bin\Release\Ubiety.Dns.Core.dll
+D:\Sinfonia\Utileria\bin\Release\Renci.SshNet.dll
+D:\Sinfonia\Utileria\bin\Release\Core.pdb
+D:\Sinfonia\Utileria\bin\Release\MySql.Data.xml
+D:\Sinfonia\Utileria\bin\Release\es\Microsoft.ReportViewer.WinForms.resources.dll
+D:\Sinfonia\Utileria\bin\Release\de\Microsoft.SqlServer.Types.resources.dll
+D:\Sinfonia\Utileria\bin\Release\es\Microsoft.SqlServer.Types.resources.dll
+D:\Sinfonia\Utileria\bin\Release\fr\Microsoft.SqlServer.Types.resources.dll
+D:\Sinfonia\Utileria\bin\Release\it\Microsoft.SqlServer.Types.resources.dll
+D:\Sinfonia\Utileria\bin\Release\ja\Microsoft.SqlServer.Types.resources.dll
+D:\Sinfonia\Utileria\bin\Release\ko\Microsoft.SqlServer.Types.resources.dll
+D:\Sinfonia\Utileria\bin\Release\pt\Microsoft.SqlServer.Types.resources.dll
+D:\Sinfonia\Utileria\bin\Release\ru\Microsoft.SqlServer.Types.resources.dll
+D:\Sinfonia\Utileria\bin\Release\zh-Hans\Microsoft.SqlServer.Types.resources.dll
+D:\Sinfonia\Utileria\bin\Release\zh-Hant\Microsoft.SqlServer.Types.resources.dll
+D:\Sinfonia\Utileria\obj\Release\Utileria.csprojResolveAssemblyReference.cache
+D:\Sinfonia\Utileria\obj\Release\Utileria.FrmAutorizaciones.resources
+D:\Sinfonia\Utileria\obj\Release\Utileria.frmLoader.resources
+D:\Sinfonia\Utileria\obj\Release\Utileria.LiberarBD.resources
+D:\Sinfonia\Utileria\obj\Release\Utileria.LiberarExistencia.resources
+D:\Sinfonia\Utileria\obj\Release\Utileria.Properties.Resources.resources
+D:\Sinfonia\Utileria\obj\Release\Utileria.UsuarioIMEI.resources
+D:\Sinfonia\Utileria\obj\Release\Utileria.verifExistencia.resources
+D:\Sinfonia\Utileria\obj\Release\Utileria.csproj.GenerateResource.Cache
+D:\Sinfonia\Utileria\obj\Release\RdlCompile.cache
+D:\Sinfonia\Utileria\obj\Release\RdlCompile.compiled
+D:\Sinfonia\Utileria\obj\Release\Utileria.dll
+D:\Sinfonia\Utileria\obj\Release\Utileria.pdb
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Utileria\bin\Release\Utileria.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Utileria\bin\Release\Utileria.pdb
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Utileria\bin\Release\Core.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Utileria\bin\Release\Microsoft.ReportViewer.WinForms.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Utileria\bin\Release\MySql.Data.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Utileria\bin\Release\DPUruNet.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Utileria\bin\Release\Microsoft.SqlServer.Types.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Utileria\bin\Release\Google.Protobuf.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Utileria\bin\Release\BouncyCastle.Crypto.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Utileria\bin\Release\Ubiety.Dns.Core.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Utileria\bin\Release\Renci.SshNet.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Utileria\bin\Release\Core.pdb
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Utileria\bin\Release\MySql.Data.xml
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Utileria\bin\Release\es\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Utileria\bin\Release\de\Microsoft.SqlServer.Types.resources.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Utileria\bin\Release\es\Microsoft.SqlServer.Types.resources.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Utileria\bin\Release\fr\Microsoft.SqlServer.Types.resources.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Utileria\bin\Release\it\Microsoft.SqlServer.Types.resources.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Utileria\bin\Release\ja\Microsoft.SqlServer.Types.resources.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Utileria\bin\Release\ko\Microsoft.SqlServer.Types.resources.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Utileria\bin\Release\pt\Microsoft.SqlServer.Types.resources.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Utileria\bin\Release\ru\Microsoft.SqlServer.Types.resources.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Utileria\bin\Release\zh-Hans\Microsoft.SqlServer.Types.resources.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Utileria\bin\Release\zh-Hant\Microsoft.SqlServer.Types.resources.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Utileria\obj\Release\Utileria.csprojResolveAssemblyReference.cache
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Utileria\obj\Release\Utileria.FrmAutorizaciones.resources
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Utileria\obj\Release\Utileria.frmLoader.resources
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Utileria\obj\Release\Utileria.LiberarBD.resources
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Utileria\obj\Release\Utileria.LiberarExistencia.resources
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Utileria\obj\Release\Utileria.Properties.Resources.resources
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Utileria\obj\Release\Utileria.UsuarioIMEI.resources
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Utileria\obj\Release\Utileria.verifExistencia.resources
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Utileria\obj\Release\Utileria.csproj.GenerateResource.Cache
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Utileria\obj\Release\RdlCompile.cache
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Utileria\obj\Release\RdlCompile.compiled
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Utileria\obj\Release\Utileria.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Utileria\obj\Release\Utileria.pdb
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Utileria\bin\Release\Utileria.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Utileria\bin\Release\Utileria.pdb
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Utileria\bin\Release\Core.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Utileria\bin\Release\Microsoft.ReportViewer.WinForms.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Utileria\bin\Release\MySql.Data.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Utileria\bin\Release\DPUruNet.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Utileria\bin\Release\Microsoft.SqlServer.Types.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Utileria\bin\Release\Google.Protobuf.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Utileria\bin\Release\BouncyCastle.Crypto.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Utileria\bin\Release\Ubiety.Dns.Core.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Utileria\bin\Release\Renci.SshNet.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Utileria\bin\Release\Core.pdb
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Utileria\bin\Release\MySql.Data.xml
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Utileria\bin\Release\es\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Utileria\bin\Release\de\Microsoft.SqlServer.Types.resources.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Utileria\bin\Release\es\Microsoft.SqlServer.Types.resources.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Utileria\bin\Release\fr\Microsoft.SqlServer.Types.resources.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Utileria\bin\Release\it\Microsoft.SqlServer.Types.resources.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Utileria\bin\Release\ja\Microsoft.SqlServer.Types.resources.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Utileria\bin\Release\ko\Microsoft.SqlServer.Types.resources.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Utileria\bin\Release\pt\Microsoft.SqlServer.Types.resources.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Utileria\bin\Release\ru\Microsoft.SqlServer.Types.resources.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Utileria\bin\Release\zh-Hans\Microsoft.SqlServer.Types.resources.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Utileria\bin\Release\zh-Hant\Microsoft.SqlServer.Types.resources.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Utileria\obj\Release\Utileria.csprojResolveAssemblyReference.cache
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Utileria\obj\Release\Utileria.FrmAutorizaciones.resources
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Utileria\obj\Release\Utileria.frmLoader.resources
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Utileria\obj\Release\Utileria.LiberarBD.resources
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Utileria\obj\Release\Utileria.LiberarExistencia.resources
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Utileria\obj\Release\Utileria.Properties.Resources.resources
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Utileria\obj\Release\Utileria.UsuarioIMEI.resources
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Utileria\obj\Release\Utileria.verifExistencia.resources
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Utileria\obj\Release\Utileria.csproj.GenerateResource.Cache
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Utileria\obj\Release\RdlCompile.cache
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Utileria\obj\Release\RdlCompile.compiled
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Utileria\obj\Release\Utileria.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Utileria\obj\Release\Utileria.pdb
+C:\Source\Sinfonia_Antes Modificaciones\Utileria\bin\Release\Utileria.dll
+C:\Source\Sinfonia_Antes Modificaciones\Utileria\bin\Release\Utileria.pdb
+C:\Source\Sinfonia_Antes Modificaciones\Utileria\bin\Release\Core.dll
+C:\Source\Sinfonia_Antes Modificaciones\Utileria\bin\Release\MySql.Data.dll
+C:\Source\Sinfonia_Antes Modificaciones\Utileria\bin\Release\DPUruNet.dll
+C:\Source\Sinfonia_Antes Modificaciones\Utileria\bin\Release\Microsoft.SqlServer.Types.dll
+C:\Source\Sinfonia_Antes Modificaciones\Utileria\bin\Release\Core.pdb
+C:\Source\Sinfonia_Antes Modificaciones\Utileria\bin\Release\MySql.Data.xml
+C:\Source\Sinfonia_Antes Modificaciones\Utileria\bin\Release\de\Microsoft.SqlServer.Types.resources.dll
+C:\Source\Sinfonia_Antes Modificaciones\Utileria\bin\Release\es\Microsoft.SqlServer.Types.resources.dll
+C:\Source\Sinfonia_Antes Modificaciones\Utileria\bin\Release\fr\Microsoft.SqlServer.Types.resources.dll
+C:\Source\Sinfonia_Antes Modificaciones\Utileria\bin\Release\it\Microsoft.SqlServer.Types.resources.dll
+C:\Source\Sinfonia_Antes Modificaciones\Utileria\bin\Release\ja\Microsoft.SqlServer.Types.resources.dll
+C:\Source\Sinfonia_Antes Modificaciones\Utileria\bin\Release\ko\Microsoft.SqlServer.Types.resources.dll
+C:\Source\Sinfonia_Antes Modificaciones\Utileria\bin\Release\pt\Microsoft.SqlServer.Types.resources.dll
+C:\Source\Sinfonia_Antes Modificaciones\Utileria\bin\Release\ru\Microsoft.SqlServer.Types.resources.dll
+C:\Source\Sinfonia_Antes Modificaciones\Utileria\bin\Release\zh-Hans\Microsoft.SqlServer.Types.resources.dll
+C:\Source\Sinfonia_Antes Modificaciones\Utileria\bin\Release\zh-Hant\Microsoft.SqlServer.Types.resources.dll
+C:\Source\Sinfonia_Antes Modificaciones\Utileria\obj\Release\Utileria.csproj.AssemblyReference.cache
+C:\Source\Sinfonia_Antes Modificaciones\Utileria\obj\Release\Utileria.FrmAutorizaciones.resources
+C:\Source\Sinfonia_Antes Modificaciones\Utileria\obj\Release\Utileria.frmLoader.resources
+C:\Source\Sinfonia_Antes Modificaciones\Utileria\obj\Release\Utileria.LiberarBD.resources
+C:\Source\Sinfonia_Antes Modificaciones\Utileria\obj\Release\Utileria.LiberarExistencia.resources
+C:\Source\Sinfonia_Antes Modificaciones\Utileria\obj\Release\Utileria.Properties.Resources.resources
+C:\Source\Sinfonia_Antes Modificaciones\Utileria\obj\Release\Utileria.TESTS.resources
+C:\Source\Sinfonia_Antes Modificaciones\Utileria\obj\Release\Utileria.UsuarioIMEI.resources
+C:\Source\Sinfonia_Antes Modificaciones\Utileria\obj\Release\Utileria.verifExistencia.resources
+C:\Source\Sinfonia_Antes Modificaciones\Utileria\obj\Release\Utileria.csproj.GenerateResource.cache
+C:\Source\Sinfonia_Antes Modificaciones\Utileria\obj\Release\Utileria.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia_Antes Modificaciones\Utileria\obj\Release\Utileria.csproj.CopyComplete
+C:\Source\Sinfonia_Antes Modificaciones\Utileria\obj\Release\Utileria.dll
+C:\Source\Sinfonia_Antes Modificaciones\Utileria\obj\Release\Utileria.pdb
+C:\Source\Sinfonia 1.8.2\Utileria\bin\Release\Utileria.dll
+C:\Source\Sinfonia 1.8.2\Utileria\bin\Release\Utileria.pdb
+C:\Source\Sinfonia 1.8.2\Utileria\bin\Release\Core.dll
+C:\Source\Sinfonia 1.8.2\Utileria\bin\Release\MySql.Data.dll
+C:\Source\Sinfonia 1.8.2\Utileria\bin\Release\DPUruNet.dll
+C:\Source\Sinfonia 1.8.2\Utileria\bin\Release\Microsoft.SqlServer.Types.dll
+C:\Source\Sinfonia 1.8.2\Utileria\bin\Release\Core.pdb
+C:\Source\Sinfonia 1.8.2\Utileria\bin\Release\MySql.Data.xml
+C:\Source\Sinfonia 1.8.2\Utileria\bin\Release\de\Microsoft.SqlServer.Types.resources.dll
+C:\Source\Sinfonia 1.8.2\Utileria\bin\Release\es\Microsoft.SqlServer.Types.resources.dll
+C:\Source\Sinfonia 1.8.2\Utileria\bin\Release\fr\Microsoft.SqlServer.Types.resources.dll
+C:\Source\Sinfonia 1.8.2\Utileria\bin\Release\it\Microsoft.SqlServer.Types.resources.dll
+C:\Source\Sinfonia 1.8.2\Utileria\bin\Release\ja\Microsoft.SqlServer.Types.resources.dll
+C:\Source\Sinfonia 1.8.2\Utileria\bin\Release\ko\Microsoft.SqlServer.Types.resources.dll
+C:\Source\Sinfonia 1.8.2\Utileria\bin\Release\pt\Microsoft.SqlServer.Types.resources.dll
+C:\Source\Sinfonia 1.8.2\Utileria\bin\Release\ru\Microsoft.SqlServer.Types.resources.dll
+C:\Source\Sinfonia 1.8.2\Utileria\bin\Release\zh-Hans\Microsoft.SqlServer.Types.resources.dll
+C:\Source\Sinfonia 1.8.2\Utileria\bin\Release\zh-Hant\Microsoft.SqlServer.Types.resources.dll
+C:\Source\Sinfonia 1.8.2\Utileria\obj\Release\Utileria.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.8.2\Utileria\obj\Release\Utileria.FrmAutorizaciones.resources
+C:\Source\Sinfonia 1.8.2\Utileria\obj\Release\Utileria.frmLoader.resources
+C:\Source\Sinfonia 1.8.2\Utileria\obj\Release\Utileria.LiberarBD.resources
+C:\Source\Sinfonia 1.8.2\Utileria\obj\Release\Utileria.LiberarExistencia.resources
+C:\Source\Sinfonia 1.8.2\Utileria\obj\Release\Utileria.Properties.Resources.resources
+C:\Source\Sinfonia 1.8.2\Utileria\obj\Release\Utileria.TESTS.resources
+C:\Source\Sinfonia 1.8.2\Utileria\obj\Release\Utileria.UsuarioIMEI.resources
+C:\Source\Sinfonia 1.8.2\Utileria\obj\Release\Utileria.verifExistencia.resources
+C:\Source\Sinfonia 1.8.2\Utileria\obj\Release\Utileria.csproj.GenerateResource.cache
+C:\Source\Sinfonia 1.8.2\Utileria\obj\Release\Utileria.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.8.2\Utileria\obj\Release\Utileria.csproj.CopyComplete
+C:\Source\Sinfonia 1.8.2\Utileria\obj\Release\Utileria.dll
+C:\Source\Sinfonia 1.8.2\Utileria\obj\Release\Utileria.pdb
+C:\Source\Sinfonia 1.8.3 Modificado\Utileria\bin\Release\Utileria.dll
+C:\Source\Sinfonia 1.8.3 Modificado\Utileria\bin\Release\Utileria.pdb
+C:\Source\Sinfonia 1.8.3 Modificado\Utileria\bin\Release\Core.dll
+C:\Source\Sinfonia 1.8.3 Modificado\Utileria\bin\Release\MySql.Data.dll
+C:\Source\Sinfonia 1.8.3 Modificado\Utileria\bin\Release\DPUruNet.dll
+C:\Source\Sinfonia 1.8.3 Modificado\Utileria\bin\Release\Microsoft.SqlServer.Types.dll
+C:\Source\Sinfonia 1.8.3 Modificado\Utileria\bin\Release\Core.pdb
+C:\Source\Sinfonia 1.8.3 Modificado\Utileria\bin\Release\MySql.Data.xml
+C:\Source\Sinfonia 1.8.3 Modificado\Utileria\bin\Release\de\Microsoft.SqlServer.Types.resources.dll
+C:\Source\Sinfonia 1.8.3 Modificado\Utileria\bin\Release\es\Microsoft.SqlServer.Types.resources.dll
+C:\Source\Sinfonia 1.8.3 Modificado\Utileria\bin\Release\fr\Microsoft.SqlServer.Types.resources.dll
+C:\Source\Sinfonia 1.8.3 Modificado\Utileria\bin\Release\it\Microsoft.SqlServer.Types.resources.dll
+C:\Source\Sinfonia 1.8.3 Modificado\Utileria\bin\Release\ja\Microsoft.SqlServer.Types.resources.dll
+C:\Source\Sinfonia 1.8.3 Modificado\Utileria\bin\Release\ko\Microsoft.SqlServer.Types.resources.dll
+C:\Source\Sinfonia 1.8.3 Modificado\Utileria\bin\Release\pt\Microsoft.SqlServer.Types.resources.dll
+C:\Source\Sinfonia 1.8.3 Modificado\Utileria\bin\Release\ru\Microsoft.SqlServer.Types.resources.dll
+C:\Source\Sinfonia 1.8.3 Modificado\Utileria\bin\Release\zh-Hans\Microsoft.SqlServer.Types.resources.dll
+C:\Source\Sinfonia 1.8.3 Modificado\Utileria\bin\Release\zh-Hant\Microsoft.SqlServer.Types.resources.dll
+C:\Source\Sinfonia 1.8.3 Modificado\Utileria\obj\Release\Utileria.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.8.3 Modificado\Utileria\obj\Release\Utileria.FrmAutorizaciones.resources
+C:\Source\Sinfonia 1.8.3 Modificado\Utileria\obj\Release\Utileria.frmLoader.resources
+C:\Source\Sinfonia 1.8.3 Modificado\Utileria\obj\Release\Utileria.LiberarBD.resources
+C:\Source\Sinfonia 1.8.3 Modificado\Utileria\obj\Release\Utileria.LiberarExistencia.resources
+C:\Source\Sinfonia 1.8.3 Modificado\Utileria\obj\Release\Utileria.Properties.Resources.resources
+C:\Source\Sinfonia 1.8.3 Modificado\Utileria\obj\Release\Utileria.TESTS.resources
+C:\Source\Sinfonia 1.8.3 Modificado\Utileria\obj\Release\Utileria.UsuarioIMEI.resources
+C:\Source\Sinfonia 1.8.3 Modificado\Utileria\obj\Release\Utileria.verifExistencia.resources
+C:\Source\Sinfonia 1.8.3 Modificado\Utileria\obj\Release\Utileria.csproj.GenerateResource.cache
+C:\Source\Sinfonia 1.8.3 Modificado\Utileria\obj\Release\Utileria.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.8.3 Modificado\Utileria\obj\Release\Utileria.csproj.CopyComplete
+C:\Source\Sinfonia 1.8.3 Modificado\Utileria\obj\Release\Utileria.dll
+C:\Source\Sinfonia 1.8.3 Modificado\Utileria\obj\Release\Utileria.pdb
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Utileria\bin\Release\Utileria.dll
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Utileria\bin\Release\Utileria.pdb
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Utileria\bin\Release\Core.dll
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Utileria\bin\Release\MySql.Data.dll
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Utileria\bin\Release\DPUruNet.dll
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Utileria\bin\Release\Microsoft.SqlServer.Types.dll
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Utileria\bin\Release\Core.pdb
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Utileria\bin\Release\MySql.Data.xml
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Utileria\bin\Release\de\Microsoft.SqlServer.Types.resources.dll
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Utileria\bin\Release\es\Microsoft.SqlServer.Types.resources.dll
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Utileria\bin\Release\fr\Microsoft.SqlServer.Types.resources.dll
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Utileria\bin\Release\it\Microsoft.SqlServer.Types.resources.dll
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Utileria\bin\Release\ja\Microsoft.SqlServer.Types.resources.dll
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Utileria\bin\Release\ko\Microsoft.SqlServer.Types.resources.dll
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Utileria\bin\Release\pt\Microsoft.SqlServer.Types.resources.dll
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Utileria\bin\Release\ru\Microsoft.SqlServer.Types.resources.dll
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Utileria\bin\Release\zh-Hans\Microsoft.SqlServer.Types.resources.dll
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Utileria\bin\Release\zh-Hant\Microsoft.SqlServer.Types.resources.dll
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Utileria\obj\Release\Utileria.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Utileria\obj\Release\Utileria.FrmAutorizaciones.resources
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Utileria\obj\Release\Utileria.frmLoader.resources
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Utileria\obj\Release\Utileria.LiberarBD.resources
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Utileria\obj\Release\Utileria.LiberarExistencia.resources
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Utileria\obj\Release\Utileria.Properties.Resources.resources
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Utileria\obj\Release\Utileria.TESTS.resources
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Utileria\obj\Release\Utileria.UsuarioIMEI.resources
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Utileria\obj\Release\Utileria.verifExistencia.resources
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Utileria\obj\Release\Utileria.csproj.GenerateResource.cache
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Utileria\obj\Release\Utileria.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Utileria\obj\Release\Utileria.csproj.CopyComplete
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Utileria\obj\Release\Utileria.dll
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Utileria\obj\Release\Utileria.pdb
+C:\Source\Sinfonia 1.8.4 ACTUAL\Utileria\bin\Release\Utileria.dll
+C:\Source\Sinfonia 1.8.4 ACTUAL\Utileria\bin\Release\Utileria.pdb
+C:\Source\Sinfonia 1.8.4 ACTUAL\Utileria\bin\Release\Core.dll
+C:\Source\Sinfonia 1.8.4 ACTUAL\Utileria\bin\Release\MySql.Data.dll
+C:\Source\Sinfonia 1.8.4 ACTUAL\Utileria\bin\Release\DPUruNet.dll
+C:\Source\Sinfonia 1.8.4 ACTUAL\Utileria\bin\Release\Microsoft.SqlServer.Types.dll
+C:\Source\Sinfonia 1.8.4 ACTUAL\Utileria\bin\Release\Core.pdb
+C:\Source\Sinfonia 1.8.4 ACTUAL\Utileria\bin\Release\MySql.Data.xml
+C:\Source\Sinfonia 1.8.4 ACTUAL\Utileria\bin\Release\de\Microsoft.SqlServer.Types.resources.dll
+C:\Source\Sinfonia 1.8.4 ACTUAL\Utileria\bin\Release\es\Microsoft.SqlServer.Types.resources.dll
+C:\Source\Sinfonia 1.8.4 ACTUAL\Utileria\bin\Release\fr\Microsoft.SqlServer.Types.resources.dll
+C:\Source\Sinfonia 1.8.4 ACTUAL\Utileria\bin\Release\it\Microsoft.SqlServer.Types.resources.dll
+C:\Source\Sinfonia 1.8.4 ACTUAL\Utileria\bin\Release\ja\Microsoft.SqlServer.Types.resources.dll
+C:\Source\Sinfonia 1.8.4 ACTUAL\Utileria\bin\Release\ko\Microsoft.SqlServer.Types.resources.dll
+C:\Source\Sinfonia 1.8.4 ACTUAL\Utileria\bin\Release\pt\Microsoft.SqlServer.Types.resources.dll
+C:\Source\Sinfonia 1.8.4 ACTUAL\Utileria\bin\Release\ru\Microsoft.SqlServer.Types.resources.dll
+C:\Source\Sinfonia 1.8.4 ACTUAL\Utileria\bin\Release\zh-Hans\Microsoft.SqlServer.Types.resources.dll
+C:\Source\Sinfonia 1.8.4 ACTUAL\Utileria\bin\Release\zh-Hant\Microsoft.SqlServer.Types.resources.dll
+C:\Source\Sinfonia 1.8.4 ACTUAL\Utileria\obj\Release\Utileria.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.8.4 ACTUAL\Utileria\obj\Release\Utileria.FrmAutorizaciones.resources
+C:\Source\Sinfonia 1.8.4 ACTUAL\Utileria\obj\Release\Utileria.frmLoader.resources
+C:\Source\Sinfonia 1.8.4 ACTUAL\Utileria\obj\Release\Utileria.LiberarBD.resources
+C:\Source\Sinfonia 1.8.4 ACTUAL\Utileria\obj\Release\Utileria.LiberarExistencia.resources
+C:\Source\Sinfonia 1.8.4 ACTUAL\Utileria\obj\Release\Utileria.Properties.Resources.resources
+C:\Source\Sinfonia 1.8.4 ACTUAL\Utileria\obj\Release\Utileria.TESTS.resources
+C:\Source\Sinfonia 1.8.4 ACTUAL\Utileria\obj\Release\Utileria.UsuarioIMEI.resources
+C:\Source\Sinfonia 1.8.4 ACTUAL\Utileria\obj\Release\Utileria.verifExistencia.resources
+C:\Source\Sinfonia 1.8.4 ACTUAL\Utileria\obj\Release\Utileria.csproj.GenerateResource.cache
+C:\Source\Sinfonia 1.8.4 ACTUAL\Utileria\obj\Release\Utileria.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.8.4 ACTUAL\Utileria\obj\Release\Utileria.csproj.CopyComplete
+C:\Source\Sinfonia 1.8.4 ACTUAL\Utileria\obj\Release\Utileria.dll
+C:\Source\Sinfonia 1.8.4 ACTUAL\Utileria\obj\Release\Utileria.pdb
+C:\Source\Sinfonia 1.8.5\Utileria\bin\Release\Utileria.dll
+C:\Source\Sinfonia 1.8.5\Utileria\bin\Release\Utileria.pdb
+C:\Source\Sinfonia 1.8.5\Utileria\bin\Release\Core.dll
+C:\Source\Sinfonia 1.8.5\Utileria\bin\Release\MySql.Data.dll
+C:\Source\Sinfonia 1.8.5\Utileria\bin\Release\DPUruNet.dll
+C:\Source\Sinfonia 1.8.5\Utileria\bin\Release\Microsoft.SqlServer.Types.dll
+C:\Source\Sinfonia 1.8.5\Utileria\bin\Release\Core.pdb
+C:\Source\Sinfonia 1.8.5\Utileria\bin\Release\MySql.Data.xml
+C:\Source\Sinfonia 1.8.5\Utileria\bin\Release\de\Microsoft.SqlServer.Types.resources.dll
+C:\Source\Sinfonia 1.8.5\Utileria\bin\Release\es\Microsoft.SqlServer.Types.resources.dll
+C:\Source\Sinfonia 1.8.5\Utileria\bin\Release\fr\Microsoft.SqlServer.Types.resources.dll
+C:\Source\Sinfonia 1.8.5\Utileria\bin\Release\it\Microsoft.SqlServer.Types.resources.dll
+C:\Source\Sinfonia 1.8.5\Utileria\bin\Release\ja\Microsoft.SqlServer.Types.resources.dll
+C:\Source\Sinfonia 1.8.5\Utileria\bin\Release\ko\Microsoft.SqlServer.Types.resources.dll
+C:\Source\Sinfonia 1.8.5\Utileria\bin\Release\pt\Microsoft.SqlServer.Types.resources.dll
+C:\Source\Sinfonia 1.8.5\Utileria\bin\Release\ru\Microsoft.SqlServer.Types.resources.dll
+C:\Source\Sinfonia 1.8.5\Utileria\bin\Release\zh-Hans\Microsoft.SqlServer.Types.resources.dll
+C:\Source\Sinfonia 1.8.5\Utileria\bin\Release\zh-Hant\Microsoft.SqlServer.Types.resources.dll
+C:\Source\Sinfonia 1.8.5\Utileria\obj\Release\Utileria.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.8.5\Utileria\obj\Release\Utileria.FrmAutorizaciones.resources
+C:\Source\Sinfonia 1.8.5\Utileria\obj\Release\Utileria.frmLoader.resources
+C:\Source\Sinfonia 1.8.5\Utileria\obj\Release\Utileria.LiberarBD.resources
+C:\Source\Sinfonia 1.8.5\Utileria\obj\Release\Utileria.LiberarExistencia.resources
+C:\Source\Sinfonia 1.8.5\Utileria\obj\Release\Utileria.Properties.Resources.resources
+C:\Source\Sinfonia 1.8.5\Utileria\obj\Release\Utileria.TESTS.resources
+C:\Source\Sinfonia 1.8.5\Utileria\obj\Release\Utileria.UsuarioIMEI.resources
+C:\Source\Sinfonia 1.8.5\Utileria\obj\Release\Utileria.verifExistencia.resources
+C:\Source\Sinfonia 1.8.5\Utileria\obj\Release\Utileria.csproj.GenerateResource.cache
+C:\Source\Sinfonia 1.8.5\Utileria\obj\Release\Utileria.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.8.5\Utileria\obj\Release\Utileria.csproj.CopyComplete
+C:\Source\Sinfonia 1.8.5\Utileria\obj\Release\Utileria.dll
+C:\Source\Sinfonia 1.8.5\Utileria\obj\Release\Utileria.pdb
+C:\Source\Sinfonia 1.9 Original\Utileria\bin\Release\Utileria.dll
+C:\Source\Sinfonia 1.9 Original\Utileria\bin\Release\Utileria.pdb
+C:\Source\Sinfonia 1.9 Original\Utileria\bin\Release\Core.dll
+C:\Source\Sinfonia 1.9 Original\Utileria\bin\Release\MySql.Data.dll
+C:\Source\Sinfonia 1.9 Original\Utileria\bin\Release\DPUruNet.dll
+C:\Source\Sinfonia 1.9 Original\Utileria\bin\Release\Microsoft.SqlServer.Types.dll
+C:\Source\Sinfonia 1.9 Original\Utileria\bin\Release\Core.pdb
+C:\Source\Sinfonia 1.9 Original\Utileria\bin\Release\MySql.Data.xml
+C:\Source\Sinfonia 1.9 Original\Utileria\bin\Release\de\Microsoft.SqlServer.Types.resources.dll
+C:\Source\Sinfonia 1.9 Original\Utileria\bin\Release\es\Microsoft.SqlServer.Types.resources.dll
+C:\Source\Sinfonia 1.9 Original\Utileria\bin\Release\fr\Microsoft.SqlServer.Types.resources.dll
+C:\Source\Sinfonia 1.9 Original\Utileria\bin\Release\it\Microsoft.SqlServer.Types.resources.dll
+C:\Source\Sinfonia 1.9 Original\Utileria\bin\Release\ja\Microsoft.SqlServer.Types.resources.dll
+C:\Source\Sinfonia 1.9 Original\Utileria\bin\Release\ko\Microsoft.SqlServer.Types.resources.dll
+C:\Source\Sinfonia 1.9 Original\Utileria\bin\Release\pt\Microsoft.SqlServer.Types.resources.dll
+C:\Source\Sinfonia 1.9 Original\Utileria\bin\Release\ru\Microsoft.SqlServer.Types.resources.dll
+C:\Source\Sinfonia 1.9 Original\Utileria\bin\Release\zh-Hans\Microsoft.SqlServer.Types.resources.dll
+C:\Source\Sinfonia 1.9 Original\Utileria\bin\Release\zh-Hant\Microsoft.SqlServer.Types.resources.dll
+C:\Source\Sinfonia 1.9 Original\Utileria\obj\Release\Utileria.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.9 Original\Utileria\obj\Release\Utileria.FrmAutorizaciones.resources
+C:\Source\Sinfonia 1.9 Original\Utileria\obj\Release\Utileria.frmLoader.resources
+C:\Source\Sinfonia 1.9 Original\Utileria\obj\Release\Utileria.LiberarBD.resources
+C:\Source\Sinfonia 1.9 Original\Utileria\obj\Release\Utileria.LiberarExistencia.resources
+C:\Source\Sinfonia 1.9 Original\Utileria\obj\Release\Utileria.Properties.Resources.resources
+C:\Source\Sinfonia 1.9 Original\Utileria\obj\Release\Utileria.TESTS.resources
+C:\Source\Sinfonia 1.9 Original\Utileria\obj\Release\Utileria.UsuarioIMEI.resources
+C:\Source\Sinfonia 1.9 Original\Utileria\obj\Release\Utileria.verifExistencia.resources
+C:\Source\Sinfonia 1.9 Original\Utileria\obj\Release\Utileria.csproj.GenerateResource.cache
+C:\Source\Sinfonia 1.9 Original\Utileria\obj\Release\Utileria.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.9 Original\Utileria\obj\Release\Utileria.csproj.CopyComplete
+C:\Source\Sinfonia 1.9 Original\Utileria\obj\Release\Utileria.dll
+C:\Source\Sinfonia 1.9 Original\Utileria\obj\Release\Utileria.pdb
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Utileria\bin\Release\Utileria.dll
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Utileria\bin\Release\Utileria.pdb
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Utileria\bin\Release\Core.dll
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Utileria\bin\Release\MySql.Data.dll
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Utileria\bin\Release\DPUruNet.dll
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Utileria\bin\Release\Microsoft.SqlServer.Types.dll
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Utileria\bin\Release\Core.pdb
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Utileria\bin\Release\MySql.Data.xml
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Utileria\bin\Release\de\Microsoft.SqlServer.Types.resources.dll
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Utileria\bin\Release\es\Microsoft.SqlServer.Types.resources.dll
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Utileria\bin\Release\fr\Microsoft.SqlServer.Types.resources.dll
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Utileria\bin\Release\it\Microsoft.SqlServer.Types.resources.dll
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Utileria\bin\Release\ja\Microsoft.SqlServer.Types.resources.dll
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Utileria\bin\Release\ko\Microsoft.SqlServer.Types.resources.dll
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Utileria\bin\Release\pt\Microsoft.SqlServer.Types.resources.dll
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Utileria\bin\Release\ru\Microsoft.SqlServer.Types.resources.dll
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Utileria\bin\Release\zh-Hans\Microsoft.SqlServer.Types.resources.dll
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Utileria\bin\Release\zh-Hant\Microsoft.SqlServer.Types.resources.dll
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Utileria\obj\Release\Utileria.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Utileria\obj\Release\Utileria.FrmAutorizaciones.resources
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Utileria\obj\Release\Utileria.frmLoader.resources
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Utileria\obj\Release\Utileria.LiberarBD.resources
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Utileria\obj\Release\Utileria.LiberarExistencia.resources
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Utileria\obj\Release\Utileria.Properties.Resources.resources
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Utileria\obj\Release\Utileria.TESTS.resources
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Utileria\obj\Release\Utileria.UsuarioIMEI.resources
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Utileria\obj\Release\Utileria.verifExistencia.resources
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Utileria\obj\Release\Utileria.csproj.GenerateResource.cache
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Utileria\obj\Release\Utileria.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Utileria\obj\Release\Utileria.csproj.CopyComplete
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Utileria\obj\Release\Utileria.dll
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Utileria\obj\Release\Utileria.pdb
+C:\Source\Sinfonia 1.9.4_SANTANDER\Utileria\bin\Release\Utileria.dll
+C:\Source\Sinfonia 1.9.4_SANTANDER\Utileria\bin\Release\Utileria.pdb
+C:\Source\Sinfonia 1.9.4_SANTANDER\Utileria\bin\Release\Core.dll
+C:\Source\Sinfonia 1.9.4_SANTANDER\Utileria\bin\Release\MySql.Data.dll
+C:\Source\Sinfonia 1.9.4_SANTANDER\Utileria\bin\Release\DPUruNet.dll
+C:\Source\Sinfonia 1.9.4_SANTANDER\Utileria\bin\Release\Microsoft.SqlServer.Types.dll
+C:\Source\Sinfonia 1.9.4_SANTANDER\Utileria\bin\Release\Core.pdb
+C:\Source\Sinfonia 1.9.4_SANTANDER\Utileria\bin\Release\MySql.Data.xml
+C:\Source\Sinfonia 1.9.4_SANTANDER\Utileria\bin\Release\de\Microsoft.SqlServer.Types.resources.dll
+C:\Source\Sinfonia 1.9.4_SANTANDER\Utileria\bin\Release\es\Microsoft.SqlServer.Types.resources.dll
+C:\Source\Sinfonia 1.9.4_SANTANDER\Utileria\bin\Release\fr\Microsoft.SqlServer.Types.resources.dll
+C:\Source\Sinfonia 1.9.4_SANTANDER\Utileria\bin\Release\it\Microsoft.SqlServer.Types.resources.dll
+C:\Source\Sinfonia 1.9.4_SANTANDER\Utileria\bin\Release\ja\Microsoft.SqlServer.Types.resources.dll
+C:\Source\Sinfonia 1.9.4_SANTANDER\Utileria\bin\Release\ko\Microsoft.SqlServer.Types.resources.dll
+C:\Source\Sinfonia 1.9.4_SANTANDER\Utileria\bin\Release\pt\Microsoft.SqlServer.Types.resources.dll
+C:\Source\Sinfonia 1.9.4_SANTANDER\Utileria\bin\Release\ru\Microsoft.SqlServer.Types.resources.dll
+C:\Source\Sinfonia 1.9.4_SANTANDER\Utileria\bin\Release\zh-Hans\Microsoft.SqlServer.Types.resources.dll
+C:\Source\Sinfonia 1.9.4_SANTANDER\Utileria\bin\Release\zh-Hant\Microsoft.SqlServer.Types.resources.dll
+C:\Source\Sinfonia 1.9.4_SANTANDER\Utileria\obj\Release\Utileria.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.9.4_SANTANDER\Utileria\obj\Release\Utileria.FrmAutorizaciones.resources
+C:\Source\Sinfonia 1.9.4_SANTANDER\Utileria\obj\Release\Utileria.frmLoader.resources
+C:\Source\Sinfonia 1.9.4_SANTANDER\Utileria\obj\Release\Utileria.LiberarBD.resources
+C:\Source\Sinfonia 1.9.4_SANTANDER\Utileria\obj\Release\Utileria.LiberarExistencia.resources
+C:\Source\Sinfonia 1.9.4_SANTANDER\Utileria\obj\Release\Utileria.Properties.Resources.resources
+C:\Source\Sinfonia 1.9.4_SANTANDER\Utileria\obj\Release\Utileria.TESTS.resources
+C:\Source\Sinfonia 1.9.4_SANTANDER\Utileria\obj\Release\Utileria.UsuarioIMEI.resources
+C:\Source\Sinfonia 1.9.4_SANTANDER\Utileria\obj\Release\Utileria.verifExistencia.resources
+C:\Source\Sinfonia 1.9.4_SANTANDER\Utileria\obj\Release\Utileria.csproj.GenerateResource.cache
+C:\Source\Sinfonia 1.9.4_SANTANDER\Utileria\obj\Release\Utileria.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.9.4_SANTANDER\Utileria\obj\Release\Utileria.csproj.CopyComplete
+C:\Source\Sinfonia 1.9.4_SANTANDER\Utileria\obj\Release\Utileria.dll
+C:\Source\Sinfonia 1.9.4_SANTANDER\Utileria\obj\Release\Utileria.pdb
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Utileria\bin\Release\Utileria.dll
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Utileria\bin\Release\Utileria.pdb
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Utileria\bin\Release\Core.dll
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Utileria\bin\Release\MySql.Data.dll
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Utileria\bin\Release\DPUruNet.dll
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Utileria\bin\Release\Microsoft.SqlServer.Types.dll
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Utileria\bin\Release\Core.pdb
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Utileria\bin\Release\MySql.Data.xml
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Utileria\bin\Release\de\Microsoft.SqlServer.Types.resources.dll
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Utileria\bin\Release\es\Microsoft.SqlServer.Types.resources.dll
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Utileria\bin\Release\fr\Microsoft.SqlServer.Types.resources.dll
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Utileria\bin\Release\it\Microsoft.SqlServer.Types.resources.dll
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Utileria\bin\Release\ja\Microsoft.SqlServer.Types.resources.dll
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Utileria\bin\Release\ko\Microsoft.SqlServer.Types.resources.dll
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Utileria\bin\Release\pt\Microsoft.SqlServer.Types.resources.dll
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Utileria\bin\Release\ru\Microsoft.SqlServer.Types.resources.dll
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Utileria\bin\Release\zh-Hans\Microsoft.SqlServer.Types.resources.dll
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Utileria\bin\Release\zh-Hant\Microsoft.SqlServer.Types.resources.dll
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Utileria\obj\Release\Utileria.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Utileria\obj\Release\Utileria.FrmAutorizaciones.resources
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Utileria\obj\Release\Utileria.frmLoader.resources
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Utileria\obj\Release\Utileria.LiberarBD.resources
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Utileria\obj\Release\Utileria.LiberarExistencia.resources
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Utileria\obj\Release\Utileria.Properties.Resources.resources
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Utileria\obj\Release\Utileria.TESTS.resources
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Utileria\obj\Release\Utileria.UsuarioIMEI.resources
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Utileria\obj\Release\Utileria.verifExistencia.resources
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Utileria\obj\Release\Utileria.csproj.GenerateResource.cache
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Utileria\obj\Release\Utileria.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Utileria\obj\Release\Utileria.csproj.CopyComplete
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Utileria\obj\Release\Utileria.dll
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Utileria\obj\Release\Utileria.pdb

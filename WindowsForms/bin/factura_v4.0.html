@@ -1,0 +1,270 @@
+﻿﻿<!DOCTYPE html>
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <meta charset="utf-8" />
+    <title>Factura</title>
+</head>
+    <body>
+    <div class="carta_vertical">
+        <div class="tr" style="width: 960px;height: 150px;">
+            <div class="td" style="width: 460px;height: 150px;font-size: 10pt;">
+                <div class="tr" style="width: 250px;height: 95px;">
+                    <img src="logo.png" style="width: 250px;" />
+                </div>
+                <div class="tr"><strong>@Model.Emisor.Nombre</strong></div>
+                <div class="tr">RFC <strong>@Model.Emisor.Rfc</strong></div>
+                <div class="tr">@Model.Emisor.RegimenFiscal General de Ley Personas Morales</div>
+            </div>
+            <div class="td_right" style="width: 500px;height: 150px;font-size: 10pt;">
+                <div class="tr" style="width: 500px;">Folio fiscal</div>
+                <div class="tr" style="width: 500px;"><strong>@Model.TimbreFiscalDigital.UUID</strong></div>
+                <div class="tr" style="margin-top: 3px;">
+                    <div class="td" style="width: 250px;">Serie</div>
+                    <div class="td" style="width: 250px;">Folio</div>
+                </div>
+                <div class="tr">
+                    <div class="td" style="width: 250px;"><strong>@Model.Serie</strong></div>
+                    <div class="td" style="width: 250px;"><strong>@Model.Folio</strong></div>
+                </div>
+                <div class="tr" style="margin-top: 3px;">
+                    <div class="td" style="width: 250px;">Lugar de emisión</div>
+                    <div class="td" style="width: 250px;">Fecha y hora de emisión</div>
+                </div>
+                <div class="tr">
+                    <div class="td" style="width: 250px;"><strong>@Model.LugarExpedicion</strong></div>
+                    <div class="td" style="width: 250px;"><strong>@Model.Fecha</strong></div>
+                </div>
+                <div class="tr" style="margin-top: 3px;">
+                    <div class="td" style="width: 250px;">Tipo de comprobante</div>
+                    <div class="td" style="width: 250px;">RFC proveedor de certificación</div>
+                </div>
+                <div class="tr">
+                    <div class="td" style="width: 250px;"><strong>@Model.TipoDeComprobante @Model.TipoDeComprobanteNom</strong></div>
+                    <div class="td" style="width: 250px;"><strong>@Model.TimbreFiscalDigital.RfcProvCertif</strong></div>
+                </div>
+            </div>
+        </div>
+        <div class="tr linea"></div>
+        <div class="tr" style="width: 960px;min-height: 37px;height: auto;font-size: 10pt;">
+            <div class="tr">
+                <div class="td" style="width: 450px;">Cliente</div>
+                <div class="td" style="width: 160px;">RFC</div>
+                <div class="td" style="width: 350px;">Uso de CFDI</div>
+            </div>
+            <div class=" tr"style="margin-top: 2px;">
+                <div class="td" style="width: 450px;"><strong>@Model.Receptor.Nombre</strong></div>
+                <div class="td" style="width: 160px;"><strong>@Model.Receptor.Rfc</strong></div>
+                <div class="td" style="width: 350px;"><strong>@Model.Receptor.UsoCFDI @Model.Receptor.UsoCFDINom</strong></div>
+            </div>
+
+            <div class="tr" style="width: 960px;min-height: 37px;height: auto;font-size: 10pt;">
+            <div class="tr">
+                
+                <div class="td" style="width: 160px;">Domicilio Fiscal</div>
+                <div class="td" style="width: 350px;">Regimen Fiscal</div>
+            </div>
+            <div class=" tr"style="margin-top: 2px;">
+                <div class="td" style="width: 160px;"><strong> @Model.Receptor.DomicilioFiscalReceptor</strong></div>
+
+                 <div class="td" style="width: 350px;"><strong> @Model.Receptor.regimenFiscalReceptorNombre</strong></div>
+            </div>
+        </div>
+        <div class="tr linea"></div>
+        <div id="tabla" class="tr" style="width: 960px;min-height: 800px;height: auto;font-size: 9pt;">
+            <!-- Cabecera de tabla -->
+            <div class="tr" style="width: 960px;">
+                <div class="td" style="width: 80px;height: 20px;"><strong>Código</strong></div>
+                <div class="td" style="width: 80px;height: 20px;"><strong>Unidad</strong></div>
+                <div class="td" style="width: 400px;height: 20px;"><strong>Descripción</strong></div>
+                <div class="td" style="width: 100px;height: 20px;"><strong>Cantidad</strong></div>
+                <div class="td" style="width: 100px;height: 20px;"><strong>Unitario</strong></div>
+                <div class="td" style="width: 100px;height: 20px;"><strong>Descuento</strong></div>
+                <div class="td" style="width: 100px;height: 20px;"><strong>Importe</strong></div>
+            </div>
+            <!-- Inicio De Datos del concepto -->
+            @foreach(var oConcepto in Model.Conceptos){
+            <div class="tr" style="width: 960px;">
+                <div class="td" style="width: 80px;height: 30px;">@oConcepto.NoIdentificacion</div>
+                <div class="td" style="width: 80px;height: 30px;">
+                    <div class="tr" style="height: 15px;">@oConcepto.Unidad</div>
+                    <div class="tr" style="height: 15px;">@oConcepto.ClaveUnidad</div>
+                </div>
+                <div class="td" style="width: 400px;height: 30px;">
+                    <div class="tr" style="height: 15px;">@oConcepto.Descripcion</div>
+                    <div class="tr" style="height: 15px;">Código SAT: @oConcepto.ClaveProdServ</div>
+                </div>
+                <div class="td" style="width: 100px;height: 30px;">@oConcepto.Cantidad</div>
+                <div class="td" style="width: 100px;height: 30px;">$@oConcepto.ValorUnitario</div>
+                <div class="td" style="width: 100px;height: 30px;">$@oConcepto.Descuento</div>
+                <div class="td" style="width: 100px;height: 30px;">$@oConcepto.Importe</div>
+            </div>
+            <!-- Inicia Impuestos del concepto -->
+            <div class="tr lineaXS"></div>
+            if(oConcepto.Impuestos !=null){ 
+
+                foreach(var oTraslado in oConcepto.Impuestos.Traslados){
+            <div class="tr" style="width: 670px;">
+                <div class="td" style="width: 70px;"><strong>Traslado</strong></div>
+                <div class="td" style="width: 70px;">Impuesto:</div>
+                <div class="td" style="width: 85px;">@oTraslado.Impuesto @oTraslado.ImpuestoNom</div>
+                <div class="td" style="width: 85px;">Tasa o cuota:</div>
+                <div class="td" style="width: 80px;">@oTraslado.TasaOCuota%</div>
+                <div class="td" style="width: 40px;">Base:</div>
+                <div class="td" style="width: 90px;">@oTraslado.Base</div>
+                <div class="td" style="width: 60px;">Importe:</div>
+                <div class="td" style="width: 90px;">$ @oTraslado.Importe</div>
+            </div>
+            } } 
+            <!-- Fin Impuestos del concepto -->
+            <div class="tr lineaXL"></div>
+            }
+            <!-- Fin De Datos del concepto -->
+            <div class="tr" style="width: 960px;font-size: 11pt;margin-bottom: 10px;">
+                <div class="tr" style="width: 940px;">
+                    <div class="td_right" style="width: 120px;text-align: left;padding-left: 10px;">$@Model.SubTotal</div>
+                    <div class="td_right" style="width: 200px;text-align: right;">Subtotal</div>
+                </div>
+                <div class="tr" style="width: 940px;margin-top: 5px;">
+                    <div class="td_right" style="width: 120px;text-align: left;padding-left: 10px;">$@Model.Descuento</div>
+                    <div class="td_right" style="width: 200px;text-align: right;">Descuento</div>
+                </div>
+               @if(Model.Impuestos !=null){ 
+
+                    foreach(var oTraslado in Model.Impuestos.Traslados){
+                <div class="tr" style="width: 940px;margin-top: 5px;">
+                    <div class="td_right" style="width: 120px;text-align: left;padding-left: 10px;">$@oTraslado.Importe</div>
+                    <div class="td_right" style="width: 200px;text-align: right;">@oTraslado.Impuesto @oTraslado.ImpuestoNom (@oTraslado.TasaOCuota%)</div>
+                </div>
+                } }
+                <div class="tr" style="width: 940px;margin-top: 5px;font-size: 15px !important;">
+                    <div class="td_right" style="width: 120px;text-align: left;padding-left: 10px;"><strong>$@Model.Total</strong></div>
+                    <div class="td_right" style="width: 200px;text-align: right;"><strong>Total</strong></div>
+                </div>
+            </div>
+            <div class="tr" style="width: 960px;min-height: 35px;height: auto;font-size: 10pt;">
+                <div class="tr">
+                    <div class="td" style="width: 100px;">Moneda</div>
+                    <div class="td" style="width: 280px;">Método de pago</div>
+                    <div class="td" style="width: 410px;">Forma de pago</div>
+                    <div class="td" style="width: 170px;">Condiciones de pago</div>
+                </div>
+                <div class=" tr"style="margin-top: 3px;">
+                    <div class="td" style="width: 100px;"><strong>@Model.Moneda</strong></div>
+                    <div class="td" style="width: 280px;"><strong>@Model.MetodoPago Pago en una sola exhibición</strong></div>
+                    <div class="td" style="width: 410px;"><strong>@Model.FormaPago @Model.FormaPagoNom</strong></div>
+                    <div class="td" style="width: 170px;"><strong>@Model.CondicionesDePago</strong></div>
+                </div>
+            </div>
+        </div>
+        <div id="pie" class="tr" style="width: 960px;height: 259px;">
+            <div class="tr linea"></div>
+            <div class="tr" style="width: 960px;height: 230px;font-size: 10pt;">
+                <div class="td" style="width: 170px;height: 170px;">
+                    <div class="tr">
+                        <img src="@Model.QR" style="width: 170px;height: 170px;" />
+                    </div>
+                </div>
+                <div class="td" style="width: 780px;height: 230px;margin-left: 10px;font-size: 10pt;">
+                    <div class="tr" style="width: 780px;height: 270px;">
+                        <div class="td" style="width: 385px;height: 230px;">
+                            <div class="tr">Número de certificado SAT</div>
+                            <div class="tr" style="margin-top: 3px;"><strong>@Model.TimbreFiscalDigital.NoCertificadoSAT</strong></div>
+                            <div class="tr" style="margin-top: 3px;">Fecha y hora de certificación</div>
+                            <div class="tr" style="margin-top: 3px;"><strong>@Model.TimbreFiscalDigital.FechaTimbrado</strong></div>
+                            <div class="tr" style="margin-top: 3px;">Cadena original del complemento de certificación digital del SAT</div>
+                            <div class="tr texto" style="margin-top: 3px;">
+                                <strong>
+                                    ||@Model.TimbreFiscalDigital.Version|@Model.TimbreFiscalDigital.UUID|
+                                    @Model.TimbreFiscalDigital.FechaTimbrado|@Model.TimbreFiscalDigital.RfcProvCertif|
+                                    @Model.TimbreFiscalDigital.SelloCFD|@Model.TimbreFiscalDigital.NoCertificadoSAT||
+                                </strong>
+                            </div>
+                        </div>
+                        <div class="td" style="width: 385px;height: 230px;margin-left: 10px;">
+                            <div class="tr">Sello digital del SAT</div>
+                            <div class="tr texto" style="margin-top: 3px;">
+                                <strong>
+                                    @Model.TimbreFiscalDigital.SelloSAT
+                                </strong>
+                            </div>
+                            <div class="tr" style="margin-top: 3px;">Sello digital del CFDI</div>
+                            <div class="tr texto" style="margin-top: 3px;">
+                                <strong>
+                                    @Model.TimbreFiscalDigital.SelloCFD
+                                </strong>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="tr" style="width: 960px;height: 15px;font-size: 8pt;text-align: center;margin-top: 2px;">Este documento es una representación impresa de un CFDI</div>
+        </div>
+    </div>
+</body>
+</html>
+
+<style>
+    .carta_vertical
+    {
+        width: 960px !important;
+        min-height: 1248px;
+        height: auto;
+        background: white;
+        overflow: hidden;
+        clear: both;
+        font-family: tahoma;
+        padding: 0px 15px 0px 20px;
+    }
+
+    .lineaXS
+    {
+        width: 670px !important;
+        height: 1px;
+        background: black;
+        margin-top: 3px;
+        margin-bottom: 3px;
+    }
+
+    .lineaXL
+    {
+        width: 960px !important;
+        height: 2px;
+        background: black;
+        margin-top: 3px;
+        margin-bottom: 10px;
+    }
+
+    .linea
+    {
+        width: 960px !important;
+        height: 2px;
+        background: black;
+        margin-top: 5px;
+        margin-bottom: 5px;
+    }
+
+    .texto
+    {
+        font-size: 8pt !important;
+        -ms-word-break: break-all !important;
+        word-break: break-all !important;
+    }
+
+    .td_right
+    {
+        float: right;
+    }
+
+    .td
+    {
+        overflow: hidden;
+        float: left;
+    }
+
+    .tr
+    {
+        overflow: hidden;
+        clear: both;
+        width: auto;
+    }
+</style>

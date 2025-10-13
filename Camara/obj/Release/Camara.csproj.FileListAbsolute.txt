@@ -1,0 +1,45 @@
+D:\Codigo_Sinfonia\Camara\bin\Release\Camara.dll
+D:\Codigo_Sinfonia\Camara\bin\Release\Camara.pdb
+D:\Codigo_Sinfonia\Camara\bin\Release\AForge.Video.DirectShow.dll
+D:\Codigo_Sinfonia\Camara\bin\Release\AForge.Video.dll
+D:\Codigo_Sinfonia\Camara\obj\Release\Camara.dll
+D:\Codigo_Sinfonia\Camara\obj\Release\Camara.pdb
+D:\Sinfonia\Camara\bin\Release\Camara.dll
+D:\Sinfonia\Camara\bin\Release\Camara.pdb
+D:\Sinfonia\Camara\bin\Release\AForge.Video.DirectShow.dll
+D:\Sinfonia\Camara\bin\Release\AForge.Video.dll
+D:\Sinfonia\Camara\obj\Release\Camara.csprojResolveAssemblyReference.cache
+D:\Sinfonia\Camara\obj\Release\Camara.dll
+D:\Sinfonia\Camara\obj\Release\Camara.pdb
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Camara\bin\Release\Camara.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Camara\bin\Release\Camara.pdb
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Camara\bin\Release\AForge.Video.DirectShow.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Camara\bin\Release\AForge.Video.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Camara\obj\Release\Camara.csprojResolveAssemblyReference.cache
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Camara\obj\Release\Camara.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Camara\obj\Release\Camara.pdb
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Camara\bin\Release\Camara.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Camara\bin\Release\Camara.pdb
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Camara\bin\Release\AForge.Video.DirectShow.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Camara\bin\Release\AForge.Video.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Camara\obj\Release\Camara.csprojResolveAssemblyReference.cache
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Camara\obj\Release\Camara.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Camara\obj\Release\Camara.pdb
+C:\Source\Sinfonia_Antes Modificaciones\Camara\bin\Release\Camara.dll
+C:\Source\Sinfonia_Antes Modificaciones\Camara\bin\Release\Camara.pdb
+C:\Source\Sinfonia_Antes Modificaciones\Camara\bin\Release\AForge.Video.DirectShow.dll
+C:\Source\Sinfonia_Antes Modificaciones\Camara\bin\Release\AForge.Video.dll
+C:\Source\Sinfonia_Antes Modificaciones\Camara\obj\Release\Camara.csproj.AssemblyReference.cache
+C:\Source\Sinfonia_Antes Modificaciones\Camara\obj\Release\Camara.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia_Antes Modificaciones\Camara\obj\Release\Camara.csproj.CopyComplete
+C:\Source\Sinfonia_Antes Modificaciones\Camara\obj\Release\Camara.dll
+C:\Source\Sinfonia_Antes Modificaciones\Camara\obj\Release\Camara.pdb
+C:\Source\Sinfonia 1.8.3 Modificado\Camara\bin\Release\Camara.dll
+C:\Source\Sinfonia 1.8.3 Modificado\Camara\bin\Release\Camara.pdb
+C:\Source\Sinfonia 1.8.3 Modificado\Camara\bin\Release\AForge.Video.DirectShow.dll
+C:\Source\Sinfonia 1.8.3 Modificado\Camara\bin\Release\AForge.Video.dll
+C:\Source\Sinfonia 1.8.3 Modificado\Camara\obj\Release\Camara.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.8.3 Modificado\Camara\obj\Release\Camara.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.8.3 Modificado\Camara\obj\Release\Camara.csproj.CopyComplete
+C:\Source\Sinfonia 1.8.3 Modificado\Camara\obj\Release\Camara.dll
+C:\Source\Sinfonia 1.8.3 Modificado\Camara\obj\Release\Camara.pdb

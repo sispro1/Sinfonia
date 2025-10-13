@@ -1,0 +1,296 @@
+D:\Codigo_Sinfonia\Bitacora\bin\Release\Bitacora.dll.config
+D:\Codigo_Sinfonia\Bitacora\bin\Release\Bitacora.dll
+D:\Codigo_Sinfonia\Bitacora\bin\Release\Bitacora.pdb
+D:\Codigo_Sinfonia\Bitacora\bin\Release\Core.dll
+D:\Codigo_Sinfonia\Bitacora\bin\Release\EntityFramework.dll
+D:\Codigo_Sinfonia\Bitacora\bin\Release\EntityFramework.SqlServer.dll
+D:\Codigo_Sinfonia\Bitacora\bin\Release\log4net.dll
+D:\Codigo_Sinfonia\Bitacora\bin\Release\System.Data.SQLite.dll
+D:\Codigo_Sinfonia\Bitacora\bin\Release\System.Data.SQLite.EF6.dll
+D:\Codigo_Sinfonia\Bitacora\bin\Release\System.Data.SQLite.Linq.dll
+D:\Codigo_Sinfonia\Bitacora\bin\Release\DPUruNet.dll
+D:\Codigo_Sinfonia\Bitacora\bin\Release\Core.pdb
+D:\Codigo_Sinfonia\Bitacora\bin\Release\EntityFramework.xml
+D:\Codigo_Sinfonia\Bitacora\bin\Release\EntityFramework.SqlServer.xml
+D:\Codigo_Sinfonia\Bitacora\bin\Release\log4net.xml
+D:\Codigo_Sinfonia\Bitacora\bin\Release\System.Data.SQLite.xml
+D:\Codigo_Sinfonia\Bitacora\obj\Release\Bitacora.csprojResolveAssemblyReference.cache
+D:\Codigo_Sinfonia\Bitacora\obj\Release\Bitacora.dll
+D:\Codigo_Sinfonia\Bitacora\obj\Release\Bitacora.pdb
+D:\Sinfonia\Bitacora\bin\Release\Bitacora.dll.config
+D:\Sinfonia\Bitacora\bin\Release\Bitacora.dll
+D:\Sinfonia\Bitacora\bin\Release\Bitacora.pdb
+D:\Sinfonia\Bitacora\bin\Release\Core.dll
+D:\Sinfonia\Bitacora\bin\Release\EntityFramework.dll
+D:\Sinfonia\Bitacora\bin\Release\EntityFramework.SqlServer.dll
+D:\Sinfonia\Bitacora\bin\Release\log4net.dll
+D:\Sinfonia\Bitacora\bin\Release\System.Data.SQLite.dll
+D:\Sinfonia\Bitacora\bin\Release\System.Data.SQLite.EF6.dll
+D:\Sinfonia\Bitacora\bin\Release\System.Data.SQLite.Linq.dll
+D:\Sinfonia\Bitacora\bin\Release\DPUruNet.dll
+D:\Sinfonia\Bitacora\bin\Release\Core.pdb
+D:\Sinfonia\Bitacora\bin\Release\EntityFramework.xml
+D:\Sinfonia\Bitacora\bin\Release\EntityFramework.SqlServer.xml
+D:\Sinfonia\Bitacora\bin\Release\log4net.xml
+D:\Sinfonia\Bitacora\bin\Release\System.Data.SQLite.xml
+D:\Sinfonia\Bitacora\obj\Release\Bitacora.csprojResolveAssemblyReference.cache
+D:\Sinfonia\Bitacora\obj\Release\Bitacora.dll
+D:\Sinfonia\Bitacora\obj\Release\Bitacora.pdb
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Bitacora\bin\Release\Bitacora.dll.config
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Bitacora\bin\Release\Bitacora.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Bitacora\bin\Release\Bitacora.pdb
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Bitacora\bin\Release\Core.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Bitacora\bin\Release\EntityFramework.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Bitacora\bin\Release\EntityFramework.SqlServer.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Bitacora\bin\Release\log4net.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Bitacora\bin\Release\System.Data.SQLite.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Bitacora\bin\Release\System.Data.SQLite.EF6.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Bitacora\bin\Release\System.Data.SQLite.Linq.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Bitacora\bin\Release\DPUruNet.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Bitacora\bin\Release\Core.pdb
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Bitacora\bin\Release\EntityFramework.xml
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Bitacora\bin\Release\EntityFramework.SqlServer.xml
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Bitacora\bin\Release\log4net.xml
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Bitacora\bin\Release\System.Data.SQLite.xml
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Bitacora\obj\Release\Bitacora.csprojResolveAssemblyReference.cache
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Bitacora\obj\Release\Bitacora.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Bitacora\obj\Release\Bitacora.pdb
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Bitacora\bin\Release\Bitacora.dll.config
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Bitacora\bin\Release\Bitacora.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Bitacora\bin\Release\Bitacora.pdb
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Bitacora\bin\Release\Core.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Bitacora\bin\Release\EntityFramework.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Bitacora\bin\Release\EntityFramework.SqlServer.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Bitacora\bin\Release\log4net.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Bitacora\bin\Release\System.Data.SQLite.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Bitacora\bin\Release\System.Data.SQLite.EF6.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Bitacora\bin\Release\System.Data.SQLite.Linq.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Bitacora\bin\Release\DPUruNet.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Bitacora\bin\Release\Core.pdb
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Bitacora\bin\Release\EntityFramework.xml
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Bitacora\bin\Release\EntityFramework.SqlServer.xml
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Bitacora\bin\Release\log4net.xml
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Bitacora\bin\Release\System.Data.SQLite.xml
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Bitacora\obj\Release\Bitacora.csprojResolveAssemblyReference.cache
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Bitacora\obj\Release\Bitacora.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Bitacora\obj\Release\Bitacora.pdb
+C:\Source\Sinfonia_Antes Modificaciones\Bitacora\bin\Release\Bitacora.dll.config
+C:\Source\Sinfonia_Antes Modificaciones\Bitacora\bin\Release\Bitacora.dll
+C:\Source\Sinfonia_Antes Modificaciones\Bitacora\bin\Release\Bitacora.pdb
+C:\Source\Sinfonia_Antes Modificaciones\Bitacora\bin\Release\Core.dll
+C:\Source\Sinfonia_Antes Modificaciones\Bitacora\bin\Release\EntityFramework.dll
+C:\Source\Sinfonia_Antes Modificaciones\Bitacora\bin\Release\EntityFramework.SqlServer.dll
+C:\Source\Sinfonia_Antes Modificaciones\Bitacora\bin\Release\log4net.dll
+C:\Source\Sinfonia_Antes Modificaciones\Bitacora\bin\Release\System.Data.SQLite.dll
+C:\Source\Sinfonia_Antes Modificaciones\Bitacora\bin\Release\System.Data.SQLite.EF6.dll
+C:\Source\Sinfonia_Antes Modificaciones\Bitacora\bin\Release\System.Data.SQLite.Linq.dll
+C:\Source\Sinfonia_Antes Modificaciones\Bitacora\bin\Release\DPUruNet.dll
+C:\Source\Sinfonia_Antes Modificaciones\Bitacora\bin\Release\Core.pdb
+C:\Source\Sinfonia_Antes Modificaciones\Bitacora\bin\Release\EntityFramework.xml
+C:\Source\Sinfonia_Antes Modificaciones\Bitacora\bin\Release\EntityFramework.SqlServer.xml
+C:\Source\Sinfonia_Antes Modificaciones\Bitacora\bin\Release\log4net.xml
+C:\Source\Sinfonia_Antes Modificaciones\Bitacora\bin\Release\System.Data.SQLite.xml
+C:\Source\Sinfonia_Antes Modificaciones\Bitacora\bin\Release\System.Data.SQLite.dll.config
+C:\Source\Sinfonia_Antes Modificaciones\Bitacora\obj\Release\Bitacora.csproj.AssemblyReference.cache
+C:\Source\Sinfonia_Antes Modificaciones\Bitacora\obj\Release\Bitacora.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia_Antes Modificaciones\Bitacora\obj\Release\Bitacora.csproj.CopyComplete
+C:\Source\Sinfonia_Antes Modificaciones\Bitacora\obj\Release\Bitacora.dll
+C:\Source\Sinfonia_Antes Modificaciones\Bitacora\obj\Release\Bitacora.pdb
+C:\Source\Sinfonia 1.8.2\Bitacora\bin\Release\Bitacora.dll.config
+C:\Source\Sinfonia 1.8.2\Bitacora\bin\Release\Bitacora.dll
+C:\Source\Sinfonia 1.8.2\Bitacora\bin\Release\Bitacora.pdb
+C:\Source\Sinfonia 1.8.2\Bitacora\bin\Release\Core.dll
+C:\Source\Sinfonia 1.8.2\Bitacora\bin\Release\EntityFramework.dll
+C:\Source\Sinfonia 1.8.2\Bitacora\bin\Release\EntityFramework.SqlServer.dll
+C:\Source\Sinfonia 1.8.2\Bitacora\bin\Release\log4net.dll
+C:\Source\Sinfonia 1.8.2\Bitacora\bin\Release\System.Data.SQLite.dll
+C:\Source\Sinfonia 1.8.2\Bitacora\bin\Release\System.Data.SQLite.EF6.dll
+C:\Source\Sinfonia 1.8.2\Bitacora\bin\Release\System.Data.SQLite.Linq.dll
+C:\Source\Sinfonia 1.8.2\Bitacora\bin\Release\DPUruNet.dll
+C:\Source\Sinfonia 1.8.2\Bitacora\bin\Release\Core.pdb
+C:\Source\Sinfonia 1.8.2\Bitacora\bin\Release\EntityFramework.xml
+C:\Source\Sinfonia 1.8.2\Bitacora\bin\Release\EntityFramework.SqlServer.xml
+C:\Source\Sinfonia 1.8.2\Bitacora\bin\Release\log4net.xml
+C:\Source\Sinfonia 1.8.2\Bitacora\bin\Release\System.Data.SQLite.xml
+C:\Source\Sinfonia 1.8.2\Bitacora\bin\Release\System.Data.SQLite.dll.config
+C:\Source\Sinfonia 1.8.2\Bitacora\obj\Release\Bitacora.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.8.2\Bitacora\obj\Release\Bitacora.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.8.2\Bitacora\obj\Release\Bitacora.csproj.CopyComplete
+C:\Source\Sinfonia 1.8.2\Bitacora\obj\Release\Bitacora.dll
+C:\Source\Sinfonia 1.8.2\Bitacora\obj\Release\Bitacora.pdb
+C:\Source\Sinfonia 1.8.3 Modificado\Bitacora\bin\Release\Bitacora.dll.config
+C:\Source\Sinfonia 1.8.3 Modificado\Bitacora\bin\Release\Bitacora.dll
+C:\Source\Sinfonia 1.8.3 Modificado\Bitacora\bin\Release\Bitacora.pdb
+C:\Source\Sinfonia 1.8.3 Modificado\Bitacora\bin\Release\Core.dll
+C:\Source\Sinfonia 1.8.3 Modificado\Bitacora\bin\Release\EntityFramework.dll
+C:\Source\Sinfonia 1.8.3 Modificado\Bitacora\bin\Release\EntityFramework.SqlServer.dll
+C:\Source\Sinfonia 1.8.3 Modificado\Bitacora\bin\Release\log4net.dll
+C:\Source\Sinfonia 1.8.3 Modificado\Bitacora\bin\Release\System.Data.SQLite.dll
+C:\Source\Sinfonia 1.8.3 Modificado\Bitacora\bin\Release\System.Data.SQLite.EF6.dll
+C:\Source\Sinfonia 1.8.3 Modificado\Bitacora\bin\Release\System.Data.SQLite.Linq.dll
+C:\Source\Sinfonia 1.8.3 Modificado\Bitacora\bin\Release\DPUruNet.dll
+C:\Source\Sinfonia 1.8.3 Modificado\Bitacora\bin\Release\Core.pdb
+C:\Source\Sinfonia 1.8.3 Modificado\Bitacora\bin\Release\EntityFramework.xml
+C:\Source\Sinfonia 1.8.3 Modificado\Bitacora\bin\Release\EntityFramework.SqlServer.xml
+C:\Source\Sinfonia 1.8.3 Modificado\Bitacora\bin\Release\log4net.xml
+C:\Source\Sinfonia 1.8.3 Modificado\Bitacora\bin\Release\System.Data.SQLite.xml
+C:\Source\Sinfonia 1.8.3 Modificado\Bitacora\bin\Release\System.Data.SQLite.dll.config
+C:\Source\Sinfonia 1.8.3 Modificado\Bitacora\obj\Release\Bitacora.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.8.3 Modificado\Bitacora\obj\Release\Bitacora.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.8.3 Modificado\Bitacora\obj\Release\Bitacora.csproj.CopyComplete
+C:\Source\Sinfonia 1.8.3 Modificado\Bitacora\obj\Release\Bitacora.dll
+C:\Source\Sinfonia 1.8.3 Modificado\Bitacora\obj\Release\Bitacora.pdb
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Bitacora\bin\Release\Bitacora.dll.config
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Bitacora\bin\Release\Bitacora.dll
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Bitacora\bin\Release\Bitacora.pdb
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Bitacora\bin\Release\Core.dll
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Bitacora\bin\Release\EntityFramework.dll
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Bitacora\bin\Release\EntityFramework.SqlServer.dll
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Bitacora\bin\Release\log4net.dll
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Bitacora\bin\Release\System.Data.SQLite.dll
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Bitacora\bin\Release\System.Data.SQLite.EF6.dll
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Bitacora\bin\Release\System.Data.SQLite.Linq.dll
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Bitacora\bin\Release\DPUruNet.dll
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Bitacora\bin\Release\Core.pdb
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Bitacora\bin\Release\EntityFramework.xml
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Bitacora\bin\Release\EntityFramework.SqlServer.xml
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Bitacora\bin\Release\log4net.xml
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Bitacora\bin\Release\System.Data.SQLite.xml
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Bitacora\bin\Release\System.Data.SQLite.dll.config
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Bitacora\obj\Release\Bitacora.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Bitacora\obj\Release\Bitacora.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Bitacora\obj\Release\Bitacora.csproj.CopyComplete
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Bitacora\obj\Release\Bitacora.dll
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Bitacora\obj\Release\Bitacora.pdb
+C:\Source\Sinfonia 1.8.4 ACTUAL\Bitacora\bin\Release\Bitacora.dll.config
+C:\Source\Sinfonia 1.8.4 ACTUAL\Bitacora\bin\Release\Bitacora.dll
+C:\Source\Sinfonia 1.8.4 ACTUAL\Bitacora\bin\Release\Bitacora.pdb
+C:\Source\Sinfonia 1.8.4 ACTUAL\Bitacora\bin\Release\Core.dll
+C:\Source\Sinfonia 1.8.4 ACTUAL\Bitacora\bin\Release\EntityFramework.dll
+C:\Source\Sinfonia 1.8.4 ACTUAL\Bitacora\bin\Release\EntityFramework.SqlServer.dll
+C:\Source\Sinfonia 1.8.4 ACTUAL\Bitacora\bin\Release\log4net.dll
+C:\Source\Sinfonia 1.8.4 ACTUAL\Bitacora\bin\Release\System.Data.SQLite.dll
+C:\Source\Sinfonia 1.8.4 ACTUAL\Bitacora\bin\Release\System.Data.SQLite.EF6.dll
+C:\Source\Sinfonia 1.8.4 ACTUAL\Bitacora\bin\Release\System.Data.SQLite.Linq.dll
+C:\Source\Sinfonia 1.8.4 ACTUAL\Bitacora\bin\Release\DPUruNet.dll
+C:\Source\Sinfonia 1.8.4 ACTUAL\Bitacora\bin\Release\Core.pdb
+C:\Source\Sinfonia 1.8.4 ACTUAL\Bitacora\bin\Release\EntityFramework.xml
+C:\Source\Sinfonia 1.8.4 ACTUAL\Bitacora\bin\Release\EntityFramework.SqlServer.xml
+C:\Source\Sinfonia 1.8.4 ACTUAL\Bitacora\bin\Release\log4net.xml
+C:\Source\Sinfonia 1.8.4 ACTUAL\Bitacora\bin\Release\System.Data.SQLite.xml
+C:\Source\Sinfonia 1.8.4 ACTUAL\Bitacora\bin\Release\System.Data.SQLite.dll.config
+C:\Source\Sinfonia 1.8.4 ACTUAL\Bitacora\obj\Release\Bitacora.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.8.4 ACTUAL\Bitacora\obj\Release\Bitacora.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.8.4 ACTUAL\Bitacora\obj\Release\Bitacora.csproj.CopyComplete
+C:\Source\Sinfonia 1.8.4 ACTUAL\Bitacora\obj\Release\Bitacora.dll
+C:\Source\Sinfonia 1.8.4 ACTUAL\Bitacora\obj\Release\Bitacora.pdb
+C:\Source\Sinfonia 1.8.5\Bitacora\bin\Release\Bitacora.dll.config
+C:\Source\Sinfonia 1.8.5\Bitacora\bin\Release\Bitacora.dll
+C:\Source\Sinfonia 1.8.5\Bitacora\bin\Release\Bitacora.pdb
+C:\Source\Sinfonia 1.8.5\Bitacora\bin\Release\Core.dll
+C:\Source\Sinfonia 1.8.5\Bitacora\bin\Release\EntityFramework.dll
+C:\Source\Sinfonia 1.8.5\Bitacora\bin\Release\EntityFramework.SqlServer.dll
+C:\Source\Sinfonia 1.8.5\Bitacora\bin\Release\log4net.dll
+C:\Source\Sinfonia 1.8.5\Bitacora\bin\Release\System.Data.SQLite.dll
+C:\Source\Sinfonia 1.8.5\Bitacora\bin\Release\System.Data.SQLite.EF6.dll
+C:\Source\Sinfonia 1.8.5\Bitacora\bin\Release\System.Data.SQLite.Linq.dll
+C:\Source\Sinfonia 1.8.5\Bitacora\bin\Release\DPUruNet.dll
+C:\Source\Sinfonia 1.8.5\Bitacora\bin\Release\Core.pdb
+C:\Source\Sinfonia 1.8.5\Bitacora\bin\Release\EntityFramework.xml
+C:\Source\Sinfonia 1.8.5\Bitacora\bin\Release\EntityFramework.SqlServer.xml
+C:\Source\Sinfonia 1.8.5\Bitacora\bin\Release\log4net.xml
+C:\Source\Sinfonia 1.8.5\Bitacora\bin\Release\System.Data.SQLite.xml
+C:\Source\Sinfonia 1.8.5\Bitacora\bin\Release\System.Data.SQLite.dll.config
+C:\Source\Sinfonia 1.8.5\Bitacora\obj\Release\Bitacora.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.8.5\Bitacora\obj\Release\Bitacora.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.8.5\Bitacora\obj\Release\Bitacora.csproj.CopyComplete
+C:\Source\Sinfonia 1.8.5\Bitacora\obj\Release\Bitacora.dll
+C:\Source\Sinfonia 1.8.5\Bitacora\obj\Release\Bitacora.pdb
+C:\Source\Sinfonia 1.9 Original\Bitacora\bin\Release\Bitacora.dll.config
+C:\Source\Sinfonia 1.9 Original\Bitacora\bin\Release\Bitacora.dll
+C:\Source\Sinfonia 1.9 Original\Bitacora\bin\Release\Bitacora.pdb
+C:\Source\Sinfonia 1.9 Original\Bitacora\bin\Release\Core.dll
+C:\Source\Sinfonia 1.9 Original\Bitacora\bin\Release\EntityFramework.dll
+C:\Source\Sinfonia 1.9 Original\Bitacora\bin\Release\EntityFramework.SqlServer.dll
+C:\Source\Sinfonia 1.9 Original\Bitacora\bin\Release\log4net.dll
+C:\Source\Sinfonia 1.9 Original\Bitacora\bin\Release\System.Data.SQLite.dll
+C:\Source\Sinfonia 1.9 Original\Bitacora\bin\Release\System.Data.SQLite.EF6.dll
+C:\Source\Sinfonia 1.9 Original\Bitacora\bin\Release\System.Data.SQLite.Linq.dll
+C:\Source\Sinfonia 1.9 Original\Bitacora\bin\Release\DPUruNet.dll
+C:\Source\Sinfonia 1.9 Original\Bitacora\bin\Release\Core.pdb
+C:\Source\Sinfonia 1.9 Original\Bitacora\bin\Release\EntityFramework.xml
+C:\Source\Sinfonia 1.9 Original\Bitacora\bin\Release\EntityFramework.SqlServer.xml
+C:\Source\Sinfonia 1.9 Original\Bitacora\bin\Release\log4net.xml
+C:\Source\Sinfonia 1.9 Original\Bitacora\bin\Release\System.Data.SQLite.xml
+C:\Source\Sinfonia 1.9 Original\Bitacora\bin\Release\System.Data.SQLite.dll.config
+C:\Source\Sinfonia 1.9 Original\Bitacora\obj\Release\Bitacora.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.9 Original\Bitacora\obj\Release\Bitacora.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.9 Original\Bitacora\obj\Release\Bitacora.csproj.CopyComplete
+C:\Source\Sinfonia 1.9 Original\Bitacora\obj\Release\Bitacora.dll
+C:\Source\Sinfonia 1.9 Original\Bitacora\obj\Release\Bitacora.pdb
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Bitacora\bin\Release\Bitacora.dll.config
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Bitacora\bin\Release\Bitacora.dll
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Bitacora\bin\Release\Bitacora.pdb
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Bitacora\bin\Release\Core.dll
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Bitacora\bin\Release\EntityFramework.dll
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Bitacora\bin\Release\EntityFramework.SqlServer.dll
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Bitacora\bin\Release\log4net.dll
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Bitacora\bin\Release\System.Data.SQLite.dll
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Bitacora\bin\Release\System.Data.SQLite.EF6.dll
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Bitacora\bin\Release\System.Data.SQLite.Linq.dll
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Bitacora\bin\Release\DPUruNet.dll
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Bitacora\bin\Release\Core.pdb
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Bitacora\bin\Release\EntityFramework.xml
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Bitacora\bin\Release\EntityFramework.SqlServer.xml
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Bitacora\bin\Release\log4net.xml
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Bitacora\bin\Release\System.Data.SQLite.xml
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Bitacora\bin\Release\System.Data.SQLite.dll.config
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Bitacora\obj\Release\Bitacora.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Bitacora\obj\Release\Bitacora.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Bitacora\obj\Release\Bitacora.csproj.CopyComplete
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Bitacora\obj\Release\Bitacora.dll
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Bitacora\obj\Release\Bitacora.pdb
+C:\Source\Sinfonia 1.9.4_SANTANDER\Bitacora\bin\Release\Bitacora.dll.config
+C:\Source\Sinfonia 1.9.4_SANTANDER\Bitacora\bin\Release\Bitacora.dll
+C:\Source\Sinfonia 1.9.4_SANTANDER\Bitacora\bin\Release\Bitacora.pdb
+C:\Source\Sinfonia 1.9.4_SANTANDER\Bitacora\bin\Release\Core.dll
+C:\Source\Sinfonia 1.9.4_SANTANDER\Bitacora\bin\Release\EntityFramework.dll
+C:\Source\Sinfonia 1.9.4_SANTANDER\Bitacora\bin\Release\EntityFramework.SqlServer.dll
+C:\Source\Sinfonia 1.9.4_SANTANDER\Bitacora\bin\Release\log4net.dll
+C:\Source\Sinfonia 1.9.4_SANTANDER\Bitacora\bin\Release\System.Data.SQLite.dll
+C:\Source\Sinfonia 1.9.4_SANTANDER\Bitacora\bin\Release\System.Data.SQLite.EF6.dll
+C:\Source\Sinfonia 1.9.4_SANTANDER\Bitacora\bin\Release\System.Data.SQLite.Linq.dll
+C:\Source\Sinfonia 1.9.4_SANTANDER\Bitacora\bin\Release\DPUruNet.dll
+C:\Source\Sinfonia 1.9.4_SANTANDER\Bitacora\bin\Release\Core.pdb
+C:\Source\Sinfonia 1.9.4_SANTANDER\Bitacora\bin\Release\EntityFramework.xml
+C:\Source\Sinfonia 1.9.4_SANTANDER\Bitacora\bin\Release\EntityFramework.SqlServer.xml
+C:\Source\Sinfonia 1.9.4_SANTANDER\Bitacora\bin\Release\log4net.xml
+C:\Source\Sinfonia 1.9.4_SANTANDER\Bitacora\bin\Release\System.Data.SQLite.xml
+C:\Source\Sinfonia 1.9.4_SANTANDER\Bitacora\bin\Release\System.Data.SQLite.dll.config
+C:\Source\Sinfonia 1.9.4_SANTANDER\Bitacora\obj\Release\Bitacora.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.9.4_SANTANDER\Bitacora\obj\Release\Bitacora.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.9.4_SANTANDER\Bitacora\obj\Release\Bitacora.csproj.CopyComplete
+C:\Source\Sinfonia 1.9.4_SANTANDER\Bitacora\obj\Release\Bitacora.dll
+C:\Source\Sinfonia 1.9.4_SANTANDER\Bitacora\obj\Release\Bitacora.pdb
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Bitacora\bin\Release\Bitacora.dll.config
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Bitacora\bin\Release\Bitacora.dll
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Bitacora\bin\Release\Bitacora.pdb
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Bitacora\bin\Release\Core.dll
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Bitacora\bin\Release\EntityFramework.dll
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Bitacora\bin\Release\EntityFramework.SqlServer.dll
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Bitacora\bin\Release\log4net.dll
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Bitacora\bin\Release\System.Data.SQLite.dll
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Bitacora\bin\Release\System.Data.SQLite.EF6.dll
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Bitacora\bin\Release\System.Data.SQLite.Linq.dll
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Bitacora\bin\Release\DPUruNet.dll
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Bitacora\bin\Release\Core.pdb
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Bitacora\bin\Release\EntityFramework.xml
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Bitacora\bin\Release\EntityFramework.SqlServer.xml
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Bitacora\bin\Release\log4net.xml
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Bitacora\bin\Release\System.Data.SQLite.xml
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Bitacora\bin\Release\System.Data.SQLite.dll.config
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Bitacora\obj\Release\Bitacora.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Bitacora\obj\Release\Bitacora.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Bitacora\obj\Release\Bitacora.csproj.CopyComplete
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Bitacora\obj\Release\Bitacora.dll
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Bitacora\obj\Release\Bitacora.pdb

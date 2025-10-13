@@ -1,0 +1,814 @@
+D:\SInfonia\Codigo\CV-Sinfonia\Facturacion\obj\Debug\Facturacion.csprojResolveAssemblyReference.cache
+D:\SInfonia\Codigo\CV-Sinfonia\Facturacion\obj\Debug\Facturacion.FacturarVenta.resources
+D:\SInfonia\Codigo\CV-Sinfonia\Facturacion\obj\Debug\Facturacion.Properties.Resources.resources
+D:\SInfonia\Codigo\CV-Sinfonia\Facturacion\obj\Debug\Facturacion.csproj.GenerateResource.Cache
+D:\SInfonia\Codigo\CV-Sinfonia\Facturacion\bin\Debug\Facturacion.dll
+D:\SInfonia\Codigo\CV-Sinfonia\Facturacion\bin\Debug\Facturacion.pdb
+D:\SInfonia\Codigo\CV-Sinfonia\Facturacion\obj\Debug\Facturacion.dll
+D:\SInfonia\Codigo\CV-Sinfonia\Facturacion\obj\Debug\Facturacion.pdb
+D:\SInfonia\Codigo\CV-Sinfonia\Facturacion\bin\Debug\Core.dll
+D:\SInfonia\Codigo\CV-Sinfonia\Facturacion\bin\Debug\DPUruNet.dll
+D:\SInfonia\Codigo\CV-Sinfonia\Facturacion\bin\Debug\Core.pdb
+D:\SInfonia\Codigo\CV-Sinfonia\Facturacion\obj\Debug\Facturacion.BuscarCliente.resources
+D:\Codigo_Sinfonia\Facturacion\bin\Debug\Facturacion.dll.config
+D:\Codigo_Sinfonia\Facturacion\bin\Debug\Facturacion.dll
+D:\Codigo_Sinfonia\Facturacion\bin\Debug\Facturacion.pdb
+D:\Codigo_Sinfonia\Facturacion\bin\Debug\Core.dll
+D:\Codigo_Sinfonia\Facturacion\bin\Debug\GenerarFacturaPDF.dll
+D:\Codigo_Sinfonia\Facturacion\bin\Debug\Profact.TimbraCFDI.dll
+D:\Codigo_Sinfonia\Facturacion\bin\Debug\DPUruNet.dll
+D:\Codigo_Sinfonia\Facturacion\bin\Debug\RazorEngine.dll
+D:\Codigo_Sinfonia\Facturacion\bin\Debug\System.Web.Razor.dll
+D:\Codigo_Sinfonia\Facturacion\bin\Debug\Core.pdb
+D:\Codigo_Sinfonia\Facturacion\bin\Debug\GenerarFacturaPDF.pdb
+D:\Codigo_Sinfonia\Facturacion\bin\Debug\RazorEngine.xml
+D:\Codigo_Sinfonia\Facturacion\bin\Debug\System.Web.Razor.xml
+D:\Codigo_Sinfonia\Facturacion\obj\Debug\Facturacion.csprojResolveAssemblyReference.cache
+D:\Codigo_Sinfonia\Facturacion\obj\Debug\Facturacion.BuscarCliente.resources
+D:\Codigo_Sinfonia\Facturacion\obj\Debug\Facturacion.FacturacionGlobal.resources
+D:\Codigo_Sinfonia\Facturacion\obj\Debug\Facturacion.FrmRegistrarEmisor.resources
+D:\Codigo_Sinfonia\Facturacion\obj\Debug\Facturacion.ReporteFacturas.resources
+D:\Codigo_Sinfonia\Facturacion\obj\Debug\Facturacion.FacturarVenta.resources
+D:\Codigo_Sinfonia\Facturacion\obj\Debug\Facturacion.Properties.Resources.resources
+D:\Codigo_Sinfonia\Facturacion\obj\Debug\Facturacion.csproj.GenerateResource.Cache
+D:\Codigo_Sinfonia\Facturacion\obj\Debug\Facturacion.dll
+D:\Codigo_Sinfonia\Facturacion\obj\Debug\Facturacion.pdb
+D:\Sinfonia\Facturacion\bin\Debug\logSinfonia.config
+D:\Sinfonia\Facturacion\bin\Debug\Facturacion.dll.config
+D:\Sinfonia\Facturacion\bin\Debug\Facturacion.dll
+D:\Sinfonia\Facturacion\bin\Debug\Facturacion.pdb
+D:\Sinfonia\Facturacion\bin\Debug\Core.dll
+D:\Sinfonia\Facturacion\bin\Debug\GenerarFacturaPDF.dll
+D:\Sinfonia\Facturacion\bin\Debug\itextsharp.dll
+D:\Sinfonia\Facturacion\bin\Debug\PdfiumViewer.dll
+D:\Sinfonia\Facturacion\bin\Debug\Profact.TimbraCFDI.dll
+D:\Sinfonia\Facturacion\bin\Debug\Repositorio.dll
+D:\Sinfonia\Facturacion\bin\Debug\DPUruNet.dll
+D:\Sinfonia\Facturacion\bin\Debug\RazorEngine.dll
+D:\Sinfonia\Facturacion\bin\Debug\Bitacora.dll
+D:\Sinfonia\Facturacion\bin\Debug\System.Web.Razor.dll
+D:\Sinfonia\Facturacion\bin\Debug\log4net.dll
+D:\Sinfonia\Facturacion\bin\Debug\Core.pdb
+D:\Sinfonia\Facturacion\bin\Debug\GenerarFacturaPDF.pdb
+D:\Sinfonia\Facturacion\bin\Debug\Repositorio.pdb
+D:\Sinfonia\Facturacion\bin\Debug\itextsharp.xml
+D:\Sinfonia\Facturacion\bin\Debug\PdfiumViewer.xml
+D:\Sinfonia\Facturacion\bin\Debug\Bitacora.pdb
+D:\Sinfonia\Facturacion\bin\Debug\log4net.xml
+D:\Sinfonia\Facturacion\bin\Debug\nl\PdfiumViewer.resources.dll
+D:\Sinfonia\Facturacion\obj\Debug\Facturacion.csprojResolveAssemblyReference.cache
+D:\Sinfonia\Facturacion\obj\Debug\Facturacion.BuscarCliente.resources
+D:\Sinfonia\Facturacion\obj\Debug\Facturacion.FacturacionGlobal.resources
+D:\Sinfonia\Facturacion\obj\Debug\Facturacion.NotaGlobal.resources
+D:\Sinfonia\Facturacion\obj\Debug\Facturacion.NotaVenta.resources
+D:\Sinfonia\Facturacion\obj\Debug\Facturacion.FrmRegistrarEmisor.resources
+D:\Sinfonia\Facturacion\obj\Debug\Facturacion.ReporteFacturas.resources
+D:\Sinfonia\Facturacion\obj\Debug\Facturacion.FacturarVenta.resources
+D:\Sinfonia\Facturacion\obj\Debug\Facturacion.Properties.Resources.resources
+D:\Sinfonia\Facturacion\obj\Debug\Facturacion.ReporteNotas.resources
+D:\Sinfonia\Facturacion\obj\Debug\Facturacion.csproj.GenerateResource.Cache
+D:\Sinfonia\Facturacion\obj\Debug\Facturacion.dll
+D:\Sinfonia\Facturacion\obj\Debug\Facturacion.pdb
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Facturacion\bin\Debug\logSinfonia.config
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Facturacion\bin\Debug\Facturacion.dll.config
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Facturacion\bin\Debug\Facturacion.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Facturacion\bin\Debug\Facturacion.pdb
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Facturacion\bin\Debug\Core.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Facturacion\bin\Debug\GenerarFacturaPDF.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Facturacion\bin\Debug\itextsharp.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Facturacion\bin\Debug\PdfiumViewer.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Facturacion\bin\Debug\Profact.TimbraCFDI.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Facturacion\bin\Debug\Repositorio.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Facturacion\bin\Debug\DPUruNet.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Facturacion\bin\Debug\RazorEngine.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Facturacion\bin\Debug\Bitacora.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Facturacion\bin\Debug\System.Web.Razor.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Facturacion\bin\Debug\log4net.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Facturacion\bin\Debug\Core.pdb
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Facturacion\bin\Debug\GenerarFacturaPDF.pdb
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Facturacion\bin\Debug\Repositorio.pdb
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Facturacion\bin\Debug\itextsharp.xml
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Facturacion\bin\Debug\PdfiumViewer.xml
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Facturacion\bin\Debug\Bitacora.pdb
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Facturacion\bin\Debug\log4net.xml
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Facturacion\bin\Debug\nl\PdfiumViewer.resources.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Facturacion\obj\Debug\Facturacion.csprojResolveAssemblyReference.cache
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Facturacion\obj\Debug\Facturacion.BuscarCliente.resources
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Facturacion\obj\Debug\Facturacion.FacturacionGlobal.resources
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Facturacion\obj\Debug\Facturacion.NotaGlobal.resources
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Facturacion\obj\Debug\Facturacion.NotaVenta.resources
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Facturacion\obj\Debug\Facturacion.FrmRegistrarEmisor.resources
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Facturacion\obj\Debug\Facturacion.ReporteFacturas.resources
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Facturacion\obj\Debug\Facturacion.FacturarVenta.resources
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Facturacion\obj\Debug\Facturacion.Properties.Resources.resources
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Facturacion\obj\Debug\Facturacion.ReporteNotas.resources
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Facturacion\obj\Debug\Facturacion.csproj.GenerateResource.Cache
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Facturacion\obj\Debug\Facturacion.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Facturacion\obj\Debug\Facturacion.pdb
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Facturacion\bin\Debug\logSinfonia.config
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Facturacion\bin\Debug\Facturacion.dll.config
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Facturacion\bin\Debug\Facturacion.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Facturacion\bin\Debug\Facturacion.pdb
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Facturacion\bin\Debug\Core.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Facturacion\bin\Debug\GenerarFacturaPDF.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Facturacion\bin\Debug\itextsharp.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Facturacion\bin\Debug\PdfiumViewer.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Facturacion\bin\Debug\Profact.TimbraCFDI.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Facturacion\bin\Debug\Repositorio.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Facturacion\bin\Debug\DPUruNet.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Facturacion\bin\Debug\RazorEngine.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Facturacion\bin\Debug\Bitacora.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Facturacion\bin\Debug\System.Web.Razor.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Facturacion\bin\Debug\log4net.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Facturacion\bin\Debug\Core.pdb
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Facturacion\bin\Debug\GenerarFacturaPDF.pdb
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Facturacion\bin\Debug\Repositorio.pdb
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Facturacion\bin\Debug\itextsharp.xml
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Facturacion\bin\Debug\PdfiumViewer.xml
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Facturacion\bin\Debug\Bitacora.pdb
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Facturacion\bin\Debug\log4net.xml
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Facturacion\bin\Debug\nl\PdfiumViewer.resources.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Facturacion\obj\Debug\Facturacion.csprojResolveAssemblyReference.cache
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Facturacion\obj\Debug\Facturacion.BuscarCliente.resources
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Facturacion\obj\Debug\Facturacion.FacturacionGlobal.resources
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Facturacion\obj\Debug\Facturacion.NotaGlobal.resources
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Facturacion\obj\Debug\Facturacion.NotaVenta.resources
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Facturacion\obj\Debug\Facturacion.FrmRegistrarEmisor.resources
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Facturacion\obj\Debug\Facturacion.ReporteFacturas.resources
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Facturacion\obj\Debug\Facturacion.FacturarVenta.resources
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Facturacion\obj\Debug\Facturacion.Properties.Resources.resources
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Facturacion\obj\Debug\Facturacion.ReporteNotas.resources
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Facturacion\obj\Debug\Facturacion.csproj.GenerateResource.Cache
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Facturacion\obj\Debug\Facturacion.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Facturacion\obj\Debug\Facturacion.pdb
+C:\Source\Sinfonia_Antes Modificaciones\Facturacion\bin\Debug\logSinfonia.config
+C:\Source\Sinfonia_Antes Modificaciones\Facturacion\bin\Debug\Facturacion.dll.config
+C:\Source\Sinfonia_Antes Modificaciones\Facturacion\bin\Debug\Facturacion.dll
+C:\Source\Sinfonia_Antes Modificaciones\Facturacion\bin\Debug\Facturacion.pdb
+C:\Source\Sinfonia_Antes Modificaciones\Facturacion\bin\Debug\Core.dll
+C:\Source\Sinfonia_Antes Modificaciones\Facturacion\bin\Debug\GenerarFacturaPDF.dll
+C:\Source\Sinfonia_Antes Modificaciones\Facturacion\bin\Debug\itextsharp.dll
+C:\Source\Sinfonia_Antes Modificaciones\Facturacion\bin\Debug\PdfiumViewer.dll
+C:\Source\Sinfonia_Antes Modificaciones\Facturacion\bin\Debug\Profact.TimbraCFDI.dll
+C:\Source\Sinfonia_Antes Modificaciones\Facturacion\bin\Debug\Repositorio.dll
+C:\Source\Sinfonia_Antes Modificaciones\Facturacion\bin\Debug\DPUruNet.dll
+C:\Source\Sinfonia_Antes Modificaciones\Facturacion\bin\Debug\RazorEngine.dll
+C:\Source\Sinfonia_Antes Modificaciones\Facturacion\bin\Debug\Bitacora.dll
+C:\Source\Sinfonia_Antes Modificaciones\Facturacion\bin\Debug\System.Web.Razor.dll
+C:\Source\Sinfonia_Antes Modificaciones\Facturacion\bin\Debug\log4net.dll
+C:\Source\Sinfonia_Antes Modificaciones\Facturacion\bin\Debug\Core.pdb
+C:\Source\Sinfonia_Antes Modificaciones\Facturacion\bin\Debug\GenerarFacturaPDF.pdb
+C:\Source\Sinfonia_Antes Modificaciones\Facturacion\bin\Debug\Repositorio.pdb
+C:\Source\Sinfonia_Antes Modificaciones\Facturacion\bin\Debug\itextsharp.xml
+C:\Source\Sinfonia_Antes Modificaciones\Facturacion\bin\Debug\PdfiumViewer.xml
+C:\Source\Sinfonia_Antes Modificaciones\Facturacion\bin\Debug\Bitacora.pdb
+C:\Source\Sinfonia_Antes Modificaciones\Facturacion\bin\Debug\Bitacora.dll.config
+C:\Source\Sinfonia_Antes Modificaciones\Facturacion\bin\Debug\log4net.xml
+C:\Source\Sinfonia_Antes Modificaciones\Facturacion\bin\Debug\nl\PdfiumViewer.resources.dll
+C:\Source\Sinfonia_Antes Modificaciones\Facturacion\obj\Debug\Facturacion.csproj.AssemblyReference.cache
+C:\Source\Sinfonia_Antes Modificaciones\Facturacion\obj\Debug\Facturacion.BuscarCliente.resources
+C:\Source\Sinfonia_Antes Modificaciones\Facturacion\obj\Debug\Facturacion.FacturacionGlobal4.resources
+C:\Source\Sinfonia_Antes Modificaciones\Facturacion\obj\Debug\Facturacion.FacturacionGlobal.resources
+C:\Source\Sinfonia_Antes Modificaciones\Facturacion\obj\Debug\Facturacion.FacturarVenta4.resources
+C:\Source\Sinfonia_Antes Modificaciones\Facturacion\obj\Debug\Facturacion.NotaGlobal.resources
+C:\Source\Sinfonia_Antes Modificaciones\Facturacion\obj\Debug\Facturacion.NotaVenta.resources
+C:\Source\Sinfonia_Antes Modificaciones\Facturacion\obj\Debug\Facturacion.FrmRegistrarEmisor.resources
+C:\Source\Sinfonia_Antes Modificaciones\Facturacion\obj\Debug\Facturacion.ReporteFacturas.resources
+C:\Source\Sinfonia_Antes Modificaciones\Facturacion\obj\Debug\Facturacion.FacturarVenta.resources
+C:\Source\Sinfonia_Antes Modificaciones\Facturacion\obj\Debug\Facturacion.Properties.Resources.resources
+C:\Source\Sinfonia_Antes Modificaciones\Facturacion\obj\Debug\Facturacion.ReporteNotas.resources
+C:\Source\Sinfonia_Antes Modificaciones\Facturacion\obj\Debug\Facturacion.csproj.GenerateResource.cache
+C:\Source\Sinfonia_Antes Modificaciones\Facturacion\obj\Debug\Facturacion.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia_Antes Modificaciones\Facturacion\obj\Debug\Facturacion.csproj.CopyComplete
+C:\Source\Sinfonia_Antes Modificaciones\Facturacion\obj\Debug\Facturacion.dll
+C:\Source\Sinfonia_Antes Modificaciones\Facturacion\obj\Debug\Facturacion.pdb
+C:\Source\Sinfonia 1.8.2\Facturacion\bin\Debug\logSinfonia.config
+C:\Source\Sinfonia 1.8.2\Facturacion\bin\Debug\Facturacion.dll.config
+C:\Source\Sinfonia 1.8.2\Facturacion\bin\Debug\Facturacion.dll
+C:\Source\Sinfonia 1.8.2\Facturacion\bin\Debug\Facturacion.pdb
+C:\Source\Sinfonia 1.8.2\Facturacion\bin\Debug\Core.dll
+C:\Source\Sinfonia 1.8.2\Facturacion\bin\Debug\GenerarFacturaPDF.dll
+C:\Source\Sinfonia 1.8.2\Facturacion\bin\Debug\itextsharp.dll
+C:\Source\Sinfonia 1.8.2\Facturacion\bin\Debug\PdfiumViewer.dll
+C:\Source\Sinfonia 1.8.2\Facturacion\bin\Debug\Profact.TimbraCFDI.dll
+C:\Source\Sinfonia 1.8.2\Facturacion\bin\Debug\Repositorio.dll
+C:\Source\Sinfonia 1.8.2\Facturacion\bin\Debug\DPUruNet.dll
+C:\Source\Sinfonia 1.8.2\Facturacion\bin\Debug\RazorEngine.dll
+C:\Source\Sinfonia 1.8.2\Facturacion\bin\Debug\Bitacora.dll
+C:\Source\Sinfonia 1.8.2\Facturacion\bin\Debug\System.Web.Razor.dll
+C:\Source\Sinfonia 1.8.2\Facturacion\bin\Debug\log4net.dll
+C:\Source\Sinfonia 1.8.2\Facturacion\bin\Debug\Core.pdb
+C:\Source\Sinfonia 1.8.2\Facturacion\bin\Debug\GenerarFacturaPDF.pdb
+C:\Source\Sinfonia 1.8.2\Facturacion\bin\Debug\Repositorio.pdb
+C:\Source\Sinfonia 1.8.2\Facturacion\bin\Debug\itextsharp.xml
+C:\Source\Sinfonia 1.8.2\Facturacion\bin\Debug\PdfiumViewer.xml
+C:\Source\Sinfonia 1.8.2\Facturacion\bin\Debug\Bitacora.pdb
+C:\Source\Sinfonia 1.8.2\Facturacion\bin\Debug\Bitacora.dll.config
+C:\Source\Sinfonia 1.8.2\Facturacion\bin\Debug\log4net.xml
+C:\Source\Sinfonia 1.8.2\Facturacion\bin\Debug\nl\PdfiumViewer.resources.dll
+C:\Source\Sinfonia 1.8.2\Facturacion\obj\Debug\Facturacion.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.8.2\Facturacion\obj\Debug\Facturacion.BuscarCliente.resources
+C:\Source\Sinfonia 1.8.2\Facturacion\obj\Debug\Facturacion.FacturacionGlobal4.resources
+C:\Source\Sinfonia 1.8.2\Facturacion\obj\Debug\Facturacion.FacturacionGlobal.resources
+C:\Source\Sinfonia 1.8.2\Facturacion\obj\Debug\Facturacion.FacturarVenta4.resources
+C:\Source\Sinfonia 1.8.2\Facturacion\obj\Debug\Facturacion.NotaGlobal.resources
+C:\Source\Sinfonia 1.8.2\Facturacion\obj\Debug\Facturacion.NotaVenta.resources
+C:\Source\Sinfonia 1.8.2\Facturacion\obj\Debug\Facturacion.FrmRegistrarEmisor.resources
+C:\Source\Sinfonia 1.8.2\Facturacion\obj\Debug\Facturacion.ReporteFacturas.resources
+C:\Source\Sinfonia 1.8.2\Facturacion\obj\Debug\Facturacion.FacturarVenta.resources
+C:\Source\Sinfonia 1.8.2\Facturacion\obj\Debug\Facturacion.Properties.Resources.resources
+C:\Source\Sinfonia 1.8.2\Facturacion\obj\Debug\Facturacion.ReporteNotas.resources
+C:\Source\Sinfonia 1.8.2\Facturacion\obj\Debug\Facturacion.csproj.GenerateResource.cache
+C:\Source\Sinfonia 1.8.2\Facturacion\obj\Debug\Facturacion.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.8.2\Facturacion\obj\Debug\Facturacion.csproj.CopyComplete
+C:\Source\Sinfonia 1.8.2\Facturacion\obj\Debug\Facturacion.dll
+C:\Source\Sinfonia 1.8.2\Facturacion\obj\Debug\Facturacion.pdb
+C:\Source\Sinfonia 1.8.3 Modificado\Facturacion\bin\Debug\logSinfonia.config
+C:\Source\Sinfonia 1.8.3 Modificado\Facturacion\bin\Debug\Facturacion.dll.config
+C:\Source\Sinfonia 1.8.3 Modificado\Facturacion\bin\Debug\Facturacion.dll
+C:\Source\Sinfonia 1.8.3 Modificado\Facturacion\bin\Debug\Facturacion.pdb
+C:\Source\Sinfonia 1.8.3 Modificado\Facturacion\bin\Debug\Core.dll
+C:\Source\Sinfonia 1.8.3 Modificado\Facturacion\bin\Debug\GenerarFacturaPDF.dll
+C:\Source\Sinfonia 1.8.3 Modificado\Facturacion\bin\Debug\itextsharp.dll
+C:\Source\Sinfonia 1.8.3 Modificado\Facturacion\bin\Debug\PdfiumViewer.dll
+C:\Source\Sinfonia 1.8.3 Modificado\Facturacion\bin\Debug\Profact.TimbraCFDI.dll
+C:\Source\Sinfonia 1.8.3 Modificado\Facturacion\bin\Debug\Repositorio.dll
+C:\Source\Sinfonia 1.8.3 Modificado\Facturacion\bin\Debug\DPUruNet.dll
+C:\Source\Sinfonia 1.8.3 Modificado\Facturacion\bin\Debug\RazorEngine.dll
+C:\Source\Sinfonia 1.8.3 Modificado\Facturacion\bin\Debug\Bitacora.dll
+C:\Source\Sinfonia 1.8.3 Modificado\Facturacion\bin\Debug\System.Web.Razor.dll
+C:\Source\Sinfonia 1.8.3 Modificado\Facturacion\bin\Debug\log4net.dll
+C:\Source\Sinfonia 1.8.3 Modificado\Facturacion\bin\Debug\Core.pdb
+C:\Source\Sinfonia 1.8.3 Modificado\Facturacion\bin\Debug\GenerarFacturaPDF.pdb
+C:\Source\Sinfonia 1.8.3 Modificado\Facturacion\bin\Debug\Repositorio.pdb
+C:\Source\Sinfonia 1.8.3 Modificado\Facturacion\bin\Debug\itextsharp.xml
+C:\Source\Sinfonia 1.8.3 Modificado\Facturacion\bin\Debug\PdfiumViewer.xml
+C:\Source\Sinfonia 1.8.3 Modificado\Facturacion\bin\Debug\Bitacora.pdb
+C:\Source\Sinfonia 1.8.3 Modificado\Facturacion\bin\Debug\Bitacora.dll.config
+C:\Source\Sinfonia 1.8.3 Modificado\Facturacion\bin\Debug\log4net.xml
+C:\Source\Sinfonia 1.8.3 Modificado\Facturacion\bin\Debug\nl\PdfiumViewer.resources.dll
+C:\Source\Sinfonia 1.8.3 Modificado\Facturacion\obj\Debug\Facturacion.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.8.3 Modificado\Facturacion\obj\Debug\Facturacion.BuscarCliente.resources
+C:\Source\Sinfonia 1.8.3 Modificado\Facturacion\obj\Debug\Facturacion.FacturacionGlobal4.resources
+C:\Source\Sinfonia 1.8.3 Modificado\Facturacion\obj\Debug\Facturacion.FacturacionGlobal.resources
+C:\Source\Sinfonia 1.8.3 Modificado\Facturacion\obj\Debug\Facturacion.FacturarVenta4.resources
+C:\Source\Sinfonia 1.8.3 Modificado\Facturacion\obj\Debug\Facturacion.NotaGlobal.resources
+C:\Source\Sinfonia 1.8.3 Modificado\Facturacion\obj\Debug\Facturacion.NotaVenta.resources
+C:\Source\Sinfonia 1.8.3 Modificado\Facturacion\obj\Debug\Facturacion.FrmRegistrarEmisor.resources
+C:\Source\Sinfonia 1.8.3 Modificado\Facturacion\obj\Debug\Facturacion.ReporteFacturas.resources
+C:\Source\Sinfonia 1.8.3 Modificado\Facturacion\obj\Debug\Facturacion.FacturarVenta.resources
+C:\Source\Sinfonia 1.8.3 Modificado\Facturacion\obj\Debug\Facturacion.Properties.Resources.resources
+C:\Source\Sinfonia 1.8.3 Modificado\Facturacion\obj\Debug\Facturacion.ReporteNotas.resources
+C:\Source\Sinfonia 1.8.3 Modificado\Facturacion\obj\Debug\Facturacion.csproj.GenerateResource.cache
+C:\Source\Sinfonia 1.8.3 Modificado\Facturacion\obj\Debug\Facturacion.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.8.3 Modificado\Facturacion\obj\Debug\Facturacion.csproj.CopyComplete
+C:\Source\Sinfonia 1.8.3 Modificado\Facturacion\obj\Debug\Facturacion.dll
+C:\Source\Sinfonia 1.8.3 Modificado\Facturacion\obj\Debug\Facturacion.pdb
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Facturacion\bin\Debug\logSinfonia.config
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Facturacion\bin\Debug\Facturacion.dll.config
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Facturacion\bin\Debug\Facturacion.dll
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Facturacion\bin\Debug\Facturacion.pdb
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Facturacion\bin\Debug\Core.dll
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Facturacion\bin\Debug\GenerarFacturaPDF.dll
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Facturacion\bin\Debug\itextsharp.dll
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Facturacion\bin\Debug\PdfiumViewer.dll
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Facturacion\bin\Debug\Profact.TimbraCFDI.dll
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Facturacion\bin\Debug\Repositorio.dll
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Facturacion\bin\Debug\DPUruNet.dll
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Facturacion\bin\Debug\RazorEngine.dll
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Facturacion\bin\Debug\Bitacora.dll
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Facturacion\bin\Debug\System.Web.Razor.dll
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Facturacion\bin\Debug\log4net.dll
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Facturacion\bin\Debug\Core.pdb
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Facturacion\bin\Debug\GenerarFacturaPDF.pdb
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Facturacion\bin\Debug\Repositorio.pdb
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Facturacion\bin\Debug\itextsharp.xml
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Facturacion\bin\Debug\PdfiumViewer.xml
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Facturacion\bin\Debug\Bitacora.pdb
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Facturacion\bin\Debug\Bitacora.dll.config
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Facturacion\bin\Debug\log4net.xml
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Facturacion\bin\Debug\nl\PdfiumViewer.resources.dll
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Facturacion\obj\Debug\Facturacion.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Facturacion\obj\Debug\Facturacion.BuscarCliente.resources
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Facturacion\obj\Debug\Facturacion.FacturacionGlobal4.resources
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Facturacion\obj\Debug\Facturacion.FacturacionGlobal.resources
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Facturacion\obj\Debug\Facturacion.FacturarVenta4.resources
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Facturacion\obj\Debug\Facturacion.NotaGlobal.resources
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Facturacion\obj\Debug\Facturacion.NotaVenta.resources
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Facturacion\obj\Debug\Facturacion.FrmRegistrarEmisor.resources
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Facturacion\obj\Debug\Facturacion.ReporteFacturas.resources
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Facturacion\obj\Debug\Facturacion.FacturarVenta.resources
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Facturacion\obj\Debug\Facturacion.Properties.Resources.resources
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Facturacion\obj\Debug\Facturacion.ReporteNotas.resources
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Facturacion\obj\Debug\Facturacion.csproj.GenerateResource.cache
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Facturacion\obj\Debug\Facturacion.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Facturacion\obj\Debug\Facturacion.csproj.CopyComplete
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Facturacion\obj\Debug\Facturacion.dll
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Facturacion\obj\Debug\Facturacion.pdb
+C:\Source\Sinfonia 1.8.4 ACTUAL\Facturacion\bin\Debug\logSinfonia.config
+C:\Source\Sinfonia 1.8.4 ACTUAL\Facturacion\bin\Debug\Facturacion.dll.config
+C:\Source\Sinfonia 1.8.4 ACTUAL\Facturacion\bin\Debug\Facturacion.dll
+C:\Source\Sinfonia 1.8.4 ACTUAL\Facturacion\bin\Debug\Facturacion.pdb
+C:\Source\Sinfonia 1.8.4 ACTUAL\Facturacion\bin\Debug\Core.dll
+C:\Source\Sinfonia 1.8.4 ACTUAL\Facturacion\bin\Debug\GenerarFacturaPDF.dll
+C:\Source\Sinfonia 1.8.4 ACTUAL\Facturacion\bin\Debug\itextsharp.dll
+C:\Source\Sinfonia 1.8.4 ACTUAL\Facturacion\bin\Debug\PdfiumViewer.dll
+C:\Source\Sinfonia 1.8.4 ACTUAL\Facturacion\bin\Debug\Profact.TimbraCFDI.dll
+C:\Source\Sinfonia 1.8.4 ACTUAL\Facturacion\bin\Debug\Repositorio.dll
+C:\Source\Sinfonia 1.8.4 ACTUAL\Facturacion\bin\Debug\DPUruNet.dll
+C:\Source\Sinfonia 1.8.4 ACTUAL\Facturacion\bin\Debug\RazorEngine.dll
+C:\Source\Sinfonia 1.8.4 ACTUAL\Facturacion\bin\Debug\Bitacora.dll
+C:\Source\Sinfonia 1.8.4 ACTUAL\Facturacion\bin\Debug\System.Web.Razor.dll
+C:\Source\Sinfonia 1.8.4 ACTUAL\Facturacion\bin\Debug\log4net.dll
+C:\Source\Sinfonia 1.8.4 ACTUAL\Facturacion\bin\Debug\Core.pdb
+C:\Source\Sinfonia 1.8.4 ACTUAL\Facturacion\bin\Debug\GenerarFacturaPDF.pdb
+C:\Source\Sinfonia 1.8.4 ACTUAL\Facturacion\bin\Debug\Repositorio.pdb
+C:\Source\Sinfonia 1.8.4 ACTUAL\Facturacion\bin\Debug\itextsharp.xml
+C:\Source\Sinfonia 1.8.4 ACTUAL\Facturacion\bin\Debug\PdfiumViewer.xml
+C:\Source\Sinfonia 1.8.4 ACTUAL\Facturacion\bin\Debug\Bitacora.pdb
+C:\Source\Sinfonia 1.8.4 ACTUAL\Facturacion\bin\Debug\Bitacora.dll.config
+C:\Source\Sinfonia 1.8.4 ACTUAL\Facturacion\bin\Debug\log4net.xml
+C:\Source\Sinfonia 1.8.4 ACTUAL\Facturacion\bin\Debug\nl\PdfiumViewer.resources.dll
+C:\Source\Sinfonia 1.8.4 ACTUAL\Facturacion\obj\Debug\Facturacion.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.8.4 ACTUAL\Facturacion\obj\Debug\Facturacion.BuscarCliente.resources
+C:\Source\Sinfonia 1.8.4 ACTUAL\Facturacion\obj\Debug\Facturacion.FacturacionGlobal4.resources
+C:\Source\Sinfonia 1.8.4 ACTUAL\Facturacion\obj\Debug\Facturacion.FacturacionGlobal.resources
+C:\Source\Sinfonia 1.8.4 ACTUAL\Facturacion\obj\Debug\Facturacion.FacturarVenta4.resources
+C:\Source\Sinfonia 1.8.4 ACTUAL\Facturacion\obj\Debug\Facturacion.NotaGlobal.resources
+C:\Source\Sinfonia 1.8.4 ACTUAL\Facturacion\obj\Debug\Facturacion.NotaVenta.resources
+C:\Source\Sinfonia 1.8.4 ACTUAL\Facturacion\obj\Debug\Facturacion.FrmRegistrarEmisor.resources
+C:\Source\Sinfonia 1.8.4 ACTUAL\Facturacion\obj\Debug\Facturacion.ReporteFacturas.resources
+C:\Source\Sinfonia 1.8.4 ACTUAL\Facturacion\obj\Debug\Facturacion.FacturarVenta.resources
+C:\Source\Sinfonia 1.8.4 ACTUAL\Facturacion\obj\Debug\Facturacion.Properties.Resources.resources
+C:\Source\Sinfonia 1.8.4 ACTUAL\Facturacion\obj\Debug\Facturacion.ReporteNotas.resources
+C:\Source\Sinfonia 1.8.4 ACTUAL\Facturacion\obj\Debug\Facturacion.csproj.GenerateResource.cache
+C:\Source\Sinfonia 1.8.4 ACTUAL\Facturacion\obj\Debug\Facturacion.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.8.4 ACTUAL\Facturacion\obj\Debug\Facturacion.csproj.CopyComplete
+C:\Source\Sinfonia 1.8.4 ACTUAL\Facturacion\obj\Debug\Facturacion.dll
+C:\Source\Sinfonia 1.8.4 ACTUAL\Facturacion\obj\Debug\Facturacion.pdb
+C:\Source\Sinfonia 1.8.5\Facturacion\bin\Debug\logSinfonia.config
+C:\Source\Sinfonia 1.8.5\Facturacion\bin\Debug\Facturacion.dll.config
+C:\Source\Sinfonia 1.8.5\Facturacion\bin\Debug\Facturacion.dll
+C:\Source\Sinfonia 1.8.5\Facturacion\bin\Debug\Facturacion.pdb
+C:\Source\Sinfonia 1.8.5\Facturacion\bin\Debug\Core.dll
+C:\Source\Sinfonia 1.8.5\Facturacion\bin\Debug\GenerarFacturaPDF.dll
+C:\Source\Sinfonia 1.8.5\Facturacion\bin\Debug\itextsharp.dll
+C:\Source\Sinfonia 1.8.5\Facturacion\bin\Debug\PdfiumViewer.dll
+C:\Source\Sinfonia 1.8.5\Facturacion\bin\Debug\Profact.TimbraCFDI.dll
+C:\Source\Sinfonia 1.8.5\Facturacion\bin\Debug\Repositorio.dll
+C:\Source\Sinfonia 1.8.5\Facturacion\bin\Debug\DPUruNet.dll
+C:\Source\Sinfonia 1.8.5\Facturacion\bin\Debug\RazorEngine.dll
+C:\Source\Sinfonia 1.8.5\Facturacion\bin\Debug\Bitacora.dll
+C:\Source\Sinfonia 1.8.5\Facturacion\bin\Debug\System.Web.Razor.dll
+C:\Source\Sinfonia 1.8.5\Facturacion\bin\Debug\log4net.dll
+C:\Source\Sinfonia 1.8.5\Facturacion\bin\Debug\Core.pdb
+C:\Source\Sinfonia 1.8.5\Facturacion\bin\Debug\GenerarFacturaPDF.pdb
+C:\Source\Sinfonia 1.8.5\Facturacion\bin\Debug\Repositorio.pdb
+C:\Source\Sinfonia 1.8.5\Facturacion\bin\Debug\itextsharp.xml
+C:\Source\Sinfonia 1.8.5\Facturacion\bin\Debug\PdfiumViewer.xml
+C:\Source\Sinfonia 1.8.5\Facturacion\bin\Debug\Bitacora.pdb
+C:\Source\Sinfonia 1.8.5\Facturacion\bin\Debug\Bitacora.dll.config
+C:\Source\Sinfonia 1.8.5\Facturacion\bin\Debug\log4net.xml
+C:\Source\Sinfonia 1.8.5\Facturacion\bin\Debug\nl\PdfiumViewer.resources.dll
+C:\Source\Sinfonia 1.8.5\Facturacion\obj\Debug\Facturacion.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.8.5\Facturacion\obj\Debug\Facturacion.BuscarCliente.resources
+C:\Source\Sinfonia 1.8.5\Facturacion\obj\Debug\Facturacion.FacturacionGlobal4.resources
+C:\Source\Sinfonia 1.8.5\Facturacion\obj\Debug\Facturacion.FacturacionGlobal.resources
+C:\Source\Sinfonia 1.8.5\Facturacion\obj\Debug\Facturacion.FacturarVenta4.resources
+C:\Source\Sinfonia 1.8.5\Facturacion\obj\Debug\Facturacion.NotaGlobal.resources
+C:\Source\Sinfonia 1.8.5\Facturacion\obj\Debug\Facturacion.NotaVenta.resources
+C:\Source\Sinfonia 1.8.5\Facturacion\obj\Debug\Facturacion.FrmRegistrarEmisor.resources
+C:\Source\Sinfonia 1.8.5\Facturacion\obj\Debug\Facturacion.ReporteFacturas.resources
+C:\Source\Sinfonia 1.8.5\Facturacion\obj\Debug\Facturacion.FacturarVenta.resources
+C:\Source\Sinfonia 1.8.5\Facturacion\obj\Debug\Facturacion.Properties.Resources.resources
+C:\Source\Sinfonia 1.8.5\Facturacion\obj\Debug\Facturacion.ReporteNotas.resources
+C:\Source\Sinfonia 1.8.5\Facturacion\obj\Debug\Facturacion.csproj.GenerateResource.cache
+C:\Source\Sinfonia 1.8.5\Facturacion\obj\Debug\Facturacion.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.8.5\Facturacion\obj\Debug\Facturacion.csproj.CopyComplete
+C:\Source\Sinfonia 1.8.5\Facturacion\obj\Debug\Facturacion.dll
+C:\Source\Sinfonia 1.8.5\Facturacion\obj\Debug\Facturacion.pdb
+C:\Source\Sinfonia 1.8.5\Facturacion\obj\Debug\Facturacion.FacturacionGlobal2.resources
+C:\Source\Sinfonia 1.8.5\Facturacion\obj\Debug\Facturacion.FacturacionGlobal3.resources
+C:\Source\Sinfonia 1.9 Original\Facturacion\bin\Debug\logSinfonia.config
+C:\Source\Sinfonia 1.9 Original\Facturacion\bin\Debug\Facturacion.dll.config
+C:\Source\Sinfonia 1.9 Original\Facturacion\bin\Debug\Facturacion.dll
+C:\Source\Sinfonia 1.9 Original\Facturacion\bin\Debug\Facturacion.pdb
+C:\Source\Sinfonia 1.9 Original\Facturacion\bin\Debug\Core.dll
+C:\Source\Sinfonia 1.9 Original\Facturacion\bin\Debug\GenerarFacturaPDF.dll
+C:\Source\Sinfonia 1.9 Original\Facturacion\bin\Debug\itextsharp.dll
+C:\Source\Sinfonia 1.9 Original\Facturacion\bin\Debug\PdfiumViewer.dll
+C:\Source\Sinfonia 1.9 Original\Facturacion\bin\Debug\Profact.TimbraCFDI.dll
+C:\Source\Sinfonia 1.9 Original\Facturacion\bin\Debug\Repositorio.dll
+C:\Source\Sinfonia 1.9 Original\Facturacion\bin\Debug\DPUruNet.dll
+C:\Source\Sinfonia 1.9 Original\Facturacion\bin\Debug\RazorEngine.dll
+C:\Source\Sinfonia 1.9 Original\Facturacion\bin\Debug\Bitacora.dll
+C:\Source\Sinfonia 1.9 Original\Facturacion\bin\Debug\System.Web.Razor.dll
+C:\Source\Sinfonia 1.9 Original\Facturacion\bin\Debug\log4net.dll
+C:\Source\Sinfonia 1.9 Original\Facturacion\bin\Debug\Core.pdb
+C:\Source\Sinfonia 1.9 Original\Facturacion\bin\Debug\GenerarFacturaPDF.pdb
+C:\Source\Sinfonia 1.9 Original\Facturacion\bin\Debug\Repositorio.pdb
+C:\Source\Sinfonia 1.9 Original\Facturacion\bin\Debug\itextsharp.xml
+C:\Source\Sinfonia 1.9 Original\Facturacion\bin\Debug\PdfiumViewer.xml
+C:\Source\Sinfonia 1.9 Original\Facturacion\bin\Debug\Bitacora.pdb
+C:\Source\Sinfonia 1.9 Original\Facturacion\bin\Debug\Bitacora.dll.config
+C:\Source\Sinfonia 1.9 Original\Facturacion\bin\Debug\log4net.xml
+C:\Source\Sinfonia 1.9 Original\Facturacion\bin\Debug\nl\PdfiumViewer.resources.dll
+C:\Source\Sinfonia 1.9 Original\Facturacion\obj\Debug\Facturacion.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.9 Original\Facturacion\obj\Debug\Facturacion.BuscarCliente.resources
+C:\Source\Sinfonia 1.9 Original\Facturacion\obj\Debug\Facturacion.FacturacionGlobal3.resources
+C:\Source\Sinfonia 1.9 Original\Facturacion\obj\Debug\Facturacion.FacturacionGlobal2.resources
+C:\Source\Sinfonia 1.9 Original\Facturacion\obj\Debug\Facturacion.FacturacionGlobal4.resources
+C:\Source\Sinfonia 1.9 Original\Facturacion\obj\Debug\Facturacion.FacturacionGlobal.resources
+C:\Source\Sinfonia 1.9 Original\Facturacion\obj\Debug\Facturacion.FacturarVenta4.resources
+C:\Source\Sinfonia 1.9 Original\Facturacion\obj\Debug\Facturacion.NotaGlobal.resources
+C:\Source\Sinfonia 1.9 Original\Facturacion\obj\Debug\Facturacion.NotaVenta.resources
+C:\Source\Sinfonia 1.9 Original\Facturacion\obj\Debug\Facturacion.FrmRegistrarEmisor.resources
+C:\Source\Sinfonia 1.9 Original\Facturacion\obj\Debug\Facturacion.ReporteFacturas.resources
+C:\Source\Sinfonia 1.9 Original\Facturacion\obj\Debug\Facturacion.FacturarVenta.resources
+C:\Source\Sinfonia 1.9 Original\Facturacion\obj\Debug\Facturacion.Properties.Resources.resources
+C:\Source\Sinfonia 1.9 Original\Facturacion\obj\Debug\Facturacion.ReporteNotas.resources
+C:\Source\Sinfonia 1.9 Original\Facturacion\obj\Debug\Facturacion.csproj.GenerateResource.cache
+C:\Source\Sinfonia 1.9 Original\Facturacion\obj\Debug\Facturacion.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.9 Original\Facturacion\obj\Debug\Facturacion.csproj.CopyComplete
+C:\Source\Sinfonia 1.9 Original\Facturacion\obj\Debug\Facturacion.dll
+C:\Source\Sinfonia 1.9 Original\Facturacion\obj\Debug\Facturacion.pdb
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Facturacion\bin\Debug\logSinfonia.config
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Facturacion\bin\Debug\Facturacion.dll.config
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Facturacion\bin\Debug\Facturacion.dll
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Facturacion\bin\Debug\Facturacion.pdb
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Facturacion\bin\Debug\Core.dll
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Facturacion\bin\Debug\GenerarFacturaPDF.dll
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Facturacion\bin\Debug\itextsharp.dll
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Facturacion\bin\Debug\PdfiumViewer.dll
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Facturacion\bin\Debug\Profact.TimbraCFDI.dll
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Facturacion\bin\Debug\Repositorio.dll
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Facturacion\bin\Debug\DPUruNet.dll
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Facturacion\bin\Debug\RazorEngine.dll
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Facturacion\bin\Debug\Bitacora.dll
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Facturacion\bin\Debug\System.Web.Razor.dll
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Facturacion\bin\Debug\log4net.dll
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Facturacion\bin\Debug\Core.pdb
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Facturacion\bin\Debug\GenerarFacturaPDF.pdb
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Facturacion\bin\Debug\Repositorio.pdb
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Facturacion\bin\Debug\itextsharp.xml
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Facturacion\bin\Debug\PdfiumViewer.xml
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Facturacion\bin\Debug\Bitacora.pdb
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Facturacion\bin\Debug\Bitacora.dll.config
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Facturacion\bin\Debug\log4net.xml
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Facturacion\bin\Debug\nl\PdfiumViewer.resources.dll
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Facturacion\obj\Debug\Facturacion.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Facturacion\obj\Debug\Facturacion.BuscarCliente.resources
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Facturacion\obj\Debug\Facturacion.FacturacionGlobal3.resources
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Facturacion\obj\Debug\Facturacion.FacturacionGlobal2.resources
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Facturacion\obj\Debug\Facturacion.FacturacionGlobal4.resources
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Facturacion\obj\Debug\Facturacion.FacturarVenta4.resources
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Facturacion\obj\Debug\Facturacion.NotaGlobal.resources
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Facturacion\obj\Debug\Facturacion.NotaVenta.resources
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Facturacion\obj\Debug\Facturacion.FrmRegistrarEmisor.resources
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Facturacion\obj\Debug\Facturacion.ReporteFacturas.resources
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Facturacion\obj\Debug\Facturacion.Properties.Resources.resources
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Facturacion\obj\Debug\Facturacion.ReporteNotas.resources
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Facturacion\obj\Debug\Facturacion.csproj.GenerateResource.cache
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Facturacion\obj\Debug\Facturacion.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Facturacion\obj\Debug\Facturacion.csproj.CopyComplete
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Facturacion\obj\Debug\Facturacion.dll
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Facturacion\obj\Debug\Facturacion.pdb
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Facturacion\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Facturacion\bin\Debug\RestSharp.dll
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Facturacion\bin\Debug\System.Buffers.dll
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Facturacion\bin\Debug\System.Memory.dll
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Facturacion\bin\Debug\System.Numerics.Vectors.dll
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Facturacion\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Facturacion\bin\Debug\System.Text.Encodings.Web.dll
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Facturacion\bin\Debug\System.Text.Json.dll
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Facturacion\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Facturacion\bin\Debug\System.ValueTuple.dll
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Facturacion\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Facturacion\bin\Debug\RestSharp.xml
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Facturacion\bin\Debug\System.Buffers.xml
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Facturacion\bin\Debug\System.Memory.xml
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Facturacion\bin\Debug\System.Numerics.Vectors.xml
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Facturacion\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Facturacion\bin\Debug\System.Text.Encodings.Web.xml
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Facturacion\bin\Debug\System.Text.Json.xml
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Facturacion\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Facturacion\bin\Debug\System.ValueTuple.xml
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Facturacion\obj\Debug\Facturacion.WFFacturacionGlobalNueva.resources
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Facturacion\obj\Debug\Facturacion.SustituirFactura.resources
+C:\Source\Sinfonia 1.9.4_SANTANDER\Facturacion\bin\Debug\logSinfonia.config
+C:\Source\Sinfonia 1.9.4_SANTANDER\Facturacion\bin\Debug\Facturacion.dll.config
+C:\Source\Sinfonia 1.9.4_SANTANDER\Facturacion\bin\Debug\Facturacion.dll
+C:\Source\Sinfonia 1.9.4_SANTANDER\Facturacion\bin\Debug\Facturacion.pdb
+C:\Source\Sinfonia 1.9.4_SANTANDER\Facturacion\bin\Debug\Core.dll
+C:\Source\Sinfonia 1.9.4_SANTANDER\Facturacion\bin\Debug\GenerarFacturaPDF.dll
+C:\Source\Sinfonia 1.9.4_SANTANDER\Facturacion\bin\Debug\itextsharp.dll
+C:\Source\Sinfonia 1.9.4_SANTANDER\Facturacion\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Source\Sinfonia 1.9.4_SANTANDER\Facturacion\bin\Debug\PdfiumViewer.dll
+C:\Source\Sinfonia 1.9.4_SANTANDER\Facturacion\bin\Debug\Profact.TimbraCFDI.dll
+C:\Source\Sinfonia 1.9.4_SANTANDER\Facturacion\bin\Debug\Repositorio.dll
+C:\Source\Sinfonia 1.9.4_SANTANDER\Facturacion\bin\Debug\RestSharp.dll
+C:\Source\Sinfonia 1.9.4_SANTANDER\Facturacion\bin\Debug\System.Buffers.dll
+C:\Source\Sinfonia 1.9.4_SANTANDER\Facturacion\bin\Debug\System.Memory.dll
+C:\Source\Sinfonia 1.9.4_SANTANDER\Facturacion\bin\Debug\System.Numerics.Vectors.dll
+C:\Source\Sinfonia 1.9.4_SANTANDER\Facturacion\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Source\Sinfonia 1.9.4_SANTANDER\Facturacion\bin\Debug\System.Text.Encodings.Web.dll
+C:\Source\Sinfonia 1.9.4_SANTANDER\Facturacion\bin\Debug\System.Text.Json.dll
+C:\Source\Sinfonia 1.9.4_SANTANDER\Facturacion\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Source\Sinfonia 1.9.4_SANTANDER\Facturacion\bin\Debug\System.ValueTuple.dll
+C:\Source\Sinfonia 1.9.4_SANTANDER\Facturacion\bin\Debug\DPUruNet.dll
+C:\Source\Sinfonia 1.9.4_SANTANDER\Facturacion\bin\Debug\RazorEngine.dll
+C:\Source\Sinfonia 1.9.4_SANTANDER\Facturacion\bin\Debug\Bitacora.dll
+C:\Source\Sinfonia 1.9.4_SANTANDER\Facturacion\bin\Debug\System.Web.Razor.dll
+C:\Source\Sinfonia 1.9.4_SANTANDER\Facturacion\bin\Debug\log4net.dll
+C:\Source\Sinfonia 1.9.4_SANTANDER\Facturacion\bin\Debug\Core.pdb
+C:\Source\Sinfonia 1.9.4_SANTANDER\Facturacion\bin\Debug\GenerarFacturaPDF.pdb
+C:\Source\Sinfonia 1.9.4_SANTANDER\Facturacion\bin\Debug\Repositorio.pdb
+C:\Source\Sinfonia 1.9.4_SANTANDER\Facturacion\bin\Debug\itextsharp.xml
+C:\Source\Sinfonia 1.9.4_SANTANDER\Facturacion\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Source\Sinfonia 1.9.4_SANTANDER\Facturacion\bin\Debug\PdfiumViewer.xml
+C:\Source\Sinfonia 1.9.4_SANTANDER\Facturacion\bin\Debug\RestSharp.xml
+C:\Source\Sinfonia 1.9.4_SANTANDER\Facturacion\bin\Debug\System.Buffers.xml
+C:\Source\Sinfonia 1.9.4_SANTANDER\Facturacion\bin\Debug\System.Memory.xml
+C:\Source\Sinfonia 1.9.4_SANTANDER\Facturacion\bin\Debug\System.Numerics.Vectors.xml
+C:\Source\Sinfonia 1.9.4_SANTANDER\Facturacion\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Source\Sinfonia 1.9.4_SANTANDER\Facturacion\bin\Debug\System.Text.Encodings.Web.xml
+C:\Source\Sinfonia 1.9.4_SANTANDER\Facturacion\bin\Debug\System.Text.Json.xml
+C:\Source\Sinfonia 1.9.4_SANTANDER\Facturacion\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Source\Sinfonia 1.9.4_SANTANDER\Facturacion\bin\Debug\System.ValueTuple.xml
+C:\Source\Sinfonia 1.9.4_SANTANDER\Facturacion\bin\Debug\Bitacora.pdb
+C:\Source\Sinfonia 1.9.4_SANTANDER\Facturacion\bin\Debug\Bitacora.dll.config
+C:\Source\Sinfonia 1.9.4_SANTANDER\Facturacion\bin\Debug\log4net.xml
+C:\Source\Sinfonia 1.9.4_SANTANDER\Facturacion\bin\Debug\nl\PdfiumViewer.resources.dll
+C:\Source\Sinfonia 1.9.4_SANTANDER\Facturacion\obj\Debug\Facturacion.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.9.4_SANTANDER\Facturacion\obj\Debug\Facturacion.BuscarCliente.resources
+C:\Source\Sinfonia 1.9.4_SANTANDER\Facturacion\obj\Debug\Facturacion.FacturacionGlobal3.resources
+C:\Source\Sinfonia 1.9.4_SANTANDER\Facturacion\obj\Debug\Facturacion.FacturacionGlobal2.resources
+C:\Source\Sinfonia 1.9.4_SANTANDER\Facturacion\obj\Debug\Facturacion.FacturacionGlobal4.resources
+C:\Source\Sinfonia 1.9.4_SANTANDER\Facturacion\obj\Debug\Facturacion.SustituirFactura.resources
+C:\Source\Sinfonia 1.9.4_SANTANDER\Facturacion\obj\Debug\Facturacion.FacturarVenta4.resources
+C:\Source\Sinfonia 1.9.4_SANTANDER\Facturacion\obj\Debug\Facturacion.NotaGlobal.resources
+C:\Source\Sinfonia 1.9.4_SANTANDER\Facturacion\obj\Debug\Facturacion.NotaVenta.resources
+C:\Source\Sinfonia 1.9.4_SANTANDER\Facturacion\obj\Debug\Facturacion.FrmRegistrarEmisor.resources
+C:\Source\Sinfonia 1.9.4_SANTANDER\Facturacion\obj\Debug\Facturacion.ReporteFacturas.resources
+C:\Source\Sinfonia 1.9.4_SANTANDER\Facturacion\obj\Debug\Facturacion.Properties.Resources.resources
+C:\Source\Sinfonia 1.9.4_SANTANDER\Facturacion\obj\Debug\Facturacion.ReporteNotas.resources
+C:\Source\Sinfonia 1.9.4_SANTANDER\Facturacion\obj\Debug\Facturacion.WFFacturacionGlobalNueva.resources
+C:\Source\Sinfonia 1.9.4_SANTANDER\Facturacion\obj\Debug\Facturacion.csproj.GenerateResource.cache
+C:\Source\Sinfonia 1.9.4_SANTANDER\Facturacion\obj\Debug\Facturacion.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.9.4_SANTANDER\Facturacion\obj\Debug\Facturacion.csproj.CopyComplete
+C:\Source\Sinfonia 1.9.4_SANTANDER\Facturacion\obj\Debug\Facturacion.dll
+C:\Source\Sinfonia 1.9.4_SANTANDER\Facturacion\obj\Debug\Facturacion.pdb
+C:\Source\Sinfonia 1.9.6\Facturacion\bin\Debug\logSinfonia.config
+C:\Source\Sinfonia 1.9.6\Facturacion\bin\Debug\Facturacion.dll.config
+C:\Source\Sinfonia 1.9.6\Facturacion\bin\Debug\Facturacion.dll
+C:\Source\Sinfonia 1.9.6\Facturacion\bin\Debug\Facturacion.pdb
+C:\Source\Sinfonia 1.9.6\Facturacion\bin\Debug\Core.dll
+C:\Source\Sinfonia 1.9.6\Facturacion\bin\Debug\GenerarFacturaPDF.dll
+C:\Source\Sinfonia 1.9.6\Facturacion\bin\Debug\itextsharp.dll
+C:\Source\Sinfonia 1.9.6\Facturacion\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Source\Sinfonia 1.9.6\Facturacion\bin\Debug\PdfiumViewer.dll
+C:\Source\Sinfonia 1.9.6\Facturacion\bin\Debug\Profact.TimbraCFDI.dll
+C:\Source\Sinfonia 1.9.6\Facturacion\bin\Debug\Repositorio.dll
+C:\Source\Sinfonia 1.9.6\Facturacion\bin\Debug\RestSharp.dll
+C:\Source\Sinfonia 1.9.6\Facturacion\bin\Debug\System.Buffers.dll
+C:\Source\Sinfonia 1.9.6\Facturacion\bin\Debug\System.Memory.dll
+C:\Source\Sinfonia 1.9.6\Facturacion\bin\Debug\System.Numerics.Vectors.dll
+C:\Source\Sinfonia 1.9.6\Facturacion\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Source\Sinfonia 1.9.6\Facturacion\bin\Debug\System.Text.Encodings.Web.dll
+C:\Source\Sinfonia 1.9.6\Facturacion\bin\Debug\System.Text.Json.dll
+C:\Source\Sinfonia 1.9.6\Facturacion\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Source\Sinfonia 1.9.6\Facturacion\bin\Debug\System.ValueTuple.dll
+C:\Source\Sinfonia 1.9.6\Facturacion\bin\Debug\DPUruNet.dll
+C:\Source\Sinfonia 1.9.6\Facturacion\bin\Debug\RazorEngine.dll
+C:\Source\Sinfonia 1.9.6\Facturacion\bin\Debug\Bitacora.dll
+C:\Source\Sinfonia 1.9.6\Facturacion\bin\Debug\System.Web.Razor.dll
+C:\Source\Sinfonia 1.9.6\Facturacion\bin\Debug\log4net.dll
+C:\Source\Sinfonia 1.9.6\Facturacion\bin\Debug\Core.pdb
+C:\Source\Sinfonia 1.9.6\Facturacion\bin\Debug\GenerarFacturaPDF.pdb
+C:\Source\Sinfonia 1.9.6\Facturacion\bin\Debug\Repositorio.pdb
+C:\Source\Sinfonia 1.9.6\Facturacion\bin\Debug\itextsharp.xml
+C:\Source\Sinfonia 1.9.6\Facturacion\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Source\Sinfonia 1.9.6\Facturacion\bin\Debug\PdfiumViewer.xml
+C:\Source\Sinfonia 1.9.6\Facturacion\bin\Debug\RestSharp.xml
+C:\Source\Sinfonia 1.9.6\Facturacion\bin\Debug\System.Buffers.xml
+C:\Source\Sinfonia 1.9.6\Facturacion\bin\Debug\System.Memory.xml
+C:\Source\Sinfonia 1.9.6\Facturacion\bin\Debug\System.Numerics.Vectors.xml
+C:\Source\Sinfonia 1.9.6\Facturacion\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Source\Sinfonia 1.9.6\Facturacion\bin\Debug\System.Text.Encodings.Web.xml
+C:\Source\Sinfonia 1.9.6\Facturacion\bin\Debug\System.Text.Json.xml
+C:\Source\Sinfonia 1.9.6\Facturacion\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Source\Sinfonia 1.9.6\Facturacion\bin\Debug\System.ValueTuple.xml
+C:\Source\Sinfonia 1.9.6\Facturacion\bin\Debug\Bitacora.pdb
+C:\Source\Sinfonia 1.9.6\Facturacion\bin\Debug\Bitacora.dll.config
+C:\Source\Sinfonia 1.9.6\Facturacion\bin\Debug\log4net.xml
+C:\Source\Sinfonia 1.9.6\Facturacion\bin\Debug\nl\PdfiumViewer.resources.dll
+C:\Source\Sinfonia 1.9.6\Facturacion\obj\Debug\Facturacion.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.9.6\Facturacion\obj\Debug\Facturacion.BuscarCliente.resources
+C:\Source\Sinfonia 1.9.6\Facturacion\obj\Debug\Facturacion.FacturacionGlobal3.resources
+C:\Source\Sinfonia 1.9.6\Facturacion\obj\Debug\Facturacion.FacturacionGlobal2.resources
+C:\Source\Sinfonia 1.9.6\Facturacion\obj\Debug\Facturacion.FacturacionGlobal4.resources
+C:\Source\Sinfonia 1.9.6\Facturacion\obj\Debug\Facturacion.SustituirFactura.resources
+C:\Source\Sinfonia 1.9.6\Facturacion\obj\Debug\Facturacion.FacturarVenta4.resources
+C:\Source\Sinfonia 1.9.6\Facturacion\obj\Debug\Facturacion.NotaGlobal.resources
+C:\Source\Sinfonia 1.9.6\Facturacion\obj\Debug\Facturacion.NotaVenta.resources
+C:\Source\Sinfonia 1.9.6\Facturacion\obj\Debug\Facturacion.FrmRegistrarEmisor.resources
+C:\Source\Sinfonia 1.9.6\Facturacion\obj\Debug\Facturacion.ReporteFacturas.resources
+C:\Source\Sinfonia 1.9.6\Facturacion\obj\Debug\Facturacion.Properties.Resources.resources
+C:\Source\Sinfonia 1.9.6\Facturacion\obj\Debug\Facturacion.ReporteNotas.resources
+C:\Source\Sinfonia 1.9.6\Facturacion\obj\Debug\Facturacion.WFFacturacionGlobalNueva.resources
+C:\Source\Sinfonia 1.9.6\Facturacion\obj\Debug\Facturacion.csproj.GenerateResource.cache
+C:\Source\Sinfonia 1.9.6\Facturacion\obj\Debug\Facturacion.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.9.6\Facturacion\obj\Debug\Facturacion.csproj.CopyComplete
+C:\Source\Sinfonia 1.9.6\Facturacion\obj\Debug\Facturacion.dll
+C:\Source\Sinfonia 1.9.6\Facturacion\obj\Debug\Facturacion.pdb
+C:\Source\Sinfonia 1.9.7 Banamex\Facturacion\bin\Debug\logSinfonia.config
+C:\Source\Sinfonia 1.9.7 Banamex\Facturacion\bin\Debug\Facturacion.dll.config
+C:\Source\Sinfonia 1.9.7 Banamex\Facturacion\bin\Debug\Facturacion.dll
+C:\Source\Sinfonia 1.9.7 Banamex\Facturacion\bin\Debug\Facturacion.pdb
+C:\Source\Sinfonia 1.9.7 Banamex\Facturacion\bin\Debug\Core.dll
+C:\Source\Sinfonia 1.9.7 Banamex\Facturacion\bin\Debug\GenerarFacturaPDF.dll
+C:\Source\Sinfonia 1.9.7 Banamex\Facturacion\bin\Debug\itextsharp.dll
+C:\Source\Sinfonia 1.9.7 Banamex\Facturacion\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Source\Sinfonia 1.9.7 Banamex\Facturacion\bin\Debug\PdfiumViewer.dll
+C:\Source\Sinfonia 1.9.7 Banamex\Facturacion\bin\Debug\Profact.TimbraCFDI.dll
+C:\Source\Sinfonia 1.9.7 Banamex\Facturacion\bin\Debug\Repositorio.dll
+C:\Source\Sinfonia 1.9.7 Banamex\Facturacion\bin\Debug\RestSharp.dll
+C:\Source\Sinfonia 1.9.7 Banamex\Facturacion\bin\Debug\System.Buffers.dll
+C:\Source\Sinfonia 1.9.7 Banamex\Facturacion\bin\Debug\System.Memory.dll
+C:\Source\Sinfonia 1.9.7 Banamex\Facturacion\bin\Debug\System.Numerics.Vectors.dll
+C:\Source\Sinfonia 1.9.7 Banamex\Facturacion\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Source\Sinfonia 1.9.7 Banamex\Facturacion\bin\Debug\System.Text.Encodings.Web.dll
+C:\Source\Sinfonia 1.9.7 Banamex\Facturacion\bin\Debug\System.Text.Json.dll
+C:\Source\Sinfonia 1.9.7 Banamex\Facturacion\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Source\Sinfonia 1.9.7 Banamex\Facturacion\bin\Debug\System.ValueTuple.dll
+C:\Source\Sinfonia 1.9.7 Banamex\Facturacion\bin\Debug\DPUruNet.dll
+C:\Source\Sinfonia 1.9.7 Banamex\Facturacion\bin\Debug\RazorEngine.dll
+C:\Source\Sinfonia 1.9.7 Banamex\Facturacion\bin\Debug\Bitacora.dll
+C:\Source\Sinfonia 1.9.7 Banamex\Facturacion\bin\Debug\System.Web.Razor.dll
+C:\Source\Sinfonia 1.9.7 Banamex\Facturacion\bin\Debug\log4net.dll
+C:\Source\Sinfonia 1.9.7 Banamex\Facturacion\bin\Debug\Core.pdb
+C:\Source\Sinfonia 1.9.7 Banamex\Facturacion\bin\Debug\GenerarFacturaPDF.pdb
+C:\Source\Sinfonia 1.9.7 Banamex\Facturacion\bin\Debug\Repositorio.pdb
+C:\Source\Sinfonia 1.9.7 Banamex\Facturacion\bin\Debug\itextsharp.xml
+C:\Source\Sinfonia 1.9.7 Banamex\Facturacion\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Source\Sinfonia 1.9.7 Banamex\Facturacion\bin\Debug\PdfiumViewer.xml
+C:\Source\Sinfonia 1.9.7 Banamex\Facturacion\bin\Debug\RestSharp.xml
+C:\Source\Sinfonia 1.9.7 Banamex\Facturacion\bin\Debug\System.Buffers.xml
+C:\Source\Sinfonia 1.9.7 Banamex\Facturacion\bin\Debug\System.Memory.xml
+C:\Source\Sinfonia 1.9.7 Banamex\Facturacion\bin\Debug\System.Numerics.Vectors.xml
+C:\Source\Sinfonia 1.9.7 Banamex\Facturacion\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Source\Sinfonia 1.9.7 Banamex\Facturacion\bin\Debug\System.Text.Encodings.Web.xml
+C:\Source\Sinfonia 1.9.7 Banamex\Facturacion\bin\Debug\System.Text.Json.xml
+C:\Source\Sinfonia 1.9.7 Banamex\Facturacion\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Source\Sinfonia 1.9.7 Banamex\Facturacion\bin\Debug\System.ValueTuple.xml
+C:\Source\Sinfonia 1.9.7 Banamex\Facturacion\bin\Debug\Bitacora.pdb
+C:\Source\Sinfonia 1.9.7 Banamex\Facturacion\bin\Debug\Bitacora.dll.config
+C:\Source\Sinfonia 1.9.7 Banamex\Facturacion\bin\Debug\log4net.xml
+C:\Source\Sinfonia 1.9.7 Banamex\Facturacion\bin\Debug\nl\PdfiumViewer.resources.dll
+C:\Source\Sinfonia 1.9.7 Banamex\Facturacion\obj\Debug\Facturacion.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.9.7 Banamex\Facturacion\obj\Debug\Facturacion.BuscarCliente.resources
+C:\Source\Sinfonia 1.9.7 Banamex\Facturacion\obj\Debug\Facturacion.FacturacionGlobal3.resources
+C:\Source\Sinfonia 1.9.7 Banamex\Facturacion\obj\Debug\Facturacion.FacturacionGlobal2.resources
+C:\Source\Sinfonia 1.9.7 Banamex\Facturacion\obj\Debug\Facturacion.FacturacionGlobal4.resources
+C:\Source\Sinfonia 1.9.7 Banamex\Facturacion\obj\Debug\Facturacion.SustituirFactura.resources
+C:\Source\Sinfonia 1.9.7 Banamex\Facturacion\obj\Debug\Facturacion.FacturarVenta4.resources
+C:\Source\Sinfonia 1.9.7 Banamex\Facturacion\obj\Debug\Facturacion.NotaGlobal.resources
+C:\Source\Sinfonia 1.9.7 Banamex\Facturacion\obj\Debug\Facturacion.NotaVenta.resources
+C:\Source\Sinfonia 1.9.7 Banamex\Facturacion\obj\Debug\Facturacion.FrmRegistrarEmisor.resources
+C:\Source\Sinfonia 1.9.7 Banamex\Facturacion\obj\Debug\Facturacion.ReporteFacturas.resources
+C:\Source\Sinfonia 1.9.7 Banamex\Facturacion\obj\Debug\Facturacion.Properties.Resources.resources
+C:\Source\Sinfonia 1.9.7 Banamex\Facturacion\obj\Debug\Facturacion.ReporteNotas.resources
+C:\Source\Sinfonia 1.9.7 Banamex\Facturacion\obj\Debug\Facturacion.WFFacturacionGlobalNueva.resources
+C:\Source\Sinfonia 1.9.7 Banamex\Facturacion\obj\Debug\Facturacion.csproj.GenerateResource.cache
+C:\Source\Sinfonia 1.9.7 Banamex\Facturacion\obj\Debug\Facturacion.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.9.7 Banamex\Facturacion\obj\Debug\Facturacion.csproj.CopyComplete
+C:\Source\Sinfonia 1.9.7 Banamex\Facturacion\obj\Debug\Facturacion.dll
+C:\Source\Sinfonia 1.9.7 Banamex\Facturacion\obj\Debug\Facturacion.pdb
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Facturacion\bin\Debug\logSinfonia.config
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Facturacion\bin\Debug\Facturacion.dll.config
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Facturacion\bin\Debug\Facturacion.dll
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Facturacion\bin\Debug\Facturacion.pdb
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Facturacion\bin\Debug\Core.dll
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Facturacion\bin\Debug\GenerarFacturaPDF.dll
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Facturacion\bin\Debug\itextsharp.dll
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Facturacion\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Facturacion\bin\Debug\PdfiumViewer.dll
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Facturacion\bin\Debug\Profact.TimbraCFDI.dll
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Facturacion\bin\Debug\Repositorio.dll
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Facturacion\bin\Debug\RestSharp.dll
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Facturacion\bin\Debug\System.Buffers.dll
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Facturacion\bin\Debug\System.Memory.dll
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Facturacion\bin\Debug\System.Numerics.Vectors.dll
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Facturacion\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Facturacion\bin\Debug\System.Text.Encodings.Web.dll
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Facturacion\bin\Debug\System.Text.Json.dll
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Facturacion\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Facturacion\bin\Debug\System.ValueTuple.dll
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Facturacion\bin\Debug\DPUruNet.dll
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Facturacion\bin\Debug\RazorEngine.dll
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Facturacion\bin\Debug\Bitacora.dll
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Facturacion\bin\Debug\System.Web.Razor.dll
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Facturacion\bin\Debug\log4net.dll
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Facturacion\bin\Debug\Core.pdb
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Facturacion\bin\Debug\GenerarFacturaPDF.pdb
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Facturacion\bin\Debug\Repositorio.pdb
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Facturacion\bin\Debug\itextsharp.xml
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Facturacion\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Facturacion\bin\Debug\PdfiumViewer.xml
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Facturacion\bin\Debug\RestSharp.xml
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Facturacion\bin\Debug\System.Buffers.xml
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Facturacion\bin\Debug\System.Memory.xml
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Facturacion\bin\Debug\System.Numerics.Vectors.xml
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Facturacion\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Facturacion\bin\Debug\System.Text.Encodings.Web.xml
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Facturacion\bin\Debug\System.Text.Json.xml
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Facturacion\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Facturacion\bin\Debug\System.ValueTuple.xml
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Facturacion\bin\Debug\Bitacora.pdb
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Facturacion\bin\Debug\Bitacora.dll.config
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Facturacion\bin\Debug\log4net.xml
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Facturacion\bin\Debug\nl\PdfiumViewer.resources.dll
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Facturacion\obj\Debug\Facturacion.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Facturacion\obj\Debug\Facturacion.BuscarCliente.resources
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Facturacion\obj\Debug\Facturacion.FacturacionGlobal3.resources
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Facturacion\obj\Debug\Facturacion.FacturacionGlobal2.resources
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Facturacion\obj\Debug\Facturacion.FacturacionGlobal4.resources
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Facturacion\obj\Debug\Facturacion.SustituirFactura.resources
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Facturacion\obj\Debug\Facturacion.FacturarVenta4.resources
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Facturacion\obj\Debug\Facturacion.NotaGlobal.resources
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Facturacion\obj\Debug\Facturacion.NotaVenta.resources
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Facturacion\obj\Debug\Facturacion.FrmRegistrarEmisor.resources
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Facturacion\obj\Debug\Facturacion.ReporteFacturas.resources
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Facturacion\obj\Debug\Facturacion.Properties.Resources.resources
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Facturacion\obj\Debug\Facturacion.ReporteNotas.resources
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Facturacion\obj\Debug\Facturacion.WFFacturacionGlobalNueva.resources
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Facturacion\obj\Debug\Facturacion.csproj.GenerateResource.cache
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Facturacion\obj\Debug\Facturacion.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Facturacion\obj\Debug\Facturacion.csproj.CopyComplete
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Facturacion\obj\Debug\Facturacion.dll
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Facturacion\obj\Debug\Facturacion.pdb
+C:\Sinfonia 1.9.7 Ban-Santander\Facturacion\bin\Debug\logSinfonia.config
+C:\Sinfonia 1.9.7 Ban-Santander\Facturacion\bin\Debug\Facturacion.dll.config
+C:\Sinfonia 1.9.7 Ban-Santander\Facturacion\bin\Debug\Facturacion.dll
+C:\Sinfonia 1.9.7 Ban-Santander\Facturacion\bin\Debug\Facturacion.pdb
+C:\Sinfonia 1.9.7 Ban-Santander\Facturacion\bin\Debug\Core.dll
+C:\Sinfonia 1.9.7 Ban-Santander\Facturacion\bin\Debug\GenerarFacturaPDF.dll
+C:\Sinfonia 1.9.7 Ban-Santander\Facturacion\bin\Debug\itextsharp.dll
+C:\Sinfonia 1.9.7 Ban-Santander\Facturacion\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Sinfonia 1.9.7 Ban-Santander\Facturacion\bin\Debug\PdfiumViewer.dll
+C:\Sinfonia 1.9.7 Ban-Santander\Facturacion\bin\Debug\Profact.TimbraCFDI.dll
+C:\Sinfonia 1.9.7 Ban-Santander\Facturacion\bin\Debug\Repositorio.dll
+C:\Sinfonia 1.9.7 Ban-Santander\Facturacion\bin\Debug\RestSharp.dll
+C:\Sinfonia 1.9.7 Ban-Santander\Facturacion\bin\Debug\System.Buffers.dll
+C:\Sinfonia 1.9.7 Ban-Santander\Facturacion\bin\Debug\System.Memory.dll
+C:\Sinfonia 1.9.7 Ban-Santander\Facturacion\bin\Debug\System.Numerics.Vectors.dll
+C:\Sinfonia 1.9.7 Ban-Santander\Facturacion\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Sinfonia 1.9.7 Ban-Santander\Facturacion\bin\Debug\System.Text.Encodings.Web.dll
+C:\Sinfonia 1.9.7 Ban-Santander\Facturacion\bin\Debug\System.Text.Json.dll
+C:\Sinfonia 1.9.7 Ban-Santander\Facturacion\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Sinfonia 1.9.7 Ban-Santander\Facturacion\bin\Debug\System.ValueTuple.dll
+C:\Sinfonia 1.9.7 Ban-Santander\Facturacion\bin\Debug\DPUruNet.dll
+C:\Sinfonia 1.9.7 Ban-Santander\Facturacion\bin\Debug\RazorEngine.dll
+C:\Sinfonia 1.9.7 Ban-Santander\Facturacion\bin\Debug\Bitacora.dll
+C:\Sinfonia 1.9.7 Ban-Santander\Facturacion\bin\Debug\System.Web.Razor.dll
+C:\Sinfonia 1.9.7 Ban-Santander\Facturacion\bin\Debug\log4net.dll
+C:\Sinfonia 1.9.7 Ban-Santander\Facturacion\bin\Debug\Core.pdb
+C:\Sinfonia 1.9.7 Ban-Santander\Facturacion\bin\Debug\GenerarFacturaPDF.pdb
+C:\Sinfonia 1.9.7 Ban-Santander\Facturacion\bin\Debug\Repositorio.pdb
+C:\Sinfonia 1.9.7 Ban-Santander\Facturacion\bin\Debug\itextsharp.xml
+C:\Sinfonia 1.9.7 Ban-Santander\Facturacion\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Sinfonia 1.9.7 Ban-Santander\Facturacion\bin\Debug\PdfiumViewer.xml
+C:\Sinfonia 1.9.7 Ban-Santander\Facturacion\bin\Debug\RestSharp.xml
+C:\Sinfonia 1.9.7 Ban-Santander\Facturacion\bin\Debug\System.Buffers.xml
+C:\Sinfonia 1.9.7 Ban-Santander\Facturacion\bin\Debug\System.Memory.xml
+C:\Sinfonia 1.9.7 Ban-Santander\Facturacion\bin\Debug\System.Numerics.Vectors.xml
+C:\Sinfonia 1.9.7 Ban-Santander\Facturacion\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Sinfonia 1.9.7 Ban-Santander\Facturacion\bin\Debug\System.Text.Encodings.Web.xml
+C:\Sinfonia 1.9.7 Ban-Santander\Facturacion\bin\Debug\System.Text.Json.xml
+C:\Sinfonia 1.9.7 Ban-Santander\Facturacion\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Sinfonia 1.9.7 Ban-Santander\Facturacion\bin\Debug\System.ValueTuple.xml
+C:\Sinfonia 1.9.7 Ban-Santander\Facturacion\bin\Debug\Bitacora.pdb
+C:\Sinfonia 1.9.7 Ban-Santander\Facturacion\bin\Debug\Bitacora.dll.config
+C:\Sinfonia 1.9.7 Ban-Santander\Facturacion\bin\Debug\log4net.xml
+C:\Sinfonia 1.9.7 Ban-Santander\Facturacion\bin\Debug\nl\PdfiumViewer.resources.dll
+C:\Sinfonia 1.9.7 Ban-Santander\Facturacion\obj\Debug\Facturacion.csproj.AssemblyReference.cache
+C:\Sinfonia 1.9.7 Ban-Santander\Facturacion\obj\Debug\Facturacion.BuscarCliente.resources
+C:\Sinfonia 1.9.7 Ban-Santander\Facturacion\obj\Debug\Facturacion.FacturacionGlobal3.resources
+C:\Sinfonia 1.9.7 Ban-Santander\Facturacion\obj\Debug\Facturacion.FacturacionGlobal2.resources
+C:\Sinfonia 1.9.7 Ban-Santander\Facturacion\obj\Debug\Facturacion.FacturacionGlobal4.resources
+C:\Sinfonia 1.9.7 Ban-Santander\Facturacion\obj\Debug\Facturacion.SustituirFactura.resources
+C:\Sinfonia 1.9.7 Ban-Santander\Facturacion\obj\Debug\Facturacion.FacturarVenta4.resources
+C:\Sinfonia 1.9.7 Ban-Santander\Facturacion\obj\Debug\Facturacion.NotaGlobal.resources
+C:\Sinfonia 1.9.7 Ban-Santander\Facturacion\obj\Debug\Facturacion.NotaVenta.resources
+C:\Sinfonia 1.9.7 Ban-Santander\Facturacion\obj\Debug\Facturacion.FrmRegistrarEmisor.resources
+C:\Sinfonia 1.9.7 Ban-Santander\Facturacion\obj\Debug\Facturacion.ReporteFacturas.resources
+C:\Sinfonia 1.9.7 Ban-Santander\Facturacion\obj\Debug\Facturacion.Properties.Resources.resources
+C:\Sinfonia 1.9.7 Ban-Santander\Facturacion\obj\Debug\Facturacion.ReporteNotas.resources
+C:\Sinfonia 1.9.7 Ban-Santander\Facturacion\obj\Debug\Facturacion.WFFacturacionGlobalNueva.resources
+C:\Sinfonia 1.9.7 Ban-Santander\Facturacion\obj\Debug\Facturacion.csproj.GenerateResource.cache
+C:\Sinfonia 1.9.7 Ban-Santander\Facturacion\obj\Debug\Facturacion.csproj.CoreCompileInputs.cache
+C:\Sinfonia 1.9.7 Ban-Santander\Facturacion\obj\Debug\Facturacion.dll
+C:\Sinfonia 1.9.7 Ban-Santander\Facturacion\obj\Debug\Facturacion.pdb
+C:\Sinfonia 1.9.7 Ban-Santander\Facturacion\obj\Debug\Facturacion.CartaPorte.FormDetalles.resources
+C:\Sinfonia 1.9.7 Ban-Santander\Facturacion\obj\Debug\Facturacion.ReporteCartaPorte.resources
+C:\Sinfonia 1.9.7 Ban-Santander\Facturacion\obj\Debug\Facturac.6B4EAF40.Up2Date

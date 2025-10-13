@@ -1,0 +1,341 @@
+C:\Users\Carolina Franco\Documents\Visual Studio 2013\Projects\CV-Sinfonia\Facturas\bin\Debug\Facturas.dll.config
+C:\Users\Carolina Franco\Documents\Visual Studio 2013\Projects\CV-Sinfonia\Facturas\bin\Debug\Facturas.dll
+C:\Users\Carolina Franco\Documents\Visual Studio 2013\Projects\CV-Sinfonia\Facturas\bin\Debug\Facturas.pdb
+C:\Users\Carolina Franco\Documents\Visual Studio 2013\Projects\CV-Sinfonia\Facturas\bin\Debug\BouncyCastle.Crypto.dll
+C:\Users\Carolina Franco\Documents\Visual Studio 2013\Projects\CV-Sinfonia\Facturas\bin\Debug\cadenaoriginal_33.dll
+C:\Users\Carolina Franco\Documents\Visual Studio 2013\Projects\CV-Sinfonia\Facturas\bin\Debug\Core.dll
+C:\Users\Carolina Franco\Documents\Visual Studio 2013\Projects\CV-Sinfonia\Facturas\bin\Debug\detallista.dll
+C:\Users\Carolina Franco\Documents\Visual Studio 2013\Projects\CV-Sinfonia\Facturas\bin\Debug\detallistaP.dll
+C:\Users\Carolina Franco\Documents\Visual Studio 2013\Projects\CV-Sinfonia\Facturas\bin\Debug\DLLIntegral33_Comercial.dll
+C:\Users\Carolina Franco\Documents\Visual Studio 2013\Projects\CV-Sinfonia\Facturas\bin\Debug\Newtonsoft.Json.dll
+C:\Users\Carolina Franco\Documents\Visual Studio 2013\Projects\CV-Sinfonia\Facturas\bin\Debug\Core.pdb
+C:\Users\Carolina Franco\Documents\Visual Studio 2013\Projects\CV-Sinfonia\Facturas\bin\Debug\Newtonsoft.Json.pdb
+C:\Users\Carolina Franco\Documents\Visual Studio 2013\Projects\CV-Sinfonia\Facturas\bin\Debug\Newtonsoft.Json.xml
+C:\Users\Carolina Franco\Documents\Visual Studio 2013\Projects\CV-Sinfonia\Facturas\obj\Debug\Facturas.csprojResolveAssemblyReference.cache
+C:\Users\Carolina Franco\Documents\Visual Studio 2013\Projects\CV-Sinfonia\Facturas\obj\Debug\Facturas.dll
+C:\Users\Carolina Franco\Documents\Visual Studio 2013\Projects\CV-Sinfonia\Facturas\obj\Debug\Facturas.pdb
+D:\SInfonia\Codigo\CV-Sinfonia\Facturas\bin\Debug\Facturas.dll.config
+D:\SInfonia\Codigo\CV-Sinfonia\Facturas\bin\Debug\Facturas.dll
+D:\SInfonia\Codigo\CV-Sinfonia\Facturas\bin\Debug\Facturas.pdb
+D:\SInfonia\Codigo\CV-Sinfonia\Facturas\bin\Debug\BouncyCastle.Crypto.dll
+D:\SInfonia\Codigo\CV-Sinfonia\Facturas\bin\Debug\cadenaoriginal_33.dll
+D:\SInfonia\Codigo\CV-Sinfonia\Facturas\bin\Debug\Core.dll
+D:\SInfonia\Codigo\CV-Sinfonia\Facturas\bin\Debug\detallista.dll
+D:\SInfonia\Codigo\CV-Sinfonia\Facturas\bin\Debug\detallistaP.dll
+D:\SInfonia\Codigo\CV-Sinfonia\Facturas\bin\Debug\DLLIntegral33_Comercial.dll
+D:\SInfonia\Codigo\CV-Sinfonia\Facturas\bin\Debug\Newtonsoft.Json.dll
+D:\SInfonia\Codigo\CV-Sinfonia\Facturas\bin\Debug\DPUruNet.dll
+D:\SInfonia\Codigo\CV-Sinfonia\Facturas\bin\Debug\Core.pdb
+D:\SInfonia\Codigo\CV-Sinfonia\Facturas\bin\Debug\Newtonsoft.Json.pdb
+D:\SInfonia\Codigo\CV-Sinfonia\Facturas\bin\Debug\Newtonsoft.Json.xml
+D:\SInfonia\Codigo\CV-Sinfonia\Facturas\obj\Debug\Facturas.csprojResolveAssemblyReference.cache
+D:\SInfonia\Codigo\CV-Sinfonia\Facturas\obj\Debug\Facturas.dll
+D:\SInfonia\Codigo\CV-Sinfonia\Facturas\obj\Debug\Facturas.pdb
+D:\Codigo_Sinfonia\Facturas\bin\Debug\Facturas.dll.config
+D:\Codigo_Sinfonia\Facturas\bin\Debug\Facturas.dll
+D:\Codigo_Sinfonia\Facturas\bin\Debug\Facturas.pdb
+D:\Codigo_Sinfonia\Facturas\bin\Debug\BouncyCastle.Crypto.dll
+D:\Codigo_Sinfonia\Facturas\bin\Debug\cadenaoriginal_33.dll
+D:\Codigo_Sinfonia\Facturas\bin\Debug\Core.dll
+D:\Codigo_Sinfonia\Facturas\bin\Debug\detallista.dll
+D:\Codigo_Sinfonia\Facturas\bin\Debug\detallistaP.dll
+D:\Codigo_Sinfonia\Facturas\bin\Debug\DLLIntegral33_Comercial.dll
+D:\Codigo_Sinfonia\Facturas\bin\Debug\Newtonsoft.Json.dll
+D:\Codigo_Sinfonia\Facturas\bin\Debug\DPUruNet.dll
+D:\Codigo_Sinfonia\Facturas\bin\Debug\Core.pdb
+D:\Codigo_Sinfonia\Facturas\bin\Debug\Newtonsoft.Json.pdb
+D:\Codigo_Sinfonia\Facturas\bin\Debug\Newtonsoft.Json.xml
+D:\Codigo_Sinfonia\Facturas\obj\Debug\Facturas.csprojResolveAssemblyReference.cache
+D:\Codigo_Sinfonia\Facturas\obj\Debug\Facturas.dll
+D:\Codigo_Sinfonia\Facturas\obj\Debug\Facturas.pdb
+D:\Sinfonia\Facturas\bin\Debug\Facturas.dll.config
+D:\Sinfonia\Facturas\bin\Debug\Facturas.dll
+D:\Sinfonia\Facturas\bin\Debug\Facturas.pdb
+D:\Sinfonia\Facturas\bin\Debug\BouncyCastle.Crypto.dll
+D:\Sinfonia\Facturas\bin\Debug\cadenaoriginal_33.dll
+D:\Sinfonia\Facturas\bin\Debug\Core.dll
+D:\Sinfonia\Facturas\bin\Debug\detallista.dll
+D:\Sinfonia\Facturas\bin\Debug\detallistaP.dll
+D:\Sinfonia\Facturas\bin\Debug\DLLIntegral33_Comercial.dll
+D:\Sinfonia\Facturas\bin\Debug\Newtonsoft.Json.dll
+D:\Sinfonia\Facturas\bin\Debug\DPUruNet.dll
+D:\Sinfonia\Facturas\bin\Debug\Core.pdb
+D:\Sinfonia\Facturas\bin\Debug\Newtonsoft.Json.pdb
+D:\Sinfonia\Facturas\bin\Debug\Newtonsoft.Json.xml
+D:\Sinfonia\Facturas\obj\Debug\Facturas.csprojResolveAssemblyReference.cache
+D:\Sinfonia\Facturas\obj\Debug\Facturas.dll
+D:\Sinfonia\Facturas\obj\Debug\Facturas.pdb
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Facturas\bin\Debug\Facturas.dll.config
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Facturas\bin\Debug\Facturas.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Facturas\bin\Debug\Facturas.pdb
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Facturas\bin\Debug\BouncyCastle.Crypto.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Facturas\bin\Debug\cadenaoriginal_33.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Facturas\bin\Debug\Core.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Facturas\bin\Debug\detallista.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Facturas\bin\Debug\detallistaP.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Facturas\bin\Debug\DLLIntegral33_Comercial.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Facturas\bin\Debug\Newtonsoft.Json.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Facturas\bin\Debug\DPUruNet.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Facturas\bin\Debug\Core.pdb
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Facturas\bin\Debug\Newtonsoft.Json.pdb
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Facturas\bin\Debug\Newtonsoft.Json.xml
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Facturas\obj\Debug\Facturas.csprojResolveAssemblyReference.cache
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Facturas\obj\Debug\Facturas.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Facturas\obj\Debug\Facturas.pdb
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Facturas\bin\Debug\Facturas.dll.config
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Facturas\bin\Debug\Facturas.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Facturas\bin\Debug\Facturas.pdb
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Facturas\bin\Debug\BouncyCastle.Crypto.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Facturas\bin\Debug\cadenaoriginal_33.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Facturas\bin\Debug\Core.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Facturas\bin\Debug\detallista.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Facturas\bin\Debug\detallistaP.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Facturas\bin\Debug\DLLIntegral33_Comercial.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Facturas\bin\Debug\Newtonsoft.Json.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Facturas\bin\Debug\DPUruNet.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Facturas\bin\Debug\Core.pdb
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Facturas\bin\Debug\Newtonsoft.Json.pdb
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Facturas\bin\Debug\Newtonsoft.Json.xml
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Facturas\obj\Debug\Facturas.csprojResolveAssemblyReference.cache
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Facturas\obj\Debug\Facturas.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Facturas\obj\Debug\Facturas.pdb
+C:\Source\Sinfonia_Antes Modificaciones\Facturas\bin\Debug\Facturas.dll.config
+C:\Source\Sinfonia_Antes Modificaciones\Facturas\bin\Debug\Facturas.dll
+C:\Source\Sinfonia_Antes Modificaciones\Facturas\bin\Debug\Facturas.pdb
+C:\Source\Sinfonia_Antes Modificaciones\Facturas\bin\Debug\BouncyCastle.Crypto.dll
+C:\Source\Sinfonia_Antes Modificaciones\Facturas\bin\Debug\cadenaoriginal_33.dll
+C:\Source\Sinfonia_Antes Modificaciones\Facturas\bin\Debug\Core.dll
+C:\Source\Sinfonia_Antes Modificaciones\Facturas\bin\Debug\detallista.dll
+C:\Source\Sinfonia_Antes Modificaciones\Facturas\bin\Debug\detallistaP.dll
+C:\Source\Sinfonia_Antes Modificaciones\Facturas\bin\Debug\DLLIntegral33_Comercial.dll
+C:\Source\Sinfonia_Antes Modificaciones\Facturas\bin\Debug\Newtonsoft.Json.dll
+C:\Source\Sinfonia_Antes Modificaciones\Facturas\bin\Debug\DPUruNet.dll
+C:\Source\Sinfonia_Antes Modificaciones\Facturas\bin\Debug\Core.pdb
+C:\Source\Sinfonia_Antes Modificaciones\Facturas\bin\Debug\DLLIntegral33_Comercial.dll.config
+C:\Source\Sinfonia_Antes Modificaciones\Facturas\bin\Debug\Newtonsoft.Json.pdb
+C:\Source\Sinfonia_Antes Modificaciones\Facturas\bin\Debug\Newtonsoft.Json.xml
+C:\Source\Sinfonia_Antes Modificaciones\Facturas\obj\Debug\Facturas.csproj.AssemblyReference.cache
+C:\Source\Sinfonia_Antes Modificaciones\Facturas\obj\Debug\Facturas.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia_Antes Modificaciones\Facturas\obj\Debug\Facturas.csproj.CopyComplete
+C:\Source\Sinfonia_Antes Modificaciones\Facturas\obj\Debug\Facturas.dll
+C:\Source\Sinfonia_Antes Modificaciones\Facturas\obj\Debug\Facturas.pdb
+C:\Source\Sinfonia 1.8.2\Facturas\bin\Debug\Facturas.dll.config
+C:\Source\Sinfonia 1.8.2\Facturas\bin\Debug\Facturas.dll
+C:\Source\Sinfonia 1.8.2\Facturas\bin\Debug\Facturas.pdb
+C:\Source\Sinfonia 1.8.2\Facturas\bin\Debug\BouncyCastle.Crypto.dll
+C:\Source\Sinfonia 1.8.2\Facturas\bin\Debug\cadenaoriginal_33.dll
+C:\Source\Sinfonia 1.8.2\Facturas\bin\Debug\Core.dll
+C:\Source\Sinfonia 1.8.2\Facturas\bin\Debug\detallista.dll
+C:\Source\Sinfonia 1.8.2\Facturas\bin\Debug\detallistaP.dll
+C:\Source\Sinfonia 1.8.2\Facturas\bin\Debug\DLLIntegral33_Comercial.dll
+C:\Source\Sinfonia 1.8.2\Facturas\bin\Debug\Newtonsoft.Json.dll
+C:\Source\Sinfonia 1.8.2\Facturas\bin\Debug\DPUruNet.dll
+C:\Source\Sinfonia 1.8.2\Facturas\bin\Debug\Core.pdb
+C:\Source\Sinfonia 1.8.2\Facturas\bin\Debug\DLLIntegral33_Comercial.dll.config
+C:\Source\Sinfonia 1.8.2\Facturas\bin\Debug\Newtonsoft.Json.pdb
+C:\Source\Sinfonia 1.8.2\Facturas\bin\Debug\Newtonsoft.Json.xml
+C:\Source\Sinfonia 1.8.2\Facturas\obj\Debug\Facturas.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.8.2\Facturas\obj\Debug\Facturas.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.8.2\Facturas\obj\Debug\Facturas.csproj.CopyComplete
+C:\Source\Sinfonia 1.8.2\Facturas\obj\Debug\Facturas.dll
+C:\Source\Sinfonia 1.8.2\Facturas\obj\Debug\Facturas.pdb
+C:\Source\Sinfonia 1.8.3 Modificado\Facturas\bin\Debug\Facturas.dll.config
+C:\Source\Sinfonia 1.8.3 Modificado\Facturas\bin\Debug\Facturas.dll
+C:\Source\Sinfonia 1.8.3 Modificado\Facturas\bin\Debug\Facturas.pdb
+C:\Source\Sinfonia 1.8.3 Modificado\Facturas\bin\Debug\BouncyCastle.Crypto.dll
+C:\Source\Sinfonia 1.8.3 Modificado\Facturas\bin\Debug\cadenaoriginal_33.dll
+C:\Source\Sinfonia 1.8.3 Modificado\Facturas\bin\Debug\Core.dll
+C:\Source\Sinfonia 1.8.3 Modificado\Facturas\bin\Debug\detallista.dll
+C:\Source\Sinfonia 1.8.3 Modificado\Facturas\bin\Debug\detallistaP.dll
+C:\Source\Sinfonia 1.8.3 Modificado\Facturas\bin\Debug\DLLIntegral33_Comercial.dll
+C:\Source\Sinfonia 1.8.3 Modificado\Facturas\bin\Debug\Newtonsoft.Json.dll
+C:\Source\Sinfonia 1.8.3 Modificado\Facturas\bin\Debug\DPUruNet.dll
+C:\Source\Sinfonia 1.8.3 Modificado\Facturas\bin\Debug\Core.pdb
+C:\Source\Sinfonia 1.8.3 Modificado\Facturas\bin\Debug\DLLIntegral33_Comercial.dll.config
+C:\Source\Sinfonia 1.8.3 Modificado\Facturas\bin\Debug\Newtonsoft.Json.pdb
+C:\Source\Sinfonia 1.8.3 Modificado\Facturas\bin\Debug\Newtonsoft.Json.xml
+C:\Source\Sinfonia 1.8.3 Modificado\Facturas\obj\Debug\Facturas.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.8.3 Modificado\Facturas\obj\Debug\Facturas.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.8.3 Modificado\Facturas\obj\Debug\Facturas.csproj.CopyComplete
+C:\Source\Sinfonia 1.8.3 Modificado\Facturas\obj\Debug\Facturas.dll
+C:\Source\Sinfonia 1.8.3 Modificado\Facturas\obj\Debug\Facturas.pdb
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Facturas\bin\Debug\Facturas.dll.config
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Facturas\bin\Debug\Facturas.dll
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Facturas\bin\Debug\Facturas.pdb
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Facturas\bin\Debug\BouncyCastle.Crypto.dll
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Facturas\bin\Debug\cadenaoriginal_33.dll
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Facturas\bin\Debug\Core.dll
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Facturas\bin\Debug\detallista.dll
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Facturas\bin\Debug\detallistaP.dll
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Facturas\bin\Debug\DLLIntegral33_Comercial.dll
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Facturas\bin\Debug\Newtonsoft.Json.dll
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Facturas\bin\Debug\DPUruNet.dll
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Facturas\bin\Debug\Core.pdb
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Facturas\bin\Debug\DLLIntegral33_Comercial.dll.config
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Facturas\bin\Debug\Newtonsoft.Json.pdb
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Facturas\bin\Debug\Newtonsoft.Json.xml
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Facturas\obj\Debug\Facturas.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Facturas\obj\Debug\Facturas.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Facturas\obj\Debug\Facturas.csproj.CopyComplete
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Facturas\obj\Debug\Facturas.dll
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Facturas\obj\Debug\Facturas.pdb
+C:\Source\Sinfonia 1.8.4 ACTUAL\Facturas\bin\Debug\Facturas.dll.config
+C:\Source\Sinfonia 1.8.4 ACTUAL\Facturas\bin\Debug\Facturas.dll
+C:\Source\Sinfonia 1.8.4 ACTUAL\Facturas\bin\Debug\Facturas.pdb
+C:\Source\Sinfonia 1.8.4 ACTUAL\Facturas\bin\Debug\BouncyCastle.Crypto.dll
+C:\Source\Sinfonia 1.8.4 ACTUAL\Facturas\bin\Debug\cadenaoriginal_33.dll
+C:\Source\Sinfonia 1.8.4 ACTUAL\Facturas\bin\Debug\Core.dll
+C:\Source\Sinfonia 1.8.4 ACTUAL\Facturas\bin\Debug\detallista.dll
+C:\Source\Sinfonia 1.8.4 ACTUAL\Facturas\bin\Debug\detallistaP.dll
+C:\Source\Sinfonia 1.8.4 ACTUAL\Facturas\bin\Debug\DLLIntegral33_Comercial.dll
+C:\Source\Sinfonia 1.8.4 ACTUAL\Facturas\bin\Debug\Newtonsoft.Json.dll
+C:\Source\Sinfonia 1.8.4 ACTUAL\Facturas\bin\Debug\DPUruNet.dll
+C:\Source\Sinfonia 1.8.4 ACTUAL\Facturas\bin\Debug\Core.pdb
+C:\Source\Sinfonia 1.8.4 ACTUAL\Facturas\bin\Debug\DLLIntegral33_Comercial.dll.config
+C:\Source\Sinfonia 1.8.4 ACTUAL\Facturas\bin\Debug\Newtonsoft.Json.pdb
+C:\Source\Sinfonia 1.8.4 ACTUAL\Facturas\bin\Debug\Newtonsoft.Json.xml
+C:\Source\Sinfonia 1.8.4 ACTUAL\Facturas\obj\Debug\Facturas.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.8.4 ACTUAL\Facturas\obj\Debug\Facturas.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.8.4 ACTUAL\Facturas\obj\Debug\Facturas.csproj.CopyComplete
+C:\Source\Sinfonia 1.8.4 ACTUAL\Facturas\obj\Debug\Facturas.dll
+C:\Source\Sinfonia 1.8.4 ACTUAL\Facturas\obj\Debug\Facturas.pdb
+C:\Source\Sinfonia 1.8.5\Facturas\bin\Debug\Facturas.dll.config
+C:\Source\Sinfonia 1.8.5\Facturas\bin\Debug\Facturas.dll
+C:\Source\Sinfonia 1.8.5\Facturas\bin\Debug\Facturas.pdb
+C:\Source\Sinfonia 1.8.5\Facturas\bin\Debug\BouncyCastle.Crypto.dll
+C:\Source\Sinfonia 1.8.5\Facturas\bin\Debug\cadenaoriginal_33.dll
+C:\Source\Sinfonia 1.8.5\Facturas\bin\Debug\Core.dll
+C:\Source\Sinfonia 1.8.5\Facturas\bin\Debug\detallista.dll
+C:\Source\Sinfonia 1.8.5\Facturas\bin\Debug\detallistaP.dll
+C:\Source\Sinfonia 1.8.5\Facturas\bin\Debug\DLLIntegral33_Comercial.dll
+C:\Source\Sinfonia 1.8.5\Facturas\bin\Debug\Newtonsoft.Json.dll
+C:\Source\Sinfonia 1.8.5\Facturas\bin\Debug\DPUruNet.dll
+C:\Source\Sinfonia 1.8.5\Facturas\bin\Debug\Core.pdb
+C:\Source\Sinfonia 1.8.5\Facturas\bin\Debug\DLLIntegral33_Comercial.dll.config
+C:\Source\Sinfonia 1.8.5\Facturas\bin\Debug\Newtonsoft.Json.pdb
+C:\Source\Sinfonia 1.8.5\Facturas\bin\Debug\Newtonsoft.Json.xml
+C:\Source\Sinfonia 1.8.5\Facturas\obj\Debug\Facturas.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.8.5\Facturas\obj\Debug\Facturas.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.8.5\Facturas\obj\Debug\Facturas.csproj.CopyComplete
+C:\Source\Sinfonia 1.8.5\Facturas\obj\Debug\Facturas.dll
+C:\Source\Sinfonia 1.8.5\Facturas\obj\Debug\Facturas.pdb
+C:\Source\Sinfonia 1.9 Original\Facturas\bin\Debug\Facturas.dll.config
+C:\Source\Sinfonia 1.9 Original\Facturas\bin\Debug\Facturas.dll
+C:\Source\Sinfonia 1.9 Original\Facturas\bin\Debug\Facturas.pdb
+C:\Source\Sinfonia 1.9 Original\Facturas\bin\Debug\BouncyCastle.Crypto.dll
+C:\Source\Sinfonia 1.9 Original\Facturas\bin\Debug\cadenaoriginal_33.dll
+C:\Source\Sinfonia 1.9 Original\Facturas\bin\Debug\Core.dll
+C:\Source\Sinfonia 1.9 Original\Facturas\bin\Debug\detallista.dll
+C:\Source\Sinfonia 1.9 Original\Facturas\bin\Debug\detallistaP.dll
+C:\Source\Sinfonia 1.9 Original\Facturas\bin\Debug\DLLIntegral33_Comercial.dll
+C:\Source\Sinfonia 1.9 Original\Facturas\bin\Debug\Newtonsoft.Json.dll
+C:\Source\Sinfonia 1.9 Original\Facturas\bin\Debug\DPUruNet.dll
+C:\Source\Sinfonia 1.9 Original\Facturas\bin\Debug\Core.pdb
+C:\Source\Sinfonia 1.9 Original\Facturas\bin\Debug\DLLIntegral33_Comercial.dll.config
+C:\Source\Sinfonia 1.9 Original\Facturas\bin\Debug\Newtonsoft.Json.pdb
+C:\Source\Sinfonia 1.9 Original\Facturas\bin\Debug\Newtonsoft.Json.xml
+C:\Source\Sinfonia 1.9 Original\Facturas\obj\Debug\Facturas.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.9 Original\Facturas\obj\Debug\Facturas.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.9 Original\Facturas\obj\Debug\Facturas.csproj.CopyComplete
+C:\Source\Sinfonia 1.9 Original\Facturas\obj\Debug\Facturas.dll
+C:\Source\Sinfonia 1.9 Original\Facturas\obj\Debug\Facturas.pdb
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Facturas\bin\Debug\Facturas.dll.config
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Facturas\bin\Debug\Facturas.dll
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Facturas\bin\Debug\Facturas.pdb
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Facturas\bin\Debug\BouncyCastle.Crypto.dll
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Facturas\bin\Debug\cadenaoriginal_33.dll
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Facturas\bin\Debug\Core.dll
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Facturas\bin\Debug\detallista.dll
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Facturas\bin\Debug\detallistaP.dll
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Facturas\bin\Debug\DLLIntegral33_Comercial.dll
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Facturas\bin\Debug\Newtonsoft.Json.dll
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Facturas\bin\Debug\DPUruNet.dll
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Facturas\bin\Debug\Core.pdb
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Facturas\bin\Debug\DLLIntegral33_Comercial.dll.config
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Facturas\bin\Debug\Newtonsoft.Json.pdb
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Facturas\bin\Debug\Newtonsoft.Json.xml
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Facturas\obj\Debug\Facturas.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Facturas\obj\Debug\Facturas.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Facturas\obj\Debug\Facturas.csproj.CopyComplete
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Facturas\obj\Debug\Facturas.dll
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Facturas\obj\Debug\Facturas.pdb
+C:\Source\Sinfonia 1.9.4_SANTANDER\Facturas\bin\Debug\Facturas.dll.config
+C:\Source\Sinfonia 1.9.4_SANTANDER\Facturas\bin\Debug\Facturas.dll
+C:\Source\Sinfonia 1.9.4_SANTANDER\Facturas\bin\Debug\Facturas.pdb
+C:\Source\Sinfonia 1.9.4_SANTANDER\Facturas\bin\Debug\BouncyCastle.Crypto.dll
+C:\Source\Sinfonia 1.9.4_SANTANDER\Facturas\bin\Debug\cadenaoriginal_33.dll
+C:\Source\Sinfonia 1.9.4_SANTANDER\Facturas\bin\Debug\Core.dll
+C:\Source\Sinfonia 1.9.4_SANTANDER\Facturas\bin\Debug\detallista.dll
+C:\Source\Sinfonia 1.9.4_SANTANDER\Facturas\bin\Debug\detallistaP.dll
+C:\Source\Sinfonia 1.9.4_SANTANDER\Facturas\bin\Debug\DLLIntegral33_Comercial.dll
+C:\Source\Sinfonia 1.9.4_SANTANDER\Facturas\bin\Debug\Newtonsoft.Json.dll
+C:\Source\Sinfonia 1.9.4_SANTANDER\Facturas\bin\Debug\DPUruNet.dll
+C:\Source\Sinfonia 1.9.4_SANTANDER\Facturas\bin\Debug\Core.pdb
+C:\Source\Sinfonia 1.9.4_SANTANDER\Facturas\bin\Debug\DLLIntegral33_Comercial.dll.config
+C:\Source\Sinfonia 1.9.4_SANTANDER\Facturas\bin\Debug\Newtonsoft.Json.pdb
+C:\Source\Sinfonia 1.9.4_SANTANDER\Facturas\bin\Debug\Newtonsoft.Json.xml
+C:\Source\Sinfonia 1.9.4_SANTANDER\Facturas\obj\Debug\Facturas.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.9.4_SANTANDER\Facturas\obj\Debug\Facturas.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.9.4_SANTANDER\Facturas\obj\Debug\Facturas.csproj.CopyComplete
+C:\Source\Sinfonia 1.9.4_SANTANDER\Facturas\obj\Debug\Facturas.dll
+C:\Source\Sinfonia 1.9.4_SANTANDER\Facturas\obj\Debug\Facturas.pdb
+C:\Source\Sinfonia 1.9.6\Facturas\bin\Debug\Facturas.dll.config
+C:\Source\Sinfonia 1.9.6\Facturas\bin\Debug\Facturas.dll
+C:\Source\Sinfonia 1.9.6\Facturas\bin\Debug\Facturas.pdb
+C:\Source\Sinfonia 1.9.6\Facturas\bin\Debug\BouncyCastle.Crypto.dll
+C:\Source\Sinfonia 1.9.6\Facturas\bin\Debug\cadenaoriginal_33.dll
+C:\Source\Sinfonia 1.9.6\Facturas\bin\Debug\Core.dll
+C:\Source\Sinfonia 1.9.6\Facturas\bin\Debug\detallista.dll
+C:\Source\Sinfonia 1.9.6\Facturas\bin\Debug\detallistaP.dll
+C:\Source\Sinfonia 1.9.6\Facturas\bin\Debug\DLLIntegral33_Comercial.dll
+C:\Source\Sinfonia 1.9.6\Facturas\bin\Debug\Newtonsoft.Json.dll
+C:\Source\Sinfonia 1.9.6\Facturas\bin\Debug\DPUruNet.dll
+C:\Source\Sinfonia 1.9.6\Facturas\bin\Debug\Core.pdb
+C:\Source\Sinfonia 1.9.6\Facturas\bin\Debug\DLLIntegral33_Comercial.dll.config
+C:\Source\Sinfonia 1.9.6\Facturas\bin\Debug\Newtonsoft.Json.pdb
+C:\Source\Sinfonia 1.9.6\Facturas\bin\Debug\Newtonsoft.Json.xml
+C:\Source\Sinfonia 1.9.6\Facturas\obj\Debug\Facturas.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.9.6\Facturas\obj\Debug\Facturas.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.9.6\Facturas\obj\Debug\Facturas.csproj.CopyComplete
+C:\Source\Sinfonia 1.9.6\Facturas\obj\Debug\Facturas.dll
+C:\Source\Sinfonia 1.9.6\Facturas\obj\Debug\Facturas.pdb
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Facturas\bin\Debug\Facturas.dll.config
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Facturas\bin\Debug\Facturas.dll
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Facturas\bin\Debug\Facturas.pdb
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Facturas\bin\Debug\BouncyCastle.Crypto.dll
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Facturas\bin\Debug\cadenaoriginal_33.dll
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Facturas\bin\Debug\Core.dll
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Facturas\bin\Debug\detallista.dll
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Facturas\bin\Debug\detallistaP.dll
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Facturas\bin\Debug\DLLIntegral33_Comercial.dll
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Facturas\bin\Debug\Newtonsoft.Json.dll
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Facturas\bin\Debug\DPUruNet.dll
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Facturas\bin\Debug\Core.pdb
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Facturas\bin\Debug\DLLIntegral33_Comercial.dll.config
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Facturas\bin\Debug\Newtonsoft.Json.pdb
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Facturas\bin\Debug\Newtonsoft.Json.xml
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Facturas\obj\Debug\Facturas.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Facturas\obj\Debug\Facturas.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Facturas\obj\Debug\Facturas.csproj.CopyComplete
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Facturas\obj\Debug\Facturas.dll
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Facturas\obj\Debug\Facturas.pdb
+C:\Sinfonia 1.9.7 Ban-Santander\Facturas\bin\Debug\Facturas.dll.config
+C:\Sinfonia 1.9.7 Ban-Santander\Facturas\bin\Debug\Facturas.dll
+C:\Sinfonia 1.9.7 Ban-Santander\Facturas\bin\Debug\Facturas.pdb
+C:\Sinfonia 1.9.7 Ban-Santander\Facturas\bin\Debug\BouncyCastle.Crypto.dll
+C:\Sinfonia 1.9.7 Ban-Santander\Facturas\bin\Debug\cadenaoriginal_33.dll
+C:\Sinfonia 1.9.7 Ban-Santander\Facturas\bin\Debug\Core.dll
+C:\Sinfonia 1.9.7 Ban-Santander\Facturas\bin\Debug\detallista.dll
+C:\Sinfonia 1.9.7 Ban-Santander\Facturas\bin\Debug\detallistaP.dll
+C:\Sinfonia 1.9.7 Ban-Santander\Facturas\bin\Debug\DLLIntegral33_Comercial.dll
+C:\Sinfonia 1.9.7 Ban-Santander\Facturas\bin\Debug\Newtonsoft.Json.dll
+C:\Sinfonia 1.9.7 Ban-Santander\Facturas\bin\Debug\DPUruNet.dll
+C:\Sinfonia 1.9.7 Ban-Santander\Facturas\bin\Debug\Core.pdb
+C:\Sinfonia 1.9.7 Ban-Santander\Facturas\bin\Debug\DLLIntegral33_Comercial.dll.config
+C:\Sinfonia 1.9.7 Ban-Santander\Facturas\bin\Debug\Newtonsoft.Json.pdb
+C:\Sinfonia 1.9.7 Ban-Santander\Facturas\bin\Debug\Newtonsoft.Json.xml
+C:\Sinfonia 1.9.7 Ban-Santander\Facturas\obj\Debug\Facturas.csproj.AssemblyReference.cache
+C:\Sinfonia 1.9.7 Ban-Santander\Facturas\obj\Debug\Facturas.csproj.CoreCompileInputs.cache
+C:\Sinfonia 1.9.7 Ban-Santander\Facturas\obj\Debug\Facturas.dll
+C:\Sinfonia 1.9.7 Ban-Santander\Facturas\obj\Debug\Facturas.pdb
+C:\Sinfonia 1.9.7 Ban-Santander\Facturas\obj\Debug\Facturas.csproj.Up2Date

@@ -1,0 +1,374 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="12.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{5728A326-5562-4EE2-B689-A912C5EB4DF8}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>Reportes</RootNamespace>
+    <AssemblyName>Reportes</AssemblyName>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|x64'">
+    <DebugSymbols>true</DebugSymbols>
+    <OutputPath>bin\x64\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <DebugType>full</DebugType>
+    <PlatformTarget>x64</PlatformTarget>
+    <LangVersion>7.3</LangVersion>
+    <ErrorReport>prompt</ErrorReport>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|x64'">
+    <OutputPath>bin\x64\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <Optimize>true</Optimize>
+    <DebugType>pdbonly</DebugType>
+    <PlatformTarget>x64</PlatformTarget>
+    <LangVersion>7.3</LangVersion>
+    <ErrorReport>prompt</ErrorReport>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="itextsharp">
+      <HintPath>..\packages\iTextSharp.5.5.13\lib\itextsharp.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Office.Interop.Excel, Version=15.0.0.0, Culture=neutral, PublicKeyToken=71e9bce111e9429c, processorArchitecture=MSIL">
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+      <HintPath>..\packages\Microsoft.Office.Interop.Excel.15.0.4795.1000\lib\net20\Microsoft.Office.Interop.Excel.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.Common, Version=12.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.WinForms, Version=12.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL" />
+    <Reference Include="Microsoft.VisualBasic" />
+    <Reference Include="PdfiumViewer, Version=2.13.0.0, Culture=neutral, PublicKeyToken=91e4789cfb0609e0, processorArchitecture=MSIL">
+      <HintPath>..\packages\PdfiumViewer.2.13.0.0\lib\net20\PdfiumViewer.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="PresentationCore" />
+    <Reference Include="PresentationFramework" />
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Runtime.Serialization" />
+    <Reference Include="System.ServiceModel" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Xml" />
+    <Reference Include="WindowsBase" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Bitacora de Proveedores.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Bitacora de Proveedores.Designer.cs">
+      <DependentUpon>Bitacora de Proveedores.cs</DependentUpon>
+    </Compile>
+    <Compile Include="buscarCliente.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="buscarCliente.Designer.cs">
+      <DependentUpon>buscarCliente.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CambioPrecios.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CambioPrecios.Designer.cs">
+      <DependentUpon>CambioPrecios.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Compras.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Compras.Designer.cs">
+      <DependentUpon>Compras.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Conexion.cs" />
+    <Compile Include="Correo.cs" />
+    <Compile Include="DatosCambioPrecio.cs" />
+    <Compile Include="DatosCompras.cs" />
+    <Compile Include="DatosDevCliente.cs" />
+    <Compile Include="DatosExistencias.cs" />
+    <Compile Include="DatosFacturacion.cs" />
+    <Compile Include="DatosGerencial.cs" />
+    <Compile Include="DatosKardex.cs" />
+    <Compile Include="DatosMovAuditores.cs" />
+    <Compile Include="DatosConcurso.cs" />
+    <Compile Include="DatosRecarga.cs" />
+    <Compile Include="DatosRotativo.cs" />
+    <Compile Include="DatosUsuarios.cs" />
+    <Compile Include="DatosVentaUtilidad.cs" />
+    <Compile Include="Sello.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Sello.Designer.cs">
+      <DependentUpon>Sello.cs</DependentUpon>
+    </Compile>
+    <Compile Include="DevolucionCliente.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="DevolucionCliente.Designer.cs">
+      <DependentUpon>DevolucionCliente.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Existencias.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Existencias.Designer.cs">
+      <DependentUpon>Existencias.cs</DependentUpon>
+    </Compile>
+    <Compile Include="facturacionTimbrada.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="facturacionTimbrada.Designer.cs">
+      <DependentUpon>facturacionTimbrada.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FacturacionVenta.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FacturacionVenta.Designer.cs">
+      <DependentUpon>FacturacionVenta.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Gerencial.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Gerencial.Designer.cs">
+      <DependentUpon>Gerencial.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Kardex.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Kardex.Designer.cs">
+      <DependentUpon>Kardex.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Loader.cs" />
+    <Compile Include="MovAuditores.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MovAuditores.Designer.cs">
+      <DependentUpon>MovAuditores.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MovimientosCaja.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MovimientosCaja.Designer.cs">
+      <DependentUpon>MovimientosCaja.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PlantillaFacturaTermica.cs" />
+    <Compile Include="PromocionDetalle.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PromocionDetalle.Designer.cs">
+      <DependentUpon>PromocionDetalle.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Promociones.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Promociones.Designer.cs">
+      <DependentUpon>Promociones.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="PremioConcurso.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PremioConcurso.Designer.cs">
+      <DependentUpon>PremioConcurso.cs</DependentUpon>
+    </Compile>
+    <Compile Include="RecargasTelefonicas.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="RecargasTelefonicas.Designer.cs">
+      <DependentUpon>RecargasTelefonicas.cs</DependentUpon>
+    </Compile>
+    <Compile Include="RotativoCuautla.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="RotativoCuautla.Designer.cs">
+      <DependentUpon>RotativoCuautla.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Rotativo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Rotativo.Designer.cs">
+      <DependentUpon>Rotativo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Usuarios.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Usuarios.Designer.cs">
+      <DependentUpon>Usuarios.cs</DependentUpon>
+    </Compile>
+    <Compile Include="VentaUtilidad.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="VentaUtilidad.Designer.cs">
+      <DependentUpon>VentaUtilidad.cs</DependentUpon>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Bitacora de Proveedores.resx">
+      <DependentUpon>Bitacora de Proveedores.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="buscarCliente.resx">
+      <DependentUpon>buscarCliente.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CambioPrecios.resx">
+      <DependentUpon>CambioPrecios.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MovAuditores - Copia %282%29.rdlc" />
+    <EmbeddedResource Include="MovAuditores.rdlc" />
+    <EmbeddedResource Include="Report1.rdlc" />
+    <EmbeddedResource Include="Rotativo1.rdlc" />
+    <EmbeddedResource Include="Sello.resx">
+      <DependentUpon>Sello.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SelloOrdenCompra3.rdlc" />
+    <EmbeddedResource Include="SelloOrdenCompra5.rdlc" />
+    <EmbeddedResource Include="SelloOrdenCompra4.rdlc" />
+    <EmbeddedResource Include="SelloOrdenCompra2.rdlc" />
+    <EmbeddedResource Include="SelloOrdenCompra.rdlc" />
+    <EmbeddedResource Include="Compras.resx">
+      <DependentUpon>Compras.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="DevolucionCliente.resx">
+      <DependentUpon>DevolucionCliente.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Existencias.rdlc" />
+    <EmbeddedResource Include="Existencias.resx">
+      <DependentUpon>Existencias.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="facturacionTimbrada.resx">
+      <DependentUpon>facturacionTimbrada.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FacturacionVenta.resx">
+      <DependentUpon>FacturacionVenta.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Gerencial.resx">
+      <DependentUpon>Gerencial.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Kardex.resx">
+      <DependentUpon>Kardex.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MovAuditores.resx">
+      <DependentUpon>MovAuditores.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MovimientosCaja.resx">
+      <DependentUpon>MovimientosCaja.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PromocionDetalle.resx">
+      <DependentUpon>PromocionDetalle.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Promociones.resx">
+      <DependentUpon>Promociones.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>PublicResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Kardex.rdlc" />
+    <EmbeddedResource Include="MovAuditores_.rdlc" />
+    <EmbeddedResource Include="Compras.rdlc" />
+    <EmbeddedResource Include="Gerencial.rdlc" />
+    <EmbeddedResource Include="DevolucionCliente.rdlc" />
+    <EmbeddedResource Include="PremioConcurso.resx">
+      <DependentUpon>PremioConcurso.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ConcursoRecargas.rdlc">
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="RecargasTelefonicas.resx">
+      <DependentUpon>RecargasTelefonicas.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Recargas.rdlc" />
+    <EmbeddedResource Include="CambioPrecio.rdlc" />
+    <EmbeddedResource Include="RotativoCuautla.rdlc" />
+    <EmbeddedResource Include="RotativoCuautla.resx">
+      <DependentUpon>RotativoCuautla.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="RotativoNuevo.rdlc" />
+    <EmbeddedResource Include="VentaUtilidad.rdlc" />
+    <EmbeddedResource Include="Usuarios.rdlc" />
+    <EmbeddedResource Include="Rotativo.rdlc" />
+    <EmbeddedResource Include="Rotativo.resx">
+      <DependentUpon>Rotativo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Usuarios.resx">
+      <DependentUpon>Usuarios.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="VentaUtilidad.resx">
+      <DependentUpon>VentaUtilidad.cs</DependentUpon>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <WCFMetadata Include="Service References\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Resources\acvLogoGrande.png" />
+    <None Include="Properties\DataSources\DatosCambioPrecio.datasource" />
+    <None Include="Properties\DataSources\DatosExistencias.datasource" />
+    <None Include="Properties\DataSources\DatosRecarga.datasource" />
+    <None Include="app.config" />
+    <None Include="packages.config" />
+    <None Include="Properties\DataSources\DatosCompras.datasource" />
+    <None Include="Properties\DataSources\DatosDevCliente.datasource" />
+    <None Include="Properties\DataSources\DatosGerencial.datasource" />
+    <None Include="Properties\DataSources\DatosKardex.datasource" />
+    <None Include="Properties\DataSources\DatosMovAuditores.datasource" />
+    <None Include="Properties\DataSources\DatosRotativo.datasource" />
+    <None Include="Properties\DataSources\DatosUsuarios.datasource" />
+    <None Include="Properties\DataSources\DatosVentaUtilidad.datasource" />
+    <None Include="Resources\icons8-send-email-40.png" />
+    <None Include="Resources\icons8-file-delete-40.png" />
+    <None Include="Resources\icons8-pdf-40 %281%29.png" />
+    <None Include="Resources\icons8-xml-file-40.png" />
+    <None Include="Resources\icons8-búsqueda-48.png" />
+    <None Include="Resources\icons8-label-printer-40.png" />
+    <Content Include="Resources\img_pventa1.jpg" />
+    <Content Include="Resources\LogoSinfonia_95X95.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Core\Core.csproj">
+      <Project>{2cd205fc-ca1f-4af2-9c05-9077135ba209}</Project>
+      <Name>Core</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Repositorio\Repositorio.csproj">
+      <Project>{0c5131a0-1b40-45be-bb53-8fec0a3ef978}</Project>
+      <Name>Repositorio</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

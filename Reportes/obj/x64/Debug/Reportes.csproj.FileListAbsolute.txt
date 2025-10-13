@@ -1,0 +1,177 @@
+C:\Source\Sinfonia 1.8.3 ORIGINAL\Reportes\bin\x64\Debug\logSinfonia.config
+C:\Source\Sinfonia 1.8.3 ORIGINAL\Reportes\bin\x64\Debug\Reportes.dll.config
+C:\Source\Sinfonia 1.8.3 ORIGINAL\Reportes\bin\x64\Debug\Reportes.dll
+C:\Source\Sinfonia 1.8.3 ORIGINAL\Reportes\bin\x64\Debug\Reportes.pdb
+C:\Source\Sinfonia 1.8.3 ORIGINAL\Reportes\bin\x64\Debug\Core.dll
+C:\Source\Sinfonia 1.8.3 ORIGINAL\Reportes\bin\x64\Debug\itextsharp.dll
+C:\Source\Sinfonia 1.8.3 ORIGINAL\Reportes\bin\x64\Debug\Microsoft.ReportViewer.Common.dll
+C:\Source\Sinfonia 1.8.3 ORIGINAL\Reportes\bin\x64\Debug\PdfiumViewer.dll
+C:\Source\Sinfonia 1.8.3 ORIGINAL\Reportes\bin\x64\Debug\Repositorio.dll
+C:\Source\Sinfonia 1.8.3 ORIGINAL\Reportes\bin\x64\Debug\DPUruNet.dll
+C:\Source\Sinfonia 1.8.3 ORIGINAL\Reportes\bin\x64\Debug\Bitacora.dll
+C:\Source\Sinfonia 1.8.3 ORIGINAL\Reportes\bin\x64\Debug\Microsoft.SqlServer.Types.dll
+C:\Source\Sinfonia 1.8.3 ORIGINAL\Reportes\bin\x64\Debug\log4net.dll
+C:\Source\Sinfonia 1.8.3 ORIGINAL\Reportes\bin\x64\Debug\Core.pdb
+C:\Source\Sinfonia 1.8.3 ORIGINAL\Reportes\bin\x64\Debug\Repositorio.pdb
+C:\Source\Sinfonia 1.8.3 ORIGINAL\Reportes\bin\x64\Debug\itextsharp.xml
+C:\Source\Sinfonia 1.8.3 ORIGINAL\Reportes\bin\x64\Debug\PdfiumViewer.xml
+C:\Source\Sinfonia 1.8.3 ORIGINAL\Reportes\bin\x64\Debug\Bitacora.pdb
+C:\Source\Sinfonia 1.8.3 ORIGINAL\Reportes\bin\x64\Debug\Bitacora.dll.config
+C:\Source\Sinfonia 1.8.3 ORIGINAL\Reportes\bin\x64\Debug\log4net.xml
+C:\Source\Sinfonia 1.8.3 ORIGINAL\Reportes\bin\x64\Debug\nl\PdfiumViewer.resources.dll
+C:\Source\Sinfonia 1.8.3 ORIGINAL\Reportes\bin\x64\Debug\de\Microsoft.SqlServer.Types.resources.dll
+C:\Source\Sinfonia 1.8.3 ORIGINAL\Reportes\bin\x64\Debug\es\Microsoft.SqlServer.Types.resources.dll
+C:\Source\Sinfonia 1.8.3 ORIGINAL\Reportes\bin\x64\Debug\fr\Microsoft.SqlServer.Types.resources.dll
+C:\Source\Sinfonia 1.8.3 ORIGINAL\Reportes\bin\x64\Debug\it\Microsoft.SqlServer.Types.resources.dll
+C:\Source\Sinfonia 1.8.3 ORIGINAL\Reportes\bin\x64\Debug\ja\Microsoft.SqlServer.Types.resources.dll
+C:\Source\Sinfonia 1.8.3 ORIGINAL\Reportes\bin\x64\Debug\ko\Microsoft.SqlServer.Types.resources.dll
+C:\Source\Sinfonia 1.8.3 ORIGINAL\Reportes\bin\x64\Debug\pt\Microsoft.SqlServer.Types.resources.dll
+C:\Source\Sinfonia 1.8.3 ORIGINAL\Reportes\bin\x64\Debug\ru\Microsoft.SqlServer.Types.resources.dll
+C:\Source\Sinfonia 1.8.3 ORIGINAL\Reportes\bin\x64\Debug\zh-Hans\Microsoft.SqlServer.Types.resources.dll
+C:\Source\Sinfonia 1.8.3 ORIGINAL\Reportes\bin\x64\Debug\zh-Hant\Microsoft.SqlServer.Types.resources.dll
+C:\Source\Sinfonia 1.8.3 ORIGINAL\Reportes\obj\x64\Debug\Reportes.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.8.3 ORIGINAL\Reportes\obj\x64\Debug\Reportes.Bitacora_de_Proveedores.resources
+C:\Source\Sinfonia 1.8.3 ORIGINAL\Reportes\obj\x64\Debug\Reportes.frmBuscarCliente.resources
+C:\Source\Sinfonia 1.8.3 ORIGINAL\Reportes\obj\x64\Debug\Reportes.CambioPrecios.resources
+C:\Source\Sinfonia 1.8.3 ORIGINAL\Reportes\obj\x64\Debug\Reportes.Sello.resources
+C:\Source\Sinfonia 1.8.3 ORIGINAL\Reportes\obj\x64\Debug\Reportes.ReporteCompras.resources
+C:\Source\Sinfonia 1.8.3 ORIGINAL\Reportes\obj\x64\Debug\Reportes.RepDevCliente.resources
+C:\Source\Sinfonia 1.8.3 ORIGINAL\Reportes\obj\x64\Debug\Reportes.Existencias.resources
+C:\Source\Sinfonia 1.8.3 ORIGINAL\Reportes\obj\x64\Debug\Reportes.facturacionTimbrada.resources
+C:\Source\Sinfonia 1.8.3 ORIGINAL\Reportes\obj\x64\Debug\Reportes.FacturacionVenta.resources
+C:\Source\Sinfonia 1.8.3 ORIGINAL\Reportes\obj\x64\Debug\Reportes.ReportGerencial.resources
+C:\Source\Sinfonia 1.8.3 ORIGINAL\Reportes\obj\x64\Debug\Reportes.Kardex.resources
+C:\Source\Sinfonia 1.8.3 ORIGINAL\Reportes\obj\x64\Debug\Reportes.MovAuditores.resources
+C:\Source\Sinfonia 1.8.3 ORIGINAL\Reportes\obj\x64\Debug\Reportes.FrmMovimientosCaja.resources
+C:\Source\Sinfonia 1.8.3 ORIGINAL\Reportes\obj\x64\Debug\Reportes.PromocionDetalle.resources
+C:\Source\Sinfonia 1.8.3 ORIGINAL\Reportes\obj\x64\Debug\Reportes.Promociones.resources
+C:\Source\Sinfonia 1.8.3 ORIGINAL\Reportes\obj\x64\Debug\Reportes.Properties.Resources.resources
+C:\Source\Sinfonia 1.8.3 ORIGINAL\Reportes\obj\x64\Debug\Reportes.PremioConcurso.resources
+C:\Source\Sinfonia 1.8.3 ORIGINAL\Reportes\obj\x64\Debug\Reportes.RecargasTelefonicas.resources
+C:\Source\Sinfonia 1.8.3 ORIGINAL\Reportes\obj\x64\Debug\Reportes.RotativoCuautla.resources
+C:\Source\Sinfonia 1.8.3 ORIGINAL\Reportes\obj\x64\Debug\Reportes.Rotativo.resources
+C:\Source\Sinfonia 1.8.3 ORIGINAL\Reportes\obj\x64\Debug\Reportes.ReporteUsuarios.resources
+C:\Source\Sinfonia 1.8.3 ORIGINAL\Reportes\obj\x64\Debug\Reportes.RepVentUtil.resources
+C:\Source\Sinfonia 1.8.3 ORIGINAL\Reportes\obj\x64\Debug\Reportes.csproj.GenerateResource.cache
+C:\Source\Sinfonia 1.8.3 ORIGINAL\Reportes\obj\x64\Debug\Reportes.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.8.3 ORIGINAL\Reportes\obj\x64\Debug\Reportes.csproj.CopyComplete
+C:\Source\Sinfonia 1.8.3 ORIGINAL\Reportes\obj\x64\Debug\Reportes.dll
+C:\Source\Sinfonia 1.8.3 ORIGINAL\Reportes\obj\x64\Debug\Reportes.pdb
+C:\Source\Sinfonia 1.8.3 sin modificaciones\Reportes\bin\x64\Debug\logSinfonia.config
+C:\Source\Sinfonia 1.8.3 sin modificaciones\Reportes\bin\x64\Debug\Reportes.dll.config
+C:\Source\Sinfonia 1.8.3 sin modificaciones\Reportes\bin\x64\Debug\Reportes.dll
+C:\Source\Sinfonia 1.8.3 sin modificaciones\Reportes\bin\x64\Debug\Reportes.pdb
+C:\Source\Sinfonia 1.8.3 sin modificaciones\Reportes\bin\x64\Debug\Core.dll
+C:\Source\Sinfonia 1.8.3 sin modificaciones\Reportes\bin\x64\Debug\itextsharp.dll
+C:\Source\Sinfonia 1.8.3 sin modificaciones\Reportes\bin\x64\Debug\Microsoft.ReportViewer.Common.dll
+C:\Source\Sinfonia 1.8.3 sin modificaciones\Reportes\bin\x64\Debug\PdfiumViewer.dll
+C:\Source\Sinfonia 1.8.3 sin modificaciones\Reportes\bin\x64\Debug\Repositorio.dll
+C:\Source\Sinfonia 1.8.3 sin modificaciones\Reportes\bin\x64\Debug\DPUruNet.dll
+C:\Source\Sinfonia 1.8.3 sin modificaciones\Reportes\bin\x64\Debug\Bitacora.dll
+C:\Source\Sinfonia 1.8.3 sin modificaciones\Reportes\bin\x64\Debug\Microsoft.SqlServer.Types.dll
+C:\Source\Sinfonia 1.8.3 sin modificaciones\Reportes\bin\x64\Debug\log4net.dll
+C:\Source\Sinfonia 1.8.3 sin modificaciones\Reportes\bin\x64\Debug\Core.pdb
+C:\Source\Sinfonia 1.8.3 sin modificaciones\Reportes\bin\x64\Debug\Repositorio.pdb
+C:\Source\Sinfonia 1.8.3 sin modificaciones\Reportes\bin\x64\Debug\itextsharp.xml
+C:\Source\Sinfonia 1.8.3 sin modificaciones\Reportes\bin\x64\Debug\PdfiumViewer.xml
+C:\Source\Sinfonia 1.8.3 sin modificaciones\Reportes\bin\x64\Debug\Bitacora.pdb
+C:\Source\Sinfonia 1.8.3 sin modificaciones\Reportes\bin\x64\Debug\Bitacora.dll.config
+C:\Source\Sinfonia 1.8.3 sin modificaciones\Reportes\bin\x64\Debug\log4net.xml
+C:\Source\Sinfonia 1.8.3 sin modificaciones\Reportes\bin\x64\Debug\nl\PdfiumViewer.resources.dll
+C:\Source\Sinfonia 1.8.3 sin modificaciones\Reportes\bin\x64\Debug\de\Microsoft.SqlServer.Types.resources.dll
+C:\Source\Sinfonia 1.8.3 sin modificaciones\Reportes\bin\x64\Debug\es\Microsoft.SqlServer.Types.resources.dll
+C:\Source\Sinfonia 1.8.3 sin modificaciones\Reportes\bin\x64\Debug\fr\Microsoft.SqlServer.Types.resources.dll
+C:\Source\Sinfonia 1.8.3 sin modificaciones\Reportes\bin\x64\Debug\it\Microsoft.SqlServer.Types.resources.dll
+C:\Source\Sinfonia 1.8.3 sin modificaciones\Reportes\bin\x64\Debug\ja\Microsoft.SqlServer.Types.resources.dll
+C:\Source\Sinfonia 1.8.3 sin modificaciones\Reportes\bin\x64\Debug\ko\Microsoft.SqlServer.Types.resources.dll
+C:\Source\Sinfonia 1.8.3 sin modificaciones\Reportes\bin\x64\Debug\pt\Microsoft.SqlServer.Types.resources.dll
+C:\Source\Sinfonia 1.8.3 sin modificaciones\Reportes\bin\x64\Debug\ru\Microsoft.SqlServer.Types.resources.dll
+C:\Source\Sinfonia 1.8.3 sin modificaciones\Reportes\bin\x64\Debug\zh-Hans\Microsoft.SqlServer.Types.resources.dll
+C:\Source\Sinfonia 1.8.3 sin modificaciones\Reportes\bin\x64\Debug\zh-Hant\Microsoft.SqlServer.Types.resources.dll
+C:\Source\Sinfonia 1.8.3 sin modificaciones\Reportes\obj\x64\Debug\Reportes.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.8.3 sin modificaciones\Reportes\obj\x64\Debug\Reportes.Bitacora_de_Proveedores.resources
+C:\Source\Sinfonia 1.8.3 sin modificaciones\Reportes\obj\x64\Debug\Reportes.frmBuscarCliente.resources
+C:\Source\Sinfonia 1.8.3 sin modificaciones\Reportes\obj\x64\Debug\Reportes.CambioPrecios.resources
+C:\Source\Sinfonia 1.8.3 sin modificaciones\Reportes\obj\x64\Debug\Reportes.Sello.resources
+C:\Source\Sinfonia 1.8.3 sin modificaciones\Reportes\obj\x64\Debug\Reportes.ReporteCompras.resources
+C:\Source\Sinfonia 1.8.3 sin modificaciones\Reportes\obj\x64\Debug\Reportes.RepDevCliente.resources
+C:\Source\Sinfonia 1.8.3 sin modificaciones\Reportes\obj\x64\Debug\Reportes.Existencias.resources
+C:\Source\Sinfonia 1.8.3 sin modificaciones\Reportes\obj\x64\Debug\Reportes.facturacionTimbrada.resources
+C:\Source\Sinfonia 1.8.3 sin modificaciones\Reportes\obj\x64\Debug\Reportes.FacturacionVenta.resources
+C:\Source\Sinfonia 1.8.3 sin modificaciones\Reportes\obj\x64\Debug\Reportes.ReportGerencial.resources
+C:\Source\Sinfonia 1.8.3 sin modificaciones\Reportes\obj\x64\Debug\Reportes.Kardex.resources
+C:\Source\Sinfonia 1.8.3 sin modificaciones\Reportes\obj\x64\Debug\Reportes.MovAuditores.resources
+C:\Source\Sinfonia 1.8.3 sin modificaciones\Reportes\obj\x64\Debug\Reportes.FrmMovimientosCaja.resources
+C:\Source\Sinfonia 1.8.3 sin modificaciones\Reportes\obj\x64\Debug\Reportes.PromocionDetalle.resources
+C:\Source\Sinfonia 1.8.3 sin modificaciones\Reportes\obj\x64\Debug\Reportes.Promociones.resources
+C:\Source\Sinfonia 1.8.3 sin modificaciones\Reportes\obj\x64\Debug\Reportes.Properties.Resources.resources
+C:\Source\Sinfonia 1.8.3 sin modificaciones\Reportes\obj\x64\Debug\Reportes.PremioConcurso.resources
+C:\Source\Sinfonia 1.8.3 sin modificaciones\Reportes\obj\x64\Debug\Reportes.RecargasTelefonicas.resources
+C:\Source\Sinfonia 1.8.3 sin modificaciones\Reportes\obj\x64\Debug\Reportes.RotativoCuautla.resources
+C:\Source\Sinfonia 1.8.3 sin modificaciones\Reportes\obj\x64\Debug\Reportes.Rotativo.resources
+C:\Source\Sinfonia 1.8.3 sin modificaciones\Reportes\obj\x64\Debug\Reportes.ReporteUsuarios.resources
+C:\Source\Sinfonia 1.8.3 sin modificaciones\Reportes\obj\x64\Debug\Reportes.RepVentUtil.resources
+C:\Source\Sinfonia 1.8.3 sin modificaciones\Reportes\obj\x64\Debug\Reportes.csproj.GenerateResource.cache
+C:\Source\Sinfonia 1.8.3 sin modificaciones\Reportes\obj\x64\Debug\Reportes.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.8.3 sin modificaciones\Reportes\obj\x64\Debug\Reportes.csproj.CopyComplete
+C:\Source\Sinfonia 1.8.3 sin modificaciones\Reportes\obj\x64\Debug\Reportes.dll
+C:\Source\Sinfonia 1.8.3 sin modificaciones\Reportes\obj\x64\Debug\Reportes.pdb
+C:\Source\Sinfonia 1.8.3 Modificado\Reportes\bin\x64\Debug\logSinfonia.config
+C:\Source\Sinfonia 1.8.3 Modificado\Reportes\bin\x64\Debug\Reportes.dll.config
+C:\Source\Sinfonia 1.8.3 Modificado\Reportes\bin\x64\Debug\Reportes.dll
+C:\Source\Sinfonia 1.8.3 Modificado\Reportes\bin\x64\Debug\Reportes.pdb
+C:\Source\Sinfonia 1.8.3 Modificado\Reportes\bin\x64\Debug\Core.dll
+C:\Source\Sinfonia 1.8.3 Modificado\Reportes\bin\x64\Debug\itextsharp.dll
+C:\Source\Sinfonia 1.8.3 Modificado\Reportes\bin\x64\Debug\Microsoft.ReportViewer.Common.dll
+C:\Source\Sinfonia 1.8.3 Modificado\Reportes\bin\x64\Debug\PdfiumViewer.dll
+C:\Source\Sinfonia 1.8.3 Modificado\Reportes\bin\x64\Debug\Repositorio.dll
+C:\Source\Sinfonia 1.8.3 Modificado\Reportes\bin\x64\Debug\DPUruNet.dll
+C:\Source\Sinfonia 1.8.3 Modificado\Reportes\bin\x64\Debug\Bitacora.dll
+C:\Source\Sinfonia 1.8.3 Modificado\Reportes\bin\x64\Debug\Microsoft.SqlServer.Types.dll
+C:\Source\Sinfonia 1.8.3 Modificado\Reportes\bin\x64\Debug\log4net.dll
+C:\Source\Sinfonia 1.8.3 Modificado\Reportes\bin\x64\Debug\Core.pdb
+C:\Source\Sinfonia 1.8.3 Modificado\Reportes\bin\x64\Debug\Repositorio.pdb
+C:\Source\Sinfonia 1.8.3 Modificado\Reportes\bin\x64\Debug\itextsharp.xml
+C:\Source\Sinfonia 1.8.3 Modificado\Reportes\bin\x64\Debug\PdfiumViewer.xml
+C:\Source\Sinfonia 1.8.3 Modificado\Reportes\bin\x64\Debug\Bitacora.pdb
+C:\Source\Sinfonia 1.8.3 Modificado\Reportes\bin\x64\Debug\Bitacora.dll.config
+C:\Source\Sinfonia 1.8.3 Modificado\Reportes\bin\x64\Debug\log4net.xml
+C:\Source\Sinfonia 1.8.3 Modificado\Reportes\bin\x64\Debug\nl\PdfiumViewer.resources.dll
+C:\Source\Sinfonia 1.8.3 Modificado\Reportes\bin\x64\Debug\de\Microsoft.SqlServer.Types.resources.dll
+C:\Source\Sinfonia 1.8.3 Modificado\Reportes\bin\x64\Debug\es\Microsoft.SqlServer.Types.resources.dll
+C:\Source\Sinfonia 1.8.3 Modificado\Reportes\bin\x64\Debug\fr\Microsoft.SqlServer.Types.resources.dll
+C:\Source\Sinfonia 1.8.3 Modificado\Reportes\bin\x64\Debug\it\Microsoft.SqlServer.Types.resources.dll
+C:\Source\Sinfonia 1.8.3 Modificado\Reportes\bin\x64\Debug\ja\Microsoft.SqlServer.Types.resources.dll
+C:\Source\Sinfonia 1.8.3 Modificado\Reportes\bin\x64\Debug\ko\Microsoft.SqlServer.Types.resources.dll
+C:\Source\Sinfonia 1.8.3 Modificado\Reportes\bin\x64\Debug\pt\Microsoft.SqlServer.Types.resources.dll
+C:\Source\Sinfonia 1.8.3 Modificado\Reportes\bin\x64\Debug\ru\Microsoft.SqlServer.Types.resources.dll
+C:\Source\Sinfonia 1.8.3 Modificado\Reportes\bin\x64\Debug\zh-Hans\Microsoft.SqlServer.Types.resources.dll
+C:\Source\Sinfonia 1.8.3 Modificado\Reportes\bin\x64\Debug\zh-Hant\Microsoft.SqlServer.Types.resources.dll
+C:\Source\Sinfonia 1.8.3 Modificado\Reportes\obj\x64\Debug\Reportes.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.8.3 Modificado\Reportes\obj\x64\Debug\Reportes.Bitacora_de_Proveedores.resources
+C:\Source\Sinfonia 1.8.3 Modificado\Reportes\obj\x64\Debug\Reportes.frmBuscarCliente.resources
+C:\Source\Sinfonia 1.8.3 Modificado\Reportes\obj\x64\Debug\Reportes.CambioPrecios.resources
+C:\Source\Sinfonia 1.8.3 Modificado\Reportes\obj\x64\Debug\Reportes.Sello.resources
+C:\Source\Sinfonia 1.8.3 Modificado\Reportes\obj\x64\Debug\Reportes.ReporteCompras.resources
+C:\Source\Sinfonia 1.8.3 Modificado\Reportes\obj\x64\Debug\Reportes.RepDevCliente.resources
+C:\Source\Sinfonia 1.8.3 Modificado\Reportes\obj\x64\Debug\Reportes.Existencias.resources
+C:\Source\Sinfonia 1.8.3 Modificado\Reportes\obj\x64\Debug\Reportes.facturacionTimbrada.resources
+C:\Source\Sinfonia 1.8.3 Modificado\Reportes\obj\x64\Debug\Reportes.FacturacionVenta.resources
+C:\Source\Sinfonia 1.8.3 Modificado\Reportes\obj\x64\Debug\Reportes.ReportGerencial.resources
+C:\Source\Sinfonia 1.8.3 Modificado\Reportes\obj\x64\Debug\Reportes.Kardex.resources
+C:\Source\Sinfonia 1.8.3 Modificado\Reportes\obj\x64\Debug\Reportes.MovAuditores.resources
+C:\Source\Sinfonia 1.8.3 Modificado\Reportes\obj\x64\Debug\Reportes.FrmMovimientosCaja.resources
+C:\Source\Sinfonia 1.8.3 Modificado\Reportes\obj\x64\Debug\Reportes.PromocionDetalle.resources
+C:\Source\Sinfonia 1.8.3 Modificado\Reportes\obj\x64\Debug\Reportes.Promociones.resources
+C:\Source\Sinfonia 1.8.3 Modificado\Reportes\obj\x64\Debug\Reportes.Properties.Resources.resources
+C:\Source\Sinfonia 1.8.3 Modificado\Reportes\obj\x64\Debug\Reportes.PremioConcurso.resources
+C:\Source\Sinfonia 1.8.3 Modificado\Reportes\obj\x64\Debug\Reportes.RecargasTelefonicas.resources
+C:\Source\Sinfonia 1.8.3 Modificado\Reportes\obj\x64\Debug\Reportes.RotativoCuautla.resources
+C:\Source\Sinfonia 1.8.3 Modificado\Reportes\obj\x64\Debug\Reportes.Rotativo.resources
+C:\Source\Sinfonia 1.8.3 Modificado\Reportes\obj\x64\Debug\Reportes.ReporteUsuarios.resources
+C:\Source\Sinfonia 1.8.3 Modificado\Reportes\obj\x64\Debug\Reportes.RepVentUtil.resources
+C:\Source\Sinfonia 1.8.3 Modificado\Reportes\obj\x64\Debug\Reportes.csproj.GenerateResource.cache
+C:\Source\Sinfonia 1.8.3 Modificado\Reportes\obj\x64\Debug\Reportes.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.8.3 Modificado\Reportes\obj\x64\Debug\Reportes.csproj.CopyComplete
+C:\Source\Sinfonia 1.8.3 Modificado\Reportes\obj\x64\Debug\Reportes.dll
+C:\Source\Sinfonia 1.8.3 Modificado\Reportes\obj\x64\Debug\Reportes.pdb

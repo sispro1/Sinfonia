@@ -1,0 +1,54 @@
+C:\Source\Sinfonia 1.8.3 ORIGINAL\Negocio\bin\x64\Debug\logSinfonia.config
+C:\Source\Sinfonia 1.8.3 ORIGINAL\Negocio\bin\x64\Debug\Negocio.dll
+C:\Source\Sinfonia 1.8.3 ORIGINAL\Negocio\bin\x64\Debug\Negocio.pdb
+C:\Source\Sinfonia 1.8.3 ORIGINAL\Negocio\bin\x64\Debug\Core.dll
+C:\Source\Sinfonia 1.8.3 ORIGINAL\Negocio\bin\x64\Debug\Repositorio.dll
+C:\Source\Sinfonia 1.8.3 ORIGINAL\Negocio\bin\x64\Debug\DPUruNet.dll
+C:\Source\Sinfonia 1.8.3 ORIGINAL\Negocio\bin\x64\Debug\Bitacora.dll
+C:\Source\Sinfonia 1.8.3 ORIGINAL\Negocio\bin\x64\Debug\log4net.dll
+C:\Source\Sinfonia 1.8.3 ORIGINAL\Negocio\bin\x64\Debug\Core.pdb
+C:\Source\Sinfonia 1.8.3 ORIGINAL\Negocio\bin\x64\Debug\Repositorio.pdb
+C:\Source\Sinfonia 1.8.3 ORIGINAL\Negocio\bin\x64\Debug\Bitacora.pdb
+C:\Source\Sinfonia 1.8.3 ORIGINAL\Negocio\bin\x64\Debug\Bitacora.dll.config
+C:\Source\Sinfonia 1.8.3 ORIGINAL\Negocio\bin\x64\Debug\log4net.xml
+C:\Source\Sinfonia 1.8.3 ORIGINAL\Negocio\obj\x64\Debug\Negocio.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.8.3 ORIGINAL\Negocio\obj\x64\Debug\Negocio.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.8.3 ORIGINAL\Negocio\obj\x64\Debug\Negocio.csproj.CopyComplete
+C:\Source\Sinfonia 1.8.3 ORIGINAL\Negocio\obj\x64\Debug\Negocio.dll
+C:\Source\Sinfonia 1.8.3 ORIGINAL\Negocio\obj\x64\Debug\Negocio.pdb
+C:\Source\Sinfonia 1.8.3 sin modificaciones\Negocio\bin\x64\Debug\logSinfonia.config
+C:\Source\Sinfonia 1.8.3 sin modificaciones\Negocio\bin\x64\Debug\Negocio.dll
+C:\Source\Sinfonia 1.8.3 sin modificaciones\Negocio\bin\x64\Debug\Negocio.pdb
+C:\Source\Sinfonia 1.8.3 sin modificaciones\Negocio\bin\x64\Debug\Core.dll
+C:\Source\Sinfonia 1.8.3 sin modificaciones\Negocio\bin\x64\Debug\Repositorio.dll
+C:\Source\Sinfonia 1.8.3 sin modificaciones\Negocio\bin\x64\Debug\DPUruNet.dll
+C:\Source\Sinfonia 1.8.3 sin modificaciones\Negocio\bin\x64\Debug\Bitacora.dll
+C:\Source\Sinfonia 1.8.3 sin modificaciones\Negocio\bin\x64\Debug\log4net.dll
+C:\Source\Sinfonia 1.8.3 sin modificaciones\Negocio\bin\x64\Debug\Core.pdb
+C:\Source\Sinfonia 1.8.3 sin modificaciones\Negocio\bin\x64\Debug\Repositorio.pdb
+C:\Source\Sinfonia 1.8.3 sin modificaciones\Negocio\bin\x64\Debug\Bitacora.pdb
+C:\Source\Sinfonia 1.8.3 sin modificaciones\Negocio\bin\x64\Debug\Bitacora.dll.config
+C:\Source\Sinfonia 1.8.3 sin modificaciones\Negocio\bin\x64\Debug\log4net.xml
+C:\Source\Sinfonia 1.8.3 sin modificaciones\Negocio\obj\x64\Debug\Negocio.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.8.3 sin modificaciones\Negocio\obj\x64\Debug\Negocio.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.8.3 sin modificaciones\Negocio\obj\x64\Debug\Negocio.csproj.CopyComplete
+C:\Source\Sinfonia 1.8.3 sin modificaciones\Negocio\obj\x64\Debug\Negocio.dll
+C:\Source\Sinfonia 1.8.3 sin modificaciones\Negocio\obj\x64\Debug\Negocio.pdb
+C:\Source\Sinfonia 1.8.3 Modificado\Negocio\bin\x64\Debug\logSinfonia.config
+C:\Source\Sinfonia 1.8.3 Modificado\Negocio\bin\x64\Debug\Negocio.dll
+C:\Source\Sinfonia 1.8.3 Modificado\Negocio\bin\x64\Debug\Negocio.pdb
+C:\Source\Sinfonia 1.8.3 Modificado\Negocio\bin\x64\Debug\Core.dll
+C:\Source\Sinfonia 1.8.3 Modificado\Negocio\bin\x64\Debug\Repositorio.dll
+C:\Source\Sinfonia 1.8.3 Modificado\Negocio\bin\x64\Debug\DPUruNet.dll
+C:\Source\Sinfonia 1.8.3 Modificado\Negocio\bin\x64\Debug\Bitacora.dll
+C:\Source\Sinfonia 1.8.3 Modificado\Negocio\bin\x64\Debug\log4net.dll
+C:\Source\Sinfonia 1.8.3 Modificado\Negocio\bin\x64\Debug\Core.pdb
+C:\Source\Sinfonia 1.8.3 Modificado\Negocio\bin\x64\Debug\Repositorio.pdb
+C:\Source\Sinfonia 1.8.3 Modificado\Negocio\bin\x64\Debug\Bitacora.pdb
+C:\Source\Sinfonia 1.8.3 Modificado\Negocio\bin\x64\Debug\Bitacora.dll.config
+C:\Source\Sinfonia 1.8.3 Modificado\Negocio\bin\x64\Debug\log4net.xml
+C:\Source\Sinfonia 1.8.3 Modificado\Negocio\obj\x64\Debug\Negocio.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.8.3 Modificado\Negocio\obj\x64\Debug\Negocio.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.8.3 Modificado\Negocio\obj\x64\Debug\Negocio.csproj.CopyComplete
+C:\Source\Sinfonia 1.8.3 Modificado\Negocio\obj\x64\Debug\Negocio.dll
+C:\Source\Sinfonia 1.8.3 Modificado\Negocio\obj\x64\Debug\Negocio.pdb

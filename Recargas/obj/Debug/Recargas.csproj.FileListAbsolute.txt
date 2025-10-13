@@ -1,0 +1,251 @@
+C:\Users\Carolina Franco\Documents\Visual Studio 2013\Projects\CV-Sinfonia\Recargas\bin\Debug\Recargas.dll
+C:\Users\Carolina Franco\Documents\Visual Studio 2013\Projects\CV-Sinfonia\Recargas\bin\Debug\Recargas.pdb
+C:\Users\Carolina Franco\Documents\Visual Studio 2013\Projects\CV-Sinfonia\Recargas\bin\Debug\Bitacora.dll
+C:\Users\Carolina Franco\Documents\Visual Studio 2013\Projects\CV-Sinfonia\Recargas\bin\Debug\Core.dll
+C:\Users\Carolina Franco\Documents\Visual Studio 2013\Projects\CV-Sinfonia\Recargas\bin\Debug\log4net.dll
+C:\Users\Carolina Franco\Documents\Visual Studio 2013\Projects\CV-Sinfonia\Recargas\bin\Debug\Bitacora.pdb
+C:\Users\Carolina Franco\Documents\Visual Studio 2013\Projects\CV-Sinfonia\Recargas\bin\Debug\Core.pdb
+C:\Users\Carolina Franco\Documents\Visual Studio 2013\Projects\CV-Sinfonia\Recargas\bin\Debug\log4net.xml
+C:\Users\Carolina Franco\Documents\Visual Studio 2013\Projects\CV-Sinfonia\Recargas\obj\Debug\Recargas.csprojResolveAssemblyReference.cache
+C:\Users\Carolina Franco\Documents\Visual Studio 2013\Projects\CV-Sinfonia\Recargas\obj\Debug\Recargas.dll
+C:\Users\Carolina Franco\Documents\Visual Studio 2013\Projects\CV-Sinfonia\Recargas\obj\Debug\Recargas.pdb
+D:\SInfonia\Codigo\CV-Sinfonia\Recargas\bin\Debug\Recargas.dll
+D:\SInfonia\Codigo\CV-Sinfonia\Recargas\bin\Debug\Recargas.pdb
+D:\SInfonia\Codigo\CV-Sinfonia\Recargas\bin\Debug\Bitacora.dll
+D:\SInfonia\Codigo\CV-Sinfonia\Recargas\bin\Debug\Core.dll
+D:\SInfonia\Codigo\CV-Sinfonia\Recargas\bin\Debug\log4net.dll
+D:\SInfonia\Codigo\CV-Sinfonia\Recargas\bin\Debug\DPUruNet.dll
+D:\SInfonia\Codigo\CV-Sinfonia\Recargas\bin\Debug\Bitacora.pdb
+D:\SInfonia\Codigo\CV-Sinfonia\Recargas\bin\Debug\Core.pdb
+D:\SInfonia\Codigo\CV-Sinfonia\Recargas\bin\Debug\log4net.xml
+D:\SInfonia\Codigo\CV-Sinfonia\Recargas\obj\Debug\Recargas.csprojResolveAssemblyReference.cache
+D:\SInfonia\Codigo\CV-Sinfonia\Recargas\obj\Debug\Recargas.dll
+D:\SInfonia\Codigo\CV-Sinfonia\Recargas\obj\Debug\Recargas.pdb
+D:\Codigo_Sinfonia\Recargas\bin\Debug\Recargas.dll
+D:\Codigo_Sinfonia\Recargas\bin\Debug\Recargas.pdb
+D:\Codigo_Sinfonia\Recargas\bin\Debug\Bitacora.dll
+D:\Codigo_Sinfonia\Recargas\bin\Debug\Core.dll
+D:\Codigo_Sinfonia\Recargas\bin\Debug\log4net.dll
+D:\Codigo_Sinfonia\Recargas\bin\Debug\DPUruNet.dll
+D:\Codigo_Sinfonia\Recargas\bin\Debug\Bitacora.pdb
+D:\Codigo_Sinfonia\Recargas\bin\Debug\Core.pdb
+D:\Codigo_Sinfonia\Recargas\bin\Debug\log4net.xml
+D:\Codigo_Sinfonia\Recargas\obj\Debug\Recargas.csprojResolveAssemblyReference.cache
+D:\Codigo_Sinfonia\Recargas\obj\Debug\Recargas.dll
+D:\Codigo_Sinfonia\Recargas\obj\Debug\Recargas.pdb
+D:\Sinfonia\Recargas\bin\Debug\Recargas.dll
+D:\Sinfonia\Recargas\bin\Debug\Recargas.pdb
+D:\Sinfonia\Recargas\bin\Debug\Bitacora.dll
+D:\Sinfonia\Recargas\bin\Debug\Core.dll
+D:\Sinfonia\Recargas\bin\Debug\log4net.dll
+D:\Sinfonia\Recargas\bin\Debug\DPUruNet.dll
+D:\Sinfonia\Recargas\bin\Debug\Bitacora.pdb
+D:\Sinfonia\Recargas\bin\Debug\Core.pdb
+D:\Sinfonia\Recargas\bin\Debug\log4net.xml
+D:\Sinfonia\Recargas\obj\Debug\Recargas.csprojResolveAssemblyReference.cache
+D:\Sinfonia\Recargas\obj\Debug\Recargas.dll
+D:\Sinfonia\Recargas\obj\Debug\Recargas.pdb
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Recargas\bin\Debug\Recargas.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Recargas\bin\Debug\Recargas.pdb
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Recargas\bin\Debug\Bitacora.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Recargas\bin\Debug\Core.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Recargas\bin\Debug\log4net.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Recargas\bin\Debug\DPUruNet.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Recargas\bin\Debug\Bitacora.pdb
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Recargas\bin\Debug\Core.pdb
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Recargas\bin\Debug\log4net.xml
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Recargas\obj\Debug\Recargas.csprojResolveAssemblyReference.cache
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Recargas\obj\Debug\Recargas.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Recargas\obj\Debug\Recargas.pdb
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Recargas\bin\Debug\Recargas.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Recargas\bin\Debug\Recargas.pdb
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Recargas\bin\Debug\Bitacora.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Recargas\bin\Debug\Core.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Recargas\bin\Debug\log4net.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Recargas\bin\Debug\DPUruNet.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Recargas\bin\Debug\Bitacora.pdb
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Recargas\bin\Debug\Core.pdb
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Recargas\bin\Debug\log4net.xml
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Recargas\obj\Debug\Recargas.csprojResolveAssemblyReference.cache
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Recargas\obj\Debug\Recargas.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Recargas\obj\Debug\Recargas.pdb
+C:\Source\Sinfonia_Antes Modificaciones\Recargas\bin\Debug\Recargas.dll
+C:\Source\Sinfonia_Antes Modificaciones\Recargas\bin\Debug\Recargas.pdb
+C:\Source\Sinfonia_Antes Modificaciones\Recargas\bin\Debug\Bitacora.dll
+C:\Source\Sinfonia_Antes Modificaciones\Recargas\bin\Debug\Core.dll
+C:\Source\Sinfonia_Antes Modificaciones\Recargas\bin\Debug\log4net.dll
+C:\Source\Sinfonia_Antes Modificaciones\Recargas\bin\Debug\DPUruNet.dll
+C:\Source\Sinfonia_Antes Modificaciones\Recargas\bin\Debug\Bitacora.pdb
+C:\Source\Sinfonia_Antes Modificaciones\Recargas\bin\Debug\Bitacora.dll.config
+C:\Source\Sinfonia_Antes Modificaciones\Recargas\bin\Debug\Core.pdb
+C:\Source\Sinfonia_Antes Modificaciones\Recargas\bin\Debug\log4net.xml
+C:\Source\Sinfonia_Antes Modificaciones\Recargas\obj\Debug\Recargas.csproj.AssemblyReference.cache
+C:\Source\Sinfonia_Antes Modificaciones\Recargas\obj\Debug\Recargas.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia_Antes Modificaciones\Recargas\obj\Debug\Recargas.csproj.CopyComplete
+C:\Source\Sinfonia_Antes Modificaciones\Recargas\obj\Debug\Recargas.dll
+C:\Source\Sinfonia_Antes Modificaciones\Recargas\obj\Debug\Recargas.pdb
+C:\Source\Sinfonia 1.8.2\Recargas\bin\Debug\Recargas.dll
+C:\Source\Sinfonia 1.8.2\Recargas\bin\Debug\Recargas.pdb
+C:\Source\Sinfonia 1.8.2\Recargas\bin\Debug\Bitacora.dll
+C:\Source\Sinfonia 1.8.2\Recargas\bin\Debug\Core.dll
+C:\Source\Sinfonia 1.8.2\Recargas\bin\Debug\log4net.dll
+C:\Source\Sinfonia 1.8.2\Recargas\bin\Debug\DPUruNet.dll
+C:\Source\Sinfonia 1.8.2\Recargas\bin\Debug\Bitacora.pdb
+C:\Source\Sinfonia 1.8.2\Recargas\bin\Debug\Bitacora.dll.config
+C:\Source\Sinfonia 1.8.2\Recargas\bin\Debug\Core.pdb
+C:\Source\Sinfonia 1.8.2\Recargas\bin\Debug\log4net.xml
+C:\Source\Sinfonia 1.8.2\Recargas\obj\Debug\Recargas.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.8.2\Recargas\obj\Debug\Recargas.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.8.2\Recargas\obj\Debug\Recargas.csproj.CopyComplete
+C:\Source\Sinfonia 1.8.2\Recargas\obj\Debug\Recargas.dll
+C:\Source\Sinfonia 1.8.2\Recargas\obj\Debug\Recargas.pdb
+C:\Source\Sinfonia 1.8.3 Modificado\Recargas\bin\Debug\Recargas.dll
+C:\Source\Sinfonia 1.8.3 Modificado\Recargas\bin\Debug\Recargas.pdb
+C:\Source\Sinfonia 1.8.3 Modificado\Recargas\bin\Debug\Bitacora.dll
+C:\Source\Sinfonia 1.8.3 Modificado\Recargas\bin\Debug\Core.dll
+C:\Source\Sinfonia 1.8.3 Modificado\Recargas\bin\Debug\log4net.dll
+C:\Source\Sinfonia 1.8.3 Modificado\Recargas\bin\Debug\DPUruNet.dll
+C:\Source\Sinfonia 1.8.3 Modificado\Recargas\bin\Debug\Bitacora.pdb
+C:\Source\Sinfonia 1.8.3 Modificado\Recargas\bin\Debug\Bitacora.dll.config
+C:\Source\Sinfonia 1.8.3 Modificado\Recargas\bin\Debug\Core.pdb
+C:\Source\Sinfonia 1.8.3 Modificado\Recargas\bin\Debug\log4net.xml
+C:\Source\Sinfonia 1.8.3 Modificado\Recargas\obj\Debug\Recargas.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.8.3 Modificado\Recargas\obj\Debug\Recargas.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.8.3 Modificado\Recargas\obj\Debug\Recargas.csproj.CopyComplete
+C:\Source\Sinfonia 1.8.3 Modificado\Recargas\obj\Debug\Recargas.dll
+C:\Source\Sinfonia 1.8.3 Modificado\Recargas\obj\Debug\Recargas.pdb
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Recargas\bin\Debug\Recargas.dll
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Recargas\bin\Debug\Recargas.pdb
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Recargas\bin\Debug\Bitacora.dll
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Recargas\bin\Debug\Core.dll
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Recargas\bin\Debug\log4net.dll
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Recargas\bin\Debug\DPUruNet.dll
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Recargas\bin\Debug\Bitacora.pdb
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Recargas\bin\Debug\Bitacora.dll.config
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Recargas\bin\Debug\Core.pdb
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Recargas\bin\Debug\log4net.xml
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Recargas\obj\Debug\Recargas.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Recargas\obj\Debug\Recargas.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Recargas\obj\Debug\Recargas.csproj.CopyComplete
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Recargas\obj\Debug\Recargas.dll
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Recargas\obj\Debug\Recargas.pdb
+C:\Source\Sinfonia 1.8.4 ACTUAL\Recargas\bin\Debug\Recargas.dll
+C:\Source\Sinfonia 1.8.4 ACTUAL\Recargas\bin\Debug\Recargas.pdb
+C:\Source\Sinfonia 1.8.4 ACTUAL\Recargas\bin\Debug\Bitacora.dll
+C:\Source\Sinfonia 1.8.4 ACTUAL\Recargas\bin\Debug\Core.dll
+C:\Source\Sinfonia 1.8.4 ACTUAL\Recargas\bin\Debug\log4net.dll
+C:\Source\Sinfonia 1.8.4 ACTUAL\Recargas\bin\Debug\DPUruNet.dll
+C:\Source\Sinfonia 1.8.4 ACTUAL\Recargas\bin\Debug\Bitacora.pdb
+C:\Source\Sinfonia 1.8.4 ACTUAL\Recargas\bin\Debug\Bitacora.dll.config
+C:\Source\Sinfonia 1.8.4 ACTUAL\Recargas\bin\Debug\Core.pdb
+C:\Source\Sinfonia 1.8.4 ACTUAL\Recargas\bin\Debug\log4net.xml
+C:\Source\Sinfonia 1.8.4 ACTUAL\Recargas\obj\Debug\Recargas.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.8.4 ACTUAL\Recargas\obj\Debug\Recargas.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.8.4 ACTUAL\Recargas\obj\Debug\Recargas.csproj.CopyComplete
+C:\Source\Sinfonia 1.8.4 ACTUAL\Recargas\obj\Debug\Recargas.dll
+C:\Source\Sinfonia 1.8.4 ACTUAL\Recargas\obj\Debug\Recargas.pdb
+C:\Source\Sinfonia 1.8.5\Recargas\bin\Debug\Recargas.dll
+C:\Source\Sinfonia 1.8.5\Recargas\bin\Debug\Recargas.pdb
+C:\Source\Sinfonia 1.8.5\Recargas\bin\Debug\Bitacora.dll
+C:\Source\Sinfonia 1.8.5\Recargas\bin\Debug\Core.dll
+C:\Source\Sinfonia 1.8.5\Recargas\bin\Debug\log4net.dll
+C:\Source\Sinfonia 1.8.5\Recargas\bin\Debug\DPUruNet.dll
+C:\Source\Sinfonia 1.8.5\Recargas\bin\Debug\Bitacora.pdb
+C:\Source\Sinfonia 1.8.5\Recargas\bin\Debug\Bitacora.dll.config
+C:\Source\Sinfonia 1.8.5\Recargas\bin\Debug\Core.pdb
+C:\Source\Sinfonia 1.8.5\Recargas\bin\Debug\log4net.xml
+C:\Source\Sinfonia 1.8.5\Recargas\obj\Debug\Recargas.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.8.5\Recargas\obj\Debug\Recargas.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.8.5\Recargas\obj\Debug\Recargas.csproj.CopyComplete
+C:\Source\Sinfonia 1.8.5\Recargas\obj\Debug\Recargas.dll
+C:\Source\Sinfonia 1.8.5\Recargas\obj\Debug\Recargas.pdb
+C:\Source\Sinfonia 1.9 Original\Recargas\bin\Debug\Recargas.dll
+C:\Source\Sinfonia 1.9 Original\Recargas\bin\Debug\Recargas.pdb
+C:\Source\Sinfonia 1.9 Original\Recargas\bin\Debug\Bitacora.dll
+C:\Source\Sinfonia 1.9 Original\Recargas\bin\Debug\Core.dll
+C:\Source\Sinfonia 1.9 Original\Recargas\bin\Debug\log4net.dll
+C:\Source\Sinfonia 1.9 Original\Recargas\bin\Debug\DPUruNet.dll
+C:\Source\Sinfonia 1.9 Original\Recargas\bin\Debug\Bitacora.pdb
+C:\Source\Sinfonia 1.9 Original\Recargas\bin\Debug\Bitacora.dll.config
+C:\Source\Sinfonia 1.9 Original\Recargas\bin\Debug\Core.pdb
+C:\Source\Sinfonia 1.9 Original\Recargas\bin\Debug\log4net.xml
+C:\Source\Sinfonia 1.9 Original\Recargas\obj\Debug\Recargas.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.9 Original\Recargas\obj\Debug\Recargas.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.9 Original\Recargas\obj\Debug\Recargas.csproj.CopyComplete
+C:\Source\Sinfonia 1.9 Original\Recargas\obj\Debug\Recargas.dll
+C:\Source\Sinfonia 1.9 Original\Recargas\obj\Debug\Recargas.pdb
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Recargas\bin\Debug\Recargas.dll
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Recargas\bin\Debug\Recargas.pdb
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Recargas\bin\Debug\Bitacora.dll
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Recargas\bin\Debug\Core.dll
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Recargas\bin\Debug\log4net.dll
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Recargas\bin\Debug\DPUruNet.dll
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Recargas\bin\Debug\Bitacora.pdb
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Recargas\bin\Debug\Bitacora.dll.config
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Recargas\bin\Debug\Core.pdb
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Recargas\bin\Debug\log4net.xml
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Recargas\obj\Debug\Recargas.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Recargas\obj\Debug\Recargas.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Recargas\obj\Debug\Recargas.csproj.CopyComplete
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Recargas\obj\Debug\Recargas.dll
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Recargas\obj\Debug\Recargas.pdb
+C:\Source\Sinfonia 1.9.4_SANTANDER\Recargas\bin\Debug\Recargas.dll
+C:\Source\Sinfonia 1.9.4_SANTANDER\Recargas\bin\Debug\Recargas.pdb
+C:\Source\Sinfonia 1.9.4_SANTANDER\Recargas\bin\Debug\Bitacora.dll
+C:\Source\Sinfonia 1.9.4_SANTANDER\Recargas\bin\Debug\Core.dll
+C:\Source\Sinfonia 1.9.4_SANTANDER\Recargas\bin\Debug\log4net.dll
+C:\Source\Sinfonia 1.9.4_SANTANDER\Recargas\bin\Debug\DPUruNet.dll
+C:\Source\Sinfonia 1.9.4_SANTANDER\Recargas\bin\Debug\Bitacora.pdb
+C:\Source\Sinfonia 1.9.4_SANTANDER\Recargas\bin\Debug\Bitacora.dll.config
+C:\Source\Sinfonia 1.9.4_SANTANDER\Recargas\bin\Debug\Core.pdb
+C:\Source\Sinfonia 1.9.4_SANTANDER\Recargas\bin\Debug\log4net.xml
+C:\Source\Sinfonia 1.9.4_SANTANDER\Recargas\obj\Debug\Recargas.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.9.4_SANTANDER\Recargas\obj\Debug\Recargas.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.9.4_SANTANDER\Recargas\obj\Debug\Recargas.csproj.CopyComplete
+C:\Source\Sinfonia 1.9.4_SANTANDER\Recargas\obj\Debug\Recargas.dll
+C:\Source\Sinfonia 1.9.4_SANTANDER\Recargas\obj\Debug\Recargas.pdb
+C:\Source\Sinfonia 1.9.6\Recargas\bin\Debug\Recargas.dll
+C:\Source\Sinfonia 1.9.6\Recargas\bin\Debug\Recargas.pdb
+C:\Source\Sinfonia 1.9.6\Recargas\bin\Debug\Bitacora.dll
+C:\Source\Sinfonia 1.9.6\Recargas\bin\Debug\Core.dll
+C:\Source\Sinfonia 1.9.6\Recargas\bin\Debug\log4net.dll
+C:\Source\Sinfonia 1.9.6\Recargas\bin\Debug\DPUruNet.dll
+C:\Source\Sinfonia 1.9.6\Recargas\bin\Debug\Bitacora.pdb
+C:\Source\Sinfonia 1.9.6\Recargas\bin\Debug\Bitacora.dll.config
+C:\Source\Sinfonia 1.9.6\Recargas\bin\Debug\Core.pdb
+C:\Source\Sinfonia 1.9.6\Recargas\bin\Debug\log4net.xml
+C:\Source\Sinfonia 1.9.6\Recargas\obj\Debug\Recargas.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.9.6\Recargas\obj\Debug\Recargas.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.9.6\Recargas\obj\Debug\Recargas.csproj.CopyComplete
+C:\Source\Sinfonia 1.9.6\Recargas\obj\Debug\Recargas.dll
+C:\Source\Sinfonia 1.9.6\Recargas\obj\Debug\Recargas.pdb
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Recargas\bin\Debug\Recargas.dll
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Recargas\bin\Debug\Recargas.pdb
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Recargas\bin\Debug\Bitacora.dll
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Recargas\bin\Debug\Core.dll
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Recargas\bin\Debug\log4net.dll
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Recargas\bin\Debug\DPUruNet.dll
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Recargas\bin\Debug\Bitacora.pdb
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Recargas\bin\Debug\Bitacora.dll.config
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Recargas\bin\Debug\Core.pdb
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Recargas\bin\Debug\log4net.xml
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Recargas\obj\Debug\Recargas.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Recargas\obj\Debug\Recargas.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Recargas\obj\Debug\Recargas.csproj.CopyComplete
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Recargas\obj\Debug\Recargas.dll
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Recargas\obj\Debug\Recargas.pdb
+C:\Sinfonia 1.9.7 Ban-Santander\Recargas\bin\Debug\Recargas.dll
+C:\Sinfonia 1.9.7 Ban-Santander\Recargas\bin\Debug\Recargas.pdb
+C:\Sinfonia 1.9.7 Ban-Santander\Recargas\bin\Debug\Bitacora.dll
+C:\Sinfonia 1.9.7 Ban-Santander\Recargas\bin\Debug\Core.dll
+C:\Sinfonia 1.9.7 Ban-Santander\Recargas\bin\Debug\log4net.dll
+C:\Sinfonia 1.9.7 Ban-Santander\Recargas\bin\Debug\DPUruNet.dll
+C:\Sinfonia 1.9.7 Ban-Santander\Recargas\bin\Debug\Bitacora.pdb
+C:\Sinfonia 1.9.7 Ban-Santander\Recargas\bin\Debug\Bitacora.dll.config
+C:\Sinfonia 1.9.7 Ban-Santander\Recargas\bin\Debug\Core.pdb
+C:\Sinfonia 1.9.7 Ban-Santander\Recargas\bin\Debug\log4net.xml
+C:\Sinfonia 1.9.7 Ban-Santander\Recargas\obj\Debug\Recargas.csproj.AssemblyReference.cache
+C:\Sinfonia 1.9.7 Ban-Santander\Recargas\obj\Debug\Recargas.csproj.CoreCompileInputs.cache
+C:\Sinfonia 1.9.7 Ban-Santander\Recargas\obj\Debug\Recargas.dll
+C:\Sinfonia 1.9.7 Ban-Santander\Recargas\obj\Debug\Recargas.pdb
+C:\Sinfonia 1.9.7 Ban-Santander\Recargas\obj\Debug\Recargas.csproj.Up2Date

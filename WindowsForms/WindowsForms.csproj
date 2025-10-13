@@ -1,0 +1,1704 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="12.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="..\packages\PdfiumViewer.Native.x86.v8-xfa.2018.4.8.256\Build\PdfiumViewer.Native.x86.v8-xfa.props" Condition="Exists('..\packages\PdfiumViewer.Native.x86.v8-xfa.2018.4.8.256\Build\PdfiumViewer.Native.x86.v8-xfa.props')" />
+  <Import Project="..\packages\PdfiumViewer.Native.x86_64.v8-xfa.2018.4.8.256\Build\PdfiumViewer.Native.x86_64.v8-xfa.props" Condition="Exists('..\packages\PdfiumViewer.Native.x86_64.v8-xfa.2018.4.8.256\Build\PdfiumViewer.Native.x86_64.v8-xfa.props')" />
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{E76E392A-5D52-4656-BFB1-4C643922A188}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>WindowsForms</RootNamespace>
+    <AssemblyName>WindowsForms</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <IsWebBootstrapper>false</IsWebBootstrapper>
+    <NuGetPackageImportStamp>e5d1423b</NuGetPackageImportStamp>
+    <SolutionDir Condition="$(SolutionDir) == '' Or $(SolutionDir) == '*Undefined*'">..\</SolutionDir>
+    <RestorePackages>true</RestorePackages>
+    <TargetFrameworkProfile />
+    <PublishUrl>C:\Users\DESARROLLO\Desktop\Sinfonia\</PublishUrl>
+    <Install>true</Install>
+    <InstallFrom>Disk</InstallFrom>
+    <UpdateEnabled>false</UpdateEnabled>
+    <UpdateMode>Foreground</UpdateMode>
+    <UpdateInterval>7</UpdateInterval>
+    <UpdateIntervalUnits>Days</UpdateIntervalUnits>
+    <UpdatePeriodically>false</UpdatePeriodically>
+    <UpdateRequired>false</UpdateRequired>
+    <MapFileExtensions>true</MapFileExtensions>
+    <ApplicationRevision>1</ApplicationRevision>
+    <ApplicationVersion>1.0.0.%2a</ApplicationVersion>
+    <UseApplicationTrust>false</UseApplicationTrust>
+    <PublishWizardCompleted>true</PublishWizardCompleted>
+    <BootstrapperEnabled>true</BootstrapperEnabled>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>x86</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ManifestCertificateThumbprint>A52AF7F39C865C7862EC82B9D432D11890617B2D</ManifestCertificateThumbprint>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ManifestKeyFile>WindowsForms_TemporaryKey.pfx</ManifestKeyFile>
+  </PropertyGroup>
+  <PropertyGroup>
+    <GenerateManifests>true</GenerateManifests>
+  </PropertyGroup>
+  <PropertyGroup>
+    <SignManifests>false</SignManifests>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationIcon>LogoSinfonia.ico</ApplicationIcon>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|x64'">
+    <DebugSymbols>true</DebugSymbols>
+    <OutputPath>bin\x64\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <DebugType>full</DebugType>
+    <PlatformTarget>x64</PlatformTarget>
+    <LangVersion>7.3</LangVersion>
+    <ErrorReport>prompt</ErrorReport>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|x64'">
+    <OutputPath>bin\x64\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <Optimize>true</Optimize>
+    <DebugType>pdbonly</DebugType>
+    <PlatformTarget>x64</PlatformTarget>
+    <LangVersion>7.3</LangVersion>
+    <ErrorReport>prompt</ErrorReport>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="BarcodeStandard, Version=2.4.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\packages\BarcodeLib.2.4.0\lib\netstandard2.0\BarcodeStandard.dll</HintPath>
+    </Reference>
+    <Reference Include="cpIntegracionEMV, Version=10.4.0.5, Culture=neutral, PublicKeyToken=4d57485acd272bf2, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\cpIntegracionEMV.dll</HintPath>
+    </Reference>
+    <Reference Include="DocumentFormat.OpenXml, Version=2.5.5631.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\DocumentFormat.OpenXml.2.5\lib\DocumentFormat.OpenXml.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DPUruNet, Version=1.0.0.1, Culture=neutral, PublicKeyToken=7f32ef930fec5e5f, processorArchitecture=MSIL">
+      <Private>True</Private>
+      <HintPath>..\packages\DPUruNet.1.0.0.1\lib\DPUruNet.dll</HintPath>
+    </Reference>
+    <Reference Include="EntityFramework, Version=6.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089, processorArchitecture=MSIL">
+      <HintPath>..\packages\EntityFramework.6.2.0\lib\net45\EntityFramework.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="EntityFramework.SqlServer, Version=6.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089, processorArchitecture=MSIL">
+      <HintPath>..\packages\EntityFramework.6.2.0\lib\net45\EntityFramework.SqlServer.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="Gma.QrCodeNet.Encoding">
+      <HintPath>..\dependencias\Gma.QrCodeNet.Encoding.dll</HintPath>
+    </Reference>
+    <Reference Include="log4net, Version=2.0.8.0, Culture=neutral, PublicKeyToken=669e0ddf0bb1aa2a, processorArchitecture=MSIL">
+      <HintPath>..\packages\log4net.2.0.8\lib\net40-full\log4net.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="Microsoft.Bcl.AsyncInterfaces, Version=5.0.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Bcl.AsyncInterfaces.5.0.0\lib\net461\Microsoft.Bcl.AsyncInterfaces.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Office.Interop.Excel, Version=15.0.0.0, Culture=neutral, PublicKeyToken=71e9bce111e9429c, processorArchitecture=MSIL">
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+      <HintPath>..\packages\Microsoft.Office.Interop.Excel.15.0.4795.1000\lib\net20\Microsoft.Office.Interop.Excel.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.Common, Version=10.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL" />
+    <Reference Include="Microsoft.ReportViewer.WinForms, Version=12.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL" />
+    <Reference Include="Microsoft.VisualBasic" />
+    <Reference Include="MySql.Data, Version=8.0.19.0, Culture=neutral, PublicKeyToken=c5687fc88969c44d, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\dependencias\MySql.Data.dll</HintPath>
+    </Reference>
+    <Reference Include="Newtonsoft.Json, Version=9.0.0.0, Culture=neutral, PublicKeyToken=30ad4fe6b2a6aeed, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\dependencias\Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="PdfiumViewer, Version=2.13.0.0, Culture=neutral, PublicKeyToken=91e4789cfb0609e0, processorArchitecture=MSIL">
+      <HintPath>..\packages\PdfiumViewer.2.13.0.0\lib\net20\PdfiumViewer.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="Profact.TimbraCFDI, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\Source\Sinfonia 1.9.7 Ban-Santander\Facturacion\Profact.TimbraCFDI.dll</HintPath>
+    </Reference>
+    <Reference Include="RestSharp, Version=108.0.2.0, Culture=neutral, PublicKeyToken=598062e77f915f75, processorArchitecture=MSIL">
+      <HintPath>..\packages\RestSharp.108.0.2\lib\netstandard2.0\RestSharp.dll</HintPath>
+    </Reference>
+    <Reference Include="SpreadsheetLight, Version=3.4.11.0, Culture=neutral, PublicKeyToken=32fbb46dc1730c57, processorArchitecture=MSIL">
+      <HintPath>..\packages\SpreadsheetLight.3.4.11\lib\net40\SpreadsheetLight.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Buffers, Version=4.0.3.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Buffers.4.5.1\lib\net461\System.Buffers.dll</HintPath>
+    </Reference>
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System.configuration" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data.SQLite, Version=1.0.109.0, Culture=neutral, PublicKeyToken=db937bc2d44ff139, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Data.SQLite.Core.1.0.109.1\lib\net46\System.Data.SQLite.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System.Data.SQLite.EF6, Version=1.0.109.0, Culture=neutral, PublicKeyToken=db937bc2d44ff139, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Data.SQLite.EF6.1.0.109.0\lib\net46\System.Data.SQLite.EF6.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System.Data.SQLite.Linq, Version=1.0.109.0, Culture=neutral, PublicKeyToken=db937bc2d44ff139, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Data.SQLite.Linq.1.0.109.0\lib\net46\System.Data.SQLite.Linq.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System.DirectoryServices" />
+    <Reference Include="System.Drawing.Common, Version=4.0.0.2, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Drawing.Common.5.0.2\lib\net461\System.Drawing.Common.dll</HintPath>
+    </Reference>
+    <Reference Include="System.EnterpriseServices" />
+    <Reference Include="System.IO.FileSystem.Primitives, Version=4.0.2.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.IO.FileSystem.Primitives.4.3.0\lib\net46\System.IO.FileSystem.Primitives.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System.IO.Packaging, Version=4.0.5.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.IO.Packaging.4.7.0\lib\net46\System.IO.Packaging.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System.Memory, Version=4.0.1.1, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Memory.4.5.4\lib\net461\System.Memory.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Net" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Numerics" />
+    <Reference Include="System.Numerics.Vectors, Version=4.1.4.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Numerics.Vectors.4.5.0\lib\net46\System.Numerics.Vectors.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Runtime.CompilerServices.Unsafe, Version=5.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Runtime.CompilerServices.Unsafe.5.0.0\lib\net45\System.Runtime.CompilerServices.Unsafe.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Runtime.Serialization" />
+    <Reference Include="System.ServiceModel" />
+    <Reference Include="System.Text.Encodings.Web, Version=5.0.0.1, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Text.Encodings.Web.5.0.1\lib\net461\System.Text.Encodings.Web.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Text.Json, Version=5.0.0.2, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Text.Json.5.0.2\lib\net461\System.Text.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Threading.Tasks.Extensions, Version=4.2.0.1, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Threading.Tasks.Extensions.4.5.4\lib\net461\System.Threading.Tasks.Extensions.dll</HintPath>
+    </Reference>
+    <Reference Include="System.ValueTuple, Version=4.0.3.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.ValueTuple.4.5.0\lib\net47\System.ValueTuple.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.Extensions" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.Windows.Forms.DataVisualization" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <Reference Include="WindowsBase" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Articulo\WFOfertaBandaVolante.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Articulo\WFOfertaBandaVolante.Designer.cs">
+      <DependentUpon>WFOfertaBandaVolante.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Articulo\WFArticuloOferta.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Articulo\WFArticuloOferta.Designer.cs">
+      <DependentUpon>WFArticuloOferta.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Articulo\WFArticuloExistencia.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Articulo\WFArticuloExistencia.Designer.cs">
+      <DependentUpon>WFArticuloExistencia.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Articulo\WFArticuloAdicionales.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Articulo\WFArticuloAdicionales.Designer.cs">
+      <DependentUpon>WFArticuloAdicionales.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Auditoria\CaratulaAuditoria.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Auditoria\CaratulaAuditoria.Designer.cs">
+      <DependentUpon>CaratulaAuditoria.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Auditoria\Conteos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Auditoria\Conteos.Designer.cs" />
+    <Compile Include="Auditoria\DatosCaratula.cs" />
+    <Compile Include="Auditoria\Estadisticas.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Auditoria\Estadisticas.designer.cs" />
+    <Compile Include="Auditoria\EstadisticasGenerales.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Auditoria\EstadisticasGenerales.designer.cs">
+      <DependentUpon>EstadisticasGenerales.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Auditoria\progressBar.cs" />
+    <Compile Include="Auditoria\ProgressBarCustom.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Auditoria\WFAuditoria.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Auditoria\WFAuditoria.Designer.cs" />
+    <Compile Include="Auditoria\WFAuditoriaPendiente.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Auditoria\WFAuditoriaPendiente.Designer.cs">
+      <DependentUpon>WFAuditoriaPendiente.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Auditoria\WFAutorizarAuditoria.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Auditoria\WFAutorizarAuditoria.Designer.cs" />
+    <Compile Include="Autorizaciones\WFSolicitarAutorizacion.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Autorizaciones\WFSolicitarAutorizacion.Designer.cs">
+      <DependentUpon>WFSolicitarAutorizacion.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Articulo\WFArticulos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Articulo\WFArticulos.Designer.cs">
+      <DependentUpon>WFArticulos.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Auxiliares\ColumnasGrid.cs" />
+    <Compile Include="Auxiliares\CreadorJobDesapartado.cs" />
+    <Compile Include="Auxiliares\FormsMonitoreablesIndependientes.cs" />
+    <Compile Include="Auxiliares\TextoAtajos.cs" />
+    <Compile Include="Auxiliares\WindowsFormMonitoreable.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Catalogo\AtualizadorExistenciaCongelada.cs" />
+    <Compile Include="Catalogo\AtualizadorPrecioEtiquetas.cs" />
+    <Compile Include="Catalogo\Banamex.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Catalogo\Banamex.Designer.cs">
+      <DependentUpon>Banamex.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Catalogo\BitacoraProveedores.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Catalogo\BitacoraProveedores.Designer.cs">
+      <DependentUpon>BitacoraProveedores.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Catalogo\CargaLlavesBancomer.cs" />
+    <Compile Include="Catalogo\Conexion.cs" />
+    <Compile Include="Catalogo\ReimprimirBanamex.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Catalogo\ReimprimirBanamex.Designer.cs">
+      <DependentUpon>ReimprimirBanamex.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Catalogo\InicializarLlavesBanamex.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Catalogo\InicializarLlavesBanamex.Designer.cs">
+      <DependentUpon>InicializarLlavesBanamex.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Catalogo\Mantenimiento.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Catalogo\Mantenimiento.Designer.cs">
+      <DependentUpon>Mantenimiento.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Catalogo\WFRecepcionProveedor.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Catalogo\WFRecepcionProveedor.Designer.cs">
+      <DependentUpon>WFRecepcionProveedor.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Catalogo\WFDatosBanamex.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Catalogo\WFDatosBanamex.Designer.cs">
+      <DependentUpon>WFDatosBanamex.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Catalogo\WFDatosSantander.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Catalogo\WFDatosSantander.Designer.cs">
+      <DependentUpon>WFDatosSantander.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Catalogo\WFFacturasPendientes.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Catalogo\WFFacturasPendientes.Designer.cs">
+      <DependentUpon>WFFacturasPendientes.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CierreBase\ControladorCierreBase.cs" />
+    <Compile Include="Auxiliares\ControlAutorizacionesMovimientoAlmacen.cs" />
+    <Compile Include="Auxiliares\ControlValeDevolucion.cs" />
+    <Compile Include="Auxiliares\EsquemaSelectorOrigen.cs" />
+    <Compile Include="Auxiliares\ControlAutorizacionesIU.cs" />
+    <Compile Include="Auxiliares\ControlImpresion.cs" />
+    <Compile Include="Auxiliares\PlantillasIUEncabezado.cs" />
+    <Compile Include="CierreBase\WFCierreBase.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CierreBase\WFCierreBase.Designer.cs">
+      <DependentUpon>WFCierreBase.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Catalogo\WFAgregarPerfil.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Catalogo\WFAgregarPerfil.Designer.cs">
+      <DependentUpon>WFAgregarPerfil.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Catalogo\WFBusquedaAvanzadaArticulo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Catalogo\WFBusquedaAvanzadaArticulo.Designer.cs">
+      <DependentUpon>WFBusquedaAvanzadaArticulo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Catalogo\WFAlmacenes.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Catalogo\WFAlmacenes.Designer.cs">
+      <DependentUpon>WFAlmacenes.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Catalogo\WFArticuloProveedor.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Catalogo\WFArticuloProveedor.Designer.cs">
+      <DependentUpon>WFArticuloProveedor.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Catalogo\WFBanco.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Catalogo\WFBanco.Designer.cs">
+      <DependentUpon>WFBanco.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Catalogo\WFBusquedaAvanzadaCatalogos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Catalogo\WFBusquedaAvanzadaCatalogos.Designer.cs">
+      <DependentUpon>WFBusquedaAvanzadaCatalogos.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Catalogo\WFMenu.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Catalogo\WFMenu.Designer.cs">
+      <DependentUpon>WFMenu.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Catalogo\WFCajas.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Catalogo\WFCajas.Designer.cs">
+      <DependentUpon>WFCajas.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Catalogo\WFCliente.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Catalogo\WFCliente.Designer.cs">
+      <DependentUpon>WFCliente.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Catalogo\WFProveedor.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Catalogo\WFProveedor.Designer.cs">
+      <DependentUpon>WFProveedor.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Catalogo\WFPreciosAgrupador.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Catalogo\WFPreciosAgrupador.Designer.cs">
+      <DependentUpon>WFPreciosAgrupador.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Catalogo\WFCatalogoImpuestos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Catalogo\WFCatalogoImpuestos.Designer.cs">
+      <DependentUpon>WFCatalogoImpuestos.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Catalogo\WFUsuario.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Catalogo\WFUsuario.Designer.cs">
+      <DependentUpon>WFUsuario.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Catalogo\WFPerfil.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Catalogo\WFPerfil.Designer.cs">
+      <DependentUpon>WFPerfil.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Catalogo\WFCodigoEquivalente.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Catalogo\WFCodigoEquivalente.Designer.cs">
+      <DependentUpon>WFCodigoEquivalente.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Catalogo\WFVariablesConfiguracion.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Catalogo\WFVariablesConfiguracion.Designer.cs">
+      <DependentUpon>WFVariablesConfiguracion.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Concurso\WFConcurso.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Concurso\WFConcurso.Designer.cs">
+      <DependentUpon>WFConcurso.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Consolidacion\WFConsolidacion.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Consolidacion\WFConsolidacion.Designer.cs">
+      <DependentUpon>WFConsolidacion.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Extensiones\ExtensionControl.cs" />
+    <Compile Include="Facturacion\WFFacturacion.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Facturacion\WFFacturacion.Designer.cs">
+      <DependentUpon>WFFacturacion.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Facturacion\WFFacturacionPendiente.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Facturacion\WFFacturacionPendiente.Designer.cs">
+      <DependentUpon>WFFacturacionPendiente.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form1.Designer.cs">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Catalogo\WFSubmarcas.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Catalogo\WFSubmarcas.Designer.cs">
+      <DependentUpon>WFSubmarcas.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Catalogo\WFAgrupadorArticulo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Catalogo\WFAgrupadorArticulo.Designer.cs">
+      <DependentUpon>WFAgrupadorArticulo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Catalogo\WFDenominacion.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Catalogo\WFDenominacion.Designer.cs">
+      <DependentUpon>WFDenominacion.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Catalogo\WFLineaDeNegocio.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Catalogo\WFLineaDeNegocio.Designer.cs">
+      <DependentUpon>WFLineaDeNegocio.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Catalogo\WFCategorias.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Catalogo\WFCategorias.Designer.cs">
+      <DependentUpon>WFCategorias.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Catalogo\WFFormasPago.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Catalogo\WFFormasPago.Designer.cs">
+      <DependentUpon>WFFormasPago.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Impresiones\DatosCompra.cs" />
+    <Compile Include="Impresiones\DatosTransferencias.cs" />
+    <Compile Include="Impresiones\RecepcionCompras.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Impresiones\RecepcionCompras.Designer.cs">
+      <DependentUpon>RecepcionCompras.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Impresiones\Transferencias.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Impresiones\Transferencias.Designer.cs">
+      <DependentUpon>Transferencias.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Loader\WFLoaderConsolidar.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Loader\WFLoaderConsolidar.Designer.cs">
+      <DependentUpon>WFLoaderConsolidar.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Loader\WFLoaderReport.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Loader\WFLoaderReport.Designer.cs">
+      <DependentUpon>WFLoaderReport.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Modelos\CeldaIU.cs" />
+    <Compile Include="Modelos\MovimientoAlmacenArticuloCantidad.cs" />
+    <Compile Include="Loader\WFLoader.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Loader\WFLoader.Designer.cs">
+      <DependentUpon>WFLoader.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Modelos\OrigenMovimiento.cs" />
+    <Compile Include="Interfaces\IVerificaAutorizacion.cs" />
+    <Compile Include="Monitoreo\WFAsignacionNivelesSeguridad.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Monitoreo\WFAsignacionNivelesSeguridad.Designer.cs">
+      <DependentUpon>WFAsignacionNivelesSeguridad.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Monitoreo\WFConfiguracionMonitoreo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Monitoreo\WFConfiguracionMonitoreo.Designer.cs">
+      <DependentUpon>WFConfiguracionMonitoreo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Monitoreo\WFConsultaMonitoreos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Monitoreo\WFConsultaMonitoreos.Designer.cs">
+      <DependentUpon>WFConsultaMonitoreos.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Monitoreo\WFEvidenciasMonitoreo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Monitoreo\WFEvidenciasMonitoreo.Designer.cs">
+      <DependentUpon>WFEvidenciasMonitoreo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Monitoreo\ProveedorInterfacesEvmon.cs" />
+    <Compile Include="Monitoreo\RealizaMonitoreo.cs" />
+    <Compile Include="MovimientoCaja\ControladorCaja.cs" />
+    <Compile Include="MovimientoCaja\WFArqueoCaja.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MovimientoCaja\WFArqueoCaja.Designer.cs">
+      <DependentUpon>WFArqueoCaja.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MovimientoCaja\WFConfirmarRetiroMorralla.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MovimientoCaja\WFConfirmarRetiroMorralla.Designer.cs">
+      <DependentUpon>WFConfirmarRetiroMorralla.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MovimientoCaja\WFCorteCaja.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MovimientoCaja\WFCorteCaja.Designer.cs">
+      <DependentUpon>WFCorteCaja.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MovimientoCaja\WFHabilitarCaja.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MovimientoCaja\WFHabilitarCaja.Designer.cs">
+      <DependentUpon>WFHabilitarCaja.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MovimientoCaja\WFReimpresionCorte.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MovimientoCaja\WFReimpresionCorte.Designer.cs">
+      <DependentUpon>WFReimpresionCorte.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MovimientoCaja\WFReimprimir.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MovimientoCaja\WFReimprimir.Designer.cs">
+      <DependentUpon>WFReimprimir.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MovimientoCaja\WFVouchersBanamex.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MovimientoCaja\WFVouchersBanamex.Designer.cs">
+      <DependentUpon>WFVouchersBanamex.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MovimientoCaja\WFVouchersSantander.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MovimientoCaja\WFVouchersSantander.Designer.cs">
+      <DependentUpon>WFVouchersSantander.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MovimientosAlmacen\Conexion.cs" />
+    <Compile Include="MovimientosAlmacen\Correo.cs" />
+    <Compile Include="MovimientosAlmacen\MySQL.cs" />
+    <Compile Include="MovimientosAlmacen\WFCambioClave.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MovimientosAlmacen\WFCambioClave.Designer.cs">
+      <DependentUpon>WFCambioClave.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MovimientosAlmacen\WFQR.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MovimientosAlmacen\WFQR.Designer.cs">
+      <DependentUpon>WFQR.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PagoServicios\Conexion.cs" />
+    <Compile Include="PagoServicios\infoPagoServicio.cs" />
+    <Compile Include="PagoServicios\PagoServicio.cs" />
+    <Compile Include="PagoServicios\ProductosPagoServicio.cs" />
+    <Compile Include="PagoServicios\WFPagoDeServicios.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PagoServicios\WFPagoDeServicios.Designer.cs">
+      <DependentUpon>WFPagoDeServicios.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PagoServicios\WfServiciosDisponibles.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PagoServicios\WfServiciosDisponibles.Designer.cs">
+      <DependentUpon>WfServiciosDisponibles.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PagoServicios\WFVisorImagen.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PagoServicios\WFVisorImagen.Designer.cs">
+      <DependentUpon>WFVisorImagen.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Preselector\Conexion.cs" />
+    <Compile Include="Preselector\WFPreselectorCompra.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Preselector\WFPreselectorCompra.Designer.cs">
+      <DependentUpon>WFPreselectorCompra.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Preselector\WFPreselectorSalida.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Preselector\WFPreselectorSalida.Designer.cs">
+      <DependentUpon>WFPreselectorSalida.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PuntoDeVenta\CashBackConfirmacion.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PuntoDeVenta\CashBackConfirmacion.Designer.cs">
+      <DependentUpon>CashBackConfirmacion.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PuntoDeVenta\Conexion.cs" />
+    <Compile Include="PuntoDeVenta\Contador.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PuntoDeVenta\Contador.Designer.cs">
+      <DependentUpon>Contador.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PuntoDeVenta\ControladorPremios.cs" />
+    <Compile Include="PuntoDeVenta\ControladorPromociones - Copia.cs" />
+    <Compile Include="PuntoDeVenta\ControladorVerificadorPremios.cs" />
+    <Compile Include="PuntoDeVenta\Cashback.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PuntoDeVenta\Cashback.Designer.cs">
+      <DependentUpon>Cashback.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PuntoDeVenta\formCashback.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PuntoDeVenta\formCashback.Designer.cs" />
+    <Compile Include="PuntoDeVenta\formCashback2_.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PuntoDeVenta\formCashback2_.Designer.cs" />
+    <Compile Include="PuntoDeVenta\formCashback3.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PuntoDeVenta\formCashback3.Designer.cs" />
+    <Compile Include="PuntoDeVenta\formCashback2.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PuntoDeVenta\formCashback2.Designer.cs">
+      <DependentUpon>formCashback2.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PuntoDeVenta\preCashBack.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PuntoDeVenta\preCashBack.Designer.cs">
+      <DependentUpon>preCashBack.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PuntoDeVenta\DatosClientes.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PuntoDeVenta\DatosClientes.Designer.cs">
+      <DependentUpon>DatosClientes.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PuntoDeVenta\PromocionesClientes.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PuntoDeVenta\PromocionesClientes.Designer.cs">
+      <DependentUpon>PromocionesClientes.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Recargas\Recargas.cs" />
+    <Compile Include="PuntoDeVenta\RespuestaEnviarClip.cs" />
+    <Compile Include="PuntoDeVenta\Banamex.cs" />
+    <Compile Include="PuntoDeVenta\VariablesGlobales.cs" />
+    <Compile Include="PuntoDeVenta\Terminal.cs" />
+    <Compile Include="PuntoDeVenta\Tools.cs" />
+    <Compile Include="PuntoDeVenta\WFAnticipo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PuntoDeVenta\WFAnticipo.Designer.cs">
+      <DependentUpon>WFAnticipo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PuntoDeVenta\WFAnticipos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PuntoDeVenta\WFAnticipos.Designer.cs">
+      <DependentUpon>WFAnticipos.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PuntoDeVenta\WFDatosClienteConcurso.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PuntoDeVenta\WFDatosClienteConcurso.Designer.cs">
+      <DependentUpon>WFDatosClienteConcurso.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PuntoDeVenta\WFClienteCRM.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PuntoDeVenta\WFClienteCRM.Designer.cs">
+      <DependentUpon>WFClienteCRM.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PuntoDeVenta\WFClienteConcurso.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PuntoDeVenta\WFClienteConcurso.Designer.cs">
+      <DependentUpon>WFClienteConcurso.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PuntoDeVenta\WFClipPV.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PuntoDeVenta\WFClipPV.Designer.cs">
+      <DependentUpon>WFClipPV.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PuntoDeVenta\WFReporteVentas.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PuntoDeVenta\WFReporteVentas.Designer.cs">
+      <DependentUpon>WFReporteVentas.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PuntoDeVenta\WFTiraBancoReimpresion.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PuntoDeVenta\WFTiraBancoReimpresion.Designer.cs">
+      <DependentUpon>WFTiraBancoReimpresion.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PuntoDeVenta\WFVerificadorPremios.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PuntoDeVenta\WFVerificadorPremios.Designer.cs">
+      <DependentUpon>WFVerificadorPremios.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Recargas\Conexion.cs" />
+    <Compile Include="Recargas\frmASL.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Recargas\frmASL.Designer.cs">
+      <DependentUpon>frmASL.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Recargas\frmATT.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Recargas\frmATT.Designer.cs">
+      <DependentUpon>frmATT.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Recargas\frmIusacell.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Recargas\frmIusacell.Designer.cs">
+      <DependentUpon>frmIusacell.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Recargas\frmMovistar.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Recargas\frmMovistar.Designer.cs">
+      <DependentUpon>frmMovistar.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Recargas\frmNumero.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Recargas\frmNumero.Designer.cs">
+      <DependentUpon>frmNumero.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Recargas\frmRecargas.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Recargas\frmRecargas.Designer.cs">
+      <DependentUpon>frmRecargas.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Recargas\frmTelcel.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Recargas\frmTelcel.Designer.cs">
+      <DependentUpon>frmTelcel.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Recargas\frmUnefon.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Recargas\frmUnefon.Designer.cs">
+      <DependentUpon>frmUnefon.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Recargas\frmVirgin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Recargas\frmVirgin.Designer.cs">
+      <DependentUpon>frmVirgin.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Recargas\infoRecarga.cs" />
+    <Compile Include="Recargas\ProductosRecargas.cs" />
+    <Compile Include="Recargas\ServicioRecargas.cs" />
+    <Compile Include="Recargas\WFRecargasNuevo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Recargas\WFRecargasNuevo.Designer.cs">
+      <DependentUpon>WFRecargasNuevo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ReimpresionBancos\WFTransaccionesBanco.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ReimpresionBancos\WFTransaccionesBanco.Designer.cs">
+      <DependentUpon>WFTransaccionesBanco.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Permisos\WFPermisos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Permisos\WFPermisos.Designer.cs">
+      <DependentUpon>WFPermisos.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Preselector\BusquedaPreselector.cs" />
+    <Compile Include="Preselector\PlantillaPreselector.cs" />
+    <Compile Include="MovimientosAlmacen\AcomodadorIUEncabezado.cs" />
+    <Compile Include="MovimientosAlmacen\ConfiguradorCampos.cs" />
+    <Compile Include="MovimientosAlmacen\ConfiguradorIUEncabezado.cs" />
+    <Compile Include="MovimientosAlmacen\ControladorDetalle.cs" />
+    <Compile Include="MovimientosAlmacen\ControladorDetalleArticulo.cs" />
+    <Compile Include="MovimientosAlmacen\ControladorEncabezado.cs" />
+    <Compile Include="MovimientosAlmacen\ControladorTotales.cs" />
+    <Compile Include="MovimientosAlmacen\ControladorVistaEncabezado.cs" />
+    <Compile Include="MovimientosAlmacen\ValidadorEncabezado.cs" />
+    <Compile Include="MovimientosAlmacen\WFMovimientoAlmacen.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MovimientosAlmacen\WFMovimientoAlmacen.Designer.cs">
+      <DependentUpon>WFMovimientoAlmacen.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Preselector\WFPreselector.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Preselector\WFPreselector.Designer.cs">
+      <DependentUpon>WFPreselector.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Catalogo\WFUnidadDeMedida.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Catalogo\WFUnidadDeMedida.Designer.cs">
+      <DependentUpon>WFUnidadDeMedida.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PuntoDeVenta\ControladorCajaPuntoVenta.cs" />
+    <Compile Include="PuntoDeVenta\ControladorCajon.cs" />
+    <Compile Include="PuntoDeVenta\ControladorCotizaciones.cs" />
+    <Compile Include="PuntoDeVenta\ControladorGaleriaPromociones.cs" />
+    <Compile Include="PuntoDeVenta\ControladorImprimirVenta.cs" />
+    <Compile Include="PuntoDeVenta\WFGasto.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PuntoDeVenta\WFGasto.Designer.cs">
+      <DependentUpon>WFGasto.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PuntoDeVenta\WFProgresoProductos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PuntoDeVenta\WFProgresoProductos.Designer.cs">
+      <DependentUpon>WFProgresoProductos.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PuntoDeVenta\WFRecargas.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PuntoDeVenta\WFRecargas.Designer.cs">
+      <DependentUpon>WFRecargas.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PuntoDeVenta\WFAvisoPV.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PuntoDeVenta\WFAvisoPV.Designer.cs">
+      <DependentUpon>WFAvisoPV.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Sesiones\WFCambiarContrasena.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Sesiones\WFCambiarContrasena.Designer.cs">
+      <DependentUpon>WFCambiarContrasena.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Sesiones\WFSesionNueva.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Sesiones\WFSesionNueva.Designer.cs">
+      <DependentUpon>WFSesionNueva.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UsuarioVistas\WFCambiarContrasena.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UsuarioVistas\WFCambiarContrasena.Designer.cs">
+      <DependentUpon>WFCambiarContrasena.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UsuarioVistas\WFDetectarHuella.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UsuarioVistas\WFDetectarHuella.Designer.cs">
+      <DependentUpon>WFDetectarHuella.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UsuarioVistas\WFModUsr.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UsuarioVistas\WFModUsr.Designer.cs">
+      <DependentUpon>WFModUsr.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Web References\SaldoPagoWS\Reference.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Reference.map</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="Articulo\WFOfertaBandaVolante.resx">
+      <DependentUpon>WFOfertaBandaVolante.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Articulo\WFArticuloOferta.resx">
+      <DependentUpon>WFArticuloOferta.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Articulo\WFArticuloExistencia.resx">
+      <DependentUpon>WFArticuloExistencia.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Articulo\WFArticuloAdicionales.resx">
+      <DependentUpon>WFArticuloAdicionales.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Auditoria\CaratulaAuditoria.resx">
+      <DependentUpon>CaratulaAuditoria.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Auditoria\Conteos.resx" />
+    <EmbeddedResource Include="Auditoria\Estadisticas.resx" />
+    <EmbeddedResource Include="Auditoria\EstadisticasGenerales.resx">
+      <DependentUpon>EstadisticasGenerales.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Auditoria\ReporteCaratula.rdlc" />
+    <EmbeddedResource Include="Auditoria\WFAuditoria.resx" />
+    <EmbeddedResource Include="Auditoria\WFAuditoriaPendiente.resx">
+      <DependentUpon>WFAuditoriaPendiente.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Auditoria\WFAutorizarAuditoria.resx" />
+    <EmbeddedResource Include="Catalogo\Banamex.resx">
+      <DependentUpon>Banamex.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Catalogo\BitacoraProveedores.resx">
+      <DependentUpon>BitacoraProveedores.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Catalogo\ReimprimirBanamex.resx">
+      <DependentUpon>ReimprimirBanamex.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Catalogo\InicializarLlavesBanamex.resx">
+      <DependentUpon>InicializarLlavesBanamex.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Catalogo\WFRecepcionProveedor.resx">
+      <DependentUpon>WFRecepcionProveedor.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Catalogo\WFDatosBanamex.resx">
+      <DependentUpon>WFDatosBanamex.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Catalogo\WFFacturasPendientes.resx">
+      <DependentUpon>WFFacturasPendientes.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CierreBase\WFCierreBase.resx">
+      <DependentUpon>WFCierreBase.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Catalogo\WFAgregarPerfil.resx">
+      <DependentUpon>WFAgregarPerfil.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Catalogo\WFBusquedaAvanzadaArticulo.resx">
+      <DependentUpon>WFBusquedaAvanzadaArticulo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Catalogo\WFUnidadDeMedida.resx">
+      <DependentUpon>WFUnidadDeMedida.cs</DependentUpon>
+    </EmbeddedResource>
+    <Compile Include="Modelos\ServiceLocator\ServiceLocator.cs" />
+    <Compile Include="Promocion\WFMenuPromocion.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Promocion\WFMenuPromocion.Designer.cs">
+      <DependentUpon>WFMenuPromocion.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Promocion\WFPromocion.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Promocion\WFPromocion.Designer.cs">
+      <DependentUpon>WFPromocion.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="PuntoDeVenta\ControladorPrecios.cs" />
+    <Compile Include="PuntoDeVenta\ControladorPromociones.cs" />
+    <Compile Include="PuntoDeVenta\ControladorTotales.cs" />
+    <Compile Include="PuntoDeVenta\ControladorVerificadorPrecios.cs" />
+    <Compile Include="MovimientoCaja\WFAjusteCaja.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MovimientoCaja\WFAjusteCaja.Designer.cs">
+      <DependentUpon>WFAjusteCaja.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PuntoDeVenta\WFAnticiparCantidad.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PuntoDeVenta\WFAnticiparCantidad.Designer.cs">
+      <DependentUpon>WFAnticiparCantidad.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PuntoDeVenta\WFBancoPV.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PuntoDeVenta\WFBancoPV.Designer.cs">
+      <DependentUpon>WFBancoPV.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PuntoDeVenta\WFBusquedaCotizacion.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PuntoDeVenta\WFBusquedaCotizacion.Designer.cs">
+      <DependentUpon>WFBusquedaCotizacion.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PuntoDeVenta\WFFolioReceta.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PuntoDeVenta\WFFolioReceta.Designer.cs">
+      <DependentUpon>WFFolioReceta.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PuntoDeVenta\WFGuardarCotizacion.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PuntoDeVenta\WFGuardarCotizacion.Designer.cs">
+      <DependentUpon>WFGuardarCotizacion.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PuntoDeVenta\WFTiraBanco.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PuntoDeVenta\WFTiraBanco.Designer.cs">
+      <DependentUpon>WFTiraBanco.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PuntoDeVenta\WFVerificadorPrecios.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PuntoDeVenta\WFVerificadorPrecios.Designer.cs">
+      <DependentUpon>WFVerificadorPrecios.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PuntoDeVenta\AcomodadorIUPuntodeVenta.cs" />
+    <Compile Include="PuntoDeVenta\ConfiguradorIUPuntoVenta.cs" />
+    <Compile Include="PuntoDeVenta\ControladorArticulosPuntoVenta.cs" />
+    <Compile Include="PuntoDeVenta\ControladorEncabezadoPuntoVenta.cs" />
+    <Compile Include="PuntoDeVenta\ControladorGridPuntoVenta.cs" />
+    <Compile Include="PuntoDeVenta\ControladorPagoPuntoVenta.cs" />
+    <Compile Include="PuntoDeVenta\ControladorPreciosPuntoVenta.cs" />
+    <Compile Include="PuntoDeVenta\ControladorPuntoVenta.cs" />
+    <Compile Include="PuntoDeVenta\ControladorVistaPuntoDeVenta.cs" />
+    <Compile Include="PuntoDeVenta\ValidadorPuntoVenta.cs" />
+    <Compile Include="PuntoDeVenta\WFPuntoDeVenta.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PuntoDeVenta\WFPuntoDeVenta.Designer.cs">
+      <DependentUpon>WFPuntoDeVenta.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PuntoDeVenta\ControladorEscaner.cs" />
+    <Compile Include="Sesiones\WFInicioSesion.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Sesiones\WFInicioSesion.Designer.cs">
+      <DependentUpon>WFInicioSesion.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="Autorizaciones\WFSolicitarAutorizacion.resx">
+      <DependentUpon>WFSolicitarAutorizacion.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Catalogo\WFArticuloProveedor.resx">
+      <DependentUpon>WFArticuloProveedor.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Articulo\WFArticulos.resx">
+      <DependentUpon>WFArticulos.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Catalogo\WFCatalogoImpuestos.resx">
+      <DependentUpon>WFCatalogoImpuestos.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Catalogo\WFCajas.resx">
+      <DependentUpon>WFCajas.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Catalogo\WFSubmarcas.resx">
+      <DependentUpon>WFSubmarcas.cs</DependentUpon>
+    </EmbeddedResource>
+    <Compile Include="Catalogo\WFMarcas.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Catalogo\WFMarcas.Designer.cs">
+      <DependentUpon>WFMarcas.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="Catalogo\WFMarcas.resx">
+      <DependentUpon>WFMarcas.cs</DependentUpon>
+    </EmbeddedResource>
+    <Compile Include="Catalogo\WFFamilias.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Catalogo\WFFamilias.Designer.cs">
+      <DependentUpon>WFFamilias.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <EmbeddedResource Include="Catalogo\WFFamilias.resx">
+      <DependentUpon>WFFamilias.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Catalogo\WFAgrupadorArticulo.resx">
+      <DependentUpon>WFAgrupadorArticulo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Catalogo\WFAlmacenes.resx">
+      <DependentUpon>WFAlmacenes.cs</DependentUpon>
+    </EmbeddedResource>
+    <Compile Include="Catalogo\WFSucursales.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Catalogo\WFSucursales.Designer.cs">
+      <DependentUpon>WFSucursales.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="Catalogo\WFBanco.resx">
+      <DependentUpon>WFBanco.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Catalogo\WFDenominacion.resx">
+      <DependentUpon>WFDenominacion.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Catalogo\WFCodigoEquivalente.resx">
+      <DependentUpon>WFCodigoEquivalente.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Catalogo\WFCliente.resx">
+      <DependentUpon>WFCliente.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Catalogo\WFLineaDeNegocio.resx">
+      <DependentUpon>WFLineaDeNegocio.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Catalogo\WFCategorias.resx">
+      <DependentUpon>WFCategorias.cs</DependentUpon>
+    </EmbeddedResource>
+    <Compile Include="Catalogo\WFSubcategorias.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Catalogo\WFSubcategorias.Designer.cs">
+      <DependentUpon>WFSubcategorias.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="Catalogo\WFFormasPago.resx">
+      <DependentUpon>WFFormasPago.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Catalogo\WFBusquedaAvanzadaCatalogos.resx">
+      <DependentUpon>WFBusquedaAvanzadaCatalogos.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Catalogo\WFMenu.resx">
+      <DependentUpon>WFMenu.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Catalogo\WFProveedor.resx">
+      <DependentUpon>WFProveedor.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Catalogo\WFPreciosAgrupador.resx">
+      <DependentUpon>WFPreciosAgrupador.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Catalogo\WFUsuario.resx">
+      <DependentUpon>WFUsuario.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Catalogo\WFPerfil.resx">
+      <DependentUpon>WFPerfil.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Catalogo\WFVariablesConfiguracion.resx">
+      <DependentUpon>WFVariablesConfiguracion.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Concurso\WFConcurso.resx">
+      <DependentUpon>WFConcurso.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Facturacion\WFFacturacion.resx">
+      <DependentUpon>WFFacturacion.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Consolidacion\WFConsolidacion.resx">
+      <DependentUpon>WFConsolidacion.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Facturacion\WFFacturacionPendiente.resx">
+      <DependentUpon>WFFacturacionPendiente.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form1.resx">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Impresiones\Pretransferencias.rdlc" />
+    <EmbeddedResource Include="Impresiones\RecepcionCompras.resx">
+      <DependentUpon>RecepcionCompras.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Impresiones\RecepcionCompras.rdlc" />
+    <EmbeddedResource Include="Impresiones\Transferencias.rdlc" />
+    <EmbeddedResource Include="Impresiones\Transferencias.resx">
+      <DependentUpon>Transferencias.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Loader\WFLoaderConsolidar.resx">
+      <DependentUpon>WFLoaderConsolidar.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Loader\WFLoaderReport.resx">
+      <DependentUpon>WFLoaderReport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Monitoreo\WFConfiguracionMonitoreo.resx">
+      <DependentUpon>WFConfiguracionMonitoreo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Monitoreo\WFAsignacionNivelesSeguridad.resx">
+      <DependentUpon>WFAsignacionNivelesSeguridad.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Monitoreo\WFEvidenciasMonitoreo.resx">
+      <DependentUpon>WFEvidenciasMonitoreo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Monitoreo\WFConsultaMonitoreos.resx">
+      <DependentUpon>WFConsultaMonitoreos.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MovimientoCaja\WFArqueoCaja.resx">
+      <DependentUpon>WFArqueoCaja.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MovimientoCaja\WFConfirmarRetiroMorralla.resx">
+      <DependentUpon>WFConfirmarRetiroMorralla.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MovimientoCaja\WFCorteCaja.resx">
+      <DependentUpon>WFCorteCaja.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MovimientoCaja\WFHabilitarCaja.resx">
+      <DependentUpon>WFHabilitarCaja.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MovimientoCaja\WFReimpresionCorte.resx">
+      <DependentUpon>WFReimpresionCorte.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MovimientoCaja\WFReimprimir.resx">
+      <DependentUpon>WFReimprimir.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MovimientoCaja\WFVouchersBanamex.resx">
+      <DependentUpon>WFVouchersBanamex.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MovimientoCaja\WFVouchersSantander.resx">
+      <DependentUpon>WFVouchersSantander.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MovimientosAlmacen\WFCambioClave.resx">
+      <DependentUpon>WFCambioClave.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MovimientosAlmacen\WFQR.resx">
+      <DependentUpon>WFQR.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PagoServicios\WFPagoDeServicios.resx">
+      <DependentUpon>WFPagoDeServicios.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PagoServicios\WfServiciosDisponibles.resx">
+      <DependentUpon>WfServiciosDisponibles.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PagoServicios\WFVisorImagen.resx">
+      <DependentUpon>WFVisorImagen.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Preselector\WFPreselectorCompra.resx">
+      <DependentUpon>WFPreselectorCompra.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PuntoDeVenta\Cashback.resx">
+      <DependentUpon>Cashback.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PuntoDeVenta\Contador.resx">
+      <DependentUpon>Contador.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PuntoDeVenta\formCashback.resx" />
+    <EmbeddedResource Include="PuntoDeVenta\formCashback2.resx" />
+    <EmbeddedResource Include="PuntoDeVenta\formCashback3.resx" />
+    <EmbeddedResource Include="PuntoDeVenta\DatosClientes.resx">
+      <DependentUpon>DatosClientes.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PuntoDeVenta\PromocionesClientes.resx">
+      <DependentUpon>PromocionesClientes.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PuntoDeVenta\WFAnticipo.resx">
+      <DependentUpon>WFAnticipo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PuntoDeVenta\WFAnticipos.resx">
+      <DependentUpon>WFAnticipos.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PuntoDeVenta\WFDatosClienteConcurso.resx">
+      <DependentUpon>WFDatosClienteConcurso.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PuntoDeVenta\WFClienteCRM.resx">
+      <DependentUpon>WFClienteCRM.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PuntoDeVenta\WFClienteConcurso.resx">
+      <DependentUpon>WFClienteConcurso.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PuntoDeVenta\WFClipPV.resx">
+      <DependentUpon>WFClipPV.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PuntoDeVenta\WFReporteVentas.resx">
+      <DependentUpon>WFReporteVentas.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PuntoDeVenta\WFTiraBancoReimpresion.resx">
+      <DependentUpon>WFTiraBancoReimpresion.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PuntoDeVenta\WFVerificadorPremios.resx">
+      <DependentUpon>WFVerificadorPremios.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Recargas\frmASL.resx">
+      <DependentUpon>frmASL.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Recargas\frmATT.resx">
+      <DependentUpon>frmATT.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Recargas\frmIusacell.resx">
+      <DependentUpon>frmIusacell.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Recargas\frmMovistar.resx">
+      <DependentUpon>frmMovistar.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Recargas\frmNumero.resx">
+      <DependentUpon>frmNumero.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Recargas\frmRecargas.resx">
+      <DependentUpon>frmRecargas.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Recargas\frmTelcel.resx">
+      <DependentUpon>frmTelcel.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Recargas\frmUnefon.resx">
+      <DependentUpon>frmUnefon.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Recargas\frmVirgin.resx">
+      <DependentUpon>frmVirgin.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Recargas\WFRecargasNuevo.resx">
+      <DependentUpon>WFRecargasNuevo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReimpresionBancos\WFTransaccionesBanco.resx">
+      <DependentUpon>WFTransaccionesBanco.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Permisos\WFPermisos.resx">
+      <DependentUpon>WFPermisos.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Promocion\WFMenuPromocion.resx">
+      <DependentUpon>WFMenuPromocion.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Promocion\WFPromocion.resx">
+      <DependentUpon>WFPromocion.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Loader\WFLoader.resx">
+      <DependentUpon>WFLoader.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MovimientosAlmacen\WFMovimientoAlmacen.resx">
+      <DependentUpon>WFMovimientoAlmacen.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Preselector\WFPreselector.resx">
+      <DependentUpon>WFPreselector.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <SubType>Designer</SubType>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MovimientoCaja\WFAjusteCaja.resx">
+      <DependentUpon>WFAjusteCaja.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PuntoDeVenta\WFAnticiparCantidad.resx">
+      <DependentUpon>WFAnticiparCantidad.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PuntoDeVenta\WFBancoPV.resx">
+      <DependentUpon>WFBancoPV.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PuntoDeVenta\WFBusquedaCotizacion.resx">
+      <DependentUpon>WFBusquedaCotizacion.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PuntoDeVenta\WFFolioReceta.resx">
+      <DependentUpon>WFFolioReceta.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PuntoDeVenta\WFGuardarCotizacion.resx">
+      <DependentUpon>WFGuardarCotizacion.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PuntoDeVenta\WFProgresoProductos.resx">
+      <DependentUpon>WFProgresoProductos.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PuntoDeVenta\WFRecargas.resx">
+      <DependentUpon>WFRecargas.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PuntoDeVenta\WFTiraBanco.resx">
+      <DependentUpon>WFTiraBanco.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PuntoDeVenta\WFAvisoPV.resx">
+      <DependentUpon>WFAvisoPV.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PuntoDeVenta\WFVerificadorPrecios.resx">
+      <DependentUpon>WFVerificadorPrecios.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PuntoDeVenta\WFPuntoDeVenta.resx">
+      <DependentUpon>WFPuntoDeVenta.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Sesiones\WFCambiarContrasena.resx">
+      <DependentUpon>WFCambiarContrasena.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Sesiones\WFInicioSesion.resx">
+      <DependentUpon>WFInicioSesion.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PuntoDeVenta\WFGasto.resx">
+      <DependentUpon>WFGasto.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Sesiones\WFSesionNueva.resx">
+      <DependentUpon>WFSesionNueva.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UsuarioVistas\WFCambiarContrasena.resx">
+      <DependentUpon>WFCambiarContrasena.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UsuarioVistas\WFDetectarHuella.resx">
+      <DependentUpon>WFDetectarHuella.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UsuarioVistas\WFModUsr.resx">
+      <DependentUpon>WFModUsr.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="App.config">
+      <SubType>Designer</SubType>
+    </None>
+    <EmbeddedResource Include="Catalogo\WFSucursales.resx">
+      <DependentUpon>WFSucursales.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Catalogo\WFSubcategorias.resx">
+      <DependentUpon>WFSubcategorias.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="packages.config">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Properties\DataSources\WindowsForms.Impresiones.DatosCompra+Articulos.datasource" />
+    <None Include="Properties\DataSources\WindowsForms.Impresiones.DatosCompra+Datos.datasource" />
+    <None Include="Properties\DataSources\WindowsForms.Impresiones.DatosCompra+Totales.datasource" />
+    <None Include="Properties\DataSources\WindowsForms.Impresiones.DatosCompra.datasource" />
+    <None Include="Properties\DataSources\WindowsForms.Impresiones.DatosTransferencias+Articulos.datasource" />
+    <None Include="Properties\DataSources\WindowsForms.Impresiones.DatosTransferencias+Datos.datasource" />
+    <None Include="Properties\DataSources\WindowsForms.Impresiones.DatosTransferencias+Totales.datasource" />
+    <None Include="Properties\DataSources\WindowsForms.Impresiones.DatosTransferencias.datasource" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+    <None Include="Web References\SaldoPagoWS\DevInfoResponse.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\SaldoPagoWS\Form.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\SaldoPagoWS\InfoResponse.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\SaldoPagoWS\Reference.map">
+      <Generator>MSDiscoCodeGenerator</Generator>
+      <LastGenOutput>Reference.cs</LastGenOutput>
+    </None>
+    <None Include="Web References\SaldoPagoWS\transact.wsdl" />
+    <None Include="Web References\SaldoPagoWS\TResponse.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Bitacora\Bitacora.csproj">
+      <Project>{e15ea0c6-941a-48f8-974b-371c98c5a06f}</Project>
+      <Name>Bitacora</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Camara\Camara.csproj">
+      <Project>{e8721449-5e7c-4bb3-a1d3-f9cbb4722970}</Project>
+      <Name>Camara</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Core\Core.csproj">
+      <Project>{2cd205fc-ca1f-4af2-9c05-9077135ba209}</Project>
+      <Name>Core</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\FabricaEnlaceBanco\FabricaEnlaceBanco.csproj">
+      <Project>{e485b7ff-f601-4391-92b7-8b6870f317be}</Project>
+      <Name>FabricaEnlaceBanco</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Facturacion\Facturacion.csproj">
+      <Project>{f4b8642c-f855-4eef-b3d7-8f30ae7d2186}</Project>
+      <Name>Facturacion</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Facturas\Facturas.csproj">
+      <Project>{bb759bbf-34c1-4d53-b073-0f46d2967f62}</Project>
+      <Name>Facturas</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\FunGenerales\FunGenerales.csproj">
+      <Project>{96c1e502-ccf8-4849-9eb1-7c7bf596106a}</Project>
+      <Name>FunGenerales</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\GeneradorFormatos\GeneradorFormatos.csproj">
+      <Project>{29d944ef-4ccf-4579-889c-23d5e19b00ef}</Project>
+      <Name>GeneradorFormatos</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\GenerarFacturaPDF\GenerarFacturaPDF.csproj">
+      <Project>{946F56FC-7EF1-4970-9489-8E9E864F2536}</Project>
+      <Name>GenerarFacturaPDF</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Licencia\Licencia.csproj">
+      <Project>{629f33d1-e843-4a3e-8c55-0c1f22837e36}</Project>
+      <Name>Licencia</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Negocio\Negocio.csproj">
+      <Project>{2a7b6c65-ba03-41a7-b199-fe5864cecaef}</Project>
+      <Name>Negocio</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Recargas\Recargas.csproj">
+      <Project>{3857e5cf-b8db-44f1-b025-3b44c506754e}</Project>
+      <Name>Recargas</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Reportes\Reportes.csproj">
+      <Project>{5728a326-5562-4ee2-b689-a912c5eb4df8}</Project>
+      <Name>Reportes</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Reports\Reports.csproj">
+      <Project>{55d03d96-4e44-4ad9-b709-4a79dafa97d8}</Project>
+      <Name>Reports</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Repositorio\Repositorio.csproj">
+      <Project>{0c5131a0-1b40-45be-bb53-8fec0a3ef978}</Project>
+      <Name>Repositorio</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Utileria\Utileria.csproj">
+      <Project>{4d2a8250-5981-4c63-aa1f-23d85c7a7f8c}</Project>
+      <Name>Utileria</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <BootstrapperPackage Include=".NETFramework,Version=v4.0">
+      <Visible>False</Visible>
+      <ProductName>Microsoft .NET Framework 4 %28x86 y x64%29</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Client.3.5">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1 Client Profile</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5.SP1">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Windows.Installer.4.5">
+      <Visible>False</Visible>
+      <ProductName>Windows Installer 4.5</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\iconoLimpiar.png" />
+    <None Include="Resources\iconoEliminar.png" />
+    <None Include="Resources\iconoCR.png" />
+    <None Include="Resources\iconoAgregar.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="LogoSinfonia.ico" />
+    <Content Include="RestSharp.dll" />
+    <Content Include="RestSharp.xml" />
+    <None Include="Resources\Logo_ACV_R_horizontal_.png" />
+    <None Include="Resources\Logo_ACV_R_horizontal.png" />
+    <None Include="Resources\menucasa1.png" />
+    <None Include="Resources\menucasa.png" />
+    <None Include="Resources\telcel.png" />
+    <None Include="Resources\unefon.png" />
+    <None Include="Resources\iusacell.jpg" />
+    <None Include="Resources\Virgin.jpg" />
+    <None Include="Resources\movistar.png" />
+    <None Include="Resources\Telcel.jpg" />
+    <None Include="Resources\qrcode-512.png" />
+    <None Include="Resources\acvLogoGrande.png" />
+    <None Include="Resources\fingerCheckGris.png" />
+    <None Include="Resources\fingerCheckNaranja.png" />
+    <None Include="Resources\huella.png" />
+    <None Include="Resources\equis2.png" />
+    <None Include="Resources\AmigoSinLimite.png" />
+    <None Include="Resources\att.png" />
+    <Content Include="Resources\iconoEntrada.png" />
+    <Content Include="Resources\iconoEntradaSalida.png" />
+    <Content Include="Resources\iconoSalida.png" />
+    <Content Include="Resources\img_pventa.jpg" />
+    <None Include="Resources\LogoSinfonia_95X95.png" />
+    <None Include="Resources\img_pventa1.jpg" />
+    <None Include="logSinfonia.config">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="Resources\logo.png" />
+    <None Include="Resources\iconoCR1515.png" />
+    <None Include="Resources\BeFunky-project.jpg" />
+    <Content Include="Resources\giphy.gif" />
+    <None Include="Resources\Verificar.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <WCFMetadata Include="Service References\" />
+  </ItemGroup>
+  <ItemGroup>
+    <WebReferences Include="Web References\" />
+  </ItemGroup>
+  <ItemGroup>
+    <WebReferenceUrl Include="http://saldopago.homeip.net/tae/transact.asmx%3fwsdl">
+      <UrlBehavior>Dynamic</UrlBehavior>
+      <RelPath>Web References\SaldoPagoWS\</RelPath>
+      <UpdateFromURL>http://saldopago.homeip.net/tae/transact.asmx%3fwsdl</UpdateFromURL>
+      <ServiceLocationURL>
+      </ServiceLocationURL>
+      <CachedDynamicPropName>
+      </CachedDynamicPropName>
+      <CachedAppSettingsObjectName>Settings</CachedAppSettingsObjectName>
+      <CachedSettingsPropName>WindowsForms_SaldoPagoWS_transact</CachedSettingsPropName>
+    </WebReferenceUrl>
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="PagoServicios\Botones\" />
+    <Folder Include="PagoServicios\Promocionales\" />
+  </ItemGroup>
+  <Target Name="EnsureNuGetPackageBuildImports" BeforeTargets="PrepareForBuild">
+    <PropertyGroup>
+      <ErrorText>Este proyecto hace referencia a los paquetes NuGet que faltan en este equipo. Habilite la restauración del paquete NuGet para descargarlos. Para obtener más información, consulte http://go.microsoft.com/fwlink/?LinkID=322105. El archivo que falta es {0}.</ErrorText>
+    </PropertyGroup>
+    <Error Condition="!Exists('$(SolutionDir)\.nuget\NuGet.targets')" Text="$([System.String]::Format('$(ErrorText)', '$(SolutionDir)\.nuget\NuGet.targets'))" />
+    <Error Condition="!Exists('..\packages\System.Data.SQLite.Core.1.0.109.1\build\net46\System.Data.SQLite.Core.targets')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\System.Data.SQLite.Core.1.0.109.1\build\net46\System.Data.SQLite.Core.targets'))" />
+    <Error Condition="!Exists('..\packages\System.Data.SQLite.Core.1.0.109.1\build\net40\System.Data.SQLite.Core.targets')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\System.Data.SQLite.Core.1.0.109.1\build\net40\System.Data.SQLite.Core.targets'))" />
+    <Error Condition="!Exists('..\packages\PdfiumViewer.Native.x86_64.v8-xfa.2018.4.8.256\Build\PdfiumViewer.Native.x86_64.v8-xfa.props')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\PdfiumViewer.Native.x86_64.v8-xfa.2018.4.8.256\Build\PdfiumViewer.Native.x86_64.v8-xfa.props'))" />
+    <Error Condition="!Exists('..\packages\PdfiumViewer.Native.x86.v8-xfa.2018.4.8.256\Build\PdfiumViewer.Native.x86.v8-xfa.props')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\PdfiumViewer.Native.x86.v8-xfa.2018.4.8.256\Build\PdfiumViewer.Native.x86.v8-xfa.props'))" />
+  </Target>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <Import Project="$(SolutionDir)\.nuget\NuGet.targets" Condition="Exists('$(SolutionDir)\.nuget\NuGet.targets')" />
+  <Import Project="..\packages\System.Data.SQLite.Core.1.0.109.1\build\net46\System.Data.SQLite.Core.targets" Condition="Exists('..\packages\System.Data.SQLite.Core.1.0.109.1\build\net46\System.Data.SQLite.Core.targets')" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

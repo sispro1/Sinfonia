@@ -1,0 +1,51 @@
+D:\Sinfonia\GenerarFacturaPDF\bin\Release\GenerarFacturaPDF.dll
+D:\Sinfonia\GenerarFacturaPDF\bin\Release\GenerarFacturaPDF.pdb
+D:\Sinfonia\GenerarFacturaPDF\bin\Release\itextsharp.dll
+D:\Sinfonia\GenerarFacturaPDF\bin\Release\RazorEngine.dll
+D:\Sinfonia\GenerarFacturaPDF\bin\Release\System.Web.Razor.dll
+D:\Sinfonia\GenerarFacturaPDF\bin\Release\itextsharp.xml
+D:\Sinfonia\GenerarFacturaPDF\obj\Release\GenerarFacturaPDF.csprojResolveAssemblyReference.cache
+D:\Sinfonia\GenerarFacturaPDF\obj\Release\GenerarFacturaPDF.dll
+D:\Sinfonia\GenerarFacturaPDF\obj\Release\GenerarFacturaPDF.pdb
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\GenerarFacturaPDF\bin\Release\GenerarFacturaPDF.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\GenerarFacturaPDF\bin\Release\GenerarFacturaPDF.pdb
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\GenerarFacturaPDF\bin\Release\itextsharp.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\GenerarFacturaPDF\bin\Release\RazorEngine.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\GenerarFacturaPDF\bin\Release\System.Web.Razor.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\GenerarFacturaPDF\bin\Release\itextsharp.xml
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\GenerarFacturaPDF\obj\Release\GenerarFacturaPDF.csprojResolveAssemblyReference.cache
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\GenerarFacturaPDF\obj\Release\GenerarFacturaPDF.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\GenerarFacturaPDF\obj\Release\GenerarFacturaPDF.pdb
+C:\Source\Sinfonia_Antes Modificaciones\GenerarFacturaPDF\bin\Release\GenerarFacturaPDF.dll
+C:\Source\Sinfonia_Antes Modificaciones\GenerarFacturaPDF\bin\Release\GenerarFacturaPDF.pdb
+C:\Source\Sinfonia_Antes Modificaciones\GenerarFacturaPDF\bin\Release\itextsharp.dll
+C:\Source\Sinfonia_Antes Modificaciones\GenerarFacturaPDF\bin\Release\RazorEngine.dll
+C:\Source\Sinfonia_Antes Modificaciones\GenerarFacturaPDF\bin\Release\System.Web.Razor.dll
+C:\Source\Sinfonia_Antes Modificaciones\GenerarFacturaPDF\bin\Release\itextsharp.xml
+C:\Source\Sinfonia_Antes Modificaciones\GenerarFacturaPDF\obj\Release\GenerarFacturaPDF.csproj.AssemblyReference.cache
+C:\Source\Sinfonia_Antes Modificaciones\GenerarFacturaPDF\obj\Release\GenerarFacturaPDF.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia_Antes Modificaciones\GenerarFacturaPDF\obj\Release\GenerarFacturaPDF.csproj.CopyComplete
+C:\Source\Sinfonia_Antes Modificaciones\GenerarFacturaPDF\obj\Release\GenerarFacturaPDF.dll
+C:\Source\Sinfonia_Antes Modificaciones\GenerarFacturaPDF\obj\Release\GenerarFacturaPDF.pdb
+C:\Source\Sinfonia 1.8.3 Modificado\GenerarFacturaPDF\bin\Release\GenerarFacturaPDF.dll
+C:\Source\Sinfonia 1.8.3 Modificado\GenerarFacturaPDF\bin\Release\GenerarFacturaPDF.pdb
+C:\Source\Sinfonia 1.8.3 Modificado\GenerarFacturaPDF\bin\Release\itextsharp.dll
+C:\Source\Sinfonia 1.8.3 Modificado\GenerarFacturaPDF\bin\Release\RazorEngine.dll
+C:\Source\Sinfonia 1.8.3 Modificado\GenerarFacturaPDF\bin\Release\System.Web.Razor.dll
+C:\Source\Sinfonia 1.8.3 Modificado\GenerarFacturaPDF\bin\Release\itextsharp.xml
+C:\Source\Sinfonia 1.8.3 Modificado\GenerarFacturaPDF\obj\Release\GenerarFacturaPDF.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.8.3 Modificado\GenerarFacturaPDF\obj\Release\GenerarFacturaPDF.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.8.3 Modificado\GenerarFacturaPDF\obj\Release\GenerarFacturaPDF.csproj.CopyComplete
+C:\Source\Sinfonia 1.8.3 Modificado\GenerarFacturaPDF\obj\Release\GenerarFacturaPDF.dll
+C:\Source\Sinfonia 1.8.3 Modificado\GenerarFacturaPDF\obj\Release\GenerarFacturaPDF.pdb
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\GenerarFacturaPDF\bin\Release\GenerarFacturaPDF.dll
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\GenerarFacturaPDF\bin\Release\GenerarFacturaPDF.pdb
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\GenerarFacturaPDF\bin\Release\itextsharp.dll
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\GenerarFacturaPDF\bin\Release\RazorEngine.dll
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\GenerarFacturaPDF\bin\Release\System.Web.Razor.dll
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\GenerarFacturaPDF\bin\Release\itextsharp.xml
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\GenerarFacturaPDF\obj\Release\GenerarFacturaPDF.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\GenerarFacturaPDF\obj\Release\GenerarFacturaPDF.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\GenerarFacturaPDF\obj\Release\GenerarFacturaPDF.csproj.CopyComplete
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\GenerarFacturaPDF\obj\Release\GenerarFacturaPDF.dll
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\GenerarFacturaPDF\obj\Release\GenerarFacturaPDF.pdb

@@ -1,0 +1,124 @@
+C:\Users\Carolina Franco\Documents\Visual Studio 2013\Projects\CV-Sinfonia\Core\bin\Debug\Core.dll
+C:\Users\Carolina Franco\Documents\Visual Studio 2013\Projects\CV-Sinfonia\Core\bin\Debug\Core.pdb
+C:\Users\Carolina Franco\Documents\Visual Studio 2013\Projects\CV-Sinfonia\Core\obj\Debug\Core.dll
+C:\Users\Carolina Franco\Documents\Visual Studio 2013\Projects\CV-Sinfonia\Core\obj\Debug\Core.pdb
+C:\Users\Carolina Franco\Documents\Visual Studio 2013\Projects\CV-Sinfonia\Core\obj\Debug\Core.csprojResolveAssemblyReference.cache
+C:\Users\Carolina Franco\Documents\Visual Studio 2013\Projects\CV-Sinfonia\Core\bin\Debug\DPUruNet.dll
+D:\SInfonia\Codigo\CV-Sinfonia\Core\bin\Debug\Core.dll
+D:\SInfonia\Codigo\CV-Sinfonia\Core\bin\Debug\Core.pdb
+D:\SInfonia\Codigo\CV-Sinfonia\Core\bin\Debug\DPUruNet.dll
+D:\SInfonia\Codigo\CV-Sinfonia\Core\obj\Debug\Core.dll
+D:\SInfonia\Codigo\CV-Sinfonia\Core\obj\Debug\Core.pdb
+D:\SInfonia\Codigo\CV-Sinfonia\Core\obj\Debug\Core.csprojResolveAssemblyReference.cache
+D:\Codigo_Sinfonia\Core\bin\Debug\Core.dll
+D:\Codigo_Sinfonia\Core\bin\Debug\Core.pdb
+D:\Codigo_Sinfonia\Core\bin\Debug\DPUruNet.dll
+D:\Codigo_Sinfonia\Core\obj\Debug\Core.csprojResolveAssemblyReference.cache
+D:\Codigo_Sinfonia\Core\obj\Debug\Core.dll
+D:\Codigo_Sinfonia\Core\obj\Debug\Core.pdb
+D:\Sinfonia\Core\bin\Debug\Core.dll
+D:\Sinfonia\Core\bin\Debug\Core.pdb
+D:\Sinfonia\Core\bin\Debug\DPUruNet.dll
+D:\Sinfonia\Core\obj\Debug\Core.dll
+D:\Sinfonia\Core\obj\Debug\Core.pdb
+D:\Sinfonia\Core\obj\Debug\Core.csprojResolveAssemblyReference.cache
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Core\bin\Debug\Core.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Core\bin\Debug\Core.pdb
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Core\bin\Debug\DPUruNet.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Core\obj\Debug\Core.csprojResolveAssemblyReference.cache
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Core\obj\Debug\Core.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Core\obj\Debug\Core.pdb
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Core\bin\Debug\Core.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Core\bin\Debug\Core.pdb
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Core\bin\Debug\DPUruNet.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Core\obj\Debug\Core.csprojResolveAssemblyReference.cache
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Core\obj\Debug\Core.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Core\obj\Debug\Core.pdb
+C:\Source\Sinfonia_Antes Modificaciones\Core\bin\Debug\Core.dll
+C:\Source\Sinfonia_Antes Modificaciones\Core\bin\Debug\Core.pdb
+C:\Source\Sinfonia_Antes Modificaciones\Core\bin\Debug\DPUruNet.dll
+C:\Source\Sinfonia_Antes Modificaciones\Core\obj\Debug\Core.csproj.AssemblyReference.cache
+C:\Source\Sinfonia_Antes Modificaciones\Core\obj\Debug\Core.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia_Antes Modificaciones\Core\obj\Debug\Core.csproj.CopyComplete
+C:\Source\Sinfonia_Antes Modificaciones\Core\obj\Debug\Core.dll
+C:\Source\Sinfonia_Antes Modificaciones\Core\obj\Debug\Core.pdb
+C:\Source\Sinfonia 1.8.2\Core\bin\Debug\Core.dll
+C:\Source\Sinfonia 1.8.2\Core\bin\Debug\Core.pdb
+C:\Source\Sinfonia 1.8.2\Core\bin\Debug\DPUruNet.dll
+C:\Source\Sinfonia 1.8.2\Core\obj\Debug\Core.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.8.2\Core\obj\Debug\Core.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.8.2\Core\obj\Debug\Core.csproj.CopyComplete
+C:\Source\Sinfonia 1.8.2\Core\obj\Debug\Core.dll
+C:\Source\Sinfonia 1.8.2\Core\obj\Debug\Core.pdb
+C:\Source\Sinfonia 1.8.3 Modificado\Core\bin\Debug\Core.dll
+C:\Source\Sinfonia 1.8.3 Modificado\Core\bin\Debug\Core.pdb
+C:\Source\Sinfonia 1.8.3 Modificado\Core\bin\Debug\DPUruNet.dll
+C:\Source\Sinfonia 1.8.3 Modificado\Core\obj\Debug\Core.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.8.3 Modificado\Core\obj\Debug\Core.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.8.3 Modificado\Core\obj\Debug\Core.csproj.CopyComplete
+C:\Source\Sinfonia 1.8.3 Modificado\Core\obj\Debug\Core.dll
+C:\Source\Sinfonia 1.8.3 Modificado\Core\obj\Debug\Core.pdb
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Core\bin\Debug\Core.dll
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Core\bin\Debug\Core.pdb
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Core\bin\Debug\DPUruNet.dll
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Core\obj\Debug\Core.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Core\obj\Debug\Core.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Core\obj\Debug\Core.csproj.CopyComplete
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Core\obj\Debug\Core.dll
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Core\obj\Debug\Core.pdb
+C:\Source\Sinfonia 1.8.5\Core\bin\Debug\Core.dll
+C:\Source\Sinfonia 1.8.5\Core\bin\Debug\Core.pdb
+C:\Source\Sinfonia 1.8.5\Core\bin\Debug\DPUruNet.dll
+C:\Source\Sinfonia 1.8.5\Core\obj\Debug\Core.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.8.5\Core\obj\Debug\Core.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.8.5\Core\obj\Debug\Core.csproj.CopyComplete
+C:\Source\Sinfonia 1.8.5\Core\obj\Debug\Core.dll
+C:\Source\Sinfonia 1.8.5\Core\obj\Debug\Core.pdb
+C:\Source\Sinfonia 1.9 Original\Core\bin\Debug\Core.dll
+C:\Source\Sinfonia 1.9 Original\Core\bin\Debug\Core.pdb
+C:\Source\Sinfonia 1.9 Original\Core\bin\Debug\DPUruNet.dll
+C:\Source\Sinfonia 1.9 Original\Core\obj\Debug\Core.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.9 Original\Core\obj\Debug\Core.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.9 Original\Core\obj\Debug\Core.csproj.CopyComplete
+C:\Source\Sinfonia 1.9 Original\Core\obj\Debug\Core.dll
+C:\Source\Sinfonia 1.9 Original\Core\obj\Debug\Core.pdb
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Core\bin\Debug\Core.dll
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Core\bin\Debug\Core.pdb
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Core\bin\Debug\DPUruNet.dll
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Core\obj\Debug\Core.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Core\obj\Debug\Core.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Core\obj\Debug\Core.csproj.CopyComplete
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Core\obj\Debug\Core.dll
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Core\obj\Debug\Core.pdb
+C:\Source\Sinfonia 1.9.4_SANTANDER\Core\bin\Debug\Core.dll
+C:\Source\Sinfonia 1.9.4_SANTANDER\Core\bin\Debug\Core.pdb
+C:\Source\Sinfonia 1.9.4_SANTANDER\Core\bin\Debug\DPUruNet.dll
+C:\Source\Sinfonia 1.9.4_SANTANDER\Core\obj\Debug\Core.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.9.4_SANTANDER\Core\obj\Debug\Core.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.9.4_SANTANDER\Core\obj\Debug\Core.csproj.CopyComplete
+C:\Source\Sinfonia 1.9.4_SANTANDER\Core\obj\Debug\Core.dll
+C:\Source\Sinfonia 1.9.4_SANTANDER\Core\obj\Debug\Core.pdb
+C:\Source\Sinfonia 1.9.6\Core\bin\Debug\Core.dll
+C:\Source\Sinfonia 1.9.6\Core\bin\Debug\Core.pdb
+C:\Source\Sinfonia 1.9.6\Core\bin\Debug\DPUruNet.dll
+C:\Source\Sinfonia 1.9.6\Core\obj\Debug\Core.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.9.6\Core\obj\Debug\Core.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.9.6\Core\obj\Debug\Core.csproj.CopyComplete
+C:\Source\Sinfonia 1.9.6\Core\obj\Debug\Core.dll
+C:\Source\Sinfonia 1.9.6\Core\obj\Debug\Core.pdb
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Core\bin\Debug\Core.dll
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Core\bin\Debug\Core.pdb
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Core\bin\Debug\DPUruNet.dll
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Core\obj\Debug\Core.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Core\obj\Debug\Core.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Core\obj\Debug\Core.csproj.CopyComplete
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Core\obj\Debug\Core.dll
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Core\obj\Debug\Core.pdb
+C:\Sinfonia 1.9.7 Ban-Santander\Core\bin\Debug\Core.dll
+C:\Sinfonia 1.9.7 Ban-Santander\Core\bin\Debug\Core.pdb
+C:\Sinfonia 1.9.7 Ban-Santander\Core\bin\Debug\DPUruNet.dll
+C:\Sinfonia 1.9.7 Ban-Santander\Core\obj\Debug\Core.csproj.AssemblyReference.cache
+C:\Sinfonia 1.9.7 Ban-Santander\Core\obj\Debug\Core.csproj.CoreCompileInputs.cache
+C:\Sinfonia 1.9.7 Ban-Santander\Core\obj\Debug\Core.dll
+C:\Sinfonia 1.9.7 Ban-Santander\Core\obj\Debug\Core.pdb
+C:\Sinfonia 1.9.7 Ban-Santander\Core\obj\Debug\Core.csproj.Up2Date

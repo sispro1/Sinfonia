@@ -1,0 +1,1 @@
+ALTER TABLE variable_config Add descripcion varchar(50) Null

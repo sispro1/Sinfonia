@@ -1,0 +1,377 @@
+C:\Users\Carolina Franco\Documents\Visual Studio 2013\Projects\CV-Sinfonia\Bitacora\bin\Debug\Bitacora.dll.config
+C:\Users\Carolina Franco\Documents\Visual Studio 2013\Projects\CV-Sinfonia\Bitacora\bin\Debug\Bitacora.dll
+C:\Users\Carolina Franco\Documents\Visual Studio 2013\Projects\CV-Sinfonia\Bitacora\bin\Debug\Bitacora.pdb
+C:\Users\Carolina Franco\Documents\Visual Studio 2013\Projects\CV-Sinfonia\Bitacora\bin\Debug\Core.dll
+C:\Users\Carolina Franco\Documents\Visual Studio 2013\Projects\CV-Sinfonia\Bitacora\bin\Debug\EntityFramework.dll
+C:\Users\Carolina Franco\Documents\Visual Studio 2013\Projects\CV-Sinfonia\Bitacora\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\Carolina Franco\Documents\Visual Studio 2013\Projects\CV-Sinfonia\Bitacora\bin\Debug\log4net.dll
+C:\Users\Carolina Franco\Documents\Visual Studio 2013\Projects\CV-Sinfonia\Bitacora\bin\Debug\System.Data.SQLite.dll
+C:\Users\Carolina Franco\Documents\Visual Studio 2013\Projects\CV-Sinfonia\Bitacora\bin\Debug\System.Data.SQLite.EF6.dll
+C:\Users\Carolina Franco\Documents\Visual Studio 2013\Projects\CV-Sinfonia\Bitacora\bin\Debug\System.Data.SQLite.Linq.dll
+C:\Users\Carolina Franco\Documents\Visual Studio 2013\Projects\CV-Sinfonia\Bitacora\bin\Debug\Core.pdb
+C:\Users\Carolina Franco\Documents\Visual Studio 2013\Projects\CV-Sinfonia\Bitacora\bin\Debug\EntityFramework.xml
+C:\Users\Carolina Franco\Documents\Visual Studio 2013\Projects\CV-Sinfonia\Bitacora\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\Carolina Franco\Documents\Visual Studio 2013\Projects\CV-Sinfonia\Bitacora\bin\Debug\log4net.xml
+C:\Users\Carolina Franco\Documents\Visual Studio 2013\Projects\CV-Sinfonia\Bitacora\bin\Debug\System.Data.SQLite.xml
+C:\Users\Carolina Franco\Documents\Visual Studio 2013\Projects\CV-Sinfonia\Bitacora\obj\Debug\Bitacora.csprojResolveAssemblyReference.cache
+C:\Users\Carolina Franco\Documents\Visual Studio 2013\Projects\CV-Sinfonia\Bitacora\obj\Debug\Bitacora.dll
+C:\Users\Carolina Franco\Documents\Visual Studio 2013\Projects\CV-Sinfonia\Bitacora\obj\Debug\Bitacora.pdb
+D:\SInfonia\Codigo\CV-Sinfonia\Bitacora\bin\Debug\Bitacora.dll.config
+D:\SInfonia\Codigo\CV-Sinfonia\Bitacora\bin\Debug\Bitacora.dll
+D:\SInfonia\Codigo\CV-Sinfonia\Bitacora\bin\Debug\Bitacora.pdb
+D:\SInfonia\Codigo\CV-Sinfonia\Bitacora\bin\Debug\Core.dll
+D:\SInfonia\Codigo\CV-Sinfonia\Bitacora\bin\Debug\EntityFramework.dll
+D:\SInfonia\Codigo\CV-Sinfonia\Bitacora\bin\Debug\EntityFramework.SqlServer.dll
+D:\SInfonia\Codigo\CV-Sinfonia\Bitacora\bin\Debug\log4net.dll
+D:\SInfonia\Codigo\CV-Sinfonia\Bitacora\bin\Debug\System.Data.SQLite.dll
+D:\SInfonia\Codigo\CV-Sinfonia\Bitacora\bin\Debug\System.Data.SQLite.EF6.dll
+D:\SInfonia\Codigo\CV-Sinfonia\Bitacora\bin\Debug\System.Data.SQLite.Linq.dll
+D:\SInfonia\Codigo\CV-Sinfonia\Bitacora\bin\Debug\DPUruNet.dll
+D:\SInfonia\Codigo\CV-Sinfonia\Bitacora\bin\Debug\Core.pdb
+D:\SInfonia\Codigo\CV-Sinfonia\Bitacora\bin\Debug\EntityFramework.xml
+D:\SInfonia\Codigo\CV-Sinfonia\Bitacora\bin\Debug\EntityFramework.SqlServer.xml
+D:\SInfonia\Codigo\CV-Sinfonia\Bitacora\bin\Debug\log4net.xml
+D:\SInfonia\Codigo\CV-Sinfonia\Bitacora\bin\Debug\System.Data.SQLite.xml
+D:\SInfonia\Codigo\CV-Sinfonia\Bitacora\obj\Debug\Bitacora.csprojResolveAssemblyReference.cache
+D:\SInfonia\Codigo\CV-Sinfonia\Bitacora\obj\Debug\Bitacora.dll
+D:\SInfonia\Codigo\CV-Sinfonia\Bitacora\obj\Debug\Bitacora.pdb
+D:\Codigo_Sinfonia\Bitacora\bin\Debug\Bitacora.dll.config
+D:\Codigo_Sinfonia\Bitacora\bin\Debug\Bitacora.dll
+D:\Codigo_Sinfonia\Bitacora\bin\Debug\Bitacora.pdb
+D:\Codigo_Sinfonia\Bitacora\bin\Debug\Core.dll
+D:\Codigo_Sinfonia\Bitacora\bin\Debug\EntityFramework.dll
+D:\Codigo_Sinfonia\Bitacora\bin\Debug\EntityFramework.SqlServer.dll
+D:\Codigo_Sinfonia\Bitacora\bin\Debug\log4net.dll
+D:\Codigo_Sinfonia\Bitacora\bin\Debug\System.Data.SQLite.dll
+D:\Codigo_Sinfonia\Bitacora\bin\Debug\System.Data.SQLite.EF6.dll
+D:\Codigo_Sinfonia\Bitacora\bin\Debug\System.Data.SQLite.Linq.dll
+D:\Codigo_Sinfonia\Bitacora\bin\Debug\DPUruNet.dll
+D:\Codigo_Sinfonia\Bitacora\bin\Debug\Core.pdb
+D:\Codigo_Sinfonia\Bitacora\bin\Debug\EntityFramework.xml
+D:\Codigo_Sinfonia\Bitacora\bin\Debug\EntityFramework.SqlServer.xml
+D:\Codigo_Sinfonia\Bitacora\bin\Debug\log4net.xml
+D:\Codigo_Sinfonia\Bitacora\bin\Debug\System.Data.SQLite.xml
+D:\Codigo_Sinfonia\Bitacora\obj\Debug\Bitacora.csprojResolveAssemblyReference.cache
+D:\Codigo_Sinfonia\Bitacora\obj\Debug\Bitacora.dll
+D:\Codigo_Sinfonia\Bitacora\obj\Debug\Bitacora.pdb
+D:\Sinfonia\Bitacora\bin\Debug\Bitacora.dll.config
+D:\Sinfonia\Bitacora\bin\Debug\Bitacora.dll
+D:\Sinfonia\Bitacora\bin\Debug\Bitacora.pdb
+D:\Sinfonia\Bitacora\bin\Debug\Core.dll
+D:\Sinfonia\Bitacora\bin\Debug\EntityFramework.dll
+D:\Sinfonia\Bitacora\bin\Debug\EntityFramework.SqlServer.dll
+D:\Sinfonia\Bitacora\bin\Debug\log4net.dll
+D:\Sinfonia\Bitacora\bin\Debug\System.Data.SQLite.dll
+D:\Sinfonia\Bitacora\bin\Debug\System.Data.SQLite.EF6.dll
+D:\Sinfonia\Bitacora\bin\Debug\System.Data.SQLite.Linq.dll
+D:\Sinfonia\Bitacora\bin\Debug\DPUruNet.dll
+D:\Sinfonia\Bitacora\bin\Debug\Core.pdb
+D:\Sinfonia\Bitacora\bin\Debug\EntityFramework.xml
+D:\Sinfonia\Bitacora\bin\Debug\EntityFramework.SqlServer.xml
+D:\Sinfonia\Bitacora\bin\Debug\log4net.xml
+D:\Sinfonia\Bitacora\bin\Debug\System.Data.SQLite.xml
+D:\Sinfonia\Bitacora\obj\Debug\Bitacora.csprojResolveAssemblyReference.cache
+D:\Sinfonia\Bitacora\obj\Debug\Bitacora.dll
+D:\Sinfonia\Bitacora\obj\Debug\Bitacora.pdb
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Bitacora\bin\Debug\Bitacora.dll.config
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Bitacora\bin\Debug\Bitacora.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Bitacora\bin\Debug\Bitacora.pdb
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Bitacora\bin\Debug\Core.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Bitacora\bin\Debug\EntityFramework.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Bitacora\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Bitacora\bin\Debug\log4net.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Bitacora\bin\Debug\System.Data.SQLite.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Bitacora\bin\Debug\System.Data.SQLite.EF6.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Bitacora\bin\Debug\System.Data.SQLite.Linq.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Bitacora\bin\Debug\DPUruNet.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Bitacora\bin\Debug\Core.pdb
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Bitacora\bin\Debug\EntityFramework.xml
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Bitacora\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Bitacora\bin\Debug\log4net.xml
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Bitacora\bin\Debug\System.Data.SQLite.xml
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Bitacora\obj\Debug\Bitacora.csprojResolveAssemblyReference.cache
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Bitacora\obj\Debug\Bitacora.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Bitacora\obj\Debug\Bitacora.pdb
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Bitacora\bin\Debug\Bitacora.dll.config
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Bitacora\bin\Debug\Bitacora.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Bitacora\bin\Debug\Bitacora.pdb
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Bitacora\bin\Debug\Core.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Bitacora\bin\Debug\EntityFramework.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Bitacora\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Bitacora\bin\Debug\log4net.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Bitacora\bin\Debug\System.Data.SQLite.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Bitacora\bin\Debug\System.Data.SQLite.EF6.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Bitacora\bin\Debug\System.Data.SQLite.Linq.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Bitacora\bin\Debug\DPUruNet.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Bitacora\bin\Debug\Core.pdb
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Bitacora\bin\Debug\EntityFramework.xml
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Bitacora\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Bitacora\bin\Debug\log4net.xml
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Bitacora\bin\Debug\System.Data.SQLite.xml
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Bitacora\obj\Debug\Bitacora.csprojResolveAssemblyReference.cache
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Bitacora\obj\Debug\Bitacora.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Bitacora\obj\Debug\Bitacora.pdb
+C:\Source\Sinfonia_Antes Modificaciones\Bitacora\bin\Debug\Bitacora.dll.config
+C:\Source\Sinfonia_Antes Modificaciones\Bitacora\bin\Debug\Bitacora.dll
+C:\Source\Sinfonia_Antes Modificaciones\Bitacora\bin\Debug\Bitacora.pdb
+C:\Source\Sinfonia_Antes Modificaciones\Bitacora\bin\Debug\Core.dll
+C:\Source\Sinfonia_Antes Modificaciones\Bitacora\bin\Debug\EntityFramework.dll
+C:\Source\Sinfonia_Antes Modificaciones\Bitacora\bin\Debug\EntityFramework.SqlServer.dll
+C:\Source\Sinfonia_Antes Modificaciones\Bitacora\bin\Debug\log4net.dll
+C:\Source\Sinfonia_Antes Modificaciones\Bitacora\bin\Debug\System.Data.SQLite.dll
+C:\Source\Sinfonia_Antes Modificaciones\Bitacora\bin\Debug\System.Data.SQLite.EF6.dll
+C:\Source\Sinfonia_Antes Modificaciones\Bitacora\bin\Debug\System.Data.SQLite.Linq.dll
+C:\Source\Sinfonia_Antes Modificaciones\Bitacora\bin\Debug\DPUruNet.dll
+C:\Source\Sinfonia_Antes Modificaciones\Bitacora\bin\Debug\Core.pdb
+C:\Source\Sinfonia_Antes Modificaciones\Bitacora\bin\Debug\EntityFramework.xml
+C:\Source\Sinfonia_Antes Modificaciones\Bitacora\bin\Debug\EntityFramework.SqlServer.xml
+C:\Source\Sinfonia_Antes Modificaciones\Bitacora\bin\Debug\log4net.xml
+C:\Source\Sinfonia_Antes Modificaciones\Bitacora\bin\Debug\System.Data.SQLite.xml
+C:\Source\Sinfonia_Antes Modificaciones\Bitacora\bin\Debug\System.Data.SQLite.dll.config
+C:\Source\Sinfonia_Antes Modificaciones\Bitacora\obj\Debug\Bitacora.csproj.AssemblyReference.cache
+C:\Source\Sinfonia_Antes Modificaciones\Bitacora\obj\Debug\Bitacora.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia_Antes Modificaciones\Bitacora\obj\Debug\Bitacora.csproj.CopyComplete
+C:\Source\Sinfonia_Antes Modificaciones\Bitacora\obj\Debug\Bitacora.dll
+C:\Source\Sinfonia_Antes Modificaciones\Bitacora\obj\Debug\Bitacora.pdb
+C:\Source\Sinfonia 1.8.2\Bitacora\bin\Debug\Bitacora.dll.config
+C:\Source\Sinfonia 1.8.2\Bitacora\bin\Debug\Bitacora.dll
+C:\Source\Sinfonia 1.8.2\Bitacora\bin\Debug\Bitacora.pdb
+C:\Source\Sinfonia 1.8.2\Bitacora\bin\Debug\Core.dll
+C:\Source\Sinfonia 1.8.2\Bitacora\bin\Debug\EntityFramework.dll
+C:\Source\Sinfonia 1.8.2\Bitacora\bin\Debug\EntityFramework.SqlServer.dll
+C:\Source\Sinfonia 1.8.2\Bitacora\bin\Debug\log4net.dll
+C:\Source\Sinfonia 1.8.2\Bitacora\bin\Debug\System.Data.SQLite.dll
+C:\Source\Sinfonia 1.8.2\Bitacora\bin\Debug\System.Data.SQLite.EF6.dll
+C:\Source\Sinfonia 1.8.2\Bitacora\bin\Debug\System.Data.SQLite.Linq.dll
+C:\Source\Sinfonia 1.8.2\Bitacora\bin\Debug\DPUruNet.dll
+C:\Source\Sinfonia 1.8.2\Bitacora\bin\Debug\Core.pdb
+C:\Source\Sinfonia 1.8.2\Bitacora\bin\Debug\EntityFramework.xml
+C:\Source\Sinfonia 1.8.2\Bitacora\bin\Debug\EntityFramework.SqlServer.xml
+C:\Source\Sinfonia 1.8.2\Bitacora\bin\Debug\log4net.xml
+C:\Source\Sinfonia 1.8.2\Bitacora\bin\Debug\System.Data.SQLite.xml
+C:\Source\Sinfonia 1.8.2\Bitacora\bin\Debug\System.Data.SQLite.dll.config
+C:\Source\Sinfonia 1.8.2\Bitacora\obj\Debug\Bitacora.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.8.2\Bitacora\obj\Debug\Bitacora.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.8.2\Bitacora\obj\Debug\Bitacora.csproj.CopyComplete
+C:\Source\Sinfonia 1.8.2\Bitacora\obj\Debug\Bitacora.dll
+C:\Source\Sinfonia 1.8.2\Bitacora\obj\Debug\Bitacora.pdb
+C:\Source\Sinfonia 1.8.3 Modificado\Bitacora\bin\Debug\Bitacora.dll.config
+C:\Source\Sinfonia 1.8.3 Modificado\Bitacora\bin\Debug\Bitacora.dll
+C:\Source\Sinfonia 1.8.3 Modificado\Bitacora\bin\Debug\Bitacora.pdb
+C:\Source\Sinfonia 1.8.3 Modificado\Bitacora\bin\Debug\Core.dll
+C:\Source\Sinfonia 1.8.3 Modificado\Bitacora\bin\Debug\EntityFramework.dll
+C:\Source\Sinfonia 1.8.3 Modificado\Bitacora\bin\Debug\EntityFramework.SqlServer.dll
+C:\Source\Sinfonia 1.8.3 Modificado\Bitacora\bin\Debug\log4net.dll
+C:\Source\Sinfonia 1.8.3 Modificado\Bitacora\bin\Debug\System.Data.SQLite.dll
+C:\Source\Sinfonia 1.8.3 Modificado\Bitacora\bin\Debug\System.Data.SQLite.EF6.dll
+C:\Source\Sinfonia 1.8.3 Modificado\Bitacora\bin\Debug\System.Data.SQLite.Linq.dll
+C:\Source\Sinfonia 1.8.3 Modificado\Bitacora\bin\Debug\DPUruNet.dll
+C:\Source\Sinfonia 1.8.3 Modificado\Bitacora\bin\Debug\Core.pdb
+C:\Source\Sinfonia 1.8.3 Modificado\Bitacora\bin\Debug\EntityFramework.xml
+C:\Source\Sinfonia 1.8.3 Modificado\Bitacora\bin\Debug\EntityFramework.SqlServer.xml
+C:\Source\Sinfonia 1.8.3 Modificado\Bitacora\bin\Debug\log4net.xml
+C:\Source\Sinfonia 1.8.3 Modificado\Bitacora\bin\Debug\System.Data.SQLite.xml
+C:\Source\Sinfonia 1.8.3 Modificado\Bitacora\bin\Debug\System.Data.SQLite.dll.config
+C:\Source\Sinfonia 1.8.3 Modificado\Bitacora\obj\Debug\Bitacora.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.8.3 Modificado\Bitacora\obj\Debug\Bitacora.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.8.3 Modificado\Bitacora\obj\Debug\Bitacora.csproj.CopyComplete
+C:\Source\Sinfonia 1.8.3 Modificado\Bitacora\obj\Debug\Bitacora.dll
+C:\Source\Sinfonia 1.8.3 Modificado\Bitacora\obj\Debug\Bitacora.pdb
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Bitacora\bin\Debug\Bitacora.dll.config
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Bitacora\bin\Debug\Bitacora.dll
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Bitacora\bin\Debug\Bitacora.pdb
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Bitacora\bin\Debug\Core.dll
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Bitacora\bin\Debug\EntityFramework.dll
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Bitacora\bin\Debug\EntityFramework.SqlServer.dll
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Bitacora\bin\Debug\log4net.dll
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Bitacora\bin\Debug\System.Data.SQLite.dll
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Bitacora\bin\Debug\System.Data.SQLite.EF6.dll
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Bitacora\bin\Debug\System.Data.SQLite.Linq.dll
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Bitacora\bin\Debug\DPUruNet.dll
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Bitacora\bin\Debug\Core.pdb
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Bitacora\bin\Debug\EntityFramework.xml
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Bitacora\bin\Debug\EntityFramework.SqlServer.xml
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Bitacora\bin\Debug\log4net.xml
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Bitacora\bin\Debug\System.Data.SQLite.xml
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Bitacora\bin\Debug\System.Data.SQLite.dll.config
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Bitacora\obj\Debug\Bitacora.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Bitacora\obj\Debug\Bitacora.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Bitacora\obj\Debug\Bitacora.csproj.CopyComplete
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Bitacora\obj\Debug\Bitacora.dll
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Bitacora\obj\Debug\Bitacora.pdb
+C:\Source\Sinfonia 1.8.4 ACTUAL\Bitacora\bin\Debug\Bitacora.dll.config
+C:\Source\Sinfonia 1.8.4 ACTUAL\Bitacora\bin\Debug\Bitacora.dll
+C:\Source\Sinfonia 1.8.4 ACTUAL\Bitacora\bin\Debug\Bitacora.pdb
+C:\Source\Sinfonia 1.8.4 ACTUAL\Bitacora\bin\Debug\Core.dll
+C:\Source\Sinfonia 1.8.4 ACTUAL\Bitacora\bin\Debug\EntityFramework.dll
+C:\Source\Sinfonia 1.8.4 ACTUAL\Bitacora\bin\Debug\EntityFramework.SqlServer.dll
+C:\Source\Sinfonia 1.8.4 ACTUAL\Bitacora\bin\Debug\log4net.dll
+C:\Source\Sinfonia 1.8.4 ACTUAL\Bitacora\bin\Debug\System.Data.SQLite.dll
+C:\Source\Sinfonia 1.8.4 ACTUAL\Bitacora\bin\Debug\System.Data.SQLite.EF6.dll
+C:\Source\Sinfonia 1.8.4 ACTUAL\Bitacora\bin\Debug\System.Data.SQLite.Linq.dll
+C:\Source\Sinfonia 1.8.4 ACTUAL\Bitacora\bin\Debug\DPUruNet.dll
+C:\Source\Sinfonia 1.8.4 ACTUAL\Bitacora\bin\Debug\Core.pdb
+C:\Source\Sinfonia 1.8.4 ACTUAL\Bitacora\bin\Debug\EntityFramework.xml
+C:\Source\Sinfonia 1.8.4 ACTUAL\Bitacora\bin\Debug\EntityFramework.SqlServer.xml
+C:\Source\Sinfonia 1.8.4 ACTUAL\Bitacora\bin\Debug\log4net.xml
+C:\Source\Sinfonia 1.8.4 ACTUAL\Bitacora\bin\Debug\System.Data.SQLite.xml
+C:\Source\Sinfonia 1.8.4 ACTUAL\Bitacora\bin\Debug\System.Data.SQLite.dll.config
+C:\Source\Sinfonia 1.8.4 ACTUAL\Bitacora\obj\Debug\Bitacora.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.8.4 ACTUAL\Bitacora\obj\Debug\Bitacora.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.8.4 ACTUAL\Bitacora\obj\Debug\Bitacora.csproj.CopyComplete
+C:\Source\Sinfonia 1.8.4 ACTUAL\Bitacora\obj\Debug\Bitacora.dll
+C:\Source\Sinfonia 1.8.4 ACTUAL\Bitacora\obj\Debug\Bitacora.pdb
+C:\Source\Sinfonia 1.8.5\Bitacora\bin\Debug\Bitacora.dll.config
+C:\Source\Sinfonia 1.8.5\Bitacora\bin\Debug\Bitacora.dll
+C:\Source\Sinfonia 1.8.5\Bitacora\bin\Debug\Bitacora.pdb
+C:\Source\Sinfonia 1.8.5\Bitacora\bin\Debug\Core.dll
+C:\Source\Sinfonia 1.8.5\Bitacora\bin\Debug\EntityFramework.dll
+C:\Source\Sinfonia 1.8.5\Bitacora\bin\Debug\EntityFramework.SqlServer.dll
+C:\Source\Sinfonia 1.8.5\Bitacora\bin\Debug\log4net.dll
+C:\Source\Sinfonia 1.8.5\Bitacora\bin\Debug\System.Data.SQLite.dll
+C:\Source\Sinfonia 1.8.5\Bitacora\bin\Debug\System.Data.SQLite.EF6.dll
+C:\Source\Sinfonia 1.8.5\Bitacora\bin\Debug\System.Data.SQLite.Linq.dll
+C:\Source\Sinfonia 1.8.5\Bitacora\bin\Debug\DPUruNet.dll
+C:\Source\Sinfonia 1.8.5\Bitacora\bin\Debug\Core.pdb
+C:\Source\Sinfonia 1.8.5\Bitacora\bin\Debug\EntityFramework.xml
+C:\Source\Sinfonia 1.8.5\Bitacora\bin\Debug\EntityFramework.SqlServer.xml
+C:\Source\Sinfonia 1.8.5\Bitacora\bin\Debug\log4net.xml
+C:\Source\Sinfonia 1.8.5\Bitacora\bin\Debug\System.Data.SQLite.xml
+C:\Source\Sinfonia 1.8.5\Bitacora\bin\Debug\System.Data.SQLite.dll.config
+C:\Source\Sinfonia 1.8.5\Bitacora\obj\Debug\Bitacora.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.8.5\Bitacora\obj\Debug\Bitacora.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.8.5\Bitacora\obj\Debug\Bitacora.csproj.CopyComplete
+C:\Source\Sinfonia 1.8.5\Bitacora\obj\Debug\Bitacora.dll
+C:\Source\Sinfonia 1.8.5\Bitacora\obj\Debug\Bitacora.pdb
+C:\Source\Sinfonia 1.9 Original\Bitacora\bin\Debug\Bitacora.dll.config
+C:\Source\Sinfonia 1.9 Original\Bitacora\bin\Debug\Bitacora.dll
+C:\Source\Sinfonia 1.9 Original\Bitacora\bin\Debug\Bitacora.pdb
+C:\Source\Sinfonia 1.9 Original\Bitacora\bin\Debug\Core.dll
+C:\Source\Sinfonia 1.9 Original\Bitacora\bin\Debug\EntityFramework.dll
+C:\Source\Sinfonia 1.9 Original\Bitacora\bin\Debug\EntityFramework.SqlServer.dll
+C:\Source\Sinfonia 1.9 Original\Bitacora\bin\Debug\log4net.dll
+C:\Source\Sinfonia 1.9 Original\Bitacora\bin\Debug\System.Data.SQLite.dll
+C:\Source\Sinfonia 1.9 Original\Bitacora\bin\Debug\System.Data.SQLite.EF6.dll
+C:\Source\Sinfonia 1.9 Original\Bitacora\bin\Debug\System.Data.SQLite.Linq.dll
+C:\Source\Sinfonia 1.9 Original\Bitacora\bin\Debug\DPUruNet.dll
+C:\Source\Sinfonia 1.9 Original\Bitacora\bin\Debug\Core.pdb
+C:\Source\Sinfonia 1.9 Original\Bitacora\bin\Debug\EntityFramework.xml
+C:\Source\Sinfonia 1.9 Original\Bitacora\bin\Debug\EntityFramework.SqlServer.xml
+C:\Source\Sinfonia 1.9 Original\Bitacora\bin\Debug\log4net.xml
+C:\Source\Sinfonia 1.9 Original\Bitacora\bin\Debug\System.Data.SQLite.xml
+C:\Source\Sinfonia 1.9 Original\Bitacora\bin\Debug\System.Data.SQLite.dll.config
+C:\Source\Sinfonia 1.9 Original\Bitacora\obj\Debug\Bitacora.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.9 Original\Bitacora\obj\Debug\Bitacora.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.9 Original\Bitacora\obj\Debug\Bitacora.csproj.CopyComplete
+C:\Source\Sinfonia 1.9 Original\Bitacora\obj\Debug\Bitacora.dll
+C:\Source\Sinfonia 1.9 Original\Bitacora\obj\Debug\Bitacora.pdb
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Bitacora\bin\Debug\Bitacora.dll.config
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Bitacora\bin\Debug\Bitacora.dll
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Bitacora\bin\Debug\Bitacora.pdb
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Bitacora\bin\Debug\Core.dll
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Bitacora\bin\Debug\EntityFramework.dll
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Bitacora\bin\Debug\EntityFramework.SqlServer.dll
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Bitacora\bin\Debug\log4net.dll
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Bitacora\bin\Debug\System.Data.SQLite.dll
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Bitacora\bin\Debug\System.Data.SQLite.EF6.dll
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Bitacora\bin\Debug\System.Data.SQLite.Linq.dll
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Bitacora\bin\Debug\DPUruNet.dll
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Bitacora\bin\Debug\Core.pdb
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Bitacora\bin\Debug\EntityFramework.xml
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Bitacora\bin\Debug\EntityFramework.SqlServer.xml
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Bitacora\bin\Debug\log4net.xml
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Bitacora\bin\Debug\System.Data.SQLite.xml
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Bitacora\bin\Debug\System.Data.SQLite.dll.config
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Bitacora\obj\Debug\Bitacora.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Bitacora\obj\Debug\Bitacora.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Bitacora\obj\Debug\Bitacora.csproj.CopyComplete
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Bitacora\obj\Debug\Bitacora.dll
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Bitacora\obj\Debug\Bitacora.pdb
+C:\Source\Sinfonia 1.9.4_SANTANDER\Bitacora\bin\Debug\Bitacora.dll.config
+C:\Source\Sinfonia 1.9.4_SANTANDER\Bitacora\bin\Debug\Bitacora.dll
+C:\Source\Sinfonia 1.9.4_SANTANDER\Bitacora\bin\Debug\Bitacora.pdb
+C:\Source\Sinfonia 1.9.4_SANTANDER\Bitacora\bin\Debug\Core.dll
+C:\Source\Sinfonia 1.9.4_SANTANDER\Bitacora\bin\Debug\EntityFramework.dll
+C:\Source\Sinfonia 1.9.4_SANTANDER\Bitacora\bin\Debug\EntityFramework.SqlServer.dll
+C:\Source\Sinfonia 1.9.4_SANTANDER\Bitacora\bin\Debug\log4net.dll
+C:\Source\Sinfonia 1.9.4_SANTANDER\Bitacora\bin\Debug\System.Data.SQLite.dll
+C:\Source\Sinfonia 1.9.4_SANTANDER\Bitacora\bin\Debug\System.Data.SQLite.EF6.dll
+C:\Source\Sinfonia 1.9.4_SANTANDER\Bitacora\bin\Debug\System.Data.SQLite.Linq.dll
+C:\Source\Sinfonia 1.9.4_SANTANDER\Bitacora\bin\Debug\DPUruNet.dll
+C:\Source\Sinfonia 1.9.4_SANTANDER\Bitacora\bin\Debug\Core.pdb
+C:\Source\Sinfonia 1.9.4_SANTANDER\Bitacora\bin\Debug\EntityFramework.xml
+C:\Source\Sinfonia 1.9.4_SANTANDER\Bitacora\bin\Debug\EntityFramework.SqlServer.xml
+C:\Source\Sinfonia 1.9.4_SANTANDER\Bitacora\bin\Debug\log4net.xml
+C:\Source\Sinfonia 1.9.4_SANTANDER\Bitacora\bin\Debug\System.Data.SQLite.xml
+C:\Source\Sinfonia 1.9.4_SANTANDER\Bitacora\bin\Debug\System.Data.SQLite.dll.config
+C:\Source\Sinfonia 1.9.4_SANTANDER\Bitacora\obj\Debug\Bitacora.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.9.4_SANTANDER\Bitacora\obj\Debug\Bitacora.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.9.4_SANTANDER\Bitacora\obj\Debug\Bitacora.csproj.CopyComplete
+C:\Source\Sinfonia 1.9.4_SANTANDER\Bitacora\obj\Debug\Bitacora.dll
+C:\Source\Sinfonia 1.9.4_SANTANDER\Bitacora\obj\Debug\Bitacora.pdb
+C:\Source\Sinfonia 1.9.6\Bitacora\bin\Debug\Bitacora.dll.config
+C:\Source\Sinfonia 1.9.6\Bitacora\bin\Debug\Bitacora.dll
+C:\Source\Sinfonia 1.9.6\Bitacora\bin\Debug\Bitacora.pdb
+C:\Source\Sinfonia 1.9.6\Bitacora\bin\Debug\Core.dll
+C:\Source\Sinfonia 1.9.6\Bitacora\bin\Debug\EntityFramework.dll
+C:\Source\Sinfonia 1.9.6\Bitacora\bin\Debug\EntityFramework.SqlServer.dll
+C:\Source\Sinfonia 1.9.6\Bitacora\bin\Debug\log4net.dll
+C:\Source\Sinfonia 1.9.6\Bitacora\bin\Debug\System.Data.SQLite.dll
+C:\Source\Sinfonia 1.9.6\Bitacora\bin\Debug\System.Data.SQLite.EF6.dll
+C:\Source\Sinfonia 1.9.6\Bitacora\bin\Debug\System.Data.SQLite.Linq.dll
+C:\Source\Sinfonia 1.9.6\Bitacora\bin\Debug\DPUruNet.dll
+C:\Source\Sinfonia 1.9.6\Bitacora\bin\Debug\Core.pdb
+C:\Source\Sinfonia 1.9.6\Bitacora\bin\Debug\EntityFramework.xml
+C:\Source\Sinfonia 1.9.6\Bitacora\bin\Debug\EntityFramework.SqlServer.xml
+C:\Source\Sinfonia 1.9.6\Bitacora\bin\Debug\log4net.xml
+C:\Source\Sinfonia 1.9.6\Bitacora\bin\Debug\System.Data.SQLite.xml
+C:\Source\Sinfonia 1.9.6\Bitacora\bin\Debug\System.Data.SQLite.dll.config
+C:\Source\Sinfonia 1.9.6\Bitacora\obj\Debug\Bitacora.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.9.6\Bitacora\obj\Debug\Bitacora.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.9.6\Bitacora\obj\Debug\Bitacora.csproj.CopyComplete
+C:\Source\Sinfonia 1.9.6\Bitacora\obj\Debug\Bitacora.dll
+C:\Source\Sinfonia 1.9.6\Bitacora\obj\Debug\Bitacora.pdb
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Bitacora\bin\Debug\Bitacora.dll.config
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Bitacora\bin\Debug\Bitacora.dll
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Bitacora\bin\Debug\Bitacora.pdb
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Bitacora\bin\Debug\Core.dll
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Bitacora\bin\Debug\EntityFramework.dll
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Bitacora\bin\Debug\EntityFramework.SqlServer.dll
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Bitacora\bin\Debug\log4net.dll
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Bitacora\bin\Debug\System.Data.SQLite.dll
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Bitacora\bin\Debug\System.Data.SQLite.EF6.dll
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Bitacora\bin\Debug\System.Data.SQLite.Linq.dll
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Bitacora\bin\Debug\DPUruNet.dll
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Bitacora\bin\Debug\Core.pdb
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Bitacora\bin\Debug\EntityFramework.xml
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Bitacora\bin\Debug\EntityFramework.SqlServer.xml
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Bitacora\bin\Debug\log4net.xml
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Bitacora\bin\Debug\System.Data.SQLite.xml
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Bitacora\bin\Debug\System.Data.SQLite.dll.config
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Bitacora\obj\Debug\Bitacora.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Bitacora\obj\Debug\Bitacora.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Bitacora\obj\Debug\Bitacora.csproj.CopyComplete
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Bitacora\obj\Debug\Bitacora.dll
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Bitacora\obj\Debug\Bitacora.pdb
+C:\Sinfonia 1.9.7 Ban-Santander\Bitacora\bin\Debug\Bitacora.dll.config
+C:\Sinfonia 1.9.7 Ban-Santander\Bitacora\bin\Debug\Bitacora.dll
+C:\Sinfonia 1.9.7 Ban-Santander\Bitacora\bin\Debug\Bitacora.pdb
+C:\Sinfonia 1.9.7 Ban-Santander\Bitacora\bin\Debug\Core.dll
+C:\Sinfonia 1.9.7 Ban-Santander\Bitacora\bin\Debug\EntityFramework.dll
+C:\Sinfonia 1.9.7 Ban-Santander\Bitacora\bin\Debug\EntityFramework.SqlServer.dll
+C:\Sinfonia 1.9.7 Ban-Santander\Bitacora\bin\Debug\log4net.dll
+C:\Sinfonia 1.9.7 Ban-Santander\Bitacora\bin\Debug\System.Data.SQLite.dll
+C:\Sinfonia 1.9.7 Ban-Santander\Bitacora\bin\Debug\System.Data.SQLite.EF6.dll
+C:\Sinfonia 1.9.7 Ban-Santander\Bitacora\bin\Debug\System.Data.SQLite.Linq.dll
+C:\Sinfonia 1.9.7 Ban-Santander\Bitacora\bin\Debug\DPUruNet.dll
+C:\Sinfonia 1.9.7 Ban-Santander\Bitacora\bin\Debug\Core.pdb
+C:\Sinfonia 1.9.7 Ban-Santander\Bitacora\bin\Debug\EntityFramework.xml
+C:\Sinfonia 1.9.7 Ban-Santander\Bitacora\bin\Debug\EntityFramework.SqlServer.xml
+C:\Sinfonia 1.9.7 Ban-Santander\Bitacora\bin\Debug\log4net.xml
+C:\Sinfonia 1.9.7 Ban-Santander\Bitacora\bin\Debug\System.Data.SQLite.xml
+C:\Sinfonia 1.9.7 Ban-Santander\Bitacora\bin\Debug\System.Data.SQLite.dll.config
+C:\Sinfonia 1.9.7 Ban-Santander\Bitacora\obj\Debug\Bitacora.csproj.AssemblyReference.cache
+C:\Sinfonia 1.9.7 Ban-Santander\Bitacora\obj\Debug\Bitacora.csproj.CoreCompileInputs.cache
+C:\Sinfonia 1.9.7 Ban-Santander\Bitacora\obj\Debug\Bitacora.dll
+C:\Sinfonia 1.9.7 Ban-Santander\Bitacora\obj\Debug\Bitacora.pdb
+C:\Sinfonia 1.9.7 Ban-Santander\Bitacora\obj\Debug\Bitacora.csproj.Up2Date

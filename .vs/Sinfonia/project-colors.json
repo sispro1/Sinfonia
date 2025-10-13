@@ -1,0 +1,96 @@
+{
+  "Version": 1,
+  "ProjectMap": {
+    "f4b8642c-f855-4eef-b3d7-8f30ae7d2186": {
+      "ProjectGuid": "f4b8642c-f855-4eef-b3d7-8f30ae7d2186",
+      "DisplayName": "Facturacion",
+      "ColorIndex": 0
+    },
+    "e76e392a-5d52-4656-bfb1-4c643922a188": {
+      "ProjectGuid": "e76e392a-5d52-4656-bfb1-4c643922a188",
+      "DisplayName": "WindowsForms",
+      "ColorIndex": 1
+    },
+    "29d944ef-4ccf-4579-889c-23d5e19b00ef": {
+      "ProjectGuid": "29d944ef-4ccf-4579-889c-23d5e19b00ef",
+      "DisplayName": "GeneradorFormatos",
+      "ColorIndex": 2
+    },
+    "5728a326-5562-4ee2-b689-a912c5eb4df8": {
+      "ProjectGuid": "5728a326-5562-4ee2-b689-a912c5eb4df8",
+      "DisplayName": "Reportes",
+      "ColorIndex": 3
+    },
+    "0c5131a0-1b40-45be-bb53-8fec0a3ef978": {
+      "ProjectGuid": "0c5131a0-1b40-45be-bb53-8fec0a3ef978",
+      "DisplayName": "Repositorio",
+      "ColorIndex": 4
+    },
+    "a2fe74e1-b743-11d0-ae1a-00a0c90fffc3": {
+      "ProjectGuid": "a2fe74e1-b743-11d0-ae1a-00a0c90fffc3",
+      "DisplayName": "Archivos varios",
+      "ColorIndex": -1
+    },
+    "96c1e502-ccf8-4849-9eb1-7c7bf596106a": {
+      "ProjectGuid": "96c1e502-ccf8-4849-9eb1-7c7bf596106a",
+      "DisplayName": "FunGenerales",
+      "ColorIndex": 5
+    },
+    "4d2a8250-5981-4c63-aa1f-23d85c7a7f8c": {
+      "ProjectGuid": "4d2a8250-5981-4c63-aa1f-23d85c7a7f8c",
+      "DisplayName": "Utileria",
+      "ColorIndex": 6
+    },
+    "2cd205fc-ca1f-4af2-9c05-9077135ba209": {
+      "ProjectGuid": "2cd205fc-ca1f-4af2-9c05-9077135ba209",
+      "DisplayName": "Core",
+      "ColorIndex": 7
+    },
+    "2a7b6c65-ba03-41a7-b199-fe5864cecaef": {
+      "ProjectGuid": "2a7b6c65-ba03-41a7-b199-fe5864cecaef",
+      "DisplayName": "Negocio",
+      "ColorIndex": 8
+    },
+    "3857e5cf-b8db-44f1-b025-3b44c506754e": {
+      "ProjectGuid": "3857e5cf-b8db-44f1-b025-3b44c506754e",
+      "DisplayName": "Recargas",
+      "ColorIndex": 9
+    },
+    "946f56fc-7ef1-4970-9489-8e9e864f2536": {
+      "ProjectGuid": "946f56fc-7ef1-4970-9489-8e9e864f2536",
+      "DisplayName": "GenerarFacturaPDF",
+      "ColorIndex": 10
+    },
+    "e15ea0c6-941a-48f8-974b-371c98c5a06f": {
+      "ProjectGuid": "e15ea0c6-941a-48f8-974b-371c98c5a06f",
+      "DisplayName": "Bitacora",
+      "ColorIndex": 11
+    },
+    "629f33d1-e843-4a3e-8c55-0c1f22837e36": {
+      "ProjectGuid": "629f33d1-e843-4a3e-8c55-0c1f22837e36",
+      "DisplayName": "Licencia",
+      "ColorIndex": 12
+    },
+    "bb759bbf-34c1-4d53-b073-0f46d2967f62": {
+      "ProjectGuid": "bb759bbf-34c1-4d53-b073-0f46d2967f62",
+      "DisplayName": "Facturas",
+      "ColorIndex": 13
+    },
+    "55d03d96-4e44-4ad9-b709-4a79dafa97d8": {
+      "ProjectGuid": "55d03d96-4e44-4ad9-b709-4a79dafa97d8",
+      "DisplayName": "Reports",
+      "ColorIndex": 14
+    },
+    "e485b7ff-f601-4391-92b7-8b6870f317be": {
+      "ProjectGuid": "e485b7ff-f601-4391-92b7-8b6870f317be",
+      "DisplayName": "FabricaEnlaceBanco",
+      "ColorIndex": 15
+    },
+    "a5d9d06b-b154-4200-9131-76d0076fa047": {
+      "ProjectGuid": "a5d9d06b-b154-4200-9131-76d0076fa047",
+      "DisplayName": "DB",
+      "ColorIndex": 0
+    }
+  },
+  "NextColorIndex": 1
+}

@@ -1,0 +1,5 @@
+C:\Source\Sinfonia 1.8.3 ORIGINAL\PCLWrapper\bin\x64\Debug\PCLWrapper.dll
+C:\Source\Sinfonia 1.8.3 ORIGINAL\PCLWrapper\bin\x64\Debug\PCLWrapper.pdb
+C:\Source\Sinfonia 1.8.3 ORIGINAL\PCLWrapper\obj\x64\Debug\PCLWrapper.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.8.3 ORIGINAL\PCLWrapper\obj\x64\Debug\PCLWrapper.dll
+C:\Source\Sinfonia 1.8.3 ORIGINAL\PCLWrapper\obj\x64\Debug\PCLWrapper.pdb

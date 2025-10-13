@@ -1,0 +1,48 @@
+C:\Source\Sinfonia 1.8.3 ORIGINAL\Repositorio\bin\x64\Debug\logSinfonia.config
+C:\Source\Sinfonia 1.8.3 ORIGINAL\Repositorio\bin\x64\Debug\Repositorio.dll
+C:\Source\Sinfonia 1.8.3 ORIGINAL\Repositorio\bin\x64\Debug\Repositorio.pdb
+C:\Source\Sinfonia 1.8.3 ORIGINAL\Repositorio\bin\x64\Debug\Bitacora.dll
+C:\Source\Sinfonia 1.8.3 ORIGINAL\Repositorio\bin\x64\Debug\Core.dll
+C:\Source\Sinfonia 1.8.3 ORIGINAL\Repositorio\bin\x64\Debug\DPUruNet.dll
+C:\Source\Sinfonia 1.8.3 ORIGINAL\Repositorio\bin\x64\Debug\log4net.dll
+C:\Source\Sinfonia 1.8.3 ORIGINAL\Repositorio\bin\x64\Debug\Bitacora.pdb
+C:\Source\Sinfonia 1.8.3 ORIGINAL\Repositorio\bin\x64\Debug\Bitacora.dll.config
+C:\Source\Sinfonia 1.8.3 ORIGINAL\Repositorio\bin\x64\Debug\Core.pdb
+C:\Source\Sinfonia 1.8.3 ORIGINAL\Repositorio\bin\x64\Debug\log4net.xml
+C:\Source\Sinfonia 1.8.3 ORIGINAL\Repositorio\obj\x64\Debug\Repositorio.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.8.3 ORIGINAL\Repositorio\obj\x64\Debug\Repositorio.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.8.3 ORIGINAL\Repositorio\obj\x64\Debug\Repositorio.csproj.CopyComplete
+C:\Source\Sinfonia 1.8.3 ORIGINAL\Repositorio\obj\x64\Debug\Repositorio.dll
+C:\Source\Sinfonia 1.8.3 ORIGINAL\Repositorio\obj\x64\Debug\Repositorio.pdb
+C:\Source\Sinfonia 1.8.3 sin modificaciones\Repositorio\bin\x64\Debug\logSinfonia.config
+C:\Source\Sinfonia 1.8.3 sin modificaciones\Repositorio\bin\x64\Debug\Repositorio.dll
+C:\Source\Sinfonia 1.8.3 sin modificaciones\Repositorio\bin\x64\Debug\Repositorio.pdb
+C:\Source\Sinfonia 1.8.3 sin modificaciones\Repositorio\bin\x64\Debug\Bitacora.dll
+C:\Source\Sinfonia 1.8.3 sin modificaciones\Repositorio\bin\x64\Debug\Core.dll
+C:\Source\Sinfonia 1.8.3 sin modificaciones\Repositorio\bin\x64\Debug\DPUruNet.dll
+C:\Source\Sinfonia 1.8.3 sin modificaciones\Repositorio\bin\x64\Debug\log4net.dll
+C:\Source\Sinfonia 1.8.3 sin modificaciones\Repositorio\bin\x64\Debug\Bitacora.pdb
+C:\Source\Sinfonia 1.8.3 sin modificaciones\Repositorio\bin\x64\Debug\Bitacora.dll.config
+C:\Source\Sinfonia 1.8.3 sin modificaciones\Repositorio\bin\x64\Debug\Core.pdb
+C:\Source\Sinfonia 1.8.3 sin modificaciones\Repositorio\bin\x64\Debug\log4net.xml
+C:\Source\Sinfonia 1.8.3 sin modificaciones\Repositorio\obj\x64\Debug\Repositorio.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.8.3 sin modificaciones\Repositorio\obj\x64\Debug\Repositorio.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.8.3 sin modificaciones\Repositorio\obj\x64\Debug\Repositorio.csproj.CopyComplete
+C:\Source\Sinfonia 1.8.3 sin modificaciones\Repositorio\obj\x64\Debug\Repositorio.dll
+C:\Source\Sinfonia 1.8.3 sin modificaciones\Repositorio\obj\x64\Debug\Repositorio.pdb
+C:\Source\Sinfonia 1.8.3 Modificado\Repositorio\bin\x64\Debug\logSinfonia.config
+C:\Source\Sinfonia 1.8.3 Modificado\Repositorio\bin\x64\Debug\Repositorio.dll
+C:\Source\Sinfonia 1.8.3 Modificado\Repositorio\bin\x64\Debug\Repositorio.pdb
+C:\Source\Sinfonia 1.8.3 Modificado\Repositorio\bin\x64\Debug\Bitacora.dll
+C:\Source\Sinfonia 1.8.3 Modificado\Repositorio\bin\x64\Debug\Core.dll
+C:\Source\Sinfonia 1.8.3 Modificado\Repositorio\bin\x64\Debug\DPUruNet.dll
+C:\Source\Sinfonia 1.8.3 Modificado\Repositorio\bin\x64\Debug\log4net.dll
+C:\Source\Sinfonia 1.8.3 Modificado\Repositorio\bin\x64\Debug\Bitacora.pdb
+C:\Source\Sinfonia 1.8.3 Modificado\Repositorio\bin\x64\Debug\Bitacora.dll.config
+C:\Source\Sinfonia 1.8.3 Modificado\Repositorio\bin\x64\Debug\Core.pdb
+C:\Source\Sinfonia 1.8.3 Modificado\Repositorio\bin\x64\Debug\log4net.xml
+C:\Source\Sinfonia 1.8.3 Modificado\Repositorio\obj\x64\Debug\Repositorio.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.8.3 Modificado\Repositorio\obj\x64\Debug\Repositorio.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.8.3 Modificado\Repositorio\obj\x64\Debug\Repositorio.csproj.CopyComplete
+C:\Source\Sinfonia 1.8.3 Modificado\Repositorio\obj\x64\Debug\Repositorio.dll
+C:\Source\Sinfonia 1.8.3 Modificado\Repositorio\obj\x64\Debug\Repositorio.pdb

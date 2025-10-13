@@ -1,0 +1,294 @@
+D:\Codigo_Sinfonia\Negocio\bin\Release\logSinfonia.config
+D:\Codigo_Sinfonia\Negocio\bin\Release\Negocio.dll
+D:\Codigo_Sinfonia\Negocio\bin\Release\Negocio.pdb
+D:\Codigo_Sinfonia\Negocio\bin\Release\Core.dll
+D:\Codigo_Sinfonia\Negocio\bin\Release\Repositorio.dll
+D:\Codigo_Sinfonia\Negocio\bin\Release\DPUruNet.dll
+D:\Codigo_Sinfonia\Negocio\bin\Release\Bitacora.dll
+D:\Codigo_Sinfonia\Negocio\bin\Release\log4net.dll
+D:\Codigo_Sinfonia\Negocio\bin\Release\Core.pdb
+D:\Codigo_Sinfonia\Negocio\bin\Release\Repositorio.pdb
+D:\Codigo_Sinfonia\Negocio\bin\Release\Bitacora.pdb
+D:\Codigo_Sinfonia\Negocio\bin\Release\log4net.xml
+D:\Codigo_Sinfonia\Negocio\obj\Release\Negocio.csprojResolveAssemblyReference.cache
+D:\Codigo_Sinfonia\Negocio\obj\Release\Negocio.dll
+D:\Codigo_Sinfonia\Negocio\obj\Release\Negocio.pdb
+D:\Sinfonia\Negocio\bin\Release\logSinfonia.config
+D:\Sinfonia\Negocio\bin\Release\Negocio.dll
+D:\Sinfonia\Negocio\bin\Release\Negocio.pdb
+D:\Sinfonia\Negocio\bin\Release\Core.dll
+D:\Sinfonia\Negocio\bin\Release\Repositorio.dll
+D:\Sinfonia\Negocio\bin\Release\DPUruNet.dll
+D:\Sinfonia\Negocio\bin\Release\Bitacora.dll
+D:\Sinfonia\Negocio\bin\Release\log4net.dll
+D:\Sinfonia\Negocio\bin\Release\Core.pdb
+D:\Sinfonia\Negocio\bin\Release\Repositorio.pdb
+D:\Sinfonia\Negocio\bin\Release\Bitacora.pdb
+D:\Sinfonia\Negocio\bin\Release\log4net.xml
+D:\Sinfonia\Negocio\obj\Release\Negocio.csprojResolveAssemblyReference.cache
+D:\Sinfonia\Negocio\obj\Release\Negocio.dll
+D:\Sinfonia\Negocio\obj\Release\Negocio.pdb
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Negocio\bin\Release\logSinfonia.config
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Negocio\bin\Release\Negocio.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Negocio\bin\Release\Negocio.pdb
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Negocio\bin\Release\Core.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Negocio\bin\Release\Repositorio.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Negocio\bin\Release\DPUruNet.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Negocio\bin\Release\Bitacora.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Negocio\bin\Release\log4net.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Negocio\bin\Release\Core.pdb
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Negocio\bin\Release\Repositorio.pdb
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Negocio\bin\Release\Bitacora.pdb
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Negocio\bin\Release\log4net.xml
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Negocio\obj\Release\Negocio.csprojResolveAssemblyReference.cache
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Negocio\obj\Release\Negocio.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia\Negocio\obj\Release\Negocio.pdb
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Negocio\bin\Release\logSinfonia.config
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Negocio\bin\Release\Negocio.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Negocio\bin\Release\Negocio.pdb
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Negocio\bin\Release\Core.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Negocio\bin\Release\Repositorio.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Negocio\bin\Release\DPUruNet.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Negocio\bin\Release\Bitacora.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Negocio\bin\Release\log4net.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Negocio\bin\Release\Core.pdb
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Negocio\bin\Release\Repositorio.pdb
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Negocio\bin\Release\Bitacora.pdb
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Negocio\bin\Release\log4net.xml
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Negocio\obj\Release\Negocio.csprojResolveAssemblyReference.cache
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Negocio\obj\Release\Negocio.dll
+C:\Users\PROGRAMADOR\Source\Repos\Sinfonia2\Negocio\obj\Release\Negocio.pdb
+C:\Source\Sinfonia_Antes Modificaciones\Negocio\bin\Release\logSinfonia.config
+C:\Source\Sinfonia_Antes Modificaciones\Negocio\bin\Release\Negocio.dll
+C:\Source\Sinfonia_Antes Modificaciones\Negocio\bin\Release\Negocio.pdb
+C:\Source\Sinfonia_Antes Modificaciones\Negocio\bin\Release\Core.dll
+C:\Source\Sinfonia_Antes Modificaciones\Negocio\bin\Release\Repositorio.dll
+C:\Source\Sinfonia_Antes Modificaciones\Negocio\bin\Release\DPUruNet.dll
+C:\Source\Sinfonia_Antes Modificaciones\Negocio\bin\Release\Bitacora.dll
+C:\Source\Sinfonia_Antes Modificaciones\Negocio\bin\Release\log4net.dll
+C:\Source\Sinfonia_Antes Modificaciones\Negocio\bin\Release\Core.pdb
+C:\Source\Sinfonia_Antes Modificaciones\Negocio\bin\Release\Repositorio.pdb
+C:\Source\Sinfonia_Antes Modificaciones\Negocio\bin\Release\Bitacora.pdb
+C:\Source\Sinfonia_Antes Modificaciones\Negocio\bin\Release\Bitacora.dll.config
+C:\Source\Sinfonia_Antes Modificaciones\Negocio\bin\Release\log4net.xml
+C:\Source\Sinfonia_Antes Modificaciones\Negocio\obj\Release\Negocio.csproj.AssemblyReference.cache
+C:\Source\Sinfonia_Antes Modificaciones\Negocio\obj\Release\Negocio.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia_Antes Modificaciones\Negocio\obj\Release\Negocio.csproj.CopyComplete
+C:\Source\Sinfonia_Antes Modificaciones\Negocio\obj\Release\Negocio.dll
+C:\Source\Sinfonia_Antes Modificaciones\Negocio\obj\Release\Negocio.pdb
+C:\Source\Sinfonia 1.8.2\Negocio\bin\Release\logSinfonia.config
+C:\Source\Sinfonia 1.8.2\Negocio\bin\Release\Negocio.dll
+C:\Source\Sinfonia 1.8.2\Negocio\bin\Release\Negocio.pdb
+C:\Source\Sinfonia 1.8.2\Negocio\bin\Release\Core.dll
+C:\Source\Sinfonia 1.8.2\Negocio\bin\Release\Repositorio.dll
+C:\Source\Sinfonia 1.8.2\Negocio\bin\Release\DPUruNet.dll
+C:\Source\Sinfonia 1.8.2\Negocio\bin\Release\Bitacora.dll
+C:\Source\Sinfonia 1.8.2\Negocio\bin\Release\log4net.dll
+C:\Source\Sinfonia 1.8.2\Negocio\bin\Release\Core.pdb
+C:\Source\Sinfonia 1.8.2\Negocio\bin\Release\Repositorio.pdb
+C:\Source\Sinfonia 1.8.2\Negocio\bin\Release\Bitacora.pdb
+C:\Source\Sinfonia 1.8.2\Negocio\bin\Release\Bitacora.dll.config
+C:\Source\Sinfonia 1.8.2\Negocio\bin\Release\log4net.xml
+C:\Source\Sinfonia 1.8.2\Negocio\obj\Release\Negocio.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.8.2\Negocio\obj\Release\Negocio.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.8.2\Negocio\obj\Release\Negocio.csproj.CopyComplete
+C:\Source\Sinfonia 1.8.2\Negocio\obj\Release\Negocio.dll
+C:\Source\Sinfonia 1.8.2\Negocio\obj\Release\Negocio.pdb
+C:\Source\Sinfonia 1.8.3 ORIGINAL\Negocio\bin\Release\logSinfonia.config
+C:\Source\Sinfonia 1.8.3 ORIGINAL\Negocio\bin\Release\Negocio.dll
+C:\Source\Sinfonia 1.8.3 ORIGINAL\Negocio\bin\Release\Negocio.pdb
+C:\Source\Sinfonia 1.8.3 ORIGINAL\Negocio\bin\Release\Core.dll
+C:\Source\Sinfonia 1.8.3 ORIGINAL\Negocio\bin\Release\Repositorio.dll
+C:\Source\Sinfonia 1.8.3 ORIGINAL\Negocio\bin\Release\DPUruNet.dll
+C:\Source\Sinfonia 1.8.3 ORIGINAL\Negocio\bin\Release\Bitacora.dll
+C:\Source\Sinfonia 1.8.3 ORIGINAL\Negocio\bin\Release\log4net.dll
+C:\Source\Sinfonia 1.8.3 ORIGINAL\Negocio\bin\Release\Core.pdb
+C:\Source\Sinfonia 1.8.3 ORIGINAL\Negocio\bin\Release\Repositorio.pdb
+C:\Source\Sinfonia 1.8.3 ORIGINAL\Negocio\bin\Release\Bitacora.pdb
+C:\Source\Sinfonia 1.8.3 ORIGINAL\Negocio\bin\Release\Bitacora.dll.config
+C:\Source\Sinfonia 1.8.3 ORIGINAL\Negocio\bin\Release\log4net.xml
+C:\Source\Sinfonia 1.8.3 ORIGINAL\Negocio\obj\Release\Negocio.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.8.3 ORIGINAL\Negocio\obj\Release\Negocio.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.8.3 ORIGINAL\Negocio\obj\Release\Negocio.csproj.CopyComplete
+C:\Source\Sinfonia 1.8.3 ORIGINAL\Negocio\obj\Release\Negocio.dll
+C:\Source\Sinfonia 1.8.3 ORIGINAL\Negocio\obj\Release\Negocio.pdb
+C:\Source\Sinfonia 1.8.3 Modificado\Negocio\bin\Release\logSinfonia.config
+C:\Source\Sinfonia 1.8.3 Modificado\Negocio\bin\Release\Negocio.dll
+C:\Source\Sinfonia 1.8.3 Modificado\Negocio\bin\Release\Negocio.pdb
+C:\Source\Sinfonia 1.8.3 Modificado\Negocio\bin\Release\Core.dll
+C:\Source\Sinfonia 1.8.3 Modificado\Negocio\bin\Release\Repositorio.dll
+C:\Source\Sinfonia 1.8.3 Modificado\Negocio\bin\Release\DPUruNet.dll
+C:\Source\Sinfonia 1.8.3 Modificado\Negocio\bin\Release\Bitacora.dll
+C:\Source\Sinfonia 1.8.3 Modificado\Negocio\bin\Release\log4net.dll
+C:\Source\Sinfonia 1.8.3 Modificado\Negocio\bin\Release\Core.pdb
+C:\Source\Sinfonia 1.8.3 Modificado\Negocio\bin\Release\Repositorio.pdb
+C:\Source\Sinfonia 1.8.3 Modificado\Negocio\bin\Release\Bitacora.pdb
+C:\Source\Sinfonia 1.8.3 Modificado\Negocio\bin\Release\Bitacora.dll.config
+C:\Source\Sinfonia 1.8.3 Modificado\Negocio\bin\Release\log4net.xml
+C:\Source\Sinfonia 1.8.3 Modificado\Negocio\obj\Release\Negocio.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.8.3 Modificado\Negocio\obj\Release\Negocio.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.8.3 Modificado\Negocio\obj\Release\Negocio.csproj.CopyComplete
+C:\Source\Sinfonia 1.8.3 Modificado\Negocio\obj\Release\Negocio.dll
+C:\Source\Sinfonia 1.8.3 Modificado\Negocio\obj\Release\Negocio.pdb
+C:\Source\Sinfonia 1.8.4\Negocio\bin\Release\logSinfonia.config
+C:\Source\Sinfonia 1.8.4\Negocio\bin\Release\Negocio.dll
+C:\Source\Sinfonia 1.8.4\Negocio\bin\Release\Negocio.pdb
+C:\Source\Sinfonia 1.8.4\Negocio\bin\Release\Core.dll
+C:\Source\Sinfonia 1.8.4\Negocio\bin\Release\Repositorio.dll
+C:\Source\Sinfonia 1.8.4\Negocio\bin\Release\DPUruNet.dll
+C:\Source\Sinfonia 1.8.4\Negocio\bin\Release\Bitacora.dll
+C:\Source\Sinfonia 1.8.4\Negocio\bin\Release\log4net.dll
+C:\Source\Sinfonia 1.8.4\Negocio\bin\Release\Core.pdb
+C:\Source\Sinfonia 1.8.4\Negocio\bin\Release\Repositorio.pdb
+C:\Source\Sinfonia 1.8.4\Negocio\bin\Release\Bitacora.pdb
+C:\Source\Sinfonia 1.8.4\Negocio\bin\Release\Bitacora.dll.config
+C:\Source\Sinfonia 1.8.4\Negocio\bin\Release\log4net.xml
+C:\Source\Sinfonia 1.8.4\Negocio\obj\Release\Negocio.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.8.4\Negocio\obj\Release\Negocio.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.8.4\Negocio\obj\Release\Negocio.csproj.CopyComplete
+C:\Source\Sinfonia 1.8.4\Negocio\obj\Release\Negocio.dll
+C:\Source\Sinfonia 1.8.4\Negocio\obj\Release\Negocio.pdb
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Negocio\bin\Release\logSinfonia.config
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Negocio\bin\Release\Negocio.dll
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Negocio\bin\Release\Negocio.pdb
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Negocio\bin\Release\Core.dll
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Negocio\bin\Release\Repositorio.dll
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Negocio\bin\Release\DPUruNet.dll
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Negocio\bin\Release\Bitacora.dll
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Negocio\bin\Release\log4net.dll
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Negocio\bin\Release\Core.pdb
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Negocio\bin\Release\Repositorio.pdb
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Negocio\bin\Release\Bitacora.pdb
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Negocio\bin\Release\Bitacora.dll.config
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Negocio\bin\Release\log4net.xml
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Negocio\obj\Release\Negocio.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Negocio\obj\Release\Negocio.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Negocio\obj\Release\Negocio.csproj.CopyComplete
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Negocio\obj\Release\Negocio.dll
+C:\Source\Sinfonia 1.8.4 Nuevo Movimiento\Negocio\obj\Release\Negocio.pdb
+C:\Source\Sinfonia 1.8.4 ACTUAL\Negocio\bin\Release\logSinfonia.config
+C:\Source\Sinfonia 1.8.4 ACTUAL\Negocio\bin\Release\Negocio.dll
+C:\Source\Sinfonia 1.8.4 ACTUAL\Negocio\bin\Release\Negocio.pdb
+C:\Source\Sinfonia 1.8.4 ACTUAL\Negocio\bin\Release\Core.dll
+C:\Source\Sinfonia 1.8.4 ACTUAL\Negocio\bin\Release\Repositorio.dll
+C:\Source\Sinfonia 1.8.4 ACTUAL\Negocio\bin\Release\DPUruNet.dll
+C:\Source\Sinfonia 1.8.4 ACTUAL\Negocio\bin\Release\Bitacora.dll
+C:\Source\Sinfonia 1.8.4 ACTUAL\Negocio\bin\Release\log4net.dll
+C:\Source\Sinfonia 1.8.4 ACTUAL\Negocio\bin\Release\Core.pdb
+C:\Source\Sinfonia 1.8.4 ACTUAL\Negocio\bin\Release\Repositorio.pdb
+C:\Source\Sinfonia 1.8.4 ACTUAL\Negocio\bin\Release\Bitacora.pdb
+C:\Source\Sinfonia 1.8.4 ACTUAL\Negocio\bin\Release\Bitacora.dll.config
+C:\Source\Sinfonia 1.8.4 ACTUAL\Negocio\bin\Release\log4net.xml
+C:\Source\Sinfonia 1.8.4 ACTUAL\Negocio\obj\Release\Negocio.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.8.4 ACTUAL\Negocio\obj\Release\Negocio.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.8.4 ACTUAL\Negocio\obj\Release\Negocio.csproj.CopyComplete
+C:\Source\Sinfonia 1.8.4 ACTUAL\Negocio\obj\Release\Negocio.dll
+C:\Source\Sinfonia 1.8.4 ACTUAL\Negocio\obj\Release\Negocio.pdb
+C:\Source\Sinfonia 1.8.5\Negocio\bin\Release\logSinfonia.config
+C:\Source\Sinfonia 1.8.5\Negocio\bin\Release\Negocio.dll
+C:\Source\Sinfonia 1.8.5\Negocio\bin\Release\Negocio.pdb
+C:\Source\Sinfonia 1.8.5\Negocio\bin\Release\Core.dll
+C:\Source\Sinfonia 1.8.5\Negocio\bin\Release\Repositorio.dll
+C:\Source\Sinfonia 1.8.5\Negocio\bin\Release\DPUruNet.dll
+C:\Source\Sinfonia 1.8.5\Negocio\bin\Release\Bitacora.dll
+C:\Source\Sinfonia 1.8.5\Negocio\bin\Release\log4net.dll
+C:\Source\Sinfonia 1.8.5\Negocio\bin\Release\Core.pdb
+C:\Source\Sinfonia 1.8.5\Negocio\bin\Release\Repositorio.pdb
+C:\Source\Sinfonia 1.8.5\Negocio\bin\Release\Bitacora.pdb
+C:\Source\Sinfonia 1.8.5\Negocio\bin\Release\Bitacora.dll.config
+C:\Source\Sinfonia 1.8.5\Negocio\bin\Release\log4net.xml
+C:\Source\Sinfonia 1.8.5\Negocio\obj\Release\Negocio.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.8.5\Negocio\obj\Release\Negocio.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.8.5\Negocio\obj\Release\Negocio.csproj.CopyComplete
+C:\Source\Sinfonia 1.8.5\Negocio\obj\Release\Negocio.dll
+C:\Source\Sinfonia 1.8.5\Negocio\obj\Release\Negocio.pdb
+C:\Source\Sinfonia 1.9 Original\Negocio\bin\Release\logSinfonia.config
+C:\Source\Sinfonia 1.9 Original\Negocio\bin\Release\Negocio.dll
+C:\Source\Sinfonia 1.9 Original\Negocio\bin\Release\Negocio.pdb
+C:\Source\Sinfonia 1.9 Original\Negocio\bin\Release\Core.dll
+C:\Source\Sinfonia 1.9 Original\Negocio\bin\Release\Repositorio.dll
+C:\Source\Sinfonia 1.9 Original\Negocio\bin\Release\DPUruNet.dll
+C:\Source\Sinfonia 1.9 Original\Negocio\bin\Release\Bitacora.dll
+C:\Source\Sinfonia 1.9 Original\Negocio\bin\Release\log4net.dll
+C:\Source\Sinfonia 1.9 Original\Negocio\bin\Release\Core.pdb
+C:\Source\Sinfonia 1.9 Original\Negocio\bin\Release\Repositorio.pdb
+C:\Source\Sinfonia 1.9 Original\Negocio\bin\Release\Bitacora.pdb
+C:\Source\Sinfonia 1.9 Original\Negocio\bin\Release\Bitacora.dll.config
+C:\Source\Sinfonia 1.9 Original\Negocio\bin\Release\log4net.xml
+C:\Source\Sinfonia 1.9 Original\Negocio\obj\Release\Negocio.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.9 Original\Negocio\obj\Release\Negocio.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.9 Original\Negocio\obj\Release\Negocio.csproj.CopyComplete
+C:\Source\Sinfonia 1.9 Original\Negocio\obj\Release\Negocio.dll
+C:\Source\Sinfonia 1.9 Original\Negocio\obj\Release\Negocio.pdb
+C:\Source\Sinfonia 1.9.1 ORIGINAL\Negocio\bin\Release\logSinfonia.config
+C:\Source\Sinfonia 1.9.1 ORIGINAL\Negocio\bin\Release\Negocio.dll
+C:\Source\Sinfonia 1.9.1 ORIGINAL\Negocio\bin\Release\Negocio.pdb
+C:\Source\Sinfonia 1.9.1 ORIGINAL\Negocio\bin\Release\Core.dll
+C:\Source\Sinfonia 1.9.1 ORIGINAL\Negocio\bin\Release\Repositorio.dll
+C:\Source\Sinfonia 1.9.1 ORIGINAL\Negocio\bin\Release\DPUruNet.dll
+C:\Source\Sinfonia 1.9.1 ORIGINAL\Negocio\bin\Release\Bitacora.dll
+C:\Source\Sinfonia 1.9.1 ORIGINAL\Negocio\bin\Release\log4net.dll
+C:\Source\Sinfonia 1.9.1 ORIGINAL\Negocio\bin\Release\Core.pdb
+C:\Source\Sinfonia 1.9.1 ORIGINAL\Negocio\bin\Release\Repositorio.pdb
+C:\Source\Sinfonia 1.9.1 ORIGINAL\Negocio\bin\Release\Bitacora.pdb
+C:\Source\Sinfonia 1.9.1 ORIGINAL\Negocio\bin\Release\Bitacora.dll.config
+C:\Source\Sinfonia 1.9.1 ORIGINAL\Negocio\bin\Release\log4net.xml
+C:\Source\Sinfonia 1.9.1 ORIGINAL\Negocio\obj\Release\Negocio.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.9.1 ORIGINAL\Negocio\obj\Release\Negocio.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.9.1 ORIGINAL\Negocio\obj\Release\Negocio.csproj.CopyComplete
+C:\Source\Sinfonia 1.9.1 ORIGINAL\Negocio\obj\Release\Negocio.dll
+C:\Source\Sinfonia 1.9.1 ORIGINAL\Negocio\obj\Release\Negocio.pdb
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Negocio\bin\Release\logSinfonia.config
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Negocio\bin\Release\Negocio.dll
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Negocio\bin\Release\Negocio.pdb
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Negocio\bin\Release\Core.dll
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Negocio\bin\Release\Repositorio.dll
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Negocio\bin\Release\DPUruNet.dll
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Negocio\bin\Release\Bitacora.dll
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Negocio\bin\Release\log4net.dll
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Negocio\bin\Release\Core.pdb
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Negocio\bin\Release\Repositorio.pdb
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Negocio\bin\Release\Bitacora.pdb
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Negocio\bin\Release\Bitacora.dll.config
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Negocio\bin\Release\log4net.xml
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Negocio\obj\Release\Negocio.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Negocio\obj\Release\Negocio.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Negocio\obj\Release\Negocio.csproj.CopyComplete
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Negocio\obj\Release\Negocio.dll
+C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\Negocio\obj\Release\Negocio.pdb
+C:\Source\Sinfonia 1.9.4_SANTANDER\Negocio\bin\Release\logSinfonia.config
+C:\Source\Sinfonia 1.9.4_SANTANDER\Negocio\bin\Release\Negocio.dll
+C:\Source\Sinfonia 1.9.4_SANTANDER\Negocio\bin\Release\Negocio.pdb
+C:\Source\Sinfonia 1.9.4_SANTANDER\Negocio\bin\Release\Core.dll
+C:\Source\Sinfonia 1.9.4_SANTANDER\Negocio\bin\Release\Repositorio.dll
+C:\Source\Sinfonia 1.9.4_SANTANDER\Negocio\bin\Release\DPUruNet.dll
+C:\Source\Sinfonia 1.9.4_SANTANDER\Negocio\bin\Release\Bitacora.dll
+C:\Source\Sinfonia 1.9.4_SANTANDER\Negocio\bin\Release\log4net.dll
+C:\Source\Sinfonia 1.9.4_SANTANDER\Negocio\bin\Release\Core.pdb
+C:\Source\Sinfonia 1.9.4_SANTANDER\Negocio\bin\Release\Repositorio.pdb
+C:\Source\Sinfonia 1.9.4_SANTANDER\Negocio\bin\Release\Bitacora.pdb
+C:\Source\Sinfonia 1.9.4_SANTANDER\Negocio\bin\Release\Bitacora.dll.config
+C:\Source\Sinfonia 1.9.4_SANTANDER\Negocio\bin\Release\log4net.xml
+C:\Source\Sinfonia 1.9.4_SANTANDER\Negocio\obj\Release\Negocio.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.9.4_SANTANDER\Negocio\obj\Release\Negocio.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.9.4_SANTANDER\Negocio\obj\Release\Negocio.csproj.CopyComplete
+C:\Source\Sinfonia 1.9.4_SANTANDER\Negocio\obj\Release\Negocio.dll
+C:\Source\Sinfonia 1.9.4_SANTANDER\Negocio\obj\Release\Negocio.pdb
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Negocio\bin\Release\logSinfonia.config
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Negocio\bin\Release\Negocio.dll
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Negocio\bin\Release\Negocio.pdb
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Negocio\bin\Release\Core.dll
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Negocio\bin\Release\Repositorio.dll
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Negocio\bin\Release\DPUruNet.dll
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Negocio\bin\Release\Bitacora.dll
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Negocio\bin\Release\log4net.dll
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Negocio\bin\Release\Core.pdb
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Negocio\bin\Release\Repositorio.pdb
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Negocio\bin\Release\Bitacora.pdb
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Negocio\bin\Release\Bitacora.dll.config
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Negocio\bin\Release\log4net.xml
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Negocio\obj\Release\Negocio.csproj.AssemblyReference.cache
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Negocio\obj\Release\Negocio.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Negocio\obj\Release\Negocio.csproj.CopyComplete
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Negocio\obj\Release\Negocio.dll
+C:\Source\Sinfonia 1.9.7 Ban-Santander\Negocio\obj\Release\Negocio.pdb
