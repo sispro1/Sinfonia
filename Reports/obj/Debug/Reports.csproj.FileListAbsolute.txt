@@ -967,3 +967,4 @@ C:\Sinfonia 1.9.7 Ban-Santander\Reports\obj\Debug\Reports.csproj.CoreCompileInpu
 C:\Sinfonia 1.9.7 Ban-Santander\Reports\obj\Debug\Reports.exe
 C:\Sinfonia 1.9.7 Ban-Santander\Reports\obj\Debug\Reports.pdb
 C:\Sinfonia 1.9.7 Ban-Santander\Reports\obj\Debug\Reports.csproj.Up2Date
+C:\Sinfonia 1.9.7 Ban-Santander\Reports\obj\Debug\Reports.exe.config

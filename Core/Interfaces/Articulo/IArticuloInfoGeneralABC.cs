@@ -40,5 +40,7 @@ namespace Core.Interfaces.Articulo
 
 
         Result<CodigoBarraCliente> consultaPorCodigoBarra(String codigo);
+
+        Result<CodigoBarraCliente> consultaPorCodigoBarraMulticupon(String codigo,int idCliente);
     }
 }

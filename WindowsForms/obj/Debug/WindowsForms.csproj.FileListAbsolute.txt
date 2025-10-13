@@ -4109,3 +4109,4 @@ C:\Sinfonia 1.9.7 Ban-Santander\WindowsForms\obj\Debug\WindowsForms.Preselector.
 C:\Sinfonia 1.9.7 Ban-Santander\WindowsForms\obj\Debug\WindowsForms.PagoServicios.WfServiciosDisponibles.resources
 C:\Sinfonia 1.9.7 Ban-Santander\WindowsForms\obj\Debug\WindowsForms.PagoServicios.WFPagoDeServicios.resources
 C:\Sinfonia 1.9.7 Ban-Santander\WindowsForms\obj\Debug\WindowsForms.PagoServicios.WFVisorImagen.resources
+C:\Sinfonia 1.9.7 Ban-Santander\WindowsForms\obj\Debug\WindowsForms.exe.config

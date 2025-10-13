@@ -282,7 +282,7 @@ namespace WindowsForms.PuntoDeVenta
                         if (VariablesGlobales.codigo != null)
                         {
                             MessageBox.Show("Código asignado correctamente", "Aviso", MessageBoxButtons.OK, MessageBoxIcon.Information);
-
+                            VariablesGlobales.multiCodigo = false;
                             int tipo = 0;
                             switch (codigo.Tipo.Substring(codigo.Tipo.Length-1,1))
                             {
@@ -305,6 +305,69 @@ namespace WindowsForms.PuntoDeVenta
                             }
 
                             Result<List<int>> resAP = iAIG.consultaArticulosCodigoBarras(tipo,codigo.Clave);
+                            if (resAP.isSuccess())
+                            {
+                                VariablesGlobales.listaArticulosCodigoBarras = resAP.getResult();
+
+                            }
+
+                        }
+
+                        tbCodigoArticulo.Text = "";
+                        tbCodigoArticulo.Focus();
+
+                    }
+
+                }
+
+
+                else if (textoBusquedaClave.Length == 10 && textoBusquedaClave.StartsWith("9900"))
+                {
+
+                    if (VariablesGlobales.idClienteCRM == 0)
+                    {
+                        MessageBox.Show("Si deseas escanear un codigo de barras debes identificar al cliente primero.", "Aviso", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                        tbCodigoArticulo.Text = "";
+                        tbCodigoArticulo.Focus();
+                    }
+                    else
+                    {
+                        CodigoBarraCliente codigo = buscarCodigoBarrasClienteMulticupon(VariablesGlobales.idClienteCRM);
+
+
+                        VariablesGlobales.codigo = codigo;
+
+                        if (VariablesGlobales.codigo != null)
+                        {
+                            MessageBox.Show("Código asignado correctamente", "Aviso", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                            VariablesGlobales.multiCodigo = true;
+
+                            int tipo = 0;
+                            switch (codigo.Tipo.Substring(codigo.Tipo.Length - 1, 1))
+                            {
+
+                                case "T":
+                                    tipo = 1;
+                                    break;
+                                case "P":
+                                    tipo = 2;
+                                    break;
+                                case "L":
+                                    tipo = 3;
+                                    break;
+                                case "F":
+                                    tipo = 4;
+                                    break;
+                                case "A":
+                                    tipo = 5;
+                                    break;
+
+                                default:
+                                    tipo = 0;
+                                    break;
+                            }
+
+                            Result<List<int>> resAP = iAIG.consultaArticulosCodigoBarras(tipo, codigo.Clave);
                             if (resAP.isSuccess())
                             {
                                 VariablesGlobales.listaArticulosCodigoBarras = resAP.getResult();
@@ -468,6 +531,48 @@ namespace WindowsForms.PuntoDeVenta
                 return null;
             }
         }
+
+
+
+        private CodigoBarraCliente buscarCodigoBarrasClienteMulticupon(int idCliente)
+        {
+            Result<CodigoBarraCliente> res = iAIG.consultaPorCodigoBarraMulticupon(tbCodigoArticulo.Text,idCliente);
+
+            if (res.isSuccess())
+            {
+
+
+                if (res.getResult().usado)
+                {
+                    MessageBox.Show("Este Cupon ya fue utilizado por este cliente", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                    return null;
+                }
+                else if (!res.getResult().vigente)
+                {
+                    MessageBox.Show("Este Cupon ya no esta vigente", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                    return null;
+                }
+                else
+                {
+                    return res.getResult();
+                }
+                //else
+                //{
+                //    MessageBox.Show("Este artículo no se puede vender por el momento", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                //    limpiarGrid();
+                //    tbCodigoArticulo.Text = "";
+                //    cmbUnidad.SelectedIndex = 0;
+                //}
+            }
+            else
+            {
+                MessageBox.Show("No existe el código Buscado: " + tbCodigoArticulo.Text, "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                return null;
+            }
+        }
+
+
+
 
         /// <summary>
         /// Realiza una consulta de artículo por nombre mediante la intefaz IArticuloInfoGeneralABC

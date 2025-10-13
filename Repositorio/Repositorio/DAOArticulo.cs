@@ -790,6 +790,32 @@ namespace Repositorio.Repositorio
             }
         }
 
+        public Result<CodigoBarraCliente> consultaPorCodigoBarraMulticupon(string codigo,int idCliente)
+        {
+            CodigoBarraCliente a = null;
+            try
+            {
+                using (IDbConnection conn = DatabaseExtensions.GetDefaultDbConnectionFromConfig())
+                {
+                    IDataReader dr = conn.ExecuteProcedureReader("spConsultarMultiCuponCliente", new DbParameterDefinition(DbType.String, "@codigoBarras", codigo), new DbParameterDefinition(DbType.Int32, "@idCliente", idCliente));
+                    if (dr.Read())
+                    {
+                        a = crearCodigoBarras(dr);
+                        return new Result<CodigoBarraCliente>(a, null);
+                    }
+                    else
+                    {
+                        return new Result<CodigoBarraCliente>(null, new Error(Errores.SIN_RESULTADOS, codigo));
+                    }
+                }
+            }
+            catch (Exception e)
+            {
+                iLogger.LogException("Articulo: Consulta por clave", e);
+                return new Result<CodigoBarraCliente>(null, new Error(Errores.SIN_RESULTADOS, codigo, new Error(e.Message, codigo)));
+            }
+        }
+
         public Result<CodigoBarraCliente> consultaPorCodigoBarra(string codigo)
         {
             CodigoBarraCliente a = null;

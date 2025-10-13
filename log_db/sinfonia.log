@@ -40891,3 +40891,53 @@ System.Data.SqlTypes.SqlNullValueException: Data is Null. This method or propert
    at System.Data.SqlClient.SqlBuffer.get_Boolean()
    at System.Data.SqlClient.SqlDataReader.GetBoolean(Int32 i)
    at Repositorio.Repositorio.DAOUsuario.validarCambioContrasena(Int32 idUsuario) in C:\Sinfonia 1.9.7 Ban-Santander\Repositorio\Repositorio\DAOUsuario.cs:line 387
+2025-10-13 10:49:00,404 [1] DEBUG Bitacora.Log4Log - Usuario: Inicio de sesion
+System.Data.SqlTypes.SqlNullValueException: Data is Null. This method or property cannot be called on Null values.
+   at System.Data.SqlClient.SqlBuffer.get_Boolean()
+   at System.Data.SqlClient.SqlDataReader.GetBoolean(Int32 i)
+   at Repositorio.Repositorio.DAOUsuario.validarCambioContrasena(Int32 idUsuario) in C:\Sinfonia 1.9.7 Ban-Santander\Repositorio\Repositorio\DAOUsuario.cs:line 387
+2025-10-13 10:50:10,396 [1] DEBUG Bitacora.Log4Log - Usuario: Inicio de sesion
+System.Data.SqlTypes.SqlNullValueException: Data is Null. This method or property cannot be called on Null values.
+   at System.Data.SqlClient.SqlBuffer.get_Boolean()
+   at System.Data.SqlClient.SqlDataReader.GetBoolean(Int32 i)
+   at Repositorio.Repositorio.DAOUsuario.validarCambioContrasena(Int32 idUsuario) in C:\Sinfonia 1.9.7 Ban-Santander\Repositorio\Repositorio\DAOUsuario.cs:line 387
+2025-10-13 10:56:08,439 [1] DEBUG Bitacora.Log4Log - Articulo Adicionales: Consulta por Id Articulo
+System.IndexOutOfRangeException: es_servicio
+   at System.Data.ProviderBase.FieldNameLookup.GetOrdinal(String fieldName)
+   at System.Data.SqlClient.SqlDataReader.GetOrdinal(String name)
+   at Repositorio.Articulo.DAOArticuloAdicionales.crearArticuloAdicionales(IDataReader dr) in C:\Sinfonia 1.9.7 Ban-Santander\Repositorio\Articulo\DAOArticuloAdicionales.cs:line 228
+   at Repositorio.Articulo.DAOArticuloAdicionales.consultaPorIdArticulo(Int32 idArticulo) in C:\Sinfonia 1.9.7 Ban-Santander\Repositorio\Articulo\DAOArticuloAdicionales.cs:line 189
+2025-10-13 10:56:32,722 [1] DEBUG Bitacora.Log4Log - Articulo Adicionales: Consulta por Id Articulo
+System.IndexOutOfRangeException: es_servicio
+   at System.Data.ProviderBase.FieldNameLookup.GetOrdinal(String fieldName)
+   at System.Data.SqlClient.SqlDataReader.GetOrdinal(String name)
+   at Repositorio.Articulo.DAOArticuloAdicionales.crearArticuloAdicionales(IDataReader dr) in C:\Sinfonia 1.9.7 Ban-Santander\Repositorio\Articulo\DAOArticuloAdicionales.cs:line 228
+   at Repositorio.Articulo.DAOArticuloAdicionales.consultaPorIdArticulo(Int32 idArticulo) in C:\Sinfonia 1.9.7 Ban-Santander\Repositorio\Articulo\DAOArticuloAdicionales.cs:line 189
+2025-10-13 10:57:13,156 [1] DEBUG Bitacora.Log4Log - Articulo Adicionales: Consulta por Id Articulo
+System.IndexOutOfRangeException: es_servicio
+   at System.Data.ProviderBase.FieldNameLookup.GetOrdinal(String fieldName)
+   at System.Data.SqlClient.SqlDataReader.GetOrdinal(String name)
+   at Repositorio.Articulo.DAOArticuloAdicionales.crearArticuloAdicionales(IDataReader dr) in C:\Sinfonia 1.9.7 Ban-Santander\Repositorio\Articulo\DAOArticuloAdicionales.cs:line 228
+   at Repositorio.Articulo.DAOArticuloAdicionales.consultaPorIdArticulo(Int32 idArticulo) in C:\Sinfonia 1.9.7 Ban-Santander\Repositorio\Articulo\DAOArticuloAdicionales.cs:line 189
+2025-10-13 10:58:10,205 [1] DEBUG Bitacora.Log4Log - Articulo Adicionales: Consulta por Id Articulo
+System.IndexOutOfRangeException: es_servicio
+   at System.Data.ProviderBase.FieldNameLookup.GetOrdinal(String fieldName)
+   at System.Data.SqlClient.SqlDataReader.GetOrdinal(String name)
+   at Repositorio.Articulo.DAOArticuloAdicionales.crearArticuloAdicionales(IDataReader dr) in C:\Sinfonia 1.9.7 Ban-Santander\Repositorio\Articulo\DAOArticuloAdicionales.cs:line 228
+   at Repositorio.Articulo.DAOArticuloAdicionales.consultaPorIdArticulo(Int32 idArticulo) in C:\Sinfonia 1.9.7 Ban-Santander\Repositorio\Articulo\DAOArticuloAdicionales.cs:line 189
+2025-10-13 10:58:48,135 [1] DEBUG Bitacora.Log4Log - Articulo Adicionales: Consulta por Id Articulo
+System.IndexOutOfRangeException: es_servicio
+   at System.Data.ProviderBase.FieldNameLookup.GetOrdinal(String fieldName)
+   at System.Data.SqlClient.SqlDataReader.GetOrdinal(String name)
+   at Repositorio.Articulo.DAOArticuloAdicionales.crearArticuloAdicionales(IDataReader dr) in C:\Sinfonia 1.9.7 Ban-Santander\Repositorio\Articulo\DAOArticuloAdicionales.cs:line 228
+   at Repositorio.Articulo.DAOArticuloAdicionales.consultaPorIdArticulo(Int32 idArticulo) in C:\Sinfonia 1.9.7 Ban-Santander\Repositorio\Articulo\DAOArticuloAdicionales.cs:line 189
+2025-10-13 11:02:49,489 [1] DEBUG Bitacora.Log4Log - Usuario: Inicio de sesion
+System.Data.SqlTypes.SqlNullValueException: Data is Null. This method or property cannot be called on Null values.
+   at System.Data.SqlClient.SqlBuffer.get_Boolean()
+   at System.Data.SqlClient.SqlDataReader.GetBoolean(Int32 i)
+   at Repositorio.Repositorio.DAOUsuario.validarCambioContrasena(Int32 idUsuario) in C:\Sinfonia 1.9.7 Ban-Santander\Repositorio\Repositorio\DAOUsuario.cs:line 387
+2025-10-13 11:09:10,637 [1] DEBUG Bitacora.Log4Log - Usuario: Inicio de sesion
+System.Data.SqlTypes.SqlNullValueException: Data is Null. This method or property cannot be called on Null values.
+   at System.Data.SqlClient.SqlBuffer.get_Boolean()
+   at System.Data.SqlClient.SqlDataReader.GetBoolean(Int32 i)
+   at Repositorio.Repositorio.DAOUsuario.validarCambioContrasena(Int32 idUsuario) in C:\Sinfonia 1.9.7 Ban-Santander\Repositorio\Repositorio\DAOUsuario.cs:line 387

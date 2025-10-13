@@ -5296,7 +5296,11 @@ namespace WindowsForms.PuntoDeVenta
 
                             if (VariablesGlobales.idClienteCRM != 0 && VariablesGlobales.codigo != null)
                             {
+                                if(!VariablesGlobales.multiCodigo)
                                 desactivarCodigoBarras(folioVenta, VariablesGlobales.idClienteCRM, VariablesGlobales.codigo.idCodigo);
+                                else
+                                    desactivarCodigoBarrasMultiCupon(folioVenta, VariablesGlobales.idClienteCRM, VariablesGlobales.codigo.idCodigo);
+
                             }
 
 
@@ -6566,6 +6570,43 @@ namespace WindowsForms.PuntoDeVenta
 
 
             
+        }
+
+
+        private void desactivarCodigoBarrasMultiCupon(string folioVenta, int idCliente, int idCodigo)
+        {
+
+
+            Conexion.SqlServer bd = new Conexion.SqlServer();
+
+            try
+            {
+                string sql = "insert into relacionCienteMultiCupon values(getdate()," + idCodigo + "," + idCliente + ",(select id_movimiento_almacen from movimiento_almacen where folio='" + folioVenta + "'))";
+
+                bd.Conectar();
+                bd.Begin();
+                bd.Command(sql);
+                bd.Transaccion(sql);
+
+                bd.Commit();
+                bd.Cerrar();
+
+
+
+            }
+            catch (Exception)
+            {
+                bd.Rollback();
+                bd.Cerrar();
+
+
+            }
+
+
+
+
+
+
         }
 
 

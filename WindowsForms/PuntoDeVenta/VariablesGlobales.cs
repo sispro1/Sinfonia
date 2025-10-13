@@ -39,6 +39,10 @@ namespace WindowsForms.PuntoDeVenta
 
         internal static CodigoBarraCliente _codigo;
 
+        internal static bool _multicodigo;
+
+        //internal static bool _mensajeTexto;
+
 
         //internal static bool sinCliente;
 
@@ -176,6 +180,13 @@ namespace WindowsForms.PuntoDeVenta
         {
             get { return _codigo; }
             set { _codigo = value; }
+        }
+
+
+        public static bool multiCodigo
+        {
+            get { return _multicodigo; }
+            set { _multicodigo = value; }
         }
 
         public static int idAnticipo
