@@ -85,7 +85,7 @@ namespace WindowsForms.Catalogo
 
         Result<Tuple<string, string>> res;
 
-        String Vers = "2.2.7";
+        String Vers = "2.2.8";
 
         public WFMenu(Caja _caja, IAutorizacion _iAutorizacion, IUsuario _iU)
         {
@@ -104,7 +104,7 @@ namespace WindowsForms.Catalogo
 
             bool VersionActual = verificarVersion();
 
-           VersionActual = true;
+          // VersionActual = true;
 
             if (VersionActual)
             {

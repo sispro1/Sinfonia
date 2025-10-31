@@ -1420,7 +1420,7 @@ namespace WindowsForms.Catalogo
             this.MaximizeBox = false;
             this.MinimumSize = new System.Drawing.Size(1213, 579);
             this.Name = "WFMenu";
-            this.Text = "Sinfonia 2.2.7  ® - Abarrotes Casa Vargas S.A. de C.V.";
+            this.Text = "Sinfonia 2.2.8  ® - Abarrotes Casa Vargas S.A. de C.V.";
             this.WindowState = System.Windows.Forms.FormWindowState.Maximized;
             this.FormClosing += new System.Windows.Forms.FormClosingEventHandler(this.form_Close);
             this.Load += new System.EventHandler(this.WFMenu_Load);

@@ -122,7 +122,7 @@
           <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
         </dsig:Transforms>
         <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-        <dsig:DigestValue>KUL+Uyocq9EN1zs1H4YV5JLo6o+Yt/5pUu0gU1kbqWs=</dsig:DigestValue>
+        <dsig:DigestValue>4plYydpFoptu7cmwSv0/cLwZLiD1+3uFMcOkO6h/ttw=</dsig:DigestValue>
       </hash>
     </dependentAssembly>
   </dependency>
@@ -254,7 +254,7 @@
           <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
         </dsig:Transforms>
         <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-        <dsig:DigestValue>b71NJeaE2a2G5E/UWUXw/XxQRfYtCJRJ1RS4v7OI1lI=</dsig:DigestValue>
+        <dsig:DigestValue>GgCQi4IiEuQAs2QkFYPj8ZivgI5aUJnKFRWuJHDzuZg=</dsig:DigestValue>
       </hash>
     </dependentAssembly>
   </dependency>
@@ -266,7 +266,7 @@
           <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
         </dsig:Transforms>
         <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-        <dsig:DigestValue>oonvbuZi2yTjyLKgimqo41hjUEZnpUkxAGZfEPSPkWY=</dsig:DigestValue>
+        <dsig:DigestValue>OMwae3BdbaduZrW6KSeAk0szMU4/ZPmUdnvvk0SfXjI=</dsig:DigestValue>
       </hash>
     </dependentAssembly>
   </dependency>
@@ -302,7 +302,7 @@
           <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
         </dsig:Transforms>
         <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-        <dsig:DigestValue>HIKOjDeuPg+yrnLcm3Xf0gwjquHwGkcVOS4w9xDlDtQ=</dsig:DigestValue>
+        <dsig:DigestValue>zEy/VDVUCN3spJoPjBA+dZND7RSR828zn2FFQn7bu3s=</dsig:DigestValue>
       </hash>
     </dependentAssembly>
   </dependency>
@@ -314,7 +314,7 @@
           <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
         </dsig:Transforms>
         <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-        <dsig:DigestValue>88dNnVyrM1mEe8n4R/w3Hr6kJ2y49AW0GnZuI079/Tc=</dsig:DigestValue>
+        <dsig:DigestValue>dLYyVFWccn6Zr6KERC8wBDx616+B5cN0vHEErQ/18KU=</dsig:DigestValue>
       </hash>
     </dependentAssembly>
   </dependency>
@@ -542,7 +542,7 @@
           <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
         </dsig:Transforms>
         <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-        <dsig:DigestValue>qbftl0eD0+4RduVH/4qigjW8yF71UhKYVIhw1yTuQPE=</dsig:DigestValue>
+        <dsig:DigestValue>4LP5VsvrS1sw40qX665mIojHcU2+vAvgz8Flaez00bA=</dsig:DigestValue>
       </hash>
     </dependentAssembly>
   </dependency>
@@ -638,7 +638,7 @@
           <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
         </dsig:Transforms>
         <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-        <dsig:DigestValue>N0lWmYII40/GQr43KlpGqMLJM9kIA1/bCjj/VHWV2gY=</dsig:DigestValue>
+        <dsig:DigestValue>KXUEucAWXjXBBhRGJZeOZpzHW2I252Mk8cgu+gJyhWM=</dsig:DigestValue>
       </hash>
     </dependentAssembly>
   </dependency>
@@ -650,7 +650,7 @@
           <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
         </dsig:Transforms>
         <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-        <dsig:DigestValue>FBzRMkk9iLO2IOABrsEQ1xIIbBbUUrw08lu55/HMZoQ=</dsig:DigestValue>
+        <dsig:DigestValue>bLYVxJ81hNfxjThyjgekKggOM93wH5tkds1gcVF4Pzk=</dsig:DigestValue>
       </hash>
     </dependentAssembly>
   </dependency>
@@ -662,7 +662,7 @@
           <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
         </dsig:Transforms>
         <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-        <dsig:DigestValue>yYq0AlZ9jrLGy3sYJMJ2MK96XaAmboKxf5nw7CbCFJw=</dsig:DigestValue>
+        <dsig:DigestValue>2JYwic56ov36mVt+dMSwHaCLCy+0lUQOyyFDehCKoKo=</dsig:DigestValue>
       </hash>
     </dependentAssembly>
   </dependency>
@@ -871,14 +871,14 @@
     </dependentAssembly>
   </dependency>
   <dependency>
-    <dependentAssembly dependencyType="install" allowDelayedBinding="true" codebase="WindowsForms.exe" size="3581440">
+    <dependentAssembly dependencyType="install" allowDelayedBinding="true" codebase="WindowsForms.exe" size="3582464">
       <assemblyIdentity name="WindowsForms" version="1.0.0.0" language="neutral" processorArchitecture="x86" />
       <hash>
         <dsig:Transforms>
           <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
         </dsig:Transforms>
         <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-        <dsig:DigestValue>V3EQRj0m1E1gGtsOEi8m0Db8/XdYPhrJI0/Z+3OuBA0=</dsig:DigestValue>
+        <dsig:DigestValue>g3ZOZCP/5uzW27kmr2YkTXdVs/6XWeqq4kThThry4HU=</dsig:DigestValue>
       </hash>
     </dependentAssembly>
   </dependency>

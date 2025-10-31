@@ -71,3 +71,14 @@ C:\Sinfonia 1.9.7 Ban-Santander\GenerarFacturaPDF\bin\Debug\RazorEngine.dll
 C:\Sinfonia 1.9.7 Ban-Santander\GenerarFacturaPDF\bin\Debug\System.Web.Razor.dll
 C:\Sinfonia 1.9.7 Ban-Santander\GenerarFacturaPDF\bin\Debug\itextsharp.xml
 C:\Sinfonia 1.9.7 Ban-Santander\GenerarFacturaPDF\obj\Debug\GenerarF.44595096.Up2Date
+C:\Source\Sinfonia\GenerarFacturaPDF\bin\Debug\GenerarFacturaPDF.dll
+C:\Source\Sinfonia\GenerarFacturaPDF\bin\Debug\GenerarFacturaPDF.pdb
+C:\Source\Sinfonia\GenerarFacturaPDF\bin\Debug\itextsharp.dll
+C:\Source\Sinfonia\GenerarFacturaPDF\bin\Debug\RazorEngine.dll
+C:\Source\Sinfonia\GenerarFacturaPDF\bin\Debug\System.Web.Razor.dll
+C:\Source\Sinfonia\GenerarFacturaPDF\bin\Debug\itextsharp.xml
+C:\Source\Sinfonia\GenerarFacturaPDF\obj\Debug\GenerarFacturaPDF.csproj.AssemblyReference.cache
+C:\Source\Sinfonia\GenerarFacturaPDF\obj\Debug\GenerarFacturaPDF.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia\GenerarFacturaPDF\obj\Debug\GenerarF.44595096.Up2Date
+C:\Source\Sinfonia\GenerarFacturaPDF\obj\Debug\GenerarFacturaPDF.dll
+C:\Source\Sinfonia\GenerarFacturaPDF\obj\Debug\GenerarFacturaPDF.pdb

@@ -214,14 +214,21 @@ namespace WindowsForms.PuntoDeVenta
                     {
                         MessageBox.Show("Este Llavero no ha sido Asignado a un Cliente, llena la información que se pide a continuación.", "Aviso", MessageBoxButtons.OK, MessageBoxIcon.Warning);
                         //ventanaCliente.mostrarTelefono = true();
+                        ventanaCliente.setLlavero("");
                         ventanaCliente.ShowDialog();
                         VariablesGlobales.llavero = textoBusquedaClave;
                     }
-                    else if (!ventanaCliente.validado)
+                    else if (!ventanaCliente.validado && VariablesGlobales.mensajeTexto)
                     {
                         ventanaCliente.ShowDialog();
+                        ventanaCliente.setLlavero(textoBusquedaClave);
                         VariablesGlobales.llavero = textoBusquedaClave;
                     }
+                    else if(VariablesGlobales.idClienteCRM != 0 && !VariablesGlobales.mensajeTexto)
+                    {
+                        VariablesGlobales.llavero = textoBusquedaClave;
+                    }
+
                     else
                     {
                         VariablesGlobales.llavero = "";

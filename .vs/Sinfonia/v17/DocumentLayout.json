@@ -1,229 +1,241 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Sinfonia 1.9.7 Ban-Santander\\",
+  "WorkspaceRootPath": "C:\\Source\\Sinfonia\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{E76E392A-5D52-4656-BFB1-4C643922A188}|WindowsForms\\WindowsForms.csproj|C:\\Sinfonia 1.9.7 Ban-Santander\\windowsforms\\puntodeventa\\variablesglobales.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E76E392A-5D52-4656-BFB1-4C643922A188}|WindowsForms\\WindowsForms.csproj|solutionrelative:windowsforms\\puntodeventa\\variablesglobales.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E76E392A-5D52-4656-BFB1-4C643922A188}|WindowsForms\\WindowsForms.csproj|C:\\Sinfonia 1.9.7 Ban-Santander\\windowsforms\\puntodeventa\\controladorarticulospuntoventa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E76E392A-5D52-4656-BFB1-4C643922A188}|WindowsForms\\WindowsForms.csproj|solutionrelative:windowsforms\\puntodeventa\\controladorarticulospuntoventa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E76E392A-5D52-4656-BFB1-4C643922A188}|WindowsForms\\WindowsForms.csproj|C:\\Sinfonia 1.9.7 Ban-Santander\\windowsforms\\puntodeventa\\wfclientecrm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E76E392A-5D52-4656-BFB1-4C643922A188}|WindowsForms\\WindowsForms.csproj|solutionrelative:windowsforms\\puntodeventa\\wfclientecrm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E76E392A-5D52-4656-BFB1-4C643922A188}|WindowsForms\\WindowsForms.csproj|C:\\Sinfonia 1.9.7 Ban-Santander\\windowsforms\\puntodeventa\\wfpuntodeventa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{E76E392A-5D52-4656-BFB1-4C643922A188}|WindowsForms\\WindowsForms.csproj|C:\\Source\\Sinfonia\\windowsforms\\puntodeventa\\wfpuntodeventa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{E76E392A-5D52-4656-BFB1-4C643922A188}|WindowsForms\\WindowsForms.csproj|solutionrelative:windowsforms\\puntodeventa\\wfpuntodeventa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E76E392A-5D52-4656-BFB1-4C643922A188}|WindowsForms\\WindowsForms.csproj|C:\\Sinfonia 1.9.7 Ban-Santander\\windowsforms\\catalogo\\wfmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E76E392A-5D52-4656-BFB1-4C643922A188}|WindowsForms\\WindowsForms.csproj|solutionrelative:windowsforms\\catalogo\\wfmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{E76E392A-5D52-4656-BFB1-4C643922A188}|WindowsForms\\WindowsForms.csproj|C:\\Source\\Sinfonia\\windowsforms\\puntodeventa\\wfpuntodeventa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E76E392A-5D52-4656-BFB1-4C643922A188}|WindowsForms\\WindowsForms.csproj|solutionrelative:windowsforms\\puntodeventa\\wfpuntodeventa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{0C5131A0-1B40-45BE-BB53-8FEC0A3EF978}|Repositorio\\Repositorio.csproj|C:\\Sinfonia 1.9.7 Ban-Santander\\repositorio\\repositorio\\daoarticulo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{0C5131A0-1B40-45BE-BB53-8FEC0A3EF978}|Repositorio\\Repositorio.csproj|solutionrelative:repositorio\\repositorio\\daoarticulo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{2CD205FC-CA1F-4AF2-9C05-9077135BA209}|Core\\Core.csproj|C:\\Sinfonia 1.9.7 Ban-Santander\\core\\interfaces\\articulo\\iarticuloinfogeneralabc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{2CD205FC-CA1F-4AF2-9C05-9077135BA209}|Core\\Core.csproj|solutionrelative:core\\interfaces\\articulo\\iarticuloinfogeneralabc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E76E392A-5D52-4656-BFB1-4C643922A188}|WindowsForms\\WindowsForms.csproj|C:\\Sinfonia 1.9.7 Ban-Santander\\windowsforms\\puntodeventa\\controladorprecios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E76E392A-5D52-4656-BFB1-4C643922A188}|WindowsForms\\WindowsForms.csproj|solutionrelative:windowsforms\\puntodeventa\\controladorprecios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F4B8642C-F855-4EEF-B3D7-8F30AE7D2186}|Facturacion\\Facturacion.csproj|c:\\sinfonia 1.9.7 ban-santander\\facturacion\\cartaporte\\formdetalles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F4B8642C-F855-4EEF-B3D7-8F30AE7D2186}|Facturacion\\Facturacion.csproj|solutionrelative:facturacion\\cartaporte\\formdetalles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F4B8642C-F855-4EEF-B3D7-8F30AE7D2186}|Facturacion\\Facturacion.csproj|C:\\Sinfonia 1.9.7 Ban-Santander\\facturacion\\serviciocartaporte.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F4B8642C-F855-4EEF-B3D7-8F30AE7D2186}|Facturacion\\Facturacion.csproj|solutionrelative:facturacion\\serviciocartaporte.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E76E392A-5D52-4656-BFB1-4C643922A188}|WindowsForms\\WindowsForms.csproj|C:\\Sinfonia 1.9.7 Ban-Santander\\windowsforms\\puntodeventa\\controladorgridpuntoventa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E76E392A-5D52-4656-BFB1-4C643922A188}|WindowsForms\\WindowsForms.csproj|solutionrelative:windowsforms\\puntodeventa\\controladorgridpuntoventa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E76E392A-5D52-4656-BFB1-4C643922A188}|WindowsForms\\WindowsForms.csproj|C:\\Sinfonia 1.9.7 Ban-Santander\\windowsforms\\puntodeventa\\controladorgaleriapromociones.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E76E392A-5D52-4656-BFB1-4C643922A188}|WindowsForms\\WindowsForms.csproj|solutionrelative:windowsforms\\puntodeventa\\controladorgaleriapromociones.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E76E392A-5D52-4656-BFB1-4C643922A188}|WindowsForms\\WindowsForms.csproj|C:\\Sinfonia 1.9.7 Ban-Santander\\windowsforms\\puntodeventa\\controladorescaner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E76E392A-5D52-4656-BFB1-4C643922A188}|WindowsForms\\WindowsForms.csproj|solutionrelative:windowsforms\\puntodeventa\\controladorescaner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E76E392A-5D52-4656-BFB1-4C643922A188}|WindowsForms\\WindowsForms.csproj|C:\\Sinfonia 1.9.7 Ban-Santander\\windowsforms\\puntodeventa\\controladorcajapuntoventa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E76E392A-5D52-4656-BFB1-4C643922A188}|WindowsForms\\WindowsForms.csproj|solutionrelative:windowsforms\\puntodeventa\\controladorcajapuntoventa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E76E392A-5D52-4656-BFB1-4C643922A188}|WindowsForms\\WindowsForms.csproj|C:\\Sinfonia 1.9.7 Ban-Santander\\windowsforms\\puntodeventa\\controladorpagopuntoventa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E76E392A-5D52-4656-BFB1-4C643922A188}|WindowsForms\\WindowsForms.csproj|solutionrelative:windowsforms\\puntodeventa\\controladorpagopuntoventa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E76E392A-5D52-4656-BFB1-4C643922A188}|WindowsForms\\WindowsForms.csproj|C:\\Sinfonia 1.9.7 Ban-Santander\\windowsforms\\puntodeventa\\controladorimprimirventa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E76E392A-5D52-4656-BFB1-4C643922A188}|WindowsForms\\WindowsForms.csproj|solutionrelative:windowsforms\\puntodeventa\\controladorimprimirventa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E76E392A-5D52-4656-BFB1-4C643922A188}|WindowsForms\\WindowsForms.csproj|C:\\Sinfonia 1.9.7 Ban-Santander\\windowsforms\\pagoservicios\\pagoservicio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E76E392A-5D52-4656-BFB1-4C643922A188}|WindowsForms\\WindowsForms.csproj|solutionrelative:windowsforms\\pagoservicios\\pagoservicio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E76E392A-5D52-4656-BFB1-4C643922A188}|WindowsForms\\WindowsForms.csproj|C:\\Sinfonia 1.9.7 Ban-Santander\\windowsforms\\pagoservicios\\wfpagodeservicios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E76E392A-5D52-4656-BFB1-4C643922A188}|WindowsForms\\WindowsForms.csproj|solutionrelative:windowsforms\\pagoservicios\\wfpagodeservicios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E76E392A-5D52-4656-BFB1-4C643922A188}|WindowsForms\\WindowsForms.csproj|C:\\Sinfonia 1.9.7 Ban-Santander\\windowsforms\\recargas\\recargas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E76E392A-5D52-4656-BFB1-4C643922A188}|WindowsForms\\WindowsForms.csproj|solutionrelative:windowsforms\\recargas\\recargas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F4B8642C-F855-4EEF-B3D7-8F30AE7D2186}|Facturacion\\Facturacion.csproj|C:\\Sinfonia 1.9.7 Ban-Santander\\facturacion\\facturarventa4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F4B8642C-F855-4EEF-B3D7-8F30AE7D2186}|Facturacion\\Facturacion.csproj|solutionrelative:facturacion\\facturarventa4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{946F56FC-7EF1-4970-9489-8E9E864F2536}|GenerarFacturaPDF\\GenerarFacturaPDF.csproj|C:\\Sinfonia 1.9.7 Ban-Santander\\generarfacturapdf\\generarpdf.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{946F56FC-7EF1-4970-9489-8E9E864F2536}|GenerarFacturaPDF\\GenerarFacturaPDF.csproj|solutionrelative:generarfacturapdf\\generarpdf.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E76E392A-5D52-4656-BFB1-4C643922A188}|WindowsForms\\WindowsForms.csproj|C:\\Sinfonia 1.9.7 Ban-Santander\\windowsforms\\pagoservicios\\wfserviciosdisponibles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E76E392A-5D52-4656-BFB1-4C643922A188}|WindowsForms\\WindowsForms.csproj|solutionrelative:windowsforms\\pagoservicios\\wfserviciosdisponibles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E76E392A-5D52-4656-BFB1-4C643922A188}|WindowsForms\\WindowsForms.csproj|C:\\Sinfonia 1.9.7 Ban-Santander\\windowsforms\\pagoservicios\\wfserviciosdisponibles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "AbsoluteMoniker": "D:0:0:{E76E392A-5D52-4656-BFB1-4C643922A188}|WindowsForms\\WindowsForms.csproj|c:\\source\\sinfonia\\windowsforms\\pagoservicios\\wfserviciosdisponibles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{E76E392A-5D52-4656-BFB1-4C643922A188}|WindowsForms\\WindowsForms.csproj|solutionrelative:windowsforms\\pagoservicios\\wfserviciosdisponibles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E76E392A-5D52-4656-BFB1-4C643922A188}|WindowsForms\\WindowsForms.csproj|C:\\Sinfonia 1.9.7 Ban-Santander\\windowsforms\\pagoservicios\\wfpagodeservicios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{E76E392A-5D52-4656-BFB1-4C643922A188}|WindowsForms\\WindowsForms.csproj|solutionrelative:windowsforms\\pagoservicios\\wfpagodeservicios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+      "AbsoluteMoniker": "D:0:0:{E76E392A-5D52-4656-BFB1-4C643922A188}|WindowsForms\\WindowsForms.csproj|C:\\Source\\Sinfonia\\windowsforms\\catalogo\\wfmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E76E392A-5D52-4656-BFB1-4C643922A188}|WindowsForms\\WindowsForms.csproj|solutionrelative:windowsforms\\catalogo\\wfmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E76E392A-5D52-4656-BFB1-4C643922A188}|WindowsForms\\WindowsForms.csproj|C:\\Sinfonia 1.9.7 Ban-Santander\\windowsforms\\movimientosalmacen\\wfmovimientoalmacen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E76E392A-5D52-4656-BFB1-4C643922A188}|WindowsForms\\WindowsForms.csproj|solutionrelative:windowsforms\\movimientosalmacen\\wfmovimientoalmacen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{E76E392A-5D52-4656-BFB1-4C643922A188}|WindowsForms\\WindowsForms.csproj|C:\\Source\\Sinfonia\\windowsforms\\puntodeventa\\wfclientecrm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E76E392A-5D52-4656-BFB1-4C643922A188}|WindowsForms\\WindowsForms.csproj|solutionrelative:windowsforms\\puntodeventa\\wfclientecrm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E76E392A-5D52-4656-BFB1-4C643922A188}|WindowsForms\\WindowsForms.csproj|C:\\Sinfonia 1.9.7 Ban-Santander\\windowsforms\\movimientosalmacen\\controladorencabezado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E76E392A-5D52-4656-BFB1-4C643922A188}|WindowsForms\\WindowsForms.csproj|solutionrelative:windowsforms\\movimientosalmacen\\controladorencabezado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{E76E392A-5D52-4656-BFB1-4C643922A188}|WindowsForms\\WindowsForms.csproj|C:\\Source\\Sinfonia\\windowsforms\\puntodeventa\\controladorpagopuntoventa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E76E392A-5D52-4656-BFB1-4C643922A188}|WindowsForms\\WindowsForms.csproj|solutionrelative:windowsforms\\puntodeventa\\controladorpagopuntoventa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E76E392A-5D52-4656-BFB1-4C643922A188}|WindowsForms\\WindowsForms.csproj|C:\\Sinfonia 1.9.7 Ban-Santander\\windowsforms\\articulo\\wfarticulos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E76E392A-5D52-4656-BFB1-4C643922A188}|WindowsForms\\WindowsForms.csproj|solutionrelative:windowsforms\\articulo\\wfarticulos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{E76E392A-5D52-4656-BFB1-4C643922A188}|WindowsForms\\WindowsForms.csproj|C:\\Source\\Sinfonia\\windowsforms\\pagoservicios\\pagoservicio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E76E392A-5D52-4656-BFB1-4C643922A188}|WindowsForms\\WindowsForms.csproj|solutionrelative:windowsforms\\pagoservicios\\pagoservicio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E76E392A-5D52-4656-BFB1-4C643922A188}|WindowsForms\\WindowsForms.csproj|C:\\Sinfonia 1.9.7 Ban-Santander\\windowsforms\\catalogo\\wfdatosbanamex.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E76E392A-5D52-4656-BFB1-4C643922A188}|WindowsForms\\WindowsForms.csproj|solutionrelative:windowsforms\\catalogo\\wfdatosbanamex.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{E76E392A-5D52-4656-BFB1-4C643922A188}|WindowsForms\\WindowsForms.csproj|C:\\Source\\Sinfonia\\windowsforms\\pagoservicios\\wfpagodeservicios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E76E392A-5D52-4656-BFB1-4C643922A188}|WindowsForms\\WindowsForms.csproj|solutionrelative:windowsforms\\pagoservicios\\wfpagodeservicios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E76E392A-5D52-4656-BFB1-4C643922A188}|WindowsForms\\WindowsForms.csproj|C:\\Sinfonia 1.9.7 Ban-Santander\\windowsforms\\puntodeventa\\controladorpromociones - copia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E76E392A-5D52-4656-BFB1-4C643922A188}|WindowsForms\\WindowsForms.csproj|solutionrelative:windowsforms\\puntodeventa\\controladorpromociones - copia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{E76E392A-5D52-4656-BFB1-4C643922A188}|WindowsForms\\WindowsForms.csproj|C:\\Source\\Sinfonia\\windowsforms\\puntodeventa\\controladorarticulospuntoventa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E76E392A-5D52-4656-BFB1-4C643922A188}|WindowsForms\\WindowsForms.csproj|solutionrelative:windowsforms\\puntodeventa\\controladorarticulospuntoventa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E76E392A-5D52-4656-BFB1-4C643922A188}|WindowsForms\\WindowsForms.csproj|C:\\Sinfonia 1.9.7 Ban-Santander\\windowsforms\\movimientosalmacen\\controladordetalle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E76E392A-5D52-4656-BFB1-4C643922A188}|WindowsForms\\WindowsForms.csproj|solutionrelative:windowsforms\\movimientosalmacen\\controladordetalle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E76E392A-5D52-4656-BFB1-4C643922A188}|WindowsForms\\WindowsForms.csproj|C:\\Sinfonia 1.9.7 Ban-Santander\\windowsforms\\recargas\\serviciorecargas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E76E392A-5D52-4656-BFB1-4C643922A188}|WindowsForms\\WindowsForms.csproj|solutionrelative:windowsforms\\recargas\\serviciorecargas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E76E392A-5D52-4656-BFB1-4C643922A188}|WindowsForms\\WindowsForms.csproj|C:\\Sinfonia 1.9.7 Ban-Santander\\windowsforms\\recargas\\wfrecargasnuevo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E76E392A-5D52-4656-BFB1-4C643922A188}|WindowsForms\\WindowsForms.csproj|solutionrelative:windowsforms\\recargas\\wfrecargasnuevo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E76E392A-5D52-4656-BFB1-4C643922A188}|WindowsForms\\WindowsForms.csproj|C:\\Sinfonia 1.9.7 Ban-Santander\\windowsforms\\catalogo\\mantenimiento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E76E392A-5D52-4656-BFB1-4C643922A188}|WindowsForms\\WindowsForms.csproj|solutionrelative:windowsforms\\catalogo\\mantenimiento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E76E392A-5D52-4656-BFB1-4C643922A188}|WindowsForms\\WindowsForms.csproj|C:\\Sinfonia 1.9.7 Ban-Santander\\windowsforms\\impresiones\\transferencias.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E76E392A-5D52-4656-BFB1-4C643922A188}|WindowsForms\\WindowsForms.csproj|solutionrelative:windowsforms\\impresiones\\transferencias.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E76E392A-5D52-4656-BFB1-4C643922A188}|WindowsForms\\WindowsForms.csproj|C:\\Sinfonia 1.9.7 Ban-Santander\\windowsforms\\preselector\\wfpreselector.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E76E392A-5D52-4656-BFB1-4C643922A188}|WindowsForms\\WindowsForms.csproj|solutionrelative:windowsforms\\preselector\\wfpreselector.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{2A7B6C65-BA03-41A7-B199-FE5864CECAEF}|Negocio\\Negocio.csproj|C:\\Sinfonia 1.9.7 Ban-Santander\\negocio\\puntodeventa\\rnpuntodeventa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{2A7B6C65-BA03-41A7-B199-FE5864CECAEF}|Negocio\\Negocio.csproj|solutionrelative:negocio\\puntodeventa\\rnpuntodeventa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E76E392A-5D52-4656-BFB1-4C643922A188}|WindowsForms\\WindowsForms.csproj|C:\\Sinfonia 1.9.7 Ban-Santander\\windowsforms\\puntodeventa\\controladorpreciospuntoventa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E76E392A-5D52-4656-BFB1-4C643922A188}|WindowsForms\\WindowsForms.csproj|solutionrelative:windowsforms\\puntodeventa\\controladorpreciospuntoventa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{2CD205FC-CA1F-4AF2-9C05-9077135BA209}|Core\\Core.csproj|C:\\Sinfonia 1.9.7 Ban-Santander\\core\\modelos\\infopagoservicios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{2CD205FC-CA1F-4AF2-9C05-9077135BA209}|Core\\Core.csproj|C:\\Source\\Sinfonia\\core\\modelos\\infopagoservicios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{2CD205FC-CA1F-4AF2-9C05-9077135BA209}|Core\\Core.csproj|solutionrelative:core\\modelos\\infopagoservicios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E76E392A-5D52-4656-BFB1-4C643922A188}|WindowsForms\\WindowsForms.csproj|C:\\Sinfonia 1.9.7 Ban-Santander\\windowsforms\\catalogo\\wfmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{E76E392A-5D52-4656-BFB1-4C643922A188}|WindowsForms\\WindowsForms.csproj|solutionrelative:windowsforms\\catalogo\\wfmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+      "AbsoluteMoniker": "D:0:0:{0C5131A0-1B40-45BE-BB53-8FEC0A3EF978}|Repositorio\\Repositorio.csproj|C:\\Source\\Sinfonia\\repositorio\\dinamicas\\daodinamicas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C5131A0-1B40-45BE-BB53-8FEC0A3EF978}|Repositorio\\Repositorio.csproj|solutionrelative:repositorio\\dinamicas\\daodinamicas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{2CD205FC-CA1F-4AF2-9C05-9077135BA209}|Core\\Core.csproj|C:\\Sinfonia 1.9.7 Ban-Santander\\core\\modelos\\articulopuntoventa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{2CD205FC-CA1F-4AF2-9C05-9077135BA209}|Core\\Core.csproj|solutionrelative:core\\modelos\\articulopuntoventa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{E76E392A-5D52-4656-BFB1-4C643922A188}|WindowsForms\\WindowsForms.csproj|C:\\Source\\Sinfonia\\windowsforms\\puntodeventa\\controladorimprimirventa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E76E392A-5D52-4656-BFB1-4C643922A188}|WindowsForms\\WindowsForms.csproj|solutionrelative:windowsforms\\puntodeventa\\controladorimprimirventa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E76E392A-5D52-4656-BFB1-4C643922A188}|WindowsForms\\WindowsForms.csproj|C:\\Sinfonia 1.9.7 Ban-Santander\\windowsforms\\pagoservicios\\infopagoservicio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E76E392A-5D52-4656-BFB1-4C643922A188}|WindowsForms\\WindowsForms.csproj|solutionrelative:windowsforms\\pagoservicios\\infopagoservicio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{E76E392A-5D52-4656-BFB1-4C643922A188}|WindowsForms\\WindowsForms.csproj|C:\\Source\\Sinfonia\\windowsforms\\puntodeventa\\wfclientecrm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E76E392A-5D52-4656-BFB1-4C643922A188}|WindowsForms\\WindowsForms.csproj|solutionrelative:windowsforms\\puntodeventa\\wfclientecrm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{2CD205FC-CA1F-4AF2-9C05-9077135BA209}|Core\\Core.csproj|C:\\Sinfonia 1.9.7 Ban-Santander\\core\\modelos\\serviciopago.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{2CD205FC-CA1F-4AF2-9C05-9077135BA209}|Core\\Core.csproj|solutionrelative:core\\modelos\\serviciopago.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E76E392A-5D52-4656-BFB1-4C643922A188}|WindowsForms\\WindowsForms.csproj|C:\\Sinfonia 1.9.7 Ban-Santander\\windowsforms\\recargas\\wfrecargasnuevo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{E76E392A-5D52-4656-BFB1-4C643922A188}|WindowsForms\\WindowsForms.csproj|solutionrelative:windowsforms\\recargas\\wfrecargasnuevo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E76E392A-5D52-4656-BFB1-4C643922A188}|WindowsForms\\WindowsForms.csproj|C:\\Sinfonia 1.9.7 Ban-Santander\\windowsforms\\pagoservicios\\wfvisorimagen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E76E392A-5D52-4656-BFB1-4C643922A188}|WindowsForms\\WindowsForms.csproj|solutionrelative:windowsforms\\pagoservicios\\wfvisorimagen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E76E392A-5D52-4656-BFB1-4C643922A188}|WindowsForms\\WindowsForms.csproj|C:\\Sinfonia 1.9.7 Ban-Santander\\windowsforms\\pagoservicios\\wfvisorimagen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{E76E392A-5D52-4656-BFB1-4C643922A188}|WindowsForms\\WindowsForms.csproj|solutionrelative:windowsforms\\pagoservicios\\wfvisorimagen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E76E392A-5D52-4656-BFB1-4C643922A188}|WindowsForms\\WindowsForms.csproj|C:\\Sinfonia 1.9.7 Ban-Santander\\windowsforms\\pagoservicios\\productospagoservicio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E76E392A-5D52-4656-BFB1-4C643922A188}|WindowsForms\\WindowsForms.csproj|solutionrelative:windowsforms\\pagoservicios\\productospagoservicio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{0C5131A0-1B40-45BE-BB53-8FEC0A3EF978}|Repositorio\\Repositorio.csproj|C:\\Sinfonia 1.9.7 Ban-Santander\\repositorio\\puntodeventa\\daoventa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{0C5131A0-1B40-45BE-BB53-8FEC0A3EF978}|Repositorio\\Repositorio.csproj|solutionrelative:repositorio\\puntodeventa\\daoventa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E76E392A-5D52-4656-BFB1-4C643922A188}|WindowsForms\\WindowsForms.csproj|C:\\Sinfonia 1.9.7 Ban-Santander\\windowsforms\\catalogo\\wfmenu.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{E76E392A-5D52-4656-BFB1-4C643922A188}|WindowsForms\\WindowsForms.csproj|C:\\Source\\Sinfonia\\windowsforms\\catalogo\\wfmenu.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{E76E392A-5D52-4656-BFB1-4C643922A188}|WindowsForms\\WindowsForms.csproj|solutionrelative:windowsforms\\catalogo\\wfmenu.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{2CD205FC-CA1F-4AF2-9C05-9077135BA209}|Core\\Core.csproj|C:\\Sinfonia 1.9.7 Ban-Santander\\core\\modelos\\codigorespuesta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{E76E392A-5D52-4656-BFB1-4C643922A188}|WindowsForms\\WindowsForms.csproj|C:\\Source\\Sinfonia\\windowsforms\\catalogo\\wfmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E76E392A-5D52-4656-BFB1-4C643922A188}|WindowsForms\\WindowsForms.csproj|solutionrelative:windowsforms\\catalogo\\wfmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E76E392A-5D52-4656-BFB1-4C643922A188}|WindowsForms\\WindowsForms.csproj|C:\\Source\\Sinfonia\\windowsforms\\puntodeventa\\variablesglobales.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E76E392A-5D52-4656-BFB1-4C643922A188}|WindowsForms\\WindowsForms.csproj|solutionrelative:windowsforms\\puntodeventa\\variablesglobales.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C5131A0-1B40-45BE-BB53-8FEC0A3EF978}|Repositorio\\Repositorio.csproj|C:\\Source\\Sinfonia\\repositorio\\repositorio\\daoarticulo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C5131A0-1B40-45BE-BB53-8FEC0A3EF978}|Repositorio\\Repositorio.csproj|solutionrelative:repositorio\\repositorio\\daoarticulo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2CD205FC-CA1F-4AF2-9C05-9077135BA209}|Core\\Core.csproj|C:\\Source\\Sinfonia\\core\\interfaces\\articulo\\iarticuloinfogeneralabc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2CD205FC-CA1F-4AF2-9C05-9077135BA209}|Core\\Core.csproj|solutionrelative:core\\interfaces\\articulo\\iarticuloinfogeneralabc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E76E392A-5D52-4656-BFB1-4C643922A188}|WindowsForms\\WindowsForms.csproj|C:\\Source\\Sinfonia\\windowsforms\\puntodeventa\\controladorprecios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E76E392A-5D52-4656-BFB1-4C643922A188}|WindowsForms\\WindowsForms.csproj|solutionrelative:windowsforms\\puntodeventa\\controladorprecios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4B8642C-F855-4EEF-B3D7-8F30AE7D2186}|Facturacion\\Facturacion.csproj|C:\\Source\\Sinfonia\\facturacion\\cartaporte\\formdetalles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4B8642C-F855-4EEF-B3D7-8F30AE7D2186}|Facturacion\\Facturacion.csproj|solutionrelative:facturacion\\cartaporte\\formdetalles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4B8642C-F855-4EEF-B3D7-8F30AE7D2186}|Facturacion\\Facturacion.csproj|C:\\Source\\Sinfonia\\facturacion\\serviciocartaporte.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4B8642C-F855-4EEF-B3D7-8F30AE7D2186}|Facturacion\\Facturacion.csproj|solutionrelative:facturacion\\serviciocartaporte.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E76E392A-5D52-4656-BFB1-4C643922A188}|WindowsForms\\WindowsForms.csproj|C:\\Source\\Sinfonia\\windowsforms\\puntodeventa\\controladorgridpuntoventa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E76E392A-5D52-4656-BFB1-4C643922A188}|WindowsForms\\WindowsForms.csproj|solutionrelative:windowsforms\\puntodeventa\\controladorgridpuntoventa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E76E392A-5D52-4656-BFB1-4C643922A188}|WindowsForms\\WindowsForms.csproj|C:\\Source\\Sinfonia\\windowsforms\\puntodeventa\\controladorgaleriapromociones.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E76E392A-5D52-4656-BFB1-4C643922A188}|WindowsForms\\WindowsForms.csproj|solutionrelative:windowsforms\\puntodeventa\\controladorgaleriapromociones.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E76E392A-5D52-4656-BFB1-4C643922A188}|WindowsForms\\WindowsForms.csproj|C:\\Source\\Sinfonia\\windowsforms\\puntodeventa\\controladorescaner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E76E392A-5D52-4656-BFB1-4C643922A188}|WindowsForms\\WindowsForms.csproj|solutionrelative:windowsforms\\puntodeventa\\controladorescaner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E76E392A-5D52-4656-BFB1-4C643922A188}|WindowsForms\\WindowsForms.csproj|C:\\Source\\Sinfonia\\windowsforms\\puntodeventa\\controladorcajapuntoventa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E76E392A-5D52-4656-BFB1-4C643922A188}|WindowsForms\\WindowsForms.csproj|solutionrelative:windowsforms\\puntodeventa\\controladorcajapuntoventa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E76E392A-5D52-4656-BFB1-4C643922A188}|WindowsForms\\WindowsForms.csproj|C:\\Source\\Sinfonia\\windowsforms\\recargas\\recargas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E76E392A-5D52-4656-BFB1-4C643922A188}|WindowsForms\\WindowsForms.csproj|solutionrelative:windowsforms\\recargas\\recargas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4B8642C-F855-4EEF-B3D7-8F30AE7D2186}|Facturacion\\Facturacion.csproj|C:\\Source\\Sinfonia\\facturacion\\facturarventa4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4B8642C-F855-4EEF-B3D7-8F30AE7D2186}|Facturacion\\Facturacion.csproj|solutionrelative:facturacion\\facturarventa4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{946F56FC-7EF1-4970-9489-8E9E864F2536}|GenerarFacturaPDF\\GenerarFacturaPDF.csproj|C:\\Source\\Sinfonia\\generarfacturapdf\\generarpdf.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{946F56FC-7EF1-4970-9489-8E9E864F2536}|GenerarFacturaPDF\\GenerarFacturaPDF.csproj|solutionrelative:generarfacturapdf\\generarpdf.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E76E392A-5D52-4656-BFB1-4C643922A188}|WindowsForms\\WindowsForms.csproj|C:\\Source\\Sinfonia\\windowsforms\\pagoservicios\\wfserviciosdisponibles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E76E392A-5D52-4656-BFB1-4C643922A188}|WindowsForms\\WindowsForms.csproj|solutionrelative:windowsforms\\pagoservicios\\wfserviciosdisponibles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E76E392A-5D52-4656-BFB1-4C643922A188}|WindowsForms\\WindowsForms.csproj|C:\\Source\\Sinfonia\\windowsforms\\pagoservicios\\wfpagodeservicios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E76E392A-5D52-4656-BFB1-4C643922A188}|WindowsForms\\WindowsForms.csproj|solutionrelative:windowsforms\\pagoservicios\\wfpagodeservicios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E76E392A-5D52-4656-BFB1-4C643922A188}|WindowsForms\\WindowsForms.csproj|C:\\Source\\Sinfonia\\windowsforms\\movimientosalmacen\\wfmovimientoalmacen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E76E392A-5D52-4656-BFB1-4C643922A188}|WindowsForms\\WindowsForms.csproj|solutionrelative:windowsforms\\movimientosalmacen\\wfmovimientoalmacen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E76E392A-5D52-4656-BFB1-4C643922A188}|WindowsForms\\WindowsForms.csproj|C:\\Source\\Sinfonia\\windowsforms\\movimientosalmacen\\controladorencabezado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E76E392A-5D52-4656-BFB1-4C643922A188}|WindowsForms\\WindowsForms.csproj|solutionrelative:windowsforms\\movimientosalmacen\\controladorencabezado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E76E392A-5D52-4656-BFB1-4C643922A188}|WindowsForms\\WindowsForms.csproj|C:\\Source\\Sinfonia\\windowsforms\\articulo\\wfarticulos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E76E392A-5D52-4656-BFB1-4C643922A188}|WindowsForms\\WindowsForms.csproj|solutionrelative:windowsforms\\articulo\\wfarticulos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E76E392A-5D52-4656-BFB1-4C643922A188}|WindowsForms\\WindowsForms.csproj|C:\\Source\\Sinfonia\\windowsforms\\catalogo\\wfdatosbanamex.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E76E392A-5D52-4656-BFB1-4C643922A188}|WindowsForms\\WindowsForms.csproj|solutionrelative:windowsforms\\catalogo\\wfdatosbanamex.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E76E392A-5D52-4656-BFB1-4C643922A188}|WindowsForms\\WindowsForms.csproj|C:\\Source\\Sinfonia\\windowsforms\\puntodeventa\\controladorpromociones - copia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E76E392A-5D52-4656-BFB1-4C643922A188}|WindowsForms\\WindowsForms.csproj|solutionrelative:windowsforms\\puntodeventa\\controladorpromociones - copia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E76E392A-5D52-4656-BFB1-4C643922A188}|WindowsForms\\WindowsForms.csproj|C:\\Source\\Sinfonia\\windowsforms\\movimientosalmacen\\controladordetalle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E76E392A-5D52-4656-BFB1-4C643922A188}|WindowsForms\\WindowsForms.csproj|solutionrelative:windowsforms\\movimientosalmacen\\controladordetalle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E76E392A-5D52-4656-BFB1-4C643922A188}|WindowsForms\\WindowsForms.csproj|C:\\Source\\Sinfonia\\windowsforms\\recargas\\serviciorecargas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E76E392A-5D52-4656-BFB1-4C643922A188}|WindowsForms\\WindowsForms.csproj|solutionrelative:windowsforms\\recargas\\serviciorecargas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E76E392A-5D52-4656-BFB1-4C643922A188}|WindowsForms\\WindowsForms.csproj|C:\\Source\\Sinfonia\\windowsforms\\recargas\\wfrecargasnuevo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E76E392A-5D52-4656-BFB1-4C643922A188}|WindowsForms\\WindowsForms.csproj|solutionrelative:windowsforms\\recargas\\wfrecargasnuevo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E76E392A-5D52-4656-BFB1-4C643922A188}|WindowsForms\\WindowsForms.csproj|C:\\Source\\Sinfonia\\windowsforms\\catalogo\\mantenimiento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E76E392A-5D52-4656-BFB1-4C643922A188}|WindowsForms\\WindowsForms.csproj|solutionrelative:windowsforms\\catalogo\\mantenimiento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E76E392A-5D52-4656-BFB1-4C643922A188}|WindowsForms\\WindowsForms.csproj|C:\\Source\\Sinfonia\\windowsforms\\impresiones\\transferencias.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E76E392A-5D52-4656-BFB1-4C643922A188}|WindowsForms\\WindowsForms.csproj|solutionrelative:windowsforms\\impresiones\\transferencias.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E76E392A-5D52-4656-BFB1-4C643922A188}|WindowsForms\\WindowsForms.csproj|C:\\Source\\Sinfonia\\windowsforms\\preselector\\wfpreselector.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E76E392A-5D52-4656-BFB1-4C643922A188}|WindowsForms\\WindowsForms.csproj|solutionrelative:windowsforms\\preselector\\wfpreselector.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A7B6C65-BA03-41A7-B199-FE5864CECAEF}|Negocio\\Negocio.csproj|C:\\Source\\Sinfonia\\negocio\\puntodeventa\\rnpuntodeventa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A7B6C65-BA03-41A7-B199-FE5864CECAEF}|Negocio\\Negocio.csproj|solutionrelative:negocio\\puntodeventa\\rnpuntodeventa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E76E392A-5D52-4656-BFB1-4C643922A188}|WindowsForms\\WindowsForms.csproj|C:\\Source\\Sinfonia\\windowsforms\\puntodeventa\\controladorpreciospuntoventa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E76E392A-5D52-4656-BFB1-4C643922A188}|WindowsForms\\WindowsForms.csproj|solutionrelative:windowsforms\\puntodeventa\\controladorpreciospuntoventa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2CD205FC-CA1F-4AF2-9C05-9077135BA209}|Core\\Core.csproj|C:\\Source\\Sinfonia\\core\\modelos\\articulopuntoventa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2CD205FC-CA1F-4AF2-9C05-9077135BA209}|Core\\Core.csproj|solutionrelative:core\\modelos\\articulopuntoventa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E76E392A-5D52-4656-BFB1-4C643922A188}|WindowsForms\\WindowsForms.csproj|C:\\Source\\Sinfonia\\windowsforms\\pagoservicios\\infopagoservicio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E76E392A-5D52-4656-BFB1-4C643922A188}|WindowsForms\\WindowsForms.csproj|solutionrelative:windowsforms\\pagoservicios\\infopagoservicio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2CD205FC-CA1F-4AF2-9C05-9077135BA209}|Core\\Core.csproj|C:\\Source\\Sinfonia\\core\\modelos\\serviciopago.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2CD205FC-CA1F-4AF2-9C05-9077135BA209}|Core\\Core.csproj|solutionrelative:core\\modelos\\serviciopago.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E76E392A-5D52-4656-BFB1-4C643922A188}|WindowsForms\\WindowsForms.csproj|C:\\Source\\Sinfonia\\windowsforms\\recargas\\wfrecargasnuevo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E76E392A-5D52-4656-BFB1-4C643922A188}|WindowsForms\\WindowsForms.csproj|solutionrelative:windowsforms\\recargas\\wfrecargasnuevo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E76E392A-5D52-4656-BFB1-4C643922A188}|WindowsForms\\WindowsForms.csproj|C:\\Source\\Sinfonia\\windowsforms\\pagoservicios\\wfvisorimagen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E76E392A-5D52-4656-BFB1-4C643922A188}|WindowsForms\\WindowsForms.csproj|solutionrelative:windowsforms\\pagoservicios\\wfvisorimagen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E76E392A-5D52-4656-BFB1-4C643922A188}|WindowsForms\\WindowsForms.csproj|C:\\Source\\Sinfonia\\windowsforms\\pagoservicios\\wfvisorimagen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E76E392A-5D52-4656-BFB1-4C643922A188}|WindowsForms\\WindowsForms.csproj|solutionrelative:windowsforms\\pagoservicios\\wfvisorimagen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E76E392A-5D52-4656-BFB1-4C643922A188}|WindowsForms\\WindowsForms.csproj|C:\\Source\\Sinfonia\\windowsforms\\pagoservicios\\productospagoservicio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E76E392A-5D52-4656-BFB1-4C643922A188}|WindowsForms\\WindowsForms.csproj|solutionrelative:windowsforms\\pagoservicios\\productospagoservicio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C5131A0-1B40-45BE-BB53-8FEC0A3EF978}|Repositorio\\Repositorio.csproj|C:\\Source\\Sinfonia\\repositorio\\puntodeventa\\daoventa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C5131A0-1B40-45BE-BB53-8FEC0A3EF978}|Repositorio\\Repositorio.csproj|solutionrelative:repositorio\\puntodeventa\\daoventa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2CD205FC-CA1F-4AF2-9C05-9077135BA209}|Core\\Core.csproj|C:\\Source\\Sinfonia\\core\\modelos\\codigorespuesta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{2CD205FC-CA1F-4AF2-9C05-9077135BA209}|Core\\Core.csproj|solutionrelative:core\\modelos\\codigorespuesta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{0C5131A0-1B40-45BE-BB53-8FEC0A3EF978}|Repositorio\\Repositorio.csproj|C:\\Sinfonia 1.9.7 Ban-Santander\\repositorio\\movimientosalmacen\\daomovimientosalmacenencabezado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{0C5131A0-1B40-45BE-BB53-8FEC0A3EF978}|Repositorio\\Repositorio.csproj|C:\\Source\\Sinfonia\\repositorio\\movimientosalmacen\\daomovimientosalmacenencabezado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{0C5131A0-1B40-45BE-BB53-8FEC0A3EF978}|Repositorio\\Repositorio.csproj|solutionrelative:repositorio\\movimientosalmacen\\daomovimientosalmacenencabezado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{29D944EF-4CCF-4579-889C-23D5E19B00EF}|GeneradorFormatos\\GeneradorFormatos.csproj|C:\\Sinfonia 1.9.7 Ban-Santander\\generadorformatos\\movimientosalmacen\\plantillaventanuevo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{29D944EF-4CCF-4579-889C-23D5E19B00EF}|GeneradorFormatos\\GeneradorFormatos.csproj|C:\\Source\\Sinfonia\\generadorformatos\\movimientosalmacen\\plantillaventanuevo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{29D944EF-4CCF-4579-889C-23D5E19B00EF}|GeneradorFormatos\\GeneradorFormatos.csproj|solutionrelative:generadorformatos\\movimientosalmacen\\plantillaventanuevo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{29D944EF-4CCF-4579-889C-23D5E19B00EF}|GeneradorFormatos\\GeneradorFormatos.csproj|C:\\Sinfonia 1.9.7 Ban-Santander\\generadorformatos\\movimientosalmacen\\generarpdf.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{29D944EF-4CCF-4579-889C-23D5E19B00EF}|GeneradorFormatos\\GeneradorFormatos.csproj|C:\\Source\\Sinfonia\\generadorformatos\\movimientosalmacen\\generarpdf.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{29D944EF-4CCF-4579-889C-23D5E19B00EF}|GeneradorFormatos\\GeneradorFormatos.csproj|solutionrelative:generadorformatos\\movimientosalmacen\\generarpdf.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{29D944EF-4CCF-4579-889C-23D5E19B00EF}|GeneradorFormatos\\GeneradorFormatos.csproj|C:\\Sinfonia 1.9.7 Ban-Santander\\generadorformatos\\movimientosalmacen\\plantillaventa original.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{29D944EF-4CCF-4579-889C-23D5E19B00EF}|GeneradorFormatos\\GeneradorFormatos.csproj|C:\\Source\\Sinfonia\\generadorformatos\\movimientosalmacen\\plantillaventa original.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{29D944EF-4CCF-4579-889C-23D5E19B00EF}|GeneradorFormatos\\GeneradorFormatos.csproj|solutionrelative:generadorformatos\\movimientosalmacen\\plantillaventa original.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{0C5131A0-1B40-45BE-BB53-8FEC0A3EF978}|Repositorio\\Repositorio.csproj|C:\\Sinfonia 1.9.7 Ban-Santander\\repositorio\\movimientosalmacen\\daomovimientoalmacendetalle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{0C5131A0-1B40-45BE-BB53-8FEC0A3EF978}|Repositorio\\Repositorio.csproj|C:\\Source\\Sinfonia\\repositorio\\movimientosalmacen\\daomovimientoalmacendetalle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{0C5131A0-1B40-45BE-BB53-8FEC0A3EF978}|Repositorio\\Repositorio.csproj|solutionrelative:repositorio\\movimientosalmacen\\daomovimientoalmacendetalle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{F4B8642C-F855-4EEF-B3D7-8F30AE7D2186}|Facturacion\\Facturacion.csproj|C:\\Sinfonia 1.9.7 Ban-Santander\\facturacion\\reportefacturas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{F4B8642C-F855-4EEF-B3D7-8F30AE7D2186}|Facturacion\\Facturacion.csproj|C:\\Source\\Sinfonia\\facturacion\\reportefacturas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{F4B8642C-F855-4EEF-B3D7-8F30AE7D2186}|Facturacion\\Facturacion.csproj|solutionrelative:facturacion\\reportefacturas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{F4B8642C-F855-4EEF-B3D7-8F30AE7D2186}|Facturacion\\Facturacion.csproj|C:\\Sinfonia 1.9.7 Ban-Santander\\facturacion\\sustituirfactura.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{F4B8642C-F855-4EEF-B3D7-8F30AE7D2186}|Facturacion\\Facturacion.csproj|C:\\Source\\Sinfonia\\facturacion\\sustituirfactura.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{F4B8642C-F855-4EEF-B3D7-8F30AE7D2186}|Facturacion\\Facturacion.csproj|solutionrelative:facturacion\\sustituirfactura.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
@@ -238,11 +250,11 @@
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 18,
+              "DocumentIndex": 25,
               "Title": "Recargas.cs",
-              "DocumentMoniker": "C:\\Sinfonia 1.9.7 Ban-Santander\\WindowsForms\\Recargas\\Recargas.cs",
+              "DocumentMoniker": "C:\\Source\\Sinfonia\\WindowsForms\\Recargas\\Recargas.cs",
               "RelativeDocumentMoniker": "WindowsForms\\Recargas\\Recargas.cs",
-              "ToolTip": "C:\\Sinfonia 1.9.7 Ban-Santander\\WindowsForms\\Recargas\\Recargas.cs",
+              "ToolTip": "C:\\Source\\Sinfonia\\WindowsForms\\Recargas\\Recargas.cs",
               "RelativeToolTip": "WindowsForms\\Recargas\\Recargas.cs",
               "ViewState": "AgIAAI8CAAAAAAAAAAAowLcCAAAMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -252,13 +264,13 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 16,
+              "DocumentIndex": 6,
               "Title": "PagoServicio.cs",
-              "DocumentMoniker": "C:\\Sinfonia 1.9.7 Ban-Santander\\WindowsForms\\PagoServicios\\PagoServicio.cs",
+              "DocumentMoniker": "C:\\Source\\Sinfonia\\WindowsForms\\PagoServicios\\PagoServicio.cs",
               "RelativeDocumentMoniker": "WindowsForms\\PagoServicios\\PagoServicio.cs",
-              "ToolTip": "C:\\Sinfonia 1.9.7 Ban-Santander\\WindowsForms\\PagoServicios\\PagoServicio.cs",
+              "ToolTip": "C:\\Source\\Sinfonia\\WindowsForms\\PagoServicios\\PagoServicio.cs",
               "RelativeToolTip": "WindowsForms\\PagoServicios\\PagoServicio.cs",
-              "ViewState": "AgIAACgCAAAAAAAAAAAowD0CAAAMAAAAAAAAAA==",
+              "ViewState": "AgIAADoCAAAAAAAAAAAowE8CAAAIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-09-23T16:19:13.303Z",
               "IsPinned": true,
@@ -286,50 +298,187 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "DAOArticulo.cs",
-              "DocumentMoniker": "C:\\Sinfonia 1.9.7 Ban-Santander\\Repositorio\\Repositorio\\DAOArticulo.cs",
-              "RelativeDocumentMoniker": "Repositorio\\Repositorio\\DAOArticulo.cs",
-              "ToolTip": "C:\\Sinfonia 1.9.7 Ban-Santander\\Repositorio\\Repositorio\\DAOArticulo.cs",
-              "RelativeToolTip": "Repositorio\\Repositorio\\DAOArticulo.cs",
-              "ViewState": "AgIAAGYBAAAAAAAAAAAswHwBAAAIAAAAAAAAAA==",
+              "DocumentIndex": 2,
+              "Title": "WfServiciosDisponibles.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Source\\Sinfonia\\WindowsForms\\PagoServicios\\WfServiciosDisponibles.cs",
+              "RelativeDocumentMoniker": "WindowsForms\\PagoServicios\\WfServiciosDisponibles.cs",
+              "ToolTip": "C:\\Source\\Sinfonia\\WindowsForms\\PagoServicios\\WfServiciosDisponibles.cs [Dise\u00F1o]",
+              "RelativeToolTip": "WindowsForms\\PagoServicios\\WfServiciosDisponibles.cs [Dise\u00F1o]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-07-22T21:33:06.712Z",
+              "WhenOpened": "2025-10-03T17:33:17.662Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "WFClienteCRM.cs",
+              "DocumentMoniker": "C:\\Source\\Sinfonia\\WindowsForms\\PuntoDeVenta\\WFClienteCRM.cs",
+              "RelativeDocumentMoniker": "WindowsForms\\PuntoDeVenta\\WFClienteCRM.cs",
+              "ToolTip": "C:\\Source\\Sinfonia\\WindowsForms\\PuntoDeVenta\\WFClienteCRM.cs",
+              "RelativeToolTip": "WindowsForms\\PuntoDeVenta\\WFClienteCRM.cs",
+              "ViewState": "AgIAACYGAAAAAAAAAAAMwDIGAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T14:58:19.712Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "WFPuntoDeVenta.cs",
+              "DocumentMoniker": "C:\\Source\\Sinfonia\\WindowsForms\\PuntoDeVenta\\WFPuntoDeVenta.cs",
+              "RelativeDocumentMoniker": "WindowsForms\\PuntoDeVenta\\WFPuntoDeVenta.cs",
+              "ToolTip": "C:\\Source\\Sinfonia\\WindowsForms\\PuntoDeVenta\\WFPuntoDeVenta.cs",
+              "RelativeToolTip": "WindowsForms\\PuntoDeVenta\\WFPuntoDeVenta.cs",
+              "ViewState": "AgIAAA4JAAAAAAAAAAAAAC4JAABYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T16:20:55.173Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "infoPagoServicios.cs",
+              "DocumentMoniker": "C:\\Source\\Sinfonia\\Core\\Modelos\\infoPagoServicios.cs",
+              "RelativeDocumentMoniker": "Core\\Modelos\\infoPagoServicios.cs",
+              "ToolTip": "C:\\Source\\Sinfonia\\Core\\Modelos\\infoPagoServicios.cs",
+              "RelativeToolTip": "Core\\Modelos\\infoPagoServicios.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAswBcAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T23:51:48.849Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "WFPagoDeServicios.cs",
+              "DocumentMoniker": "C:\\Source\\Sinfonia\\WindowsForms\\PagoServicios\\WFPagoDeServicios.cs",
+              "RelativeDocumentMoniker": "WindowsForms\\PagoServicios\\WFPagoDeServicios.cs",
+              "ToolTip": "C:\\Source\\Sinfonia\\WindowsForms\\PagoServicios\\WFPagoDeServicios.cs",
+              "RelativeToolTip": "WindowsForms\\PagoServicios\\WFPagoDeServicios.cs",
+              "ViewState": "AgIAALwAAAAAAAAAAAAowMsAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T20:00:59.609Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
+              "Title": "WFPuntoDeVenta.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Source\\Sinfonia\\WindowsForms\\PuntoDeVenta\\WFPuntoDeVenta.cs",
+              "RelativeDocumentMoniker": "WindowsForms\\PuntoDeVenta\\WFPuntoDeVenta.cs",
+              "ToolTip": "C:\\Source\\Sinfonia\\WindowsForms\\PuntoDeVenta\\WFPuntoDeVenta.cs [Dise\u00F1o]",
+              "RelativeToolTip": "WindowsForms\\PuntoDeVenta\\WFPuntoDeVenta.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T18:27:16.261Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ControladorPagoPuntoVenta.cs",
+              "DocumentMoniker": "C:\\Source\\Sinfonia\\WindowsForms\\PuntoDeVenta\\ControladorPagoPuntoVenta.cs",
+              "RelativeDocumentMoniker": "WindowsForms\\PuntoDeVenta\\ControladorPagoPuntoVenta.cs",
+              "ToolTip": "C:\\Source\\Sinfonia\\WindowsForms\\PuntoDeVenta\\ControladorPagoPuntoVenta.cs",
+              "RelativeToolTip": "WindowsForms\\PuntoDeVenta\\ControladorPagoPuntoVenta.cs",
+              "ViewState": "AgIAAPcCAAAAAAAAAAAcwAwDAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T17:14:47.93Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ControladorImprimirVenta.cs",
+              "DocumentMoniker": "C:\\Source\\Sinfonia\\WindowsForms\\PuntoDeVenta\\ControladorImprimirVenta.cs",
+              "RelativeDocumentMoniker": "WindowsForms\\PuntoDeVenta\\ControladorImprimirVenta.cs",
+              "ToolTip": "C:\\Source\\Sinfonia\\WindowsForms\\PuntoDeVenta\\ControladorImprimirVenta.cs",
+              "RelativeToolTip": "WindowsForms\\PuntoDeVenta\\ControladorImprimirVenta.cs",
+              "ViewState": "AgIAAE8AAAAAAAAAAAAqwGcAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T17:57:14.892Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "WFMenu.cs",
+              "DocumentMoniker": "C:\\Source\\Sinfonia\\WindowsForms\\Catalogo\\WFMenu.cs",
+              "RelativeDocumentMoniker": "WindowsForms\\Catalogo\\WFMenu.cs",
+              "ToolTip": "C:\\Source\\Sinfonia\\WindowsForms\\Catalogo\\WFMenu.cs",
+              "RelativeToolTip": "WindowsForms\\Catalogo\\WFMenu.cs",
+              "ViewState": "AgIAAFQBAAAAAAAAAAAswGoBAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T15:36:27.477Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "WFClienteCRM.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Source\\Sinfonia\\WindowsForms\\PuntoDeVenta\\WFClienteCRM.cs",
+              "RelativeDocumentMoniker": "WindowsForms\\PuntoDeVenta\\WFClienteCRM.cs",
+              "ToolTip": "C:\\Source\\Sinfonia\\WindowsForms\\PuntoDeVenta\\WFClienteCRM.cs [Dise\u00F1o]",
+              "RelativeToolTip": "WindowsForms\\PuntoDeVenta\\WFClienteCRM.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T18:23:34.865Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "WFMenu.Designer.cs",
+              "DocumentMoniker": "C:\\Source\\Sinfonia\\WindowsForms\\Catalogo\\WFMenu.Designer.cs",
+              "RelativeDocumentMoniker": "WindowsForms\\Catalogo\\WFMenu.Designer.cs",
+              "ToolTip": "C:\\Source\\Sinfonia\\WindowsForms\\Catalogo\\WFMenu.Designer.cs",
+              "RelativeToolTip": "WindowsForms\\Catalogo\\WFMenu.Designer.cs",
+              "ViewState": "AgIAAHYFAAAAAAAAAAAqwJEFAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-21T18:29:10.405Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
               "Title": "ControladorArticulosPuntoVenta.cs",
-              "DocumentMoniker": "C:\\Sinfonia 1.9.7 Ban-Santander\\WindowsForms\\PuntoDeVenta\\ControladorArticulosPuntoVenta.cs",
+              "DocumentMoniker": "C:\\Source\\Sinfonia\\WindowsForms\\PuntoDeVenta\\ControladorArticulosPuntoVenta.cs",
               "RelativeDocumentMoniker": "WindowsForms\\PuntoDeVenta\\ControladorArticulosPuntoVenta.cs",
-              "ToolTip": "C:\\Sinfonia 1.9.7 Ban-Santander\\WindowsForms\\PuntoDeVenta\\ControladorArticulosPuntoVenta.cs",
+              "ToolTip": "C:\\Source\\Sinfonia\\WindowsForms\\PuntoDeVenta\\ControladorArticulosPuntoVenta.cs",
               "RelativeToolTip": "WindowsForms\\PuntoDeVenta\\ControladorArticulosPuntoVenta.cs",
-              "ViewState": "AgIAAC0BAAAAAAAAAAAswEMBAAAVAAAAAAAAAA==",
+              "ViewState": "AgIAACwEAAAAAAAAAAAAAAYEAAA1AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-07T17:57:14.979Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "VariablesGlobales.cs",
-              "DocumentMoniker": "C:\\Sinfonia 1.9.7 Ban-Santander\\WindowsForms\\PuntoDeVenta\\VariablesGlobales.cs",
-              "RelativeDocumentMoniker": "WindowsForms\\PuntoDeVenta\\VariablesGlobales.cs",
-              "ToolTip": "C:\\Sinfonia 1.9.7 Ban-Santander\\WindowsForms\\PuntoDeVenta\\VariablesGlobales.cs",
-              "RelativeToolTip": "WindowsForms\\PuntoDeVenta\\VariablesGlobales.cs",
-              "ViewState": "AgIAAB4AAAAAAAAAAAAAADwAAAAGAAAAAAAAAA==",
+              "DocumentIndex": 14,
+              "Title": "WFMenu.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Source\\Sinfonia\\WindowsForms\\Catalogo\\WFMenu.cs",
+              "RelativeDocumentMoniker": "WindowsForms\\Catalogo\\WFMenu.cs",
+              "ToolTip": "C:\\Source\\Sinfonia\\WindowsForms\\Catalogo\\WFMenu.cs [Dise\u00F1o]",
+              "RelativeToolTip": "WindowsForms\\Catalogo\\WFMenu.cs [Dise\u00F1o]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-01T22:48:40.385Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-01T19:06:17.487Z",
+              "EditorCaption": " [Dise\u00F1o]"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 10,
+              "Title": "DAODinamicas.cs",
+              "DocumentMoniker": "C:\\Source\\Sinfonia\\Repositorio\\Dinamicas\\DAODinamicas.cs",
+              "RelativeDocumentMoniker": "Repositorio\\Dinamicas\\DAODinamicas.cs",
+              "ToolTip": "C:\\Source\\Sinfonia\\Repositorio\\Dinamicas\\DAODinamicas.cs",
+              "RelativeToolTip": "Repositorio\\Dinamicas\\DAODinamicas.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAASwCYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T17:31:58.899Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
               "Title": "ControladorPrecios.cs",
-              "DocumentMoniker": "C:\\Sinfonia 1.9.7 Ban-Santander\\WindowsForms\\PuntoDeVenta\\ControladorPrecios.cs",
+              "DocumentMoniker": "C:\\Source\\Sinfonia\\WindowsForms\\PuntoDeVenta\\ControladorPrecios.cs",
               "RelativeDocumentMoniker": "WindowsForms\\PuntoDeVenta\\ControladorPrecios.cs",
-              "ToolTip": "C:\\Sinfonia 1.9.7 Ban-Santander\\WindowsForms\\PuntoDeVenta\\ControladorPrecios.cs",
+              "ToolTip": "C:\\Source\\Sinfonia\\WindowsForms\\PuntoDeVenta\\ControladorPrecios.cs",
               "RelativeToolTip": "WindowsForms\\PuntoDeVenta\\ControladorPrecios.cs",
               "ViewState": "AgIAACwDAAAAAAAAAAAqwEQDAABMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -338,63 +487,47 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "WFPuntoDeVenta.cs",
-              "DocumentMoniker": "C:\\Sinfonia 1.9.7 Ban-Santander\\WindowsForms\\PuntoDeVenta\\WFPuntoDeVenta.cs",
-              "RelativeDocumentMoniker": "WindowsForms\\PuntoDeVenta\\WFPuntoDeVenta.cs",
-              "ToolTip": "C:\\Sinfonia 1.9.7 Ban-Santander\\WindowsForms\\PuntoDeVenta\\WFPuntoDeVenta.cs",
-              "RelativeToolTip": "WindowsForms\\PuntoDeVenta\\WFPuntoDeVenta.cs",
-              "ViewState": "AgIAAJsZAAAAAAAAAAAowLAZAAAIAAAAAAAAAA==",
+              "DocumentIndex": 15,
+              "Title": "VariablesGlobales.cs",
+              "DocumentMoniker": "C:\\Source\\Sinfonia\\WindowsForms\\PuntoDeVenta\\VariablesGlobales.cs",
+              "RelativeDocumentMoniker": "WindowsForms\\PuntoDeVenta\\VariablesGlobales.cs",
+              "ToolTip": "C:\\Source\\Sinfonia\\WindowsForms\\PuntoDeVenta\\VariablesGlobales.cs",
+              "RelativeToolTip": "WindowsForms\\PuntoDeVenta\\VariablesGlobales.cs",
+              "ViewState": "AgIAAKEAAAAAAAAAAAAAAMMAAAAfAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-07-11T15:46:51.598Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-01T22:48:40.385Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "WFClienteCRM.cs",
-              "DocumentMoniker": "C:\\Sinfonia 1.9.7 Ban-Santander\\WindowsForms\\PuntoDeVenta\\WFClienteCRM.cs",
-              "RelativeDocumentMoniker": "WindowsForms\\PuntoDeVenta\\WFClienteCRM.cs",
-              "ToolTip": "C:\\Sinfonia 1.9.7 Ban-Santander\\WindowsForms\\PuntoDeVenta\\WFClienteCRM.cs",
-              "RelativeToolTip": "WindowsForms\\PuntoDeVenta\\WFClienteCRM.cs",
-              "ViewState": "AgIAADEBAAAAAAAAAAASwEgBAAAMAAAAAAAAAA==",
+              "DocumentIndex": 16,
+              "Title": "DAOArticulo.cs",
+              "DocumentMoniker": "C:\\Source\\Sinfonia\\Repositorio\\Repositorio\\DAOArticulo.cs",
+              "RelativeDocumentMoniker": "Repositorio\\Repositorio\\DAOArticulo.cs",
+              "ToolTip": "C:\\Source\\Sinfonia\\Repositorio\\Repositorio\\DAOArticulo.cs",
+              "RelativeToolTip": "Repositorio\\Repositorio\\DAOArticulo.cs",
+              "ViewState": "AgIAAGYBAAAAAAAAAAAswHwBAAAIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-03T14:58:19.712Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-07-22T21:33:06.712Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "WFMenu.cs",
-              "DocumentMoniker": "C:\\Sinfonia 1.9.7 Ban-Santander\\WindowsForms\\Catalogo\\WFMenu.cs",
-              "RelativeDocumentMoniker": "WindowsForms\\Catalogo\\WFMenu.cs",
-              "ToolTip": "C:\\Sinfonia 1.9.7 Ban-Santander\\WindowsForms\\Catalogo\\WFMenu.cs",
-              "RelativeToolTip": "WindowsForms\\Catalogo\\WFMenu.cs",
-              "ViewState": "AgIAAG8BAAAAAAAAAAAswPkBAAAMAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-09T15:36:27.477Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 17,
               "Title": "IArticuloInfoGeneralABC.cs",
-              "DocumentMoniker": "C:\\Sinfonia 1.9.7 Ban-Santander\\Core\\Interfaces\\Articulo\\IArticuloInfoGeneralABC.cs",
+              "DocumentMoniker": "C:\\Source\\Sinfonia\\Core\\Interfaces\\Articulo\\IArticuloInfoGeneralABC.cs",
               "RelativeDocumentMoniker": "Core\\Interfaces\\Articulo\\IArticuloInfoGeneralABC.cs",
-              "ToolTip": "C:\\Sinfonia 1.9.7 Ban-Santander\\Core\\Interfaces\\Articulo\\IArticuloInfoGeneralABC.cs",
+              "ToolTip": "C:\\Source\\Sinfonia\\Core\\Interfaces\\Articulo\\IArticuloInfoGeneralABC.cs",
               "RelativeToolTip": "Core\\Interfaces\\Articulo\\IArticuloInfoGeneralABC.cs",
               "ViewState": "AgIAABcAAAAAAAAAAAAMwCYAAAAaAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-09T22:10:38.692Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-09T22:10:38.692Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 19,
               "Title": "FormDetalles.cs",
-              "DocumentMoniker": "C:\\Sinfonia 1.9.7 Ban-Santander\\Facturacion\\CartaPorte\\FormDetalles.cs",
+              "DocumentMoniker": "C:\\Source\\Sinfonia\\Facturacion\\CartaPorte\\FormDetalles.cs",
               "RelativeDocumentMoniker": "Facturacion\\CartaPorte\\FormDetalles.cs",
-              "ToolTip": "C:\\Sinfonia 1.9.7 Ban-Santander\\Facturacion\\CartaPorte\\FormDetalles.cs",
+              "ToolTip": "C:\\Source\\Sinfonia\\Facturacion\\CartaPorte\\FormDetalles.cs",
               "RelativeToolTip": "Facturacion\\CartaPorte\\FormDetalles.cs",
               "ViewState": "AgIAAPAAAAAAAAAAAAAiwB4BAAAVAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -403,11 +536,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 20,
               "Title": "ServicioCartaPorte.cs",
-              "DocumentMoniker": "C:\\Sinfonia 1.9.7 Ban-Santander\\Facturacion\\ServicioCartaPorte.cs",
+              "DocumentMoniker": "C:\\Source\\Sinfonia\\Facturacion\\ServicioCartaPorte.cs",
               "RelativeDocumentMoniker": "Facturacion\\ServicioCartaPorte.cs",
-              "ToolTip": "C:\\Sinfonia 1.9.7 Ban-Santander\\Facturacion\\ServicioCartaPorte.cs",
+              "ToolTip": "C:\\Source\\Sinfonia\\Facturacion\\ServicioCartaPorte.cs",
               "RelativeToolTip": "Facturacion\\ServicioCartaPorte.cs",
               "ViewState": "AgIAAAYAAAAAAAAAAAAAABkAAAAjAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -416,11 +549,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 21,
               "Title": "ControladorGridPuntoVenta.cs",
-              "DocumentMoniker": "C:\\Sinfonia 1.9.7 Ban-Santander\\WindowsForms\\PuntoDeVenta\\ControladorGridPuntoVenta.cs",
+              "DocumentMoniker": "C:\\Source\\Sinfonia\\WindowsForms\\PuntoDeVenta\\ControladorGridPuntoVenta.cs",
               "RelativeDocumentMoniker": "WindowsForms\\PuntoDeVenta\\ControladorGridPuntoVenta.cs",
-              "ToolTip": "C:\\Sinfonia 1.9.7 Ban-Santander\\WindowsForms\\PuntoDeVenta\\ControladorGridPuntoVenta.cs",
+              "ToolTip": "C:\\Source\\Sinfonia\\WindowsForms\\PuntoDeVenta\\ControladorGridPuntoVenta.cs",
               "RelativeToolTip": "WindowsForms\\PuntoDeVenta\\ControladorGridPuntoVenta.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -429,11 +562,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 23,
               "Title": "ControladorEscaner.cs",
-              "DocumentMoniker": "C:\\Sinfonia 1.9.7 Ban-Santander\\WindowsForms\\PuntoDeVenta\\ControladorEscaner.cs",
+              "DocumentMoniker": "C:\\Source\\Sinfonia\\WindowsForms\\PuntoDeVenta\\ControladorEscaner.cs",
               "RelativeDocumentMoniker": "WindowsForms\\PuntoDeVenta\\ControladorEscaner.cs",
-              "ToolTip": "C:\\Sinfonia 1.9.7 Ban-Santander\\WindowsForms\\PuntoDeVenta\\ControladorEscaner.cs",
+              "ToolTip": "C:\\Source\\Sinfonia\\WindowsForms\\PuntoDeVenta\\ControladorEscaner.cs",
               "RelativeToolTip": "WindowsForms\\PuntoDeVenta\\ControladorEscaner.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -441,11 +574,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 22,
               "Title": "ControladorGaleriaPromociones.cs",
-              "DocumentMoniker": "C:\\Sinfonia 1.9.7 Ban-Santander\\WindowsForms\\PuntoDeVenta\\ControladorGaleriaPromociones.cs",
+              "DocumentMoniker": "C:\\Source\\Sinfonia\\WindowsForms\\PuntoDeVenta\\ControladorGaleriaPromociones.cs",
               "RelativeDocumentMoniker": "WindowsForms\\PuntoDeVenta\\ControladorGaleriaPromociones.cs",
-              "ToolTip": "C:\\Sinfonia 1.9.7 Ban-Santander\\WindowsForms\\PuntoDeVenta\\ControladorGaleriaPromociones.cs",
+              "ToolTip": "C:\\Source\\Sinfonia\\WindowsForms\\PuntoDeVenta\\ControladorGaleriaPromociones.cs",
               "RelativeToolTip": "WindowsForms\\PuntoDeVenta\\ControladorGaleriaPromociones.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -453,11 +586,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 24,
               "Title": "ControladorCajaPuntoVenta.cs",
-              "DocumentMoniker": "C:\\Sinfonia 1.9.7 Ban-Santander\\WindowsForms\\PuntoDeVenta\\ControladorCajaPuntoVenta.cs",
+              "DocumentMoniker": "C:\\Source\\Sinfonia\\WindowsForms\\PuntoDeVenta\\ControladorCajaPuntoVenta.cs",
               "RelativeDocumentMoniker": "WindowsForms\\PuntoDeVenta\\ControladorCajaPuntoVenta.cs",
-              "ToolTip": "C:\\Sinfonia 1.9.7 Ban-Santander\\WindowsForms\\PuntoDeVenta\\ControladorCajaPuntoVenta.cs",
+              "ToolTip": "C:\\Source\\Sinfonia\\WindowsForms\\PuntoDeVenta\\ControladorCajaPuntoVenta.cs",
               "RelativeToolTip": "WindowsForms\\PuntoDeVenta\\ControladorCajaPuntoVenta.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -465,50 +598,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 17,
-              "Title": "WFPagoDeServicios.cs",
-              "DocumentMoniker": "C:\\Sinfonia 1.9.7 Ban-Santander\\WindowsForms\\PagoServicios\\WFPagoDeServicios.cs",
-              "RelativeDocumentMoniker": "WindowsForms\\PagoServicios\\WFPagoDeServicios.cs",
-              "ToolTip": "C:\\Sinfonia 1.9.7 Ban-Santander\\WindowsForms\\PagoServicios\\WFPagoDeServicios.cs",
-              "RelativeToolTip": "WindowsForms\\PagoServicios\\WFPagoDeServicios.cs",
-              "ViewState": "AgIAALsAAAAAAAAAAAAswNwAAAAQAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-24T20:00:59.609Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 14,
-              "Title": "ControladorPagoPuntoVenta.cs",
-              "DocumentMoniker": "C:\\Sinfonia 1.9.7 Ban-Santander\\WindowsForms\\PuntoDeVenta\\ControladorPagoPuntoVenta.cs",
-              "RelativeDocumentMoniker": "WindowsForms\\PuntoDeVenta\\ControladorPagoPuntoVenta.cs",
-              "ToolTip": "C:\\Sinfonia 1.9.7 Ban-Santander\\WindowsForms\\PuntoDeVenta\\ControladorPagoPuntoVenta.cs",
-              "RelativeToolTip": "WindowsForms\\PuntoDeVenta\\ControladorPagoPuntoVenta.cs",
-              "ViewState": "AgIAAO0AAAAAAAAAAAAAAPwAAAAZAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-03T17:14:47.93Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 15,
-              "Title": "ControladorImprimirVenta.cs",
-              "DocumentMoniker": "C:\\Sinfonia 1.9.7 Ban-Santander\\WindowsForms\\PuntoDeVenta\\ControladorImprimirVenta.cs",
-              "RelativeDocumentMoniker": "WindowsForms\\PuntoDeVenta\\ControladorImprimirVenta.cs",
-              "ToolTip": "C:\\Sinfonia 1.9.7 Ban-Santander\\WindowsForms\\PuntoDeVenta\\ControladorImprimirVenta.cs",
-              "RelativeToolTip": "WindowsForms\\PuntoDeVenta\\ControladorImprimirVenta.cs",
-              "ViewState": "AgIAAMEBAAAAAAAAAAAswNcBAAAcAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-07T17:57:14.892Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 20,
+              "DocumentIndex": 27,
               "Title": "GenerarPDF.cs",
-              "DocumentMoniker": "C:\\Sinfonia 1.9.7 Ban-Santander\\GenerarFacturaPDF\\GenerarPDF.cs",
+              "DocumentMoniker": "C:\\Source\\Sinfonia\\GenerarFacturaPDF\\GenerarPDF.cs",
               "RelativeDocumentMoniker": "GenerarFacturaPDF\\GenerarPDF.cs",
-              "ToolTip": "C:\\Sinfonia 1.9.7 Ban-Santander\\GenerarFacturaPDF\\GenerarPDF.cs",
+              "ToolTip": "C:\\Source\\Sinfonia\\GenerarFacturaPDF\\GenerarPDF.cs",
               "RelativeToolTip": "GenerarFacturaPDF\\GenerarPDF.cs",
               "ViewState": "AgIAAG8AAAAAAAAAAAAAAHsAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -517,11 +611,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 24,
+              "DocumentIndex": 30,
               "Title": "WFMovimientoAlmacen.cs",
-              "DocumentMoniker": "C:\\Sinfonia 1.9.7 Ban-Santander\\WindowsForms\\MovimientosAlmacen\\WFMovimientoAlmacen.cs",
+              "DocumentMoniker": "C:\\Source\\Sinfonia\\WindowsForms\\MovimientosAlmacen\\WFMovimientoAlmacen.cs",
               "RelativeDocumentMoniker": "WindowsForms\\MovimientosAlmacen\\WFMovimientoAlmacen.cs",
-              "ToolTip": "C:\\Sinfonia 1.9.7 Ban-Santander\\WindowsForms\\MovimientosAlmacen\\WFMovimientoAlmacen.cs",
+              "ToolTip": "C:\\Source\\Sinfonia\\WindowsForms\\MovimientosAlmacen\\WFMovimientoAlmacen.cs",
               "RelativeToolTip": "WindowsForms\\MovimientosAlmacen\\WFMovimientoAlmacen.cs",
               "ViewState": "AgIAAAkBAAAAAAAAAAAswDQBAAAQAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -530,11 +624,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 19,
+              "DocumentIndex": 26,
               "Title": "FacturarVenta4.cs",
-              "DocumentMoniker": "C:\\Sinfonia 1.9.7 Ban-Santander\\Facturacion\\FacturarVenta4.cs",
+              "DocumentMoniker": "C:\\Source\\Sinfonia\\Facturacion\\FacturarVenta4.cs",
               "RelativeDocumentMoniker": "Facturacion\\FacturarVenta4.cs",
-              "ToolTip": "C:\\Sinfonia 1.9.7 Ban-Santander\\Facturacion\\FacturarVenta4.cs",
+              "ToolTip": "C:\\Source\\Sinfonia\\Facturacion\\FacturarVenta4.cs",
               "RelativeToolTip": "Facturacion\\FacturarVenta4.cs",
               "ViewState": "AgIAAFYFAAAAAAAAAAAiwF0FAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -543,11 +637,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 25,
+              "DocumentIndex": 31,
               "Title": "ControladorEncabezado.cs",
-              "DocumentMoniker": "C:\\Sinfonia 1.9.7 Ban-Santander\\WindowsForms\\MovimientosAlmacen\\ControladorEncabezado.cs",
+              "DocumentMoniker": "C:\\Source\\Sinfonia\\WindowsForms\\MovimientosAlmacen\\ControladorEncabezado.cs",
               "RelativeDocumentMoniker": "WindowsForms\\MovimientosAlmacen\\ControladorEncabezado.cs",
-              "ToolTip": "C:\\Sinfonia 1.9.7 Ban-Santander\\WindowsForms\\MovimientosAlmacen\\ControladorEncabezado.cs",
+              "ToolTip": "C:\\Source\\Sinfonia\\WindowsForms\\MovimientosAlmacen\\ControladorEncabezado.cs",
               "RelativeToolTip": "WindowsForms\\MovimientosAlmacen\\ControladorEncabezado.cs",
               "ViewState": "AgIAAK8BAAAAAAAAAAAswMgBAAAgAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -556,11 +650,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 26,
+              "DocumentIndex": 32,
               "Title": "WFArticulos.cs",
-              "DocumentMoniker": "C:\\Sinfonia 1.9.7 Ban-Santander\\WindowsForms\\Articulo\\WFArticulos.cs",
+              "DocumentMoniker": "C:\\Source\\Sinfonia\\WindowsForms\\Articulo\\WFArticulos.cs",
               "RelativeDocumentMoniker": "WindowsForms\\Articulo\\WFArticulos.cs",
-              "ToolTip": "C:\\Sinfonia 1.9.7 Ban-Santander\\WindowsForms\\Articulo\\WFArticulos.cs",
+              "ToolTip": "C:\\Source\\Sinfonia\\WindowsForms\\Articulo\\WFArticulos.cs",
               "RelativeToolTip": "WindowsForms\\Articulo\\WFArticulos.cs",
               "ViewState": "AgIAAIICAAAAAAAAAAAswJgCAAAQAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -569,11 +663,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 21,
+              "DocumentIndex": 28,
               "Title": "WfServiciosDisponibles.cs",
-              "DocumentMoniker": "C:\\Sinfonia 1.9.7 Ban-Santander\\WindowsForms\\PagoServicios\\WfServiciosDisponibles.cs",
+              "DocumentMoniker": "C:\\Source\\Sinfonia\\WindowsForms\\PagoServicios\\WfServiciosDisponibles.cs",
               "RelativeDocumentMoniker": "WindowsForms\\PagoServicios\\WfServiciosDisponibles.cs",
-              "ToolTip": "C:\\Sinfonia 1.9.7 Ban-Santander\\WindowsForms\\PagoServicios\\WfServiciosDisponibles.cs",
+              "ToolTip": "C:\\Source\\Sinfonia\\WindowsForms\\PagoServicios\\WfServiciosDisponibles.cs",
               "RelativeToolTip": "WindowsForms\\PagoServicios\\WfServiciosDisponibles.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAFcAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -581,22 +675,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 22,
-              "Title": "WfServiciosDisponibles.cs [Dise\u00F1o]",
-              "DocumentMoniker": "C:\\Sinfonia 1.9.7 Ban-Santander\\WindowsForms\\PagoServicios\\WfServiciosDisponibles.cs",
-              "RelativeDocumentMoniker": "WindowsForms\\PagoServicios\\WfServiciosDisponibles.cs",
-              "ToolTip": "C:\\Sinfonia 1.9.7 Ban-Santander\\WindowsForms\\PagoServicios\\WfServiciosDisponibles.cs [Dise\u00F1o]",
-              "RelativeToolTip": "WindowsForms\\PagoServicios\\WfServiciosDisponibles.cs [Dise\u00F1o]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-03T17:33:17.662Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 27,
+              "DocumentIndex": 33,
               "Title": "WFDatosBanamex.cs",
-              "DocumentMoniker": "C:\\Sinfonia 1.9.7 Ban-Santander\\WindowsForms\\Catalogo\\WFDatosBanamex.cs",
+              "DocumentMoniker": "C:\\Source\\Sinfonia\\WindowsForms\\Catalogo\\WFDatosBanamex.cs",
               "RelativeDocumentMoniker": "WindowsForms\\Catalogo\\WFDatosBanamex.cs",
-              "ToolTip": "C:\\Sinfonia 1.9.7 Ban-Santander\\WindowsForms\\Catalogo\\WFDatosBanamex.cs",
+              "ToolTip": "C:\\Source\\Sinfonia\\WindowsForms\\Catalogo\\WFDatosBanamex.cs",
               "RelativeToolTip": "WindowsForms\\Catalogo\\WFDatosBanamex.cs",
               "ViewState": "AgIAABUAAAAAAAAAAAAswCsAAAAIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -605,11 +688,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 23,
+              "DocumentIndex": 29,
               "Title": "WFPagoDeServicios.cs [Dise\u00F1o]",
-              "DocumentMoniker": "C:\\Sinfonia 1.9.7 Ban-Santander\\WindowsForms\\PagoServicios\\WFPagoDeServicios.cs",
+              "DocumentMoniker": "C:\\Source\\Sinfonia\\WindowsForms\\PagoServicios\\WFPagoDeServicios.cs",
               "RelativeDocumentMoniker": "WindowsForms\\PagoServicios\\WFPagoDeServicios.cs",
-              "ToolTip": "C:\\Sinfonia 1.9.7 Ban-Santander\\WindowsForms\\PagoServicios\\WFPagoDeServicios.cs [Dise\u00F1o]",
+              "ToolTip": "C:\\Source\\Sinfonia\\WindowsForms\\PagoServicios\\WFPagoDeServicios.cs [Dise\u00F1o]",
               "RelativeToolTip": "WindowsForms\\PagoServicios\\WFPagoDeServicios.cs [Dise\u00F1o]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-09-24T19:58:43.781Z",
@@ -617,11 +700,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 33,
+              "DocumentIndex": 39,
               "Title": "Transferencias.cs",
-              "DocumentMoniker": "C:\\Sinfonia 1.9.7 Ban-Santander\\WindowsForms\\Impresiones\\Transferencias.cs",
+              "DocumentMoniker": "C:\\Source\\Sinfonia\\WindowsForms\\Impresiones\\Transferencias.cs",
               "RelativeDocumentMoniker": "WindowsForms\\Impresiones\\Transferencias.cs",
-              "ToolTip": "C:\\Sinfonia 1.9.7 Ban-Santander\\WindowsForms\\Impresiones\\Transferencias.cs",
+              "ToolTip": "C:\\Source\\Sinfonia\\WindowsForms\\Impresiones\\Transferencias.cs",
               "RelativeToolTip": "WindowsForms\\Impresiones\\Transferencias.cs",
               "ViewState": "AgIAACwAAAAAAAAAAAAswEIAAAAIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -630,11 +713,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 28,
+              "DocumentIndex": 34,
               "Title": "ControladorPromociones - Copia.cs",
-              "DocumentMoniker": "C:\\Sinfonia 1.9.7 Ban-Santander\\WindowsForms\\PuntoDeVenta\\ControladorPromociones - Copia.cs",
+              "DocumentMoniker": "C:\\Source\\Sinfonia\\WindowsForms\\PuntoDeVenta\\ControladorPromociones - Copia.cs",
               "RelativeDocumentMoniker": "WindowsForms\\PuntoDeVenta\\ControladorPromociones - Copia.cs",
-              "ToolTip": "C:\\Sinfonia 1.9.7 Ban-Santander\\WindowsForms\\PuntoDeVenta\\ControladorPromociones - Copia.cs",
+              "ToolTip": "C:\\Source\\Sinfonia\\WindowsForms\\PuntoDeVenta\\ControladorPromociones - Copia.cs",
               "RelativeToolTip": "WindowsForms\\PuntoDeVenta\\ControladorPromociones - Copia.cs",
               "ViewState": "AgIAAO8EAAAAAAAAAAAowAQFAAAIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -643,11 +726,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 32,
+              "DocumentIndex": 38,
               "Title": "Mantenimiento.cs",
-              "DocumentMoniker": "C:\\Sinfonia 1.9.7 Ban-Santander\\WindowsForms\\Catalogo\\Mantenimiento.cs",
+              "DocumentMoniker": "C:\\Source\\Sinfonia\\WindowsForms\\Catalogo\\Mantenimiento.cs",
               "RelativeDocumentMoniker": "WindowsForms\\Catalogo\\Mantenimiento.cs",
-              "ToolTip": "C:\\Sinfonia 1.9.7 Ban-Santander\\WindowsForms\\Catalogo\\Mantenimiento.cs",
+              "ToolTip": "C:\\Source\\Sinfonia\\WindowsForms\\Catalogo\\Mantenimiento.cs",
               "RelativeToolTip": "WindowsForms\\Catalogo\\Mantenimiento.cs",
               "ViewState": "AgIAAC4AAAAAAAAAAAAswEQAAAAMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -656,11 +739,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 31,
+              "DocumentIndex": 37,
               "Title": "WFRecargasNuevo.cs",
-              "DocumentMoniker": "C:\\Sinfonia 1.9.7 Ban-Santander\\WindowsForms\\Recargas\\WFRecargasNuevo.cs",
+              "DocumentMoniker": "C:\\Source\\Sinfonia\\WindowsForms\\Recargas\\WFRecargasNuevo.cs",
               "RelativeDocumentMoniker": "WindowsForms\\Recargas\\WFRecargasNuevo.cs",
-              "ToolTip": "C:\\Sinfonia 1.9.7 Ban-Santander\\WindowsForms\\Recargas\\WFRecargasNuevo.cs",
+              "ToolTip": "C:\\Source\\Sinfonia\\WindowsForms\\Recargas\\WFRecargasNuevo.cs",
               "RelativeToolTip": "WindowsForms\\Recargas\\WFRecargasNuevo.cs",
               "ViewState": "AgIAACECAAAAAAAAAAAgwDQCAAAIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -669,11 +752,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 29,
+              "DocumentIndex": 35,
               "Title": "ControladorDetalle.cs",
-              "DocumentMoniker": "C:\\Sinfonia 1.9.7 Ban-Santander\\WindowsForms\\MovimientosAlmacen\\ControladorDetalle.cs",
+              "DocumentMoniker": "C:\\Source\\Sinfonia\\WindowsForms\\MovimientosAlmacen\\ControladorDetalle.cs",
               "RelativeDocumentMoniker": "WindowsForms\\MovimientosAlmacen\\ControladorDetalle.cs",
-              "ToolTip": "C:\\Sinfonia 1.9.7 Ban-Santander\\WindowsForms\\MovimientosAlmacen\\ControladorDetalle.cs",
+              "ToolTip": "C:\\Source\\Sinfonia\\WindowsForms\\MovimientosAlmacen\\ControladorDetalle.cs",
               "RelativeToolTip": "WindowsForms\\MovimientosAlmacen\\ControladorDetalle.cs",
               "ViewState": "AgIAABMFAAAAAAAAAAAswCkFAAAcAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -682,11 +765,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 30,
+              "DocumentIndex": 36,
               "Title": "ServicioRecargas.cs",
-              "DocumentMoniker": "C:\\Sinfonia 1.9.7 Ban-Santander\\WindowsForms\\Recargas\\ServicioRecargas.cs",
+              "DocumentMoniker": "C:\\Source\\Sinfonia\\WindowsForms\\Recargas\\ServicioRecargas.cs",
               "RelativeDocumentMoniker": "WindowsForms\\Recargas\\ServicioRecargas.cs",
-              "ToolTip": "C:\\Sinfonia 1.9.7 Ban-Santander\\WindowsForms\\Recargas\\ServicioRecargas.cs",
+              "ToolTip": "C:\\Source\\Sinfonia\\WindowsForms\\Recargas\\ServicioRecargas.cs",
               "RelativeToolTip": "WindowsForms\\Recargas\\ServicioRecargas.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -695,11 +778,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 35,
+              "DocumentIndex": 41,
               "Title": "RNPuntoDeVenta.cs",
-              "DocumentMoniker": "C:\\Sinfonia 1.9.7 Ban-Santander\\Negocio\\PuntoDeVenta\\RNPuntoDeVenta.cs",
+              "DocumentMoniker": "C:\\Source\\Sinfonia\\Negocio\\PuntoDeVenta\\RNPuntoDeVenta.cs",
               "RelativeDocumentMoniker": "Negocio\\PuntoDeVenta\\RNPuntoDeVenta.cs",
-              "ToolTip": "C:\\Sinfonia 1.9.7 Ban-Santander\\Negocio\\PuntoDeVenta\\RNPuntoDeVenta.cs",
+              "ToolTip": "C:\\Source\\Sinfonia\\Negocio\\PuntoDeVenta\\RNPuntoDeVenta.cs",
               "RelativeToolTip": "Negocio\\PuntoDeVenta\\RNPuntoDeVenta.cs",
               "ViewState": "AgIAAJMAAAAAAAAAAAAswKkAAAAMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -707,11 +790,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 34,
+              "DocumentIndex": 40,
               "Title": "WFPreselector.cs",
-              "DocumentMoniker": "C:\\Sinfonia 1.9.7 Ban-Santander\\WindowsForms\\Preselector\\WFPreselector.cs",
+              "DocumentMoniker": "C:\\Source\\Sinfonia\\WindowsForms\\Preselector\\WFPreselector.cs",
               "RelativeDocumentMoniker": "WindowsForms\\Preselector\\WFPreselector.cs",
-              "ToolTip": "C:\\Sinfonia 1.9.7 Ban-Santander\\WindowsForms\\Preselector\\WFPreselector.cs",
+              "ToolTip": "C:\\Source\\Sinfonia\\WindowsForms\\Preselector\\WFPreselector.cs",
               "RelativeToolTip": "WindowsForms\\Preselector\\WFPreselector.cs",
               "ViewState": "AgIAAMoBAAAAAAAAAAAowN8BAAAIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -720,11 +803,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 36,
+              "DocumentIndex": 42,
               "Title": "ControladorPreciosPuntoVenta.cs",
-              "DocumentMoniker": "C:\\Sinfonia 1.9.7 Ban-Santander\\WindowsForms\\PuntoDeVenta\\ControladorPreciosPuntoVenta.cs",
+              "DocumentMoniker": "C:\\Source\\Sinfonia\\WindowsForms\\PuntoDeVenta\\ControladorPreciosPuntoVenta.cs",
               "RelativeDocumentMoniker": "WindowsForms\\PuntoDeVenta\\ControladorPreciosPuntoVenta.cs",
-              "ToolTip": "C:\\Sinfonia 1.9.7 Ban-Santander\\WindowsForms\\PuntoDeVenta\\ControladorPreciosPuntoVenta.cs",
+              "ToolTip": "C:\\Source\\Sinfonia\\WindowsForms\\PuntoDeVenta\\ControladorPreciosPuntoVenta.cs",
               "RelativeToolTip": "WindowsForms\\PuntoDeVenta\\ControladorPreciosPuntoVenta.cs",
               "ViewState": "AgIAACcAAAAAAAAAAAAswD0AAAAMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -732,35 +815,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 37,
-              "Title": "infoPagoServicios.cs",
-              "DocumentMoniker": "C:\\Sinfonia 1.9.7 Ban-Santander\\Core\\Modelos\\infoPagoServicios.cs",
-              "RelativeDocumentMoniker": "Core\\Modelos\\infoPagoServicios.cs",
-              "ToolTip": "C:\\Sinfonia 1.9.7 Ban-Santander\\Core\\Modelos\\infoPagoServicios.cs",
-              "RelativeToolTip": "Core\\Modelos\\infoPagoServicios.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAcAAAARAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-25T23:51:48.849Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 38,
-              "Title": "WFMenu.cs [Dise\u00F1o]",
-              "DocumentMoniker": "C:\\Sinfonia 1.9.7 Ban-Santander\\WindowsForms\\Catalogo\\WFMenu.cs",
-              "RelativeDocumentMoniker": "WindowsForms\\Catalogo\\WFMenu.cs",
-              "ToolTip": "C:\\Sinfonia 1.9.7 Ban-Santander\\WindowsForms\\Catalogo\\WFMenu.cs [Dise\u00F1o]",
-              "RelativeToolTip": "WindowsForms\\Catalogo\\WFMenu.cs [Dise\u00F1o]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-01T19:06:17.487Z",
-              "EditorCaption": " [Dise\u00F1o]"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 40,
+              "DocumentIndex": 44,
               "Title": "infoPagoServicio.cs",
-              "DocumentMoniker": "C:\\Sinfonia 1.9.7 Ban-Santander\\WindowsForms\\PagoServicios\\infoPagoServicio.cs",
+              "DocumentMoniker": "C:\\Source\\Sinfonia\\WindowsForms\\PagoServicios\\infoPagoServicio.cs",
               "RelativeDocumentMoniker": "WindowsForms\\PagoServicios\\infoPagoServicio.cs",
-              "ToolTip": "C:\\Sinfonia 1.9.7 Ban-Santander\\WindowsForms\\PagoServicios\\infoPagoServicio.cs",
+              "ToolTip": "C:\\Source\\Sinfonia\\WindowsForms\\PagoServicios\\infoPagoServicio.cs",
               "RelativeToolTip": "WindowsForms\\PagoServicios\\infoPagoServicio.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAEAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -768,11 +827,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 41,
+              "DocumentIndex": 45,
               "Title": "ServicioPago.cs",
-              "DocumentMoniker": "C:\\Sinfonia 1.9.7 Ban-Santander\\Core\\Modelos\\ServicioPago.cs",
+              "DocumentMoniker": "C:\\Source\\Sinfonia\\Core\\Modelos\\ServicioPago.cs",
               "RelativeDocumentMoniker": "Core\\Modelos\\ServicioPago.cs",
-              "ToolTip": "C:\\Sinfonia 1.9.7 Ban-Santander\\Core\\Modelos\\ServicioPago.cs",
+              "ToolTip": "C:\\Source\\Sinfonia\\Core\\Modelos\\ServicioPago.cs",
               "RelativeToolTip": "Core\\Modelos\\ServicioPago.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAARAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -780,11 +839,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 39,
+              "DocumentIndex": 43,
               "Title": "ArticuloPuntoVenta.cs",
-              "DocumentMoniker": "C:\\Sinfonia 1.9.7 Ban-Santander\\Core\\Modelos\\ArticuloPuntoVenta.cs",
+              "DocumentMoniker": "C:\\Source\\Sinfonia\\Core\\Modelos\\ArticuloPuntoVenta.cs",
               "RelativeDocumentMoniker": "Core\\Modelos\\ArticuloPuntoVenta.cs",
-              "ToolTip": "C:\\Sinfonia 1.9.7 Ban-Santander\\Core\\Modelos\\ArticuloPuntoVenta.cs",
+              "ToolTip": "C:\\Source\\Sinfonia\\Core\\Modelos\\ArticuloPuntoVenta.cs",
               "RelativeToolTip": "Core\\Modelos\\ArticuloPuntoVenta.cs",
               "ViewState": "AgIAAKkAAAAAAAAAAAAowL8AAAAIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -792,11 +851,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 42,
+              "DocumentIndex": 46,
               "Title": "WFRecargasNuevo.cs [Dise\u00F1o]",
-              "DocumentMoniker": "C:\\Sinfonia 1.9.7 Ban-Santander\\WindowsForms\\Recargas\\WFRecargasNuevo.cs",
+              "DocumentMoniker": "C:\\Source\\Sinfonia\\WindowsForms\\Recargas\\WFRecargasNuevo.cs",
               "RelativeDocumentMoniker": "WindowsForms\\Recargas\\WFRecargasNuevo.cs",
-              "ToolTip": "C:\\Sinfonia 1.9.7 Ban-Santander\\WindowsForms\\Recargas\\WFRecargasNuevo.cs [Dise\u00F1o]",
+              "ToolTip": "C:\\Source\\Sinfonia\\WindowsForms\\Recargas\\WFRecargasNuevo.cs [Dise\u00F1o]",
               "RelativeToolTip": "WindowsForms\\Recargas\\WFRecargasNuevo.cs [Dise\u00F1o]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-09-24T19:48:39.265Z",
@@ -804,22 +863,22 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 44,
+              "DocumentIndex": 48,
               "Title": "WFVisorImagen.cs [Dise\u00F1o]",
-              "DocumentMoniker": "C:\\Sinfonia 1.9.7 Ban-Santander\\WindowsForms\\PagoServicios\\WFVisorImagen.cs",
+              "DocumentMoniker": "C:\\Source\\Sinfonia\\WindowsForms\\PagoServicios\\WFVisorImagen.cs",
               "RelativeDocumentMoniker": "WindowsForms\\PagoServicios\\WFVisorImagen.cs",
               "ToolTip": "C:\\Sinfonia 1.9.7 Ban-Santander\\WindowsForms\\PagoServicios\\WFVisorImagen.cs [Dise\u00F1o]",
-              "RelativeToolTip": "WindowsForms\\PagoServicios\\WFVisorImagen.cs [Dise\u00F1o]",
+              "RelativeToolTip": "..\\..\\Sinfonia 1.9.7 Ban-Santander\\WindowsForms\\PagoServicios\\WFVisorImagen.cs [Dise\u00F1o]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-09-24T22:18:15.711Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 43,
+              "DocumentIndex": 47,
               "Title": "WFVisorImagen.cs",
-              "DocumentMoniker": "C:\\Sinfonia 1.9.7 Ban-Santander\\WindowsForms\\PagoServicios\\WFVisorImagen.cs",
+              "DocumentMoniker": "C:\\Source\\Sinfonia\\WindowsForms\\PagoServicios\\WFVisorImagen.cs",
               "RelativeDocumentMoniker": "WindowsForms\\PagoServicios\\WFVisorImagen.cs",
-              "ToolTip": "C:\\Sinfonia 1.9.7 Ban-Santander\\WindowsForms\\PagoServicios\\WFVisorImagen.cs",
+              "ToolTip": "C:\\Source\\Sinfonia\\WindowsForms\\PagoServicios\\WFVisorImagen.cs",
               "RelativeToolTip": "WindowsForms\\PagoServicios\\WFVisorImagen.cs",
               "ViewState": "AgIAAAgAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -827,11 +886,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 45,
+              "DocumentIndex": 49,
               "Title": "ProductosPagoServicio.cs",
-              "DocumentMoniker": "C:\\Sinfonia 1.9.7 Ban-Santander\\WindowsForms\\PagoServicios\\ProductosPagoServicio.cs",
+              "DocumentMoniker": "C:\\Source\\Sinfonia\\WindowsForms\\PagoServicios\\ProductosPagoServicio.cs",
               "RelativeDocumentMoniker": "WindowsForms\\PagoServicios\\ProductosPagoServicio.cs",
-              "ToolTip": "C:\\Sinfonia 1.9.7 Ban-Santander\\WindowsForms\\PagoServicios\\ProductosPagoServicio.cs",
+              "ToolTip": "C:\\Source\\Sinfonia\\WindowsForms\\PagoServicios\\ProductosPagoServicio.cs",
               "RelativeToolTip": "WindowsForms\\PagoServicios\\ProductosPagoServicio.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAdAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -839,11 +898,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 46,
+              "DocumentIndex": 50,
               "Title": "DAOVenta.cs",
-              "DocumentMoniker": "C:\\Sinfonia 1.9.7 Ban-Santander\\Repositorio\\PuntoDeVenta\\DAOVenta.cs",
+              "DocumentMoniker": "C:\\Source\\Sinfonia\\Repositorio\\PuntoDeVenta\\DAOVenta.cs",
               "RelativeDocumentMoniker": "Repositorio\\PuntoDeVenta\\DAOVenta.cs",
-              "ToolTip": "C:\\Sinfonia 1.9.7 Ban-Santander\\Repositorio\\PuntoDeVenta\\DAOVenta.cs",
+              "ToolTip": "C:\\Source\\Sinfonia\\Repositorio\\PuntoDeVenta\\DAOVenta.cs",
               "RelativeToolTip": "Repositorio\\PuntoDeVenta\\DAOVenta.cs",
               "ViewState": "AgIAAEkBAAAAAAAAAAAwwGwBAAAUAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -852,24 +911,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 47,
-              "Title": "WFMenu.Designer.cs",
-              "DocumentMoniker": "C:\\Sinfonia 1.9.7 Ban-Santander\\WindowsForms\\Catalogo\\WFMenu.Designer.cs",
-              "RelativeDocumentMoniker": "WindowsForms\\Catalogo\\WFMenu.Designer.cs",
-              "ToolTip": "C:\\Sinfonia 1.9.7 Ban-Santander\\WindowsForms\\Catalogo\\WFMenu.Designer.cs",
-              "RelativeToolTip": "WindowsForms\\Catalogo\\WFMenu.Designer.cs",
-              "ViewState": "AgIAAHYFAAAAAAAAAAAuwI4FAAAnAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-07-21T18:29:10.405Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 49,
+              "DocumentIndex": 52,
               "Title": "DAOMovimientosAlmacenEncabezado.cs",
-              "DocumentMoniker": "C:\\Sinfonia 1.9.7 Ban-Santander\\Repositorio\\MovimientosAlmacen\\DAOMovimientosAlmacenEncabezado.cs",
+              "DocumentMoniker": "C:\\Source\\Sinfonia\\Repositorio\\MovimientosAlmacen\\DAOMovimientosAlmacenEncabezado.cs",
               "RelativeDocumentMoniker": "Repositorio\\MovimientosAlmacen\\DAOMovimientosAlmacenEncabezado.cs",
-              "ToolTip": "C:\\Sinfonia 1.9.7 Ban-Santander\\Repositorio\\MovimientosAlmacen\\DAOMovimientosAlmacenEncabezado.cs",
+              "ToolTip": "C:\\Source\\Sinfonia\\Repositorio\\MovimientosAlmacen\\DAOMovimientosAlmacenEncabezado.cs",
               "RelativeToolTip": "Repositorio\\MovimientosAlmacen\\DAOMovimientosAlmacenEncabezado.cs",
               "ViewState": "AgIAAMABAAAAAAAAAAAswNYBAAAcAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -878,11 +924,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 48,
+              "DocumentIndex": 51,
               "Title": "CodigoRespuesta.cs",
-              "DocumentMoniker": "C:\\Sinfonia 1.9.7 Ban-Santander\\Core\\Modelos\\CodigoRespuesta.cs",
+              "DocumentMoniker": "C:\\Source\\Sinfonia\\Core\\Modelos\\CodigoRespuesta.cs",
               "RelativeDocumentMoniker": "Core\\Modelos\\CodigoRespuesta.cs",
-              "ToolTip": "C:\\Sinfonia 1.9.7 Ban-Santander\\Core\\Modelos\\CodigoRespuesta.cs",
+              "ToolTip": "C:\\Source\\Sinfonia\\Core\\Modelos\\CodigoRespuesta.cs",
               "RelativeToolTip": "Core\\Modelos\\CodigoRespuesta.cs",
               "ViewState": "AgIAAEEAAAAAAAAAAAAAAE8AAAAIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -890,11 +936,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 51,
+              "DocumentIndex": 54,
               "Title": "GenerarPDF.cs",
-              "DocumentMoniker": "C:\\Sinfonia 1.9.7 Ban-Santander\\GeneradorFormatos\\MovimientosAlmacen\\GenerarPDF.cs",
+              "DocumentMoniker": "C:\\Source\\Sinfonia\\GeneradorFormatos\\MovimientosAlmacen\\GenerarPDF.cs",
               "RelativeDocumentMoniker": "GeneradorFormatos\\MovimientosAlmacen\\GenerarPDF.cs",
-              "ToolTip": "C:\\Sinfonia 1.9.7 Ban-Santander\\GeneradorFormatos\\MovimientosAlmacen\\GenerarPDF.cs",
+              "ToolTip": "C:\\Source\\Sinfonia\\GeneradorFormatos\\MovimientosAlmacen\\GenerarPDF.cs",
               "RelativeToolTip": "GeneradorFormatos\\MovimientosAlmacen\\GenerarPDF.cs",
               "ViewState": "AgIAAKMAAAAAAAAAAAAowLgAAAAIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -903,11 +949,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 50,
+              "DocumentIndex": 53,
               "Title": "PlantillaVentaNuevo.cs",
-              "DocumentMoniker": "C:\\Sinfonia 1.9.7 Ban-Santander\\GeneradorFormatos\\MovimientosAlmacen\\PlantillaVentaNuevo.cs",
+              "DocumentMoniker": "C:\\Source\\Sinfonia\\GeneradorFormatos\\MovimientosAlmacen\\PlantillaVentaNuevo.cs",
               "RelativeDocumentMoniker": "GeneradorFormatos\\MovimientosAlmacen\\PlantillaVentaNuevo.cs",
-              "ToolTip": "C:\\Sinfonia 1.9.7 Ban-Santander\\GeneradorFormatos\\MovimientosAlmacen\\PlantillaVentaNuevo.cs",
+              "ToolTip": "C:\\Source\\Sinfonia\\GeneradorFormatos\\MovimientosAlmacen\\PlantillaVentaNuevo.cs",
               "RelativeToolTip": "GeneradorFormatos\\MovimientosAlmacen\\PlantillaVentaNuevo.cs",
               "ViewState": "AgIAAEwEAAAAAAAAAAAswGIEAAAUAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -916,11 +962,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 52,
+              "DocumentIndex": 55,
               "Title": "PlantillaVenta Original.cs",
-              "DocumentMoniker": "C:\\Sinfonia 1.9.7 Ban-Santander\\GeneradorFormatos\\MovimientosAlmacen\\PlantillaVenta Original.cs",
+              "DocumentMoniker": "C:\\Source\\Sinfonia\\GeneradorFormatos\\MovimientosAlmacen\\PlantillaVenta Original.cs",
               "RelativeDocumentMoniker": "GeneradorFormatos\\MovimientosAlmacen\\PlantillaVenta Original.cs",
-              "ToolTip": "C:\\Sinfonia 1.9.7 Ban-Santander\\GeneradorFormatos\\MovimientosAlmacen\\PlantillaVenta Original.cs",
+              "ToolTip": "C:\\Source\\Sinfonia\\GeneradorFormatos\\MovimientosAlmacen\\PlantillaVenta Original.cs",
               "RelativeToolTip": "GeneradorFormatos\\MovimientosAlmacen\\PlantillaVenta Original.cs",
               "ViewState": "AgIAAMgGAAAAAAAAAAAAAOEGAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -928,11 +974,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 53,
+              "DocumentIndex": 56,
               "Title": "DAOMovimientoAlmacenDetalle.cs",
-              "DocumentMoniker": "C:\\Sinfonia 1.9.7 Ban-Santander\\Repositorio\\MovimientosAlmacen\\DAOMovimientoAlmacenDetalle.cs",
+              "DocumentMoniker": "C:\\Source\\Sinfonia\\Repositorio\\MovimientosAlmacen\\DAOMovimientoAlmacenDetalle.cs",
               "RelativeDocumentMoniker": "Repositorio\\MovimientosAlmacen\\DAOMovimientoAlmacenDetalle.cs",
-              "ToolTip": "C:\\Sinfonia 1.9.7 Ban-Santander\\Repositorio\\MovimientosAlmacen\\DAOMovimientoAlmacenDetalle.cs",
+              "ToolTip": "C:\\Source\\Sinfonia\\Repositorio\\MovimientosAlmacen\\DAOMovimientoAlmacenDetalle.cs",
               "RelativeToolTip": "Repositorio\\MovimientosAlmacen\\DAOMovimientoAlmacenDetalle.cs",
               "ViewState": "AgIAACEBAAAAAAAAAAAYwD4BAAAIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -941,11 +987,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 55,
+              "DocumentIndex": 58,
               "Title": "SustituirFactura.cs",
-              "DocumentMoniker": "C:\\Sinfonia 1.9.7 Ban-Santander\\Facturacion\\SustituirFactura.cs",
+              "DocumentMoniker": "C:\\Source\\Sinfonia\\Facturacion\\SustituirFactura.cs",
               "RelativeDocumentMoniker": "Facturacion\\SustituirFactura.cs",
-              "ToolTip": "C:\\Sinfonia 1.9.7 Ban-Santander\\Facturacion\\SustituirFactura.cs",
+              "ToolTip": "C:\\Source\\Sinfonia\\Facturacion\\SustituirFactura.cs",
               "RelativeToolTip": "Facturacion\\SustituirFactura.cs",
               "ViewState": "AgIAABcEAAAAAAAAAAAYwDAEAAAuAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -954,11 +1000,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 54,
+              "DocumentIndex": 57,
               "Title": "ReporteFacturas.cs",
-              "DocumentMoniker": "C:\\Sinfonia 1.9.7 Ban-Santander\\Facturacion\\ReporteFacturas.cs",
+              "DocumentMoniker": "C:\\Source\\Sinfonia\\Facturacion\\ReporteFacturas.cs",
               "RelativeDocumentMoniker": "Facturacion\\ReporteFacturas.cs",
-              "ToolTip": "C:\\Sinfonia 1.9.7 Ban-Santander\\Facturacion\\ReporteFacturas.cs",
+              "ToolTip": "C:\\Source\\Sinfonia\\Facturacion\\ReporteFacturas.cs",
               "RelativeToolTip": "Facturacion\\ReporteFacturas.cs",
               "ViewState": "AgIAAH0CAAAAAAAAAIBJwJ4CAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",

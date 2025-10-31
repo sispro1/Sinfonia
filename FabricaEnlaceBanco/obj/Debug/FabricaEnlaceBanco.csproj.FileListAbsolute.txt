@@ -416,3 +416,26 @@ C:\Sinfonia 1.9.7 Ban-Santander\FabricaEnlaceBanco\obj\Debug\FabricaEnlaceBanco.
 C:\Sinfonia 1.9.7 Ban-Santander\FabricaEnlaceBanco\obj\Debug\FabricaEnlaceBanco.dll
 C:\Sinfonia 1.9.7 Ban-Santander\FabricaEnlaceBanco\obj\Debug\FabricaEnlaceBanco.pdb
 C:\Sinfonia 1.9.7 Ban-Santander\FabricaEnlaceBanco\obj\Debug\FabricaE.5EEBEDE2.Up2Date
+C:\Source\Sinfonia\FabricaEnlaceBanco\bin\Debug\logSinfonia.config
+C:\Source\Sinfonia\FabricaEnlaceBanco\bin\Debug\FabricaEnlaceBanco.dll.config
+C:\Source\Sinfonia\FabricaEnlaceBanco\bin\Debug\FabricaEnlaceBanco.dll
+C:\Source\Sinfonia\FabricaEnlaceBanco\bin\Debug\FabricaEnlaceBanco.pdb
+C:\Source\Sinfonia\FabricaEnlaceBanco\bin\Debug\Core.dll
+C:\Source\Sinfonia\FabricaEnlaceBanco\bin\Debug\cpIntegracionEMV.dll
+C:\Source\Sinfonia\FabricaEnlaceBanco\bin\Debug\EglobalBBVA.dll
+C:\Source\Sinfonia\FabricaEnlaceBanco\bin\Debug\Repositorio.dll
+C:\Source\Sinfonia\FabricaEnlaceBanco\bin\Debug\DPUruNet.dll
+C:\Source\Sinfonia\FabricaEnlaceBanco\bin\Debug\Bitacora.dll
+C:\Source\Sinfonia\FabricaEnlaceBanco\bin\Debug\log4net.dll
+C:\Source\Sinfonia\FabricaEnlaceBanco\bin\Debug\Core.pdb
+C:\Source\Sinfonia\FabricaEnlaceBanco\bin\Debug\Repositorio.pdb
+C:\Source\Sinfonia\FabricaEnlaceBanco\bin\Debug\Bitacora.pdb
+C:\Source\Sinfonia\FabricaEnlaceBanco\bin\Debug\Bitacora.dll.config
+C:\Source\Sinfonia\FabricaEnlaceBanco\bin\Debug\log4net.xml
+C:\Source\Sinfonia\FabricaEnlaceBanco\obj\Debug\FabricaEnlaceBanco.csproj.AssemblyReference.cache
+C:\Source\Sinfonia\FabricaEnlaceBanco\obj\Debug\FabricaEnlaceBanco.Properties.Resources.resources
+C:\Source\Sinfonia\FabricaEnlaceBanco\obj\Debug\FabricaEnlaceBanco.csproj.GenerateResource.cache
+C:\Source\Sinfonia\FabricaEnlaceBanco\obj\Debug\FabricaEnlaceBanco.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia\FabricaEnlaceBanco\obj\Debug\FabricaE.5EEBEDE2.Up2Date
+C:\Source\Sinfonia\FabricaEnlaceBanco\obj\Debug\FabricaEnlaceBanco.dll
+C:\Source\Sinfonia\FabricaEnlaceBanco\obj\Debug\FabricaEnlaceBanco.pdb

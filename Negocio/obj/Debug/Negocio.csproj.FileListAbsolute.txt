@@ -321,3 +321,21 @@ C:\Sinfonia 1.9.7 Ban-Santander\Negocio\obj\Debug\Negocio.csproj.CoreCompileInpu
 C:\Sinfonia 1.9.7 Ban-Santander\Negocio\obj\Debug\Negocio.dll
 C:\Sinfonia 1.9.7 Ban-Santander\Negocio\obj\Debug\Negocio.pdb
 C:\Sinfonia 1.9.7 Ban-Santander\Negocio\obj\Debug\Negocio.csproj.Up2Date
+C:\Source\Sinfonia\Negocio\bin\Debug\logSinfonia.config
+C:\Source\Sinfonia\Negocio\bin\Debug\Negocio.dll
+C:\Source\Sinfonia\Negocio\bin\Debug\Negocio.pdb
+C:\Source\Sinfonia\Negocio\bin\Debug\Core.dll
+C:\Source\Sinfonia\Negocio\bin\Debug\Repositorio.dll
+C:\Source\Sinfonia\Negocio\bin\Debug\DPUruNet.dll
+C:\Source\Sinfonia\Negocio\bin\Debug\Bitacora.dll
+C:\Source\Sinfonia\Negocio\bin\Debug\log4net.dll
+C:\Source\Sinfonia\Negocio\bin\Debug\Core.pdb
+C:\Source\Sinfonia\Negocio\bin\Debug\Repositorio.pdb
+C:\Source\Sinfonia\Negocio\bin\Debug\Bitacora.pdb
+C:\Source\Sinfonia\Negocio\bin\Debug\Bitacora.dll.config
+C:\Source\Sinfonia\Negocio\bin\Debug\log4net.xml
+C:\Source\Sinfonia\Negocio\obj\Debug\Negocio.csproj.AssemblyReference.cache
+C:\Source\Sinfonia\Negocio\obj\Debug\Negocio.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia\Negocio\obj\Debug\Negocio.csproj.Up2Date
+C:\Source\Sinfonia\Negocio\obj\Debug\Negocio.dll
+C:\Source\Sinfonia\Negocio\obj\Debug\Negocio.pdb

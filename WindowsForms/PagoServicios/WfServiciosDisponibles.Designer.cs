@@ -63,6 +63,7 @@
             // 
             this.btnTelepeajes.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("btnTelepeajes.BackgroundImage")));
             this.btnTelepeajes.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
+            this.btnTelepeajes.Enabled = false;
             this.btnTelepeajes.Location = new System.Drawing.Point(526, 72);
             this.btnTelepeajes.Name = "btnTelepeajes";
             this.btnTelepeajes.Size = new System.Drawing.Size(224, 206);

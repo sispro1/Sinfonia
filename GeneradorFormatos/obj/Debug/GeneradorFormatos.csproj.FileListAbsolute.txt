@@ -395,3 +395,25 @@ C:\Sinfonia 1.9.7 Ban-Santander\GeneradorFormatos\obj\Debug\GeneradorFormatos.cs
 C:\Sinfonia 1.9.7 Ban-Santander\GeneradorFormatos\obj\Debug\GeneradorFormatos.dll
 C:\Sinfonia 1.9.7 Ban-Santander\GeneradorFormatos\obj\Debug\GeneradorFormatos.pdb
 C:\Sinfonia 1.9.7 Ban-Santander\GeneradorFormatos\obj\Debug\Generado.66C80EAB.Up2Date
+C:\Source\Sinfonia\GeneradorFormatos\bin\Debug\logSinfonia.config
+C:\Source\Sinfonia\GeneradorFormatos\bin\Debug\GeneradorFormatos.dll
+C:\Source\Sinfonia\GeneradorFormatos\bin\Debug\GeneradorFormatos.pdb
+C:\Source\Sinfonia\GeneradorFormatos\bin\Debug\Core.dll
+C:\Source\Sinfonia\GeneradorFormatos\bin\Debug\itextsharp.dll
+C:\Source\Sinfonia\GeneradorFormatos\bin\Debug\Repositorio.dll
+C:\Source\Sinfonia\GeneradorFormatos\bin\Debug\System.Net.Http.dll
+C:\Source\Sinfonia\GeneradorFormatos\bin\Debug\DPUruNet.dll
+C:\Source\Sinfonia\GeneradorFormatos\bin\Debug\Bitacora.dll
+C:\Source\Sinfonia\GeneradorFormatos\bin\Debug\log4net.dll
+C:\Source\Sinfonia\GeneradorFormatos\bin\Debug\Core.pdb
+C:\Source\Sinfonia\GeneradorFormatos\bin\Debug\Repositorio.pdb
+C:\Source\Sinfonia\GeneradorFormatos\bin\Debug\itextsharp.xml
+C:\Source\Sinfonia\GeneradorFormatos\bin\Debug\System.Net.Http.xml
+C:\Source\Sinfonia\GeneradorFormatos\bin\Debug\Bitacora.pdb
+C:\Source\Sinfonia\GeneradorFormatos\bin\Debug\Bitacora.dll.config
+C:\Source\Sinfonia\GeneradorFormatos\bin\Debug\log4net.xml
+C:\Source\Sinfonia\GeneradorFormatos\obj\Debug\GeneradorFormatos.csproj.AssemblyReference.cache
+C:\Source\Sinfonia\GeneradorFormatos\obj\Debug\GeneradorFormatos.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia\GeneradorFormatos\obj\Debug\Generado.66C80EAB.Up2Date
+C:\Source\Sinfonia\GeneradorFormatos\obj\Debug\GeneradorFormatos.dll
+C:\Source\Sinfonia\GeneradorFormatos\obj\Debug\GeneradorFormatos.pdb

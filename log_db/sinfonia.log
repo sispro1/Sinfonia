@@ -40941,3 +40941,290 @@ System.Data.SqlTypes.SqlNullValueException: Data is Null. This method or propert
    at System.Data.SqlClient.SqlBuffer.get_Boolean()
    at System.Data.SqlClient.SqlDataReader.GetBoolean(Int32 i)
    at Repositorio.Repositorio.DAOUsuario.validarCambioContrasena(Int32 idUsuario) in C:\Sinfonia 1.9.7 Ban-Santander\Repositorio\Repositorio\DAOUsuario.cs:line 387
+2025-10-13 11:42:35,434 [1] DEBUG Bitacora.Log4Log - Usuario: Inicio de sesion
+System.Data.SqlTypes.SqlNullValueException: Data is Null. This method or property cannot be called on Null values.
+   at System.Data.SqlClient.SqlBuffer.get_Boolean()
+   at System.Data.SqlClient.SqlDataReader.GetBoolean(Int32 i)
+   at Repositorio.Repositorio.DAOUsuario.validarCambioContrasena(Int32 idUsuario) in C:\Sinfonia 1.9.7 Ban-Santander\Repositorio\Repositorio\DAOUsuario.cs:line 387
+2025-10-13 11:46:01,628 [1] DEBUG Bitacora.Log4Log - Usuario: Inicio de sesion
+System.Data.SqlTypes.SqlNullValueException: Data is Null. This method or property cannot be called on Null values.
+   at System.Data.SqlClient.SqlBuffer.get_Boolean()
+   at System.Data.SqlClient.SqlDataReader.GetBoolean(Int32 i)
+   at Repositorio.Repositorio.DAOUsuario.validarCambioContrasena(Int32 idUsuario) in C:\Sinfonia 1.9.7 Ban-Santander\Repositorio\Repositorio\DAOUsuario.cs:line 387
+2025-10-13 11:52:24,653 [1] DEBUG Bitacora.Log4Log - Usuario: Inicio de sesion
+System.Data.SqlTypes.SqlNullValueException: Data is Null. This method or property cannot be called on Null values.
+   at System.Data.SqlClient.SqlBuffer.get_Boolean()
+   at System.Data.SqlClient.SqlDataReader.GetBoolean(Int32 i)
+   at Repositorio.Repositorio.DAOUsuario.validarCambioContrasena(Int32 idUsuario) in C:\Sinfonia 1.9.7 Ban-Santander\Repositorio\Repositorio\DAOUsuario.cs:line 387
+2025-10-13 12:05:05,519 [1] DEBUG Bitacora.Log4Log - Usuario: Inicio de sesion
+System.Data.SqlTypes.SqlNullValueException: Data is Null. This method or property cannot be called on Null values.
+   at System.Data.SqlClient.SqlBuffer.get_Boolean()
+   at System.Data.SqlClient.SqlDataReader.GetBoolean(Int32 i)
+   at Repositorio.Repositorio.DAOUsuario.validarCambioContrasena(Int32 idUsuario) in C:\Sinfonia 1.9.7 Ban-Santander\Repositorio\Repositorio\DAOUsuario.cs:line 387
+2025-10-13 12:15:00,510 [1] DEBUG Bitacora.Log4Log - Usuario: Inicio de sesion
+System.Data.SqlTypes.SqlNullValueException: Data is Null. This method or property cannot be called on Null values.
+   at System.Data.SqlClient.SqlBuffer.get_Boolean()
+   at System.Data.SqlClient.SqlDataReader.GetBoolean(Int32 i)
+   at Repositorio.Repositorio.DAOUsuario.validarCambioContrasena(Int32 idUsuario) in C:\Sinfonia 1.9.7 Ban-Santander\Repositorio\Repositorio\DAOUsuario.cs:line 387
+2025-10-13 12:21:11,199 [1] DEBUG Bitacora.Log4Log - Usuario: Inicio de sesion
+System.Data.SqlTypes.SqlNullValueException: Data is Null. This method or property cannot be called on Null values.
+   at System.Data.SqlClient.SqlBuffer.get_Boolean()
+   at System.Data.SqlClient.SqlDataReader.GetBoolean(Int32 i)
+   at Repositorio.Repositorio.DAOUsuario.validarCambioContrasena(Int32 idUsuario) in C:\Sinfonia 1.9.7 Ban-Santander\Repositorio\Repositorio\DAOUsuario.cs:line 387
+2025-10-13 12:24:23,293 [1] DEBUG Bitacora.Log4Log - Usuario: Inicio de sesion
+System.Data.SqlTypes.SqlNullValueException: Data is Null. This method or property cannot be called on Null values.
+   at System.Data.SqlClient.SqlBuffer.get_Boolean()
+   at System.Data.SqlClient.SqlDataReader.GetBoolean(Int32 i)
+   at Repositorio.Repositorio.DAOUsuario.validarCambioContrasena(Int32 idUsuario) in C:\Sinfonia 1.9.7 Ban-Santander\Repositorio\Repositorio\DAOUsuario.cs:line 387
+2025-10-13 12:28:19,956 [1] DEBUG Bitacora.Log4Log - Usuario: Inicio de sesion
+System.Data.SqlTypes.SqlNullValueException: Data is Null. This method or property cannot be called on Null values.
+   at System.Data.SqlClient.SqlBuffer.get_Boolean()
+   at System.Data.SqlClient.SqlDataReader.GetBoolean(Int32 i)
+   at Repositorio.Repositorio.DAOUsuario.validarCambioContrasena(Int32 idUsuario) in C:\Sinfonia 1.9.7 Ban-Santander\Repositorio\Repositorio\DAOUsuario.cs:line 387
+2025-10-13 12:40:03,353 [1] DEBUG Bitacora.Log4Log - Usuario: Inicio de sesion
+System.Data.SqlTypes.SqlNullValueException: Data is Null. This method or property cannot be called on Null values.
+   at System.Data.SqlClient.SqlBuffer.get_Boolean()
+   at System.Data.SqlClient.SqlDataReader.GetBoolean(Int32 i)
+   at Repositorio.Repositorio.DAOUsuario.validarCambioContrasena(Int32 idUsuario) in C:\Sinfonia 1.9.7 Ban-Santander\Repositorio\Repositorio\DAOUsuario.cs:line 387
+2025-10-14 09:46:30,267 [1] DEBUG Bitacora.Log4Log - Usuario: Inicio de sesion
+System.Data.SqlTypes.SqlNullValueException: Data is Null. This method or property cannot be called on Null values.
+   at System.Data.SqlClient.SqlBuffer.get_Boolean()
+   at System.Data.SqlClient.SqlDataReader.GetBoolean(Int32 i)
+   at Repositorio.Repositorio.DAOUsuario.validarCambioContrasena(Int32 idUsuario) in C:\Sinfonia 1.9.7 Ban-Santander\Repositorio\Repositorio\DAOUsuario.cs:line 387
+2025-10-14 10:26:14,281 [1] DEBUG Bitacora.Log4Log - Usuario: Inicio de sesion
+System.Data.SqlTypes.SqlNullValueException: Data is Null. This method or property cannot be called on Null values.
+   at System.Data.SqlClient.SqlBuffer.get_Boolean()
+   at System.Data.SqlClient.SqlDataReader.GetBoolean(Int32 i)
+   at Repositorio.Repositorio.DAOUsuario.validarCambioContrasena(Int32 idUsuario) in C:\Sinfonia 1.9.7 Ban-Santander\Repositorio\Repositorio\DAOUsuario.cs:line 387
+2025-10-14 11:58:03,343 [1] DEBUG Bitacora.Log4Log - Usuario: Inicio de sesion
+System.Data.SqlTypes.SqlNullValueException: Data is Null. This method or property cannot be called on Null values.
+   at System.Data.SqlClient.SqlBuffer.get_Boolean()
+   at System.Data.SqlClient.SqlDataReader.GetBoolean(Int32 i)
+   at Repositorio.Repositorio.DAOUsuario.validarCambioContrasena(Int32 idUsuario) in C:\Sinfonia 1.9.7 Ban-Santander\Repositorio\Repositorio\DAOUsuario.cs:line 387
+2025-10-14 12:31:53,076 [1] DEBUG Bitacora.Log4Log - Usuario: Inicio de sesion
+System.Data.SqlTypes.SqlNullValueException: Data is Null. This method or property cannot be called on Null values.
+   at System.Data.SqlClient.SqlBuffer.get_Boolean()
+   at System.Data.SqlClient.SqlDataReader.GetBoolean(Int32 i)
+   at Repositorio.Repositorio.DAOUsuario.validarCambioContrasena(Int32 idUsuario) in C:\Sinfonia 1.9.7 Ban-Santander\Repositorio\Repositorio\DAOUsuario.cs:line 387
+2025-10-14 12:33:16,271 [1] DEBUG Bitacora.Log4Log - Usuario: Inicio de sesion
+System.Data.SqlTypes.SqlNullValueException: Data is Null. This method or property cannot be called on Null values.
+   at System.Data.SqlClient.SqlBuffer.get_Boolean()
+   at System.Data.SqlClient.SqlDataReader.GetBoolean(Int32 i)
+   at Repositorio.Repositorio.DAOUsuario.validarCambioContrasena(Int32 idUsuario) in C:\Sinfonia 1.9.7 Ban-Santander\Repositorio\Repositorio\DAOUsuario.cs:line 387
+2025-10-14 12:34:57,298 [1] DEBUG Bitacora.Log4Log - Articulo: Consulta venta por unidad de compra
+System.Data.SqlTypes.SqlNullValueException: Data is Null. This method or property cannot be called on Null values.
+   at System.Data.SqlClient.SqlBuffer.get_Decimal()
+   at System.Data.SqlClient.SqlDataReader.GetDecimal(Int32 i)
+   at Repositorio.Repositorio.DAOArticulo.consultaPorClaveCosto(String clave, Int32 tipoMovimiento) in C:\Sinfonia 1.9.7 Ban-Santander\Repositorio\Repositorio\DAOArticulo.cs:line 750
+2025-10-14 12:34:57,350 [1] DEBUG Bitacora.Log4Log - Articulo: Consulta venta por unidad de compra
+System.Data.SqlTypes.SqlNullValueException: Data is Null. This method or property cannot be called on Null values.
+   at System.Data.SqlClient.SqlBuffer.get_Decimal()
+   at System.Data.SqlClient.SqlDataReader.GetDecimal(Int32 i)
+   at Repositorio.Repositorio.DAOArticulo.consultaPorClaveCosto(String clave, Int32 tipoMovimiento) in C:\Sinfonia 1.9.7 Ban-Santander\Repositorio\Repositorio\DAOArticulo.cs:line 750
+2025-10-14 12:35:20,522 [1] DEBUG Bitacora.Log4Log - Articulo: Consulta venta por unidad de compra
+System.Data.SqlTypes.SqlNullValueException: Data is Null. This method or property cannot be called on Null values.
+   at System.Data.SqlClient.SqlBuffer.get_Decimal()
+   at System.Data.SqlClient.SqlDataReader.GetDecimal(Int32 i)
+   at Repositorio.Repositorio.DAOArticulo.consultaPorClaveCosto(String clave, Int32 tipoMovimiento) in C:\Sinfonia 1.9.7 Ban-Santander\Repositorio\Repositorio\DAOArticulo.cs:line 750
+2025-10-14 12:35:20,562 [1] DEBUG Bitacora.Log4Log - Articulo: Consulta venta por unidad de compra
+System.Data.SqlTypes.SqlNullValueException: Data is Null. This method or property cannot be called on Null values.
+   at System.Data.SqlClient.SqlBuffer.get_Decimal()
+   at System.Data.SqlClient.SqlDataReader.GetDecimal(Int32 i)
+   at Repositorio.Repositorio.DAOArticulo.consultaPorClaveCosto(String clave, Int32 tipoMovimiento) in C:\Sinfonia 1.9.7 Ban-Santander\Repositorio\Repositorio\DAOArticulo.cs:line 750
+2025-10-14 12:35:29,890 [1] DEBUG Bitacora.Log4Log - Articulo: Consulta venta por unidad de compra
+System.Data.SqlTypes.SqlNullValueException: Data is Null. This method or property cannot be called on Null values.
+   at System.Data.SqlClient.SqlBuffer.get_Decimal()
+   at System.Data.SqlClient.SqlDataReader.GetDecimal(Int32 i)
+   at Repositorio.Repositorio.DAOArticulo.consultaPorClaveCosto(String clave, Int32 tipoMovimiento) in C:\Sinfonia 1.9.7 Ban-Santander\Repositorio\Repositorio\DAOArticulo.cs:line 750
+2025-10-14 12:35:29,931 [1] DEBUG Bitacora.Log4Log - Articulo: Consulta venta por unidad de compra
+System.Data.SqlTypes.SqlNullValueException: Data is Null. This method or property cannot be called on Null values.
+   at System.Data.SqlClient.SqlBuffer.get_Decimal()
+   at System.Data.SqlClient.SqlDataReader.GetDecimal(Int32 i)
+   at Repositorio.Repositorio.DAOArticulo.consultaPorClaveCosto(String clave, Int32 tipoMovimiento) in C:\Sinfonia 1.9.7 Ban-Santander\Repositorio\Repositorio\DAOArticulo.cs:line 750
+2025-10-14 12:36:16,568 [1] DEBUG Bitacora.Log4Log - Articulo: Consulta venta por unidad de compra
+System.Data.SqlTypes.SqlNullValueException: Data is Null. This method or property cannot be called on Null values.
+   at System.Data.SqlClient.SqlBuffer.get_Decimal()
+   at System.Data.SqlClient.SqlDataReader.GetDecimal(Int32 i)
+   at Repositorio.Repositorio.DAOArticulo.consultaPorClaveCosto(String clave, Int32 tipoMovimiento) in C:\Sinfonia 1.9.7 Ban-Santander\Repositorio\Repositorio\DAOArticulo.cs:line 750
+2025-10-14 12:36:16,611 [1] DEBUG Bitacora.Log4Log - Articulo: Consulta venta por unidad de compra
+System.Data.SqlTypes.SqlNullValueException: Data is Null. This method or property cannot be called on Null values.
+   at System.Data.SqlClient.SqlBuffer.get_Decimal()
+   at System.Data.SqlClient.SqlDataReader.GetDecimal(Int32 i)
+   at Repositorio.Repositorio.DAOArticulo.consultaPorClaveCosto(String clave, Int32 tipoMovimiento) in C:\Sinfonia 1.9.7 Ban-Santander\Repositorio\Repositorio\DAOArticulo.cs:line 750
+2025-10-14 12:36:35,970 [1] DEBUG Bitacora.Log4Log - Articulo: Consulta venta por unidad de compra
+System.Data.SqlTypes.SqlNullValueException: Data is Null. This method or property cannot be called on Null values.
+   at System.Data.SqlClient.SqlBuffer.get_Decimal()
+   at System.Data.SqlClient.SqlDataReader.GetDecimal(Int32 i)
+   at Repositorio.Repositorio.DAOArticulo.consultaPorClaveCosto(String clave, Int32 tipoMovimiento) in C:\Sinfonia 1.9.7 Ban-Santander\Repositorio\Repositorio\DAOArticulo.cs:line 750
+2025-10-14 12:36:36,010 [1] DEBUG Bitacora.Log4Log - Articulo: Consulta venta por unidad de compra
+System.Data.SqlTypes.SqlNullValueException: Data is Null. This method or property cannot be called on Null values.
+   at System.Data.SqlClient.SqlBuffer.get_Decimal()
+   at System.Data.SqlClient.SqlDataReader.GetDecimal(Int32 i)
+   at Repositorio.Repositorio.DAOArticulo.consultaPorClaveCosto(String clave, Int32 tipoMovimiento) in C:\Sinfonia 1.9.7 Ban-Santander\Repositorio\Repositorio\DAOArticulo.cs:line 750
+2025-10-14 12:47:47,853 [1] DEBUG Bitacora.Log4Log - Usuario: Inicio de sesion
+System.Data.SqlTypes.SqlNullValueException: Data is Null. This method or property cannot be called on Null values.
+   at System.Data.SqlClient.SqlBuffer.get_Boolean()
+   at System.Data.SqlClient.SqlDataReader.GetBoolean(Int32 i)
+   at Repositorio.Repositorio.DAOUsuario.validarCambioContrasena(Int32 idUsuario) in C:\Sinfonia 1.9.7 Ban-Santander\Repositorio\Repositorio\DAOUsuario.cs:line 387
+2025-10-14 16:28:55,357 [1] DEBUG Bitacora.Log4Log - Usuario: Inicio de sesion
+System.Data.SqlTypes.SqlNullValueException: Data is Null. This method or property cannot be called on Null values.
+   at System.Data.SqlClient.SqlBuffer.get_Boolean()
+   at System.Data.SqlClient.SqlDataReader.GetBoolean(Int32 i)
+   at Repositorio.Repositorio.DAOUsuario.validarCambioContrasena(Int32 idUsuario) in C:\Sinfonia 1.9.7 Ban-Santander\Repositorio\Repositorio\DAOUsuario.cs:line 387
+2025-10-14 16:30:01,959 [1] DEBUG Bitacora.Log4Log - Usuario: Inicio de sesion
+System.Data.SqlTypes.SqlNullValueException: Data is Null. This method or property cannot be called on Null values.
+   at System.Data.SqlClient.SqlBuffer.get_Boolean()
+   at System.Data.SqlClient.SqlDataReader.GetBoolean(Int32 i)
+   at Repositorio.Repositorio.DAOUsuario.validarCambioContrasena(Int32 idUsuario) in C:\Sinfonia 1.9.7 Ban-Santander\Repositorio\Repositorio\DAOUsuario.cs:line 387
+2025-10-16 09:50:31,614 [1] DEBUG Bitacora.Log4Log - Usuario: Inicio de sesion
+System.Data.SqlTypes.SqlNullValueException: Data is Null. This method or property cannot be called on Null values.
+   at System.Data.SqlClient.SqlBuffer.get_Boolean()
+   at System.Data.SqlClient.SqlDataReader.GetBoolean(Int32 i)
+   at Repositorio.Repositorio.DAOUsuario.validarCambioContrasena(Int32 idUsuario) in C:\Sinfonia 1.9.7 Ban-Santander\Repositorio\Repositorio\DAOUsuario.cs:line 387
+2025-10-16 09:53:26,886 [1] DEBUG Bitacora.Log4Log - Caja: Guardar
+Core.Exceptions.DatabaseExtensionException: Error executing command:spActualizarDevolucionCredito
+More Information--->
+QueryInformation: 	conn.ConnectionString: Data Source=192.168.1.14;Initial Catalog=PV_SAHAGUN;Persist Security Info=true;User ID=sa;Password=GEM152401#
+	conn.State: Closed
+	conn.Database: PV_SAHAGUN
+	QueryType: ExecuteReader
+	ProcedureName: spActualizarDevolucionCredito
+	IsStoredProcedure: True
+	Parameters.Count: 1		Parameters[1].ParameterName: @idMovimiento
+		Parameters[1].SqlType: String
+		Parameters[1].Value: 87
+ ---> System.Data.SqlClient.SqlException: No se encontró el procedimiento almacenado 'spActualizarDevolucionCredito'.
+   at System.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at System.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at System.Data.SqlClient.SqlDataReader.TryConsumeMetaData()
+   at System.Data.SqlClient.SqlDataReader.get_MetaData()
+   at System.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString, Boolean isInternal, Boolean forDescribeParameterEncryption, Boolean shouldCacheForAlwaysEncrypted)
+   at System.Data.SqlClient.SqlCommand.RunExecuteReaderTds(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, Boolean async, Int32 timeout, Task& task, Boolean asyncWrite, Boolean inRetry, SqlDataReader ds, Boolean describeParameterEncryptionRequest)
+   at System.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, String method, TaskCompletionSource`1 completion, Int32 timeout, Task& task, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry)
+   at System.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, String method)
+   at System.Data.SqlClient.SqlCommand.ExecuteReader(CommandBehavior behavior, String method)
+   at System.Data.SqlClient.SqlCommand.ExecuteDbDataReader(CommandBehavior behavior)
+   at System.Data.Common.DbCommand.System.Data.IDbCommand.ExecuteReader(CommandBehavior behavior)
+   at Repositorio.Extensions.DatabaseExtensions.DatabaseExtensions.ExecuteCommandByQueryType(QueryType qt, DbOptions dboptions, String[] tableNames, Boolean bOwnedConnection, IDbCommand command) in C:\Sinfonia 1.9.7 Ban-Santander\Repositorio\Extensiones\DatabaseExtensions\DatabaseExtensions.cs:line 658
+   at Repositorio.Extensions.DatabaseExtensions.DatabaseExtensions.ExecuteCommand(IDbConnection conn, IDbTransaction tran, QueryType qt, DbOptions dboptions, String storedProcedureNameOrSqlTextCommand, Boolean isStoredProcedure, DbParameterDefinition[] parameters, String[] tableNames) in C:\Sinfonia 1.9.7 Ban-Santander\Repositorio\Extensiones\DatabaseExtensions\DatabaseExtensions.cs:line 594
+   --- End of inner exception stack trace ---
+   at Repositorio.Extensions.DatabaseExtensions.DatabaseExtensions.ExecuteCommand(IDbConnection conn, IDbTransaction tran, QueryType qt, DbOptions dboptions, String storedProcedureNameOrSqlTextCommand, Boolean isStoredProcedure, DbParameterDefinition[] parameters, String[] tableNames) in C:\Sinfonia 1.9.7 Ban-Santander\Repositorio\Extensiones\DatabaseExtensions\DatabaseExtensions.cs:line 610
+   at Repositorio.Extensions.DatabaseExtensions.DatabaseExtensions.ExecuteProcedureReader(IDbConnection connection, String procedureName, DbParameterDefinition[] procedureParameters) in C:\Sinfonia 1.9.7 Ban-Santander\Repositorio\Extensiones\DatabaseExtensions\DatabaseExtensions.cs:line 180
+   at Repositorio.PuntoDeVenta.DAOVenta.guardarDevolucionCredito(Int32 id_movimiento_almacen) in C:\Sinfonia 1.9.7 Ban-Santander\Repositorio\PuntoDeVenta\DAOVenta.cs:line 846
+2025-10-21 10:22:12,712 [1] DEBUG Bitacora.Log4Log - Usuario: Inicio de sesion
+System.Data.SqlTypes.SqlNullValueException: Data is Null. This method or property cannot be called on Null values.
+   at System.Data.SqlClient.SqlBuffer.get_Boolean()
+   at System.Data.SqlClient.SqlDataReader.GetBoolean(Int32 i)
+   at Repositorio.Repositorio.DAOUsuario.validarCambioContrasena(Int32 idUsuario) in C:\Sinfonia 1.9.7 Ban-Santander\Repositorio\Repositorio\DAOUsuario.cs:line 387
+2025-10-21 11:20:11,491 [1] DEBUG Bitacora.Log4Log - Usuario: Inicio de sesion
+System.Data.SqlTypes.SqlNullValueException: Data is Null. This method or property cannot be called on Null values.
+   at System.Data.SqlClient.SqlBuffer.get_Boolean()
+   at System.Data.SqlClient.SqlDataReader.GetBoolean(Int32 i)
+   at Repositorio.Repositorio.DAOUsuario.validarCambioContrasena(Int32 idUsuario) in C:\Sinfonia 1.9.7 Ban-Santander\Repositorio\Repositorio\DAOUsuario.cs:line 387
+2025-10-21 11:27:05,276 [1] DEBUG Bitacora.Log4Log - Usuario: Inicio de sesion
+System.Data.SqlTypes.SqlNullValueException: Data is Null. This method or property cannot be called on Null values.
+   at System.Data.SqlClient.SqlBuffer.get_Boolean()
+   at System.Data.SqlClient.SqlDataReader.GetBoolean(Int32 i)
+   at Repositorio.Repositorio.DAOUsuario.validarCambioContrasena(Int32 idUsuario) in C:\Sinfonia 1.9.7 Ban-Santander\Repositorio\Repositorio\DAOUsuario.cs:line 387
+2025-10-22 15:25:51,174 [1] DEBUG Bitacora.Log4Log - Usuario: Inicio de sesion
+System.Data.SqlTypes.SqlNullValueException: Data is Null. This method or property cannot be called on Null values.
+   at System.Data.SqlClient.SqlBuffer.get_Boolean()
+   at System.Data.SqlClient.SqlDataReader.GetBoolean(Int32 i)
+   at Repositorio.Repositorio.DAOUsuario.validarCambioContrasena(Int32 idUsuario) in C:\Sinfonia 1.9.7 Ban-Santander\Repositorio\Repositorio\DAOUsuario.cs:line 387
+2025-10-23 15:34:37,692 [1] DEBUG Bitacora.Log4Log - Usuario: Inicio de sesion
+System.Data.SqlTypes.SqlNullValueException: Data is Null. This method or property cannot be called on Null values.
+   at System.Data.SqlClient.SqlBuffer.get_Boolean()
+   at System.Data.SqlClient.SqlDataReader.GetBoolean(Int32 i)
+   at Repositorio.Repositorio.DAOUsuario.validarCambioContrasena(Int32 idUsuario) in C:\Sinfonia 1.9.7 Ban-Santander\Repositorio\Repositorio\DAOUsuario.cs:line 387
+2025-10-23 15:40:45,489 [1] DEBUG Bitacora.Log4Log - Usuario: Inicio de sesion
+System.Data.SqlTypes.SqlNullValueException: Data is Null. This method or property cannot be called on Null values.
+   at System.Data.SqlClient.SqlBuffer.get_Boolean()
+   at System.Data.SqlClient.SqlDataReader.GetBoolean(Int32 i)
+   at Repositorio.Repositorio.DAOUsuario.validarCambioContrasena(Int32 idUsuario) in C:\Sinfonia 1.9.7 Ban-Santander\Repositorio\Repositorio\DAOUsuario.cs:line 387
+2025-10-23 15:55:48,085 [1] DEBUG Bitacora.Log4Log - Usuario: Inicio de sesion
+System.Data.SqlTypes.SqlNullValueException: Data is Null. This method or property cannot be called on Null values.
+   at System.Data.SqlClient.SqlBuffer.get_Boolean()
+   at System.Data.SqlClient.SqlDataReader.GetBoolean(Int32 i)
+   at Repositorio.Repositorio.DAOUsuario.validarCambioContrasena(Int32 idUsuario) in C:\Sinfonia 1.9.7 Ban-Santander\Repositorio\Repositorio\DAOUsuario.cs:line 387
+2025-10-23 15:57:59,960 [1] DEBUG Bitacora.Log4Log - Articulo: Consulta venta por unidad de compra
+System.Data.SqlTypes.SqlNullValueException: Data is Null. This method or property cannot be called on Null values.
+   at System.Data.SqlClient.SqlBuffer.get_Decimal()
+   at System.Data.SqlClient.SqlDataReader.GetDecimal(Int32 i)
+   at Repositorio.Repositorio.DAOArticulo.consultaPorClaveCosto(String clave, Int32 tipoMovimiento) in C:\Sinfonia 1.9.7 Ban-Santander\Repositorio\Repositorio\DAOArticulo.cs:line 750
+2025-10-23 15:58:00,008 [1] DEBUG Bitacora.Log4Log - Articulo: Consulta venta por unidad de compra
+System.Data.SqlTypes.SqlNullValueException: Data is Null. This method or property cannot be called on Null values.
+   at System.Data.SqlClient.SqlBuffer.get_Decimal()
+   at System.Data.SqlClient.SqlDataReader.GetDecimal(Int32 i)
+   at Repositorio.Repositorio.DAOArticulo.consultaPorClaveCosto(String clave, Int32 tipoMovimiento) in C:\Sinfonia 1.9.7 Ban-Santander\Repositorio\Repositorio\DAOArticulo.cs:line 750
+2025-10-23 15:58:08,108 [1] DEBUG Bitacora.Log4Log - Articulo: Consulta venta por unidad de compra
+System.Data.SqlTypes.SqlNullValueException: Data is Null. This method or property cannot be called on Null values.
+   at System.Data.SqlClient.SqlBuffer.get_Decimal()
+   at System.Data.SqlClient.SqlDataReader.GetDecimal(Int32 i)
+   at Repositorio.Repositorio.DAOArticulo.consultaPorClaveCosto(String clave, Int32 tipoMovimiento) in C:\Sinfonia 1.9.7 Ban-Santander\Repositorio\Repositorio\DAOArticulo.cs:line 750
+2025-10-23 15:58:08,149 [1] DEBUG Bitacora.Log4Log - Articulo: Consulta venta por unidad de compra
+System.Data.SqlTypes.SqlNullValueException: Data is Null. This method or property cannot be called on Null values.
+   at System.Data.SqlClient.SqlBuffer.get_Decimal()
+   at System.Data.SqlClient.SqlDataReader.GetDecimal(Int32 i)
+   at Repositorio.Repositorio.DAOArticulo.consultaPorClaveCosto(String clave, Int32 tipoMovimiento) in C:\Sinfonia 1.9.7 Ban-Santander\Repositorio\Repositorio\DAOArticulo.cs:line 750
+2025-10-23 15:58:19,259 [1] DEBUG Bitacora.Log4Log - Articulo: Consulta venta por unidad de compra
+System.Data.SqlTypes.SqlNullValueException: Data is Null. This method or property cannot be called on Null values.
+   at System.Data.SqlClient.SqlBuffer.get_Decimal()
+   at System.Data.SqlClient.SqlDataReader.GetDecimal(Int32 i)
+   at Repositorio.Repositorio.DAOArticulo.consultaPorClaveCosto(String clave, Int32 tipoMovimiento) in C:\Sinfonia 1.9.7 Ban-Santander\Repositorio\Repositorio\DAOArticulo.cs:line 750
+2025-10-23 15:58:19,299 [1] DEBUG Bitacora.Log4Log - Articulo: Consulta venta por unidad de compra
+System.Data.SqlTypes.SqlNullValueException: Data is Null. This method or property cannot be called on Null values.
+   at System.Data.SqlClient.SqlBuffer.get_Decimal()
+   at System.Data.SqlClient.SqlDataReader.GetDecimal(Int32 i)
+   at Repositorio.Repositorio.DAOArticulo.consultaPorClaveCosto(String clave, Int32 tipoMovimiento) in C:\Sinfonia 1.9.7 Ban-Santander\Repositorio\Repositorio\DAOArticulo.cs:line 750
+2025-10-23 15:58:27,005 [1] DEBUG Bitacora.Log4Log - Articulo: Consulta venta por unidad de compra
+System.Data.SqlTypes.SqlNullValueException: Data is Null. This method or property cannot be called on Null values.
+   at System.Data.SqlClient.SqlBuffer.get_Decimal()
+   at System.Data.SqlClient.SqlDataReader.GetDecimal(Int32 i)
+   at Repositorio.Repositorio.DAOArticulo.consultaPorClaveCosto(String clave, Int32 tipoMovimiento) in C:\Sinfonia 1.9.7 Ban-Santander\Repositorio\Repositorio\DAOArticulo.cs:line 750
+2025-10-23 15:58:27,045 [1] DEBUG Bitacora.Log4Log - Articulo: Consulta venta por unidad de compra
+System.Data.SqlTypes.SqlNullValueException: Data is Null. This method or property cannot be called on Null values.
+   at System.Data.SqlClient.SqlBuffer.get_Decimal()
+   at System.Data.SqlClient.SqlDataReader.GetDecimal(Int32 i)
+   at Repositorio.Repositorio.DAOArticulo.consultaPorClaveCosto(String clave, Int32 tipoMovimiento) in C:\Sinfonia 1.9.7 Ban-Santander\Repositorio\Repositorio\DAOArticulo.cs:line 750
+2025-10-24 11:50:29,827 [1] DEBUG Bitacora.Log4Log - Usuario: Inicio de sesion
+System.Data.SqlTypes.SqlNullValueException: Data is Null. This method or property cannot be called on Null values.
+   at System.Data.SqlClient.SqlBuffer.get_Boolean()
+   at System.Data.SqlClient.SqlDataReader.GetBoolean(Int32 i)
+   at Repositorio.Repositorio.DAOUsuario.validarCambioContrasena(Int32 idUsuario) in C:\Sinfonia 1.9.7 Ban-Santander\Repositorio\Repositorio\DAOUsuario.cs:line 387
+2025-10-30 08:40:49,391 [1] DEBUG Bitacora.Log4Log - Usuario: Inicio de sesion
+System.Data.SqlTypes.SqlNullValueException: Data is Null. This method or property cannot be called on Null values.
+   at System.Data.SqlClient.SqlBuffer.get_Boolean()
+   at System.Data.SqlClient.SqlDataReader.GetBoolean(Int32 i)
+   at Repositorio.Repositorio.DAOUsuario.validarCambioContrasena(Int32 idUsuario) in C:\Sinfonia 1.9.7 Ban-Santander\Repositorio\Repositorio\DAOUsuario.cs:line 387
+2025-10-30 08:45:39,009 [1] DEBUG Bitacora.Log4Log - Usuario: Inicio de sesion
+System.Data.SqlTypes.SqlNullValueException: Data is Null. This method or property cannot be called on Null values.
+   at System.Data.SqlClient.SqlBuffer.get_Boolean()
+   at System.Data.SqlClient.SqlDataReader.GetBoolean(Int32 i)
+   at Repositorio.Repositorio.DAOUsuario.validarCambioContrasena(Int32 idUsuario) in C:\Sinfonia 1.9.7 Ban-Santander\Repositorio\Repositorio\DAOUsuario.cs:line 387
+2025-10-30 10:07:19,567 [1] DEBUG Bitacora.Log4Log - Usuario: Inicio de sesion
+System.Data.SqlTypes.SqlNullValueException: Data is Null. This method or property cannot be called on Null values.
+   at System.Data.SqlClient.SqlBuffer.get_Boolean()
+   at System.Data.SqlClient.SqlDataReader.GetBoolean(Int32 i)
+   at Repositorio.Repositorio.DAOUsuario.validarCambioContrasena(Int32 idUsuario) in C:\Sinfonia 1.9.7 Ban-Santander\Repositorio\Repositorio\DAOUsuario.cs:line 387
+2025-10-30 10:34:11,239 [1] DEBUG Bitacora.Log4Log - Usuario: Inicio de sesion
+System.Data.SqlTypes.SqlNullValueException: Data is Null. This method or property cannot be called on Null values.
+   at System.Data.SqlClient.SqlBuffer.get_Boolean()
+   at System.Data.SqlClient.SqlDataReader.GetBoolean(Int32 i)
+   at Repositorio.Repositorio.DAOUsuario.validarCambioContrasena(Int32 idUsuario) in C:\Sinfonia 1.9.7 Ban-Santander\Repositorio\Repositorio\DAOUsuario.cs:line 387
+2025-10-30 11:02:28,415 [1] DEBUG Bitacora.Log4Log - Usuario: Inicio de sesion
+System.Data.SqlTypes.SqlNullValueException: Data is Null. This method or property cannot be called on Null values.
+   at System.Data.SqlClient.SqlBuffer.get_Boolean()
+   at System.Data.SqlClient.SqlDataReader.GetBoolean(Int32 i)
+   at Repositorio.Repositorio.DAOUsuario.validarCambioContrasena(Int32 idUsuario) in C:\Sinfonia 1.9.7 Ban-Santander\Repositorio\Repositorio\DAOUsuario.cs:line 387
+2025-10-30 11:16:55,989 [1] DEBUG Bitacora.Log4Log - Usuario: Inicio de sesion
+System.Data.SqlTypes.SqlNullValueException: Data is Null. This method or property cannot be called on Null values.
+   at System.Data.SqlClient.SqlBuffer.get_Boolean()
+   at System.Data.SqlClient.SqlDataReader.GetBoolean(Int32 i)
+   at Repositorio.Repositorio.DAOUsuario.validarCambioContrasena(Int32 idUsuario) in C:\Sinfonia 1.9.7 Ban-Santander\Repositorio\Repositorio\DAOUsuario.cs:line 387
+2025-10-31 09:26:02,229 [1] DEBUG Bitacora.Log4Log - Usuario: Inicio de sesion
+System.Data.SqlTypes.SqlNullValueException: Data is Null. This method or property cannot be called on Null values.
+   at System.Data.SqlClient.SqlBuffer.get_Boolean()
+   at System.Data.SqlClient.SqlDataReader.GetBoolean(Int32 i)
+   at Repositorio.Repositorio.DAOUsuario.validarCambioContrasena(Int32 idUsuario) in C:\Source\Sinfonia\Repositorio\Repositorio\DAOUsuario.cs:line 387

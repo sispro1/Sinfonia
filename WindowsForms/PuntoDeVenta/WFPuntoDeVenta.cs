@@ -283,6 +283,7 @@ namespace WindowsForms.PuntoDeVenta
                 VariablesGlobales.listaArticulosGananana = new List<int>();
                 VariablesGlobales.listaArticulosCodigoBarras = new List<int>();
                 VariablesGlobales.referenciaVale = "";
+                VariablesGlobales.mensajeTexto = false;
                 validarAlmacenes();
                 configurarEnlaceBanco();
                 buscarConcursoNestleActivo();
@@ -318,6 +319,8 @@ namespace WindowsForms.PuntoDeVenta
                 VariablesGlobales.gana=ganaGana;
 
                 VariablesGlobales.porcentajeGanaGana = obtenerPorcentajeGanaGana();
+
+                VariablesGlobales.mensajeTexto = verificarMensajeActivo();
 
 
 
@@ -683,6 +686,20 @@ namespace WindowsForms.PuntoDeVenta
         private bool verificarGanaActivo()
         {
             Result<VariableConfiguracion> res = iVC.obtenerVariableSN(Sesion.usuario.idSucursal, "GANA_ACTIVO");
+            if (res.isSuccess())
+            {
+                return Convert.ToBoolean(res.getResult().valor);
+            }
+            else
+            {
+                return false;
+            }
+        }
+
+
+        private bool verificarMensajeActivo()
+        {
+            Result<VariableConfiguracion> res = iVC.obtenerVariableSN(Sesion.usuario.idSucursal, "MENSAJE_ACTIVO");
             if (res.isSuccess())
             {
                 return Convert.ToBoolean(res.getResult().valor);
@@ -1608,12 +1625,14 @@ namespace WindowsForms.PuntoDeVenta
 
             try
             {
-                string sql = "INSERT INTO servicios_ventas(id_producto,id_movimiento_almacen,id_estado,fecha_registro,referencia,no_autorizacion,descripcion,codigo_respuesta,transaccion_servicio) " +
+                string sql = "INSERT INTO servicios_ventas(id_producto,id_movimiento_almacen,id_estado,fecha_registro,monto,costo_servicio,referencia,no_autorizacion,descripcion,codigo_respuesta,transaccion_servicio) " +
                              "VALUES(" +
                              pagoServicioPV.id_producto + "," +
                              pagoServicioPV.id_movimiento_almacen + "," +
                              pagoServicioPV.id_estado + "," +
                              "GETDATE()," +
+                             pagoServicioPV.monto + "," +
+                             pagoServicioPV.costo + "," +
                              "'" + pagoServicioPV.referencia + "'," +
                              "'" + pagoServicioPV.no_autorizacion + "'," +
                              "'" + pagoServicioPV.descripcion + "'," +
@@ -2295,38 +2314,43 @@ namespace WindowsForms.PuntoDeVenta
                                         }
                                         else
                                         {
-                                            int valor = 0;
-                                            using (var form = new WfServiciosDisponibles())
-                                            {
-                                                var result = form.ShowDialog();
+                                            //int valor = 0;
+                                            //using (var form = new WfServiciosDisponibles())
+                                            //{
+                                            //    var result = form.ShowDialog();
 
-                                                if (result == DialogResult.OK || result == DialogResult.Cancel)
-                                                {
-                                                     valor = form.Resultado;
-                                                    //MessageBox.Show($"El valor recibido es: {valor}");
-                                                    // Aquí haces lo que necesites con "valor"
-                                                }
-                                            }
+                                            //    if (result == DialogResult.OK || result == DialogResult.Cancel)
+                                            //    {
+                                            //        valor = form.Resultado;
+                                            //        //MessageBox.Show($"El valor recibido es: {valor}");
+                                            //        // Aquí haces lo que necesites con "valor"
+                                            //    }
+                                            //}
 
-                                            switch(valor)
-                                            {
-                                                case 0:
-                                                MessageBox.Show("No se seleccionó ningún servicio");
-                                                break;
-                                                case 1:
+                                            //switch (valor)
+                                            //{
+                                            //    case 0:
+                                            //        MessageBox.Show("No se seleccionó ningún servicio");
+                                            //        break;
+                                            //    case 1:
 
-                                                    WFRecargasNuevo rec = new WFRecargasNuevo();
+                                            //        WFRecargasNuevo rec = new WFRecargasNuevo();
+                                            //        rec.StartPosition = FormStartPosition.CenterScreen;
+                                            //        rec.ShowDialog();
+                                            //        break;
+                                            //    case 2:
+                                            //        WFPagoDeServicios pagoDeServicios = new WFPagoDeServicios();
+                                            //        pagoDeServicios.StartPosition = FormStartPosition.CenterScreen;
+                                            //        pagoDeServicios.ShowDialog();
+                                            //        break;
+                                            //    case 3:
+                                            //        break;
+                                            //}
+
+
+                                            WFRecargasNuevo rec = new WFRecargasNuevo();
                                                     rec.StartPosition = FormStartPosition.CenterScreen;
                                                     rec.ShowDialog();
-                                                    break;
-                                                case 2:
-                                                    WFPagoDeServicios pagoDeServicios = new WFPagoDeServicios();
-                                                    pagoDeServicios.StartPosition = FormStartPosition.CenterScreen;
-                                                    pagoDeServicios.ShowDialog();
-                                                    break;
-                                                case 3:
-                                                break;
-                                            }
 
 
                                         }

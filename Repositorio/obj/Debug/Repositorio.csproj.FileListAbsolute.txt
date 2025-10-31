@@ -284,3 +284,19 @@ C:\Sinfonia 1.9.7 Ban-Santander\Repositorio\obj\Debug\Repositorio.csproj.CoreCom
 C:\Sinfonia 1.9.7 Ban-Santander\Repositorio\obj\Debug\Repositorio.dll
 C:\Sinfonia 1.9.7 Ban-Santander\Repositorio\obj\Debug\Repositorio.pdb
 C:\Sinfonia 1.9.7 Ban-Santander\Repositorio\obj\Debug\Reposito.F4C96B80.Up2Date
+C:\Source\Sinfonia\Repositorio\bin\Debug\logSinfonia.config
+C:\Source\Sinfonia\Repositorio\bin\Debug\Repositorio.dll
+C:\Source\Sinfonia\Repositorio\bin\Debug\Repositorio.pdb
+C:\Source\Sinfonia\Repositorio\bin\Debug\Bitacora.dll
+C:\Source\Sinfonia\Repositorio\bin\Debug\Core.dll
+C:\Source\Sinfonia\Repositorio\bin\Debug\DPUruNet.dll
+C:\Source\Sinfonia\Repositorio\bin\Debug\log4net.dll
+C:\Source\Sinfonia\Repositorio\bin\Debug\Bitacora.pdb
+C:\Source\Sinfonia\Repositorio\bin\Debug\Bitacora.dll.config
+C:\Source\Sinfonia\Repositorio\bin\Debug\Core.pdb
+C:\Source\Sinfonia\Repositorio\bin\Debug\log4net.xml
+C:\Source\Sinfonia\Repositorio\obj\Debug\Repositorio.csproj.AssemblyReference.cache
+C:\Source\Sinfonia\Repositorio\obj\Debug\Repositorio.csproj.CoreCompileInputs.cache
+C:\Source\Sinfonia\Repositorio\obj\Debug\Reposito.F4C96B80.Up2Date
+C:\Source\Sinfonia\Repositorio\obj\Debug\Repositorio.dll
+C:\Source\Sinfonia\Repositorio\obj\Debug\Repositorio.pdb

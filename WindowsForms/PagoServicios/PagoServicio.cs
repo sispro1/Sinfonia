@@ -605,7 +605,7 @@ VALUES
                 sku = infoServicio.sku,
                 no_transaccion = numTransaccion,
                 fecha_hora = formattedDate,
-                monto = infoServicio.total
+                monto = infoServicio.monto
             };
 
             return obj;

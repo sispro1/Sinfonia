@@ -46,6 +46,12 @@ namespace WindowsForms.PuntoDeVenta
 
         }
 
+
+        public void setLlavero(string _llavero)
+        {
+            llavero =_llavero;
+        }
+
        public bool validado = false;
 
         public IMensajesEnPuntoVenta contrato { get; set; }
@@ -286,7 +292,14 @@ namespace WindowsForms.PuntoDeVenta
                 bd.Cerrar();
 
 
-                EnviarNumeroAPI(numeroVerificacion,telefono);
+
+               bool Seenvio= EnviarNumeroAPI(numeroVerificacion,telefono);
+                if (Seenvio)
+                {
+                    MessageBox.Show("Pidele al cliente que te proporcione el número de verificación que le llego a su teléfono, El mensaje puede tardar  un poco en llegar", "Aviso", MessageBoxButtons.OK, MessageBoxIcon.Asterisk);
+
+                    txtVerificacion.Focus();
+                }
 
 
 
@@ -301,8 +314,10 @@ namespace WindowsForms.PuntoDeVenta
             
         }
 
-        private void EnviarNumeroAPI(string numeroVerificacion, string telefono)
+        private bool EnviarNumeroAPI(string numeroVerificacion, string telefono)
         {
+
+            bool seEnvio = false;
             // int numero = 1247;
 
             //string acount = "ACd09ad985adeb0b606b8a901af3ba38c3";
@@ -366,7 +381,13 @@ namespace WindowsForms.PuntoDeVenta
 
             request.AddStringBody(body, DataFormat.Json);
             RestResponse response = client.Execute(request);
-            Console.WriteLine(response.Content);
+
+            if(response != null && response.IsSuccessStatusCode)
+                                            {
+                //MessageBox.Show("Pidele al cliente que te proporcione el número de verificación que le llego a su teléfono, El mensaje puede tardar  un poco en llegar", "Aviso", MessageBoxButtons.OK, MessageBoxIcon.Asterisk);
+                 seEnvio = true;
+            }
+            return seEnvio;
         }
 
 
@@ -384,7 +405,18 @@ namespace WindowsForms.PuntoDeVenta
 
                 bloquearCampos();//comentar
 
-                enviarNumeroVerificacion(VariablesGlobales.idClienteCRM);//comentar
+
+                if (VariablesGlobales.mensajeTexto)
+                {
+
+                    enviarNumeroVerificacion(VariablesGlobales.idClienteCRM);//comentar
+
+                }
+                else
+                {
+                     contrato.Ejecutar2(null, telefono);
+                    this.Close();
+                }
 
                 // contrato.Ejecutar2(null, telefono);
                 //this.Close();
@@ -828,15 +860,24 @@ namespace WindowsForms.PuntoDeVenta
                 }
 
 
-                if (cr2.validado)
+
+                if (VariablesGlobales.mensajeTexto)
                 {
-                    this.Close();
+
+                    if (cr2.validado)
+                    {
+                        this.Close();
+                    }
+                    else
+                    {
+                        bloquearCampos();//comentar
+
+                        enviarNumeroVerificacion(cr2.id);
+                    }
                 }
                 else
                 {
-                    bloquearCampos();//comentar
-
-                    enviarNumeroVerificacion(cr2.id);
+                    this.Close();
                 }
 
 
@@ -1043,7 +1084,15 @@ namespace WindowsForms.PuntoDeVenta
                 }
                 else
                 {
-                    validado=false;
+                    if (VariablesGlobales.mensajeTexto)
+                    {
+                        validado = false;
+                    }
+                    else
+                    {
+                        validado = true;
+                        this.Close();
+                    }
 
                 }
 
@@ -1499,6 +1548,7 @@ namespace WindowsForms.PuntoDeVenta
             txtVerificacion.Visible = false;
 
 
+
             if (llavero != "")
             {
                 bloquearCampos();
@@ -1506,6 +1556,45 @@ namespace WindowsForms.PuntoDeVenta
                 txtVerificacion.Focus();
 
                 enviarNumeroVerificacion(VariablesGlobales.idClienteCRM);
+            }
+        }
+
+        private void txtVerificacion_KeyDown(object sender, KeyEventArgs e)
+        {
+            if (e.KeyCode == Keys.Escape)
+            {
+
+                DialogResult dRes = MessageBox.Show("¿Desea Cerrar el registro?, Por el momento puede disfrutar de los beneficios de ser Gana Gana pero tiene que verificar su número lo mas pronto posible", "Cancelar", MessageBoxButtons.YesNo, MessageBoxIcon.Question);
+
+                if (dRes == DialogResult.Yes)
+                {
+                    this.Close();
+                }
+
+
+            }
+            //else if (e.Control && e.KeyCode == Keys.G)
+            //{
+            //    //Aceptar
+            //}
+
+            if (e.KeyCode == Keys.Enter)
+            {
+                string codigo = String.Empty;
+                codigo = txtVerificacion.Text;
+
+
+                if (codigo.Length == 4)
+                {
+                    //verificarCliente(telefono);
+
+                    ValidarNumero();
+                }
+                else
+                {
+                    MessageBox.Show("El codigo debe tener 4 digitos", "Aviso", MessageBoxButtons.OK, MessageBoxIcon.Asterisk);
+                }
+
             }
         }
 

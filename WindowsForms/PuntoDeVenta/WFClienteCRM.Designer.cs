@@ -248,6 +248,7 @@
             this.txtVerificacion.Name = "txtVerificacion";
             this.txtVerificacion.Size = new System.Drawing.Size(231, 22);
             this.txtVerificacion.TabIndex = 15;
+            this.txtVerificacion.KeyDown += new System.Windows.Forms.KeyEventHandler(this.txtVerificacion_KeyDown);
             // 
             // WFClienteCRM
             // 
