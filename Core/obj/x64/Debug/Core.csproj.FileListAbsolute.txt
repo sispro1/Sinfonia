@@ -14,3 +14,11 @@ C:\Source\Sinfonia 1.8.3 Modificado\Core\obj\x64\Debug\Core.csproj.CoreCompileIn
 C:\Source\Sinfonia 1.8.3 Modificado\Core\obj\x64\Debug\Core.csproj.CopyComplete
 C:\Source\Sinfonia 1.8.3 Modificado\Core\obj\x64\Debug\Core.dll
 C:\Source\Sinfonia 1.8.3 Modificado\Core\obj\x64\Debug\Core.pdb
+C:\Users\acvca\source\repos\Sinfonia\Core\bin\x64\Debug\Core.dll
+C:\Users\acvca\source\repos\Sinfonia\Core\bin\x64\Debug\Core.pdb
+C:\Users\acvca\source\repos\Sinfonia\Core\bin\x64\Debug\DPUruNet.dll
+C:\Users\acvca\source\repos\Sinfonia\Core\obj\x64\Debug\Core.csproj.AssemblyReference.cache
+C:\Users\acvca\source\repos\Sinfonia\Core\obj\x64\Debug\Core.csproj.CoreCompileInputs.cache
+C:\Users\acvca\source\repos\Sinfonia\Core\obj\x64\Debug\Core.csproj.Up2Date
+C:\Users\acvca\source\repos\Sinfonia\Core\obj\x64\Debug\Core.dll
+C:\Users\acvca\source\repos\Sinfonia\Core\obj\x64\Debug\Core.pdb

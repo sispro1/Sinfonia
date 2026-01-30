@@ -1,64 +1,67 @@
-﻿using Core.Auxiliares;
+﻿using BarcodeLib;
+using Core.Auxiliares;
+using Core.Extensiones;
 using Core.Interfaces;
 using Core.Interfaces.Articulo;
 using Core.Interfaces.Configuraciones;
+using Core.Interfaces.Dinamicas;
 using Core.Interfaces.EnlaceBanco;
 using Core.Interfaces.GeneradorFormatos;
 using Core.Interfaces.MovimientoAlmacen;
 using Core.Interfaces.MovimientoCaja;
+using Core.Interfaces.Premio;
 using Core.Interfaces.Promocion;
 using Core.Interfaces.PuntoDeVenta;
 using Core.Interfaces.Repositorio;
 using Core.Modelos;
-using Repositorio.MovimientosCaja;
 using FabricaEnlaceBanco.Controladores;
 using FabricaEnlaceBanco.Interfaces;
 using GeneradorFormatos.MovimientosAlmacen;
+using Microsoft.VisualBasic.ApplicationServices;
+using MySqlX.XDevAPI;
 using Negocio.PuntoDeVenta;
+using Newtonsoft.Json;
 using Recargas.Interfaces;
 using Recargas.Modelos;
 using Recargas.Servicios;
 using Repositorio.Catalogo;
+using Repositorio.EnlaceBanco;
+using Repositorio.MovimientosCaja;
 using Repositorio.PuntoDeVenta;
 using Repositorio.Repositorio;
 using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
-using System.Drawing;
-using System.Linq;
-using System.Text;
-using System.Threading;
-using System.Windows.Forms;
-using WindowsForms.Auxiliares;
-using WindowsForms.Catalogo;
-using WindowsForms.Modelos;
-using WindowsForms.MovimientoCaja;
-using Core.Extensiones;
-using System.Xml.Linq;
-using Core.Interfaces.Dinamicas;
-using System.Runtime.InteropServices;
-using WindowsForms.Recargas;
-using Core.Interfaces.Premio;
 using System.Data.SqlClient;
-using WindowsForms.Loader;
-using System.Net;
-using System.IO;
-using System.Runtime.Serialization.Json;
-using BarcodeLib;
+using System.Drawing;
 using System.Drawing;
 using System.Drawing.Imaging;
-using Color = System.Drawing.Color;
-using Repositorio.EnlaceBanco;
 using System.Globalization;
-using MySqlX.XDevAPI;
+using System.IO;
+using System.Linq;
+using System.Net;
 using System.Net.Http;
-using Newtonsoft.Json;
+using System.Runtime.InteropServices;
+using System.Runtime.Serialization.Json;
+using System.Text;
+using System.Threading;
 using System.Threading.Tasks;
-using static WindowsForms.Recargas.RecargasS;
+using System.Windows.Forms;
+using System.Xml.Linq;
+using WindowsForms.Auxiliares;
+using WindowsForms.Catalogo;
+using WindowsForms.Loader;
+using WindowsForms.Modelos;
+using WindowsForms.MovimientoCaja;
 using WindowsForms.PagoServicios;
+using WindowsForms.Recargas;
 using WindowsForms.SaldoPagoWS;
 using static WindowsForms.PagoServicios.PagosServicio;
+using static WindowsForms.Recargas.RecargasS;
+using Color = System.Drawing.Color;
+using FunGenerales;
+using Microsoft.SqlServer.Server;
 
 namespace WindowsForms.PuntoDeVenta
 {
@@ -236,6 +239,7 @@ namespace WindowsForms.PuntoDeVenta
                 VariablesGlobales.idClienteCRM = 0;
                 VariablesGlobales.esEmpleado = false;
                 VariablesGlobales.validoVeces = false;
+                VariablesGlobales.ClienteValidado = false;
                 pagoPrecioEspecial = false;
                 InitializeComponent();
 
@@ -876,7 +880,7 @@ namespace WindowsForms.PuntoDeVenta
 
         
 
-            private void buscarPrecioGanaGanaActivo()
+        private void buscarPrecioGanaGanaActivo()
         {
             Result<bool> res = null;
 
@@ -2314,6 +2318,8 @@ namespace WindowsForms.PuntoDeVenta
                                         }
                                         else
                                         {
+
+                                            #region servicios
                                             //int valor = 0;
                                             //using (var form = new WfServiciosDisponibles())
                                             //{
@@ -2347,10 +2353,12 @@ namespace WindowsForms.PuntoDeVenta
                                             //        break;
                                             //}
 
+                                            #endregion
+
 
                                             WFRecargasNuevo rec = new WFRecargasNuevo();
-                                                    rec.StartPosition = FormStartPosition.CenterScreen;
-                                                    rec.ShowDialog();
+                                            rec.StartPosition = FormStartPosition.CenterScreen;
+                                            rec.ShowDialog();
 
 
                                         }
@@ -2783,6 +2791,17 @@ namespace WindowsForms.PuntoDeVenta
                                 {
                                     MessageBox.Show(Errores.ACTUALIZAR_VALE_DEV, "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
                                 }
+                            }
+                        }
+                        if(mC.nombreFormaPago == "PUNTOS")
+                        {
+                            try
+                            {
+                                Ejecuta("UPDATE clientesCRM SET saldo = '"+mC.importeTotal+"' WHERE idClienteCRM = "+VariablesGlobales.idClienteCRM+"");
+                            }
+                            catch(Exception ex)
+                            {
+                                MessageBox.Show(ex.Message);
                             }
                         }
                     }
@@ -4258,7 +4277,7 @@ namespace WindowsForms.PuntoDeVenta
                 if (VariablesGlobales.precioGanaGana)
                 {
                     llenarlistaArticulosPrecioGanaGana();
-                    ctlP.EstablecerGanaGana(listaArticulosPrecioGanaGana);
+                    ctlP. EstablecerGanaGana(listaArticulosPrecioGanaGana);
 
                 }
 
@@ -5299,9 +5318,9 @@ namespace WindowsForms.PuntoDeVenta
 
 
 
-                                
-                                
-                                
+
+
+
                                 desactivarPreciosEspeciales(folioVenta);
 
 
@@ -5320,35 +5339,35 @@ namespace WindowsForms.PuntoDeVenta
 
                             if (VariablesGlobales.idClienteCRM != 0 && VariablesGlobales.codigo != null)
                             {
-                                if(!VariablesGlobales.multiCodigo)
-                                desactivarCodigoBarras(folioVenta, VariablesGlobales.idClienteCRM, VariablesGlobales.codigo.idCodigo);
+                                if (!VariablesGlobales.multiCodigo)
+                                    desactivarCodigoBarras(folioVenta, VariablesGlobales.idClienteCRM, VariablesGlobales.codigo.idCodigo);
                                 else
                                     desactivarCodigoBarrasMultiCupon(folioVenta, VariablesGlobales.idClienteCRM, VariablesGlobales.codigo.idCodigo);
 
                             }
 
 
-                            if(VariablesGlobales.referenciaVale != "")
+                            if (VariablesGlobales.referenciaVale != "")
                             {
                                 desactivarValeEspecial(folioVenta, VariablesGlobales.referenciaVale);
                             }
 
 
 
-                                #region CRM
+                            #region CRM
 
-                                if (VariablesGlobales.idClienteCRM != 0)
+                            if (VariablesGlobales.idClienteCRM != 0)
                             {
 
                                 try
                                 {
                                     iVenta.actualizarClienteSucursal(folioVenta, VariablesGlobales.idClienteCRM);
-                                    if(VariablesGlobales.gana)
-                                    iVenta.actualizarCantidadOfertas(folioVenta);
+                                    if (VariablesGlobales.gana)
+                                        iVenta.actualizarCantidadOfertas(folioVenta);
 
                                     string cveSuc = Sesion.usuario.cveSucursal;
                                     insertarRelacionConsultaVenta(folioVenta);
-                                    
+
 
                                     enviarDatosCRMAsync(iVenta, folioVenta);
                                 }
@@ -5399,7 +5418,7 @@ namespace WindowsForms.PuntoDeVenta
                                 cr = null;
                                 totalConcurso = ctlT.obtenerTotalConcurso();
                                 //aniversario
-                                totalIntentos =  CalcularNumeroOportunidades(totalConcurso); //totalConcurso >= 100 ? 1 : 0;
+                                totalIntentos = CalcularNumeroOportunidades(totalConcurso); //totalConcurso >= 100 ? 1 : 0;
 
                                 if (pagoPrecioEspecial)
                                 {
@@ -5410,7 +5429,7 @@ namespace WindowsForms.PuntoDeVenta
                                 try
                                 {
 
-                                          cr = enviarTicketConcurso(sFolioVenta, totalIntentos, totalConcurso, idCliente, telefono, fechaTicket.ToString(),region);
+                                    cr = enviarTicketConcurso(sFolioVenta, totalIntentos, totalConcurso, idCliente, telefono, fechaTicket.ToString(), region);
 
                                 }
                                 catch (Exception ex)
@@ -5476,7 +5495,7 @@ namespace WindowsForms.PuntoDeVenta
 
 
 
-                           if (concursoNestleActivo && !concursoActivo)
+                            if (concursoNestleActivo && !concursoActivo)
                             {
                                 totalConcurso = ctlT.obtenerTotalConcursoNestle();
 
@@ -5590,7 +5609,7 @@ namespace WindowsForms.PuntoDeVenta
                                     listaArticulosPromoTiempoDefault.Clear();
                                 }
                             }
-                            catch( Exception ex)
+                            catch (Exception ex)
                             {
                                 MessageBox.Show("Error funcionalidad Promociones 2" + ex.Message, "Atencion", MessageBoxButtons.OK, MessageBoxIcon.Information);
                             }
@@ -5601,19 +5620,185 @@ namespace WindowsForms.PuntoDeVenta
                             if (pagoPrecioEspecial && concursoActivo) {
                                 totalIntentos = -1;
                                 totalConcurso = -1;
-                            
+
                             }
 
-                            //ControladorImprimirVenta.imprimirTicketDescuento(res.getResult(), Sesion.usuario.nombreUsuario, totales, listaVentaSuper, listaVentaMayoreo, listaPromociones, iGenerador, iBitacora, iVC, formasPago, mod, resAlms.getResult(), concursoActivo, totalIntentos, cr.status, fechaTicket, region, totalConcurso, concursoNestleActivo, listaArticulosParticipantes);
-                            ControladorImprimirVenta.imprimirTicketCombo(res.getResult(), Sesion.usuario.nombreUsuario, totales, listaVentaSuper, listaVentaMayoreo, listaPromociones,listaCombos,listaCombosDetalles, iGenerador, iBitacora, iVC, formasPago, mod, resAlms.getResult(), concursoActivo, totalIntentos, cr.status, fechaTicket, region, totalConcurso, concursoNestleActivo, listaArticulosParticipantes, listaArticulosPromoTiempo,listaArticulosPromoTiempoDefault,VariablesGlobales.totalAhorrado);
 
+
+
+
+                            #region MONEDERO
+
+                            string pre_avisoVT = "";
+
+                            //Cambio 28/11/2025. De esta parte en adelante se calculará el monedero. ACTUALIZACION. Hay que cambiar la presentación de la finalización porque parece que si se logró cuando no
+
+                            decimal monedero = 0m;
+                            if (!formasPago.Any(f => f.Key == "CREDITO"))
+                            {
+                                List<ArticuloPuntoVenta> listaPIVOTE1 = new List<ArticuloPuntoVenta>();
+
+                                foreach (ArticuloPuntoVenta APV in listaVentaSuper)
+                                {
+                                    bool revOFC = false;
+
+                                    if (VariablesGlobales.idClienteCRM > 0)
+                                    {
+                                        revOFC = revisarOfertaC(APV, VariablesGlobales.idClienteCRM);
+                                    }
+                                    bool revXZ = revisarXZ(APV);
+                                    bool revOF = revisarOferta(APV);
+                                    if (!(APV.claveLineaNegocio == "T" || APV.claveLineaNegocio == "H" || APV.claveLineaNegocio == "U" || APV.claveLineaNegocio == "I"))
+                                    {
+                                        if (!revXZ && !revOFC && !revOF)
+                                            listaPIVOTE1.Add(APV);
+                                    }
+                                }
+
+                                foreach (ArticuloPuntoVenta APV in listaVentaMayoreo)
+                                {
+                                    bool revOFC = false;
+
+                                    if (VariablesGlobales.idClienteCRM > 0)
+                                    {
+                                        revOFC = revisarOfertaC(APV, VariablesGlobales.idClienteCRM);
+                                    }
+                                    bool revXZ = revisarXZ(APV);
+                                    bool revOF = revisarOferta(APV);
+                                    if (!(APV.claveLineaNegocio == "T" || APV.claveLineaNegocio == "H" || APV.claveLineaNegocio == "U" || APV.claveLineaNegocio == "I"))
+                                    {
+                                        if (!revXZ && !revOFC && !revOF)
+                                            listaPIVOTE1.Add(APV);
+                                    }
+                                }
+
+
+
+                                //decimal total = totales.total;
+                                decimal total = listaPIVOTE1.Sum(p => p.importeUI);
+                                //decimal monedero = 0m;
+                                string movimiento = folioVenta.Substring(0, 1);
+                                //string pre_avisoVT = "";
+
+                                if (total >= 100m && !(formasPago.Any(efp => efp.Key == "PUNTOS")) && activoMonedero() /*&& Validacion()*/)
+                                {
+                                    if (VariablesGlobales.mensajeTexto)
+                                    {
+                                        if (VariablesGlobales.idClienteCRM > 0 && VariablesGlobales.ClienteValidado)
+                                        {
+                                            monedero = .01m * total;
+
+                                            pre_avisoVT = "Venta terminada\r\nSin cambio\nUsted ha acumulado " + monedero.ToString("C") + " pesos";
+
+                                            if (cambio < 0)
+                                            {
+                                                pre_avisoVT = "Venta terminada\r\nCambio: $" + (cambio * -1) + "\nUsted ha acumulado " + monedero.ToString("C") + " pesos";
+                                            }
+
+                                            try
+                                            {
+                                                guardarMonedero(monedero, folioVenta, fechaTicket, total, movimiento);
+
+                                            }
+                                            catch (Exception ex)
+                                            {
+                                                pre_avisoVT = "Venta finalizada.\n Error en el monedero electrónico";
+                                            }
+
+
+
+                                            //Antes de mostrar avisos de venta terminada mostrar los posibles premios por dinamic
+                                            if (existeDinamica)
+                                            {
+                                                mostrarPremiosObtenidos(folioVenta);
+                                            }
+
+                                            //mostrarMensajePV(TipoMensajePV.terminadoExitoso, "Venta terminada");
+                                            //aviso.mostrarAviso(TipoAvisoPV.ventaTerminada, avisoVT);
+                                        }
+                                        else
+                                        {
+                                            MessageBox.Show("PARA SER ACREEDOR AL MONEDERO TIENE QUE DARSE DE ALTA EN LA VENTANA DE CLIENTE CRM");
+                                        }
+                                    }
+                                    else
+                                    {
+                                        if (VariablesGlobales.idClienteCRM > 0)
+                                        {
+                                            monedero = .01m * total;
+                                            pre_avisoVT = "Venta terminada\r\nSin cambio\nUsted ha acumulado " + monedero.ToString("C") + " pesos";
+
+                                            if (cambio < 0)
+                                            {
+                                                pre_avisoVT = "Venta terminada\r\nCambio: $" + (cambio * -1) + "\nUsted ha acumulado " + monedero.ToString("C") + " pesos";
+                                            }
+
+                                            try
+                                            {
+                                                guardarMonedero(monedero, folioVenta, fechaTicket, total, movimiento);
+
+                                            }
+                                            catch (Exception ex)
+                                            {
+                                                pre_avisoVT = "Venta finalizada.\n Error en el monedero electrónico";
+                                            }
+
+                                            //Antes de mostrar avisos de venta terminada mostrar los posibles premios por dinamic
+                                            if (existeDinamica)
+                                            {
+                                                mostrarPremiosObtenidos(folioVenta);
+                                            }
+
+                                            //mostrarMensajePV(TipoMensajePV.terminadoExitoso, "Venta terminada");
+                                            //aviso.mostrarAviso(TipoAvisoPV.ventaTerminada, avisoVT);
+
+                                        }
+                                        else
+                                        {
+                                            MessageBox.Show("PARA SER ACREEDOR AL MONEDERO TIENE QUE VALIDARCE EN LA VENTANA DE CLIENTE CRM");
+                                        }
+                                    }
+
+
+                                }
+                                else
+                                {
+                                    pre_avisoVT = "Venta terminada\r\nSin cambio";
+
+                                    if (cambio < 0)
+                                    {
+                                        pre_avisoVT = "Venta terminada\r\nCambio: $" + (cambio * -1);
+                                    }
+
+                                    //Antes de mostrar avisos de venta terminada mostrar los posibles premios por dinamic
+                                    if (existeDinamica)
+                                    {
+                                        mostrarPremiosObtenidos(folioVenta);
+                                    }
+
+                                }
+                            }
+
+
+
+
+                            #endregion
+
+
+
+
+
+
+                            //ControladorImprimirVenta.imprimirTicketDescuento(res.getResult(), Sesion.usuario.nombreUsuario, totales, listaVentaSuper, listaVentaMayoreo, listaPromociones, iGenerador, iBitacora, iVC, formasPago, mod, resAlms.getResult(), concursoActivo, totalIntentos, cr.status, fechaTicket, region, totalConcurso, concursoNestleActivo, listaArticulosParticipantes);
+                            //ControladorImprimirVenta.imprimirTicketCombo(res.getResult(), Sesion.usuario.nombreUsuario, totales, listaVentaSuper, listaVentaMayoreo, listaPromociones, listaCombos, listaCombosDetalles, iGenerador, iBitacora, iVC, formasPago, mod, resAlms.getResult(), concursoActivo, totalIntentos, cr.status, fechaTicket, region, totalConcurso, concursoNestleActivo, listaArticulosParticipantes, listaArticulosPromoTiempo, listaArticulosPromoTiempoDefault, VariablesGlobales.totalAhorrado);
+                            ControladorImprimirVenta.imprimirTicketCombo(res.getResult(), Sesion.usuario.nombreUsuario, totales, listaVentaSuper, listaVentaMayoreo, listaPromociones, listaCombos, listaCombosDetalles, iGenerador, iBitacora, iVC, formasPago, mod, resAlms.getResult(), concursoActivo, totalIntentos, cr.status, fechaTicket, region, totalConcurso, concursoNestleActivo, listaArticulosParticipantes, listaArticulosPromoTiempo, listaArticulosPromoTiempoDefault, VariablesGlobales.totalAhorrado,monedero);
                             if (imprimirBoleto)
                             {
                                 try
                                 {
                                     clienteJardines.folioTicket = sFolioVenta;
                                     ControladorImprimirVenta.imprimirBoletoJardines(clienteJardines, iGenerador, iBitacora);
-                                }catch (Exception ex)
+                                } catch (Exception ex)
                                 {
 
                                 }
@@ -5621,25 +5806,33 @@ namespace WindowsForms.PuntoDeVenta
 
                             this.Activate();
                             WFAvisoPV aviso = new WFAvisoPV();
-                            string avisoVT = "Venta terminada\r\nSin cambio";
+                            string avisoVT = "";
 
-                            if (cambio < 0)
+                            if(pre_avisoVT == "")
+
                             {
-                                avisoVT = "Venta terminada\r\nCambio: $" + (cambio * -1);
+                                avisoVT = "Venta terminada\r\nSin cambio";
+
+                                if (cambio < 0)
+                                {
+                                    avisoVT = "Venta terminada\r\nCambio: $" + (cambio * -1);
+                                }
+
+                                //Antes de mostrar avisos de venta terminada mostrar los posibles premios por dinamic
+                                if (existeDinamica)
+                                {
+                                    mostrarPremiosObtenidos(folioVenta);
+                                }
+                            }
+                            else
+                            {
+                                avisoVT = pre_avisoVT;
                             }
 
-                            //Antes de mostrar avisos de venta terminada mostrar los posibles premios por dinamic
-                            if (existeDinamica)
-                            {
-                                mostrarPremiosObtenidos(folioVenta);
-                            }
+
 
                             mostrarMensajePV(TipoMensajePV.terminadoExitoso, "Venta terminada");
                             aviso.mostrarAviso(TipoAvisoPV.ventaTerminada, avisoVT);
-
-
-
-
 
                             limpiarVenta();
                             tbCodigoArticulo.Select();
@@ -5742,6 +5935,45 @@ namespace WindowsForms.PuntoDeVenta
             {
                 MessageBox.Show("Error en guardar venta" + " EX:" +ex.Message, "Error De Punto De Venta", MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
+        }
+
+        private bool activoMonedero()
+        {
+            bool res = false;
+            SqlDataReader tb = Tabla("SELECT valor FROM variable_config WHERE nombre = 'MONEDERO'");
+            if(tb.Read())
+            {
+                res = Convert.ToBoolean(tb.GetValue(0));
+            }
+            return res;
+        }
+        private void guardarMonedero(decimal monedero,string folio,DateTime fechaTicket,decimal total,string mov)
+        {
+            Conexion.SqlServer bd = new Conexion.SqlServer();
+            
+                Ejecuta("UPDATE clientesCRM SET saldo = ISNULL(saldo, 0) WHERE idClienteCRM = "+VariablesGlobales.idClienteCRM+"");
+                Ejecuta("UPDATE clientesCRM SET saldo = saldo +" + monedero + " WHERE idClienteCRM = "+VariablesGlobales.idClienteCRM+"");
+                Ejecuta("INSERT INTO Monedero (idClienteCRM,folio,fecha_registro,importe,saldo,movimiento) VALUES (" + VariablesGlobales.idClienteCRM + ",'" + folio + "',GETDATE()," + total + "," + monedero + ",'" + mov + "')");                
+                     
+        }
+        //¿Requiere validación?
+        private bool Validacion ()
+        {
+            bool res = false;
+            try
+            {
+                SqlDataReader tb = Tabla("SELECT valor FROM variable_config WHERE nombre = 'VALIDACION'");
+                    if (tb.Read())
+                    {
+                        res = Convert.ToBoolean(tb.GetValue(0));
+                    } 
+            }
+            catch(Exception ex)
+            {
+                res = false;
+                MessageBox.Show("No fue posible revisar la validacion. Error en MONEDERO NO SERÁ ALMACENADO EL MONEDERO");
+            }
+            return res;
         }
 
         private void insertarRelacionConsultaVenta(string folioVenta)
@@ -5906,7 +6138,7 @@ namespace WindowsForms.PuntoDeVenta
             catch (Exception ex)
             {
 
-
+                bd.Cerrar();
 
             }
 
@@ -5981,6 +6213,126 @@ namespace WindowsForms.PuntoDeVenta
 
         }
 
+        private bool revisarXZ(ArticuloPuntoVenta art)
+        {
+            string medida = "";
+            decimal cantidad = 0m;
+            string aplicacion = "";
+            try
+            {
+                SqlDataReader tb = Tabla("SELECT PC.clave, um.descripcion,p.cantidad,PA.descripcion FROM promocion P left join promocion_compra PC on P.id_promocion = PC.id_promocion LEFT JOIN unidad_medida UM on pc.id_unidad_medida = UM.id_unidad_medida LEFT JOIN promocion_aplicacion PA on P.id_promocion_aplicacion = PA.id_promocion_aplicacion WHERE  CAST(vigencia_fin as date) > GETDATE() and p.activo = 1 AND PC.clave = '" + art.claveArticulo + "'");
+                if (tb.Read())
+                {
+                    medida = tb.GetString(1);
+                    cantidad = tb.GetDecimal(2);
+                    aplicacion = tb.GetString(3);
+                    var a = art.relacionVenta;
+                    var b = art.cantidad;
+                    if (aplicacion == "Unidades")
+                    {
+                        if (medida == art.unidad && cantidad == art.cantidad)
+                        {
+                            return true;
+                        }
+                        if (medida == "BL" && art.unidad == "KG")
+                        {
+
+                            if (b >= a)
+                            {
+                                return true;
+                            }
+
+                        }
+                        if (medida == "CJ" && art.unidad == "PZ")
+                        {
+                            if (b >= a)
+                            {
+                                return true;
+                            }
+                        }
+                        if (medida == "EX" && art.unidad == "PZ")
+                        {
+                            if (b >= a)
+                            {
+                                return true;
+                            }
+                        }
+
+                        return false;
+                    }
+                    else if (aplicacion == "Monto")
+                    {
+                        if (art.importeUI >= cantidad)
+                        {
+                            return true;
+                        }
+
+
+                        return false;
+                    }
+                    return false;
+
+                }
+                else
+                {
+                    return false;
+                }
+            }
+            catch(Exception ex)
+            {
+                return false;
+            }
+        }
+
+        private bool revisarOferta(ArticuloPuntoVenta art)
+        {
+
+            SqlDataReader tb1 = Tabla("SELECT * FROM articulo_oferta WHERE activo = 1 AND CAST(fecha_inicio as date) <= GETDATE() and CAST(fecha_termino as date) >= GETDATE() AND id_articulo IN (SELECT id_articulo FROM articulo WHERE clave = '"+art.claveArticulo+ "') and no_orden = 1");
+            if (tb1.Read())
+            {
+                return true;
+            }
+            else
+                return false;
+        }
+
+        private bool revisarOfertaC(ArticuloPuntoVenta art,int idCRM)
+        {
+            List<int> listaPrecios = new List<int>();
+            SqlDataReader tb2 = Tabla("SELECT id_precio,id_cliente,id_venta from  precio_cliente PC where id_cliente = '" + idCRM + "' AND id_venta is not null");
+            while (tb2.Read())
+            {
+                int precio = tb2.GetInt32(0);
+                listaPrecios.Add(precio);
+            }
+
+            if (listaPrecios.Count > 0)
+            {
+                foreach (int precio in listaPrecios)
+                {
+                    SqlDataReader tb3 = Tabla("SELECT id_articulo,cantidad_min FROM articulo_oferta_cliente WHERE id_articulo = '" + art.idArticulo + "' AND id_articulo_oferta_cliente = '" + precio + "' and activo = 1");
+                    if (tb3.Read())
+                    {
+                        if (art.cantidad == tb3.GetInt32(1))
+                        {
+                            return true;
+                        }
+                        else
+                            return false;
+                    }
+                    else
+                        return false;
+                }
+                return false;
+            }
+            else
+            {
+                return false;
+            }
+
+
+        }
+
 
         private void consultarPromos2()
         {
@@ -5994,6 +6346,7 @@ namespace WindowsForms.PuntoDeVenta
 
                 try
                 {
+
                     string sql = "select top(1) art.clave,art.desc_super,pr.cantidad,um.descripcion,round( ((isnull(aps.precio_venta,0)+((isnull(aps.precio_venta,0)*ieps.tasa)/100))+(((isnull(aps.precio_venta,0)+((isnull(aps.precio_venta,0)*ieps.tasa)/100))*iva.tasa)/100)),2),round( ((isnull(apm.precio_venta,0)+((isnull(apm.precio_venta,0)*ieps.tasa)/100))+(((isnull(apm.precio_venta,0)+((isnull(apm.precio_venta,0)*ieps.tasa)/100))*iva.tasa)/100)),2)*relacion_venta, case when um.id_unidad_medida=art.id_unidad_compra then 1 else 0 end   from promocion_regalo pr inner join articulo art on pr.id_articulo=art.id_articulo inner join unidad_medida um on pr.id_unidad_medida=um.id_unidad_medida left outer join articulo_precio aps on art.id_articulo=aps.id_articulo and aps.no_orden=1 left outer join articulo_precio apm on art.id_articulo=apm.id_articulo and apm.no_orden=3 inner join impuesto iva on art.id_iva_venta=iva.id_impuesto inner join impuesto ieps on art.id_ieps_venta=ieps.id_impuesto  where id_promocion= " + item.idPromocion;
 
                     bd.Conectar();
@@ -7065,6 +7418,35 @@ namespace WindowsForms.PuntoDeVenta
 
         }
 
+        public void Ejecuta(string Consulta, Int32 TO = 0)
+        {
+            SqlConnection Conecta = new SqlConnection(Core.Auxiliares.CadenaConexionBD.obtenerCadenaConexion());
+            Conecta.Open();
+            SqlCommand Comando = new SqlCommand(Consulta, Conecta);
+            Comando.CommandTimeout = TO;
+            Comando.ExecuteNonQuery();
+            Conecta.Close();
+        }
+
+        public SqlDataReader Tabla(string Consulta, bool Leer = false, bool Suc = false, Int32 TO = 0)
+        {
+            SqlConnection Conecta = new SqlConnection(Core.Auxiliares.CadenaConexionBD.obtenerCadenaConexion());
+            Conecta.Open();
+            SqlCommand Comando = new SqlCommand(Consulta, Conecta);
+
+            Comando.CommandTimeout = TO;
+            if (Leer)
+            {
+                SqlDataReader Regis = Comando.ExecuteReader(CommandBehavior.CloseConnection);
+                Regis.Read();
+                return Regis;
+            }
+            else
+            {
+                return Comando.ExecuteReader(CommandBehavior.CloseConnection);
+            }
+        }
+
         private bool verificarEsEmpleado(string telefono)
         {
             bool empleado = false;
@@ -7102,7 +7484,7 @@ namespace WindowsForms.PuntoDeVenta
 
             }
 
-return empleado; 
+            return empleado; 
         }
 
         void IMensajesEnPuntoVenta.Ejecutar2(CodigoRespuesta3 texto, string telef)

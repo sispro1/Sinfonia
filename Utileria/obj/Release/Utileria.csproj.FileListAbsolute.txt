@@ -429,3 +429,35 @@ C:\Source\Sinfonia 1.9.7 Ban-Santander\Utileria\obj\Release\Utileria.csproj.Core
 C:\Source\Sinfonia 1.9.7 Ban-Santander\Utileria\obj\Release\Utileria.csproj.CopyComplete
 C:\Source\Sinfonia 1.9.7 Ban-Santander\Utileria\obj\Release\Utileria.dll
 C:\Source\Sinfonia 1.9.7 Ban-Santander\Utileria\obj\Release\Utileria.pdb
+C:\Users\acvca\source\repos\Sinfonia\Utileria\bin\Release\Utileria.dll
+C:\Users\acvca\source\repos\Sinfonia\Utileria\bin\Release\Utileria.pdb
+C:\Users\acvca\source\repos\Sinfonia\Utileria\bin\Release\Core.dll
+C:\Users\acvca\source\repos\Sinfonia\Utileria\bin\Release\MySql.Data.dll
+C:\Users\acvca\source\repos\Sinfonia\Utileria\bin\Release\DPUruNet.dll
+C:\Users\acvca\source\repos\Sinfonia\Utileria\bin\Release\Microsoft.SqlServer.Types.dll
+C:\Users\acvca\source\repos\Sinfonia\Utileria\bin\Release\Core.pdb
+C:\Users\acvca\source\repos\Sinfonia\Utileria\bin\Release\MySql.Data.xml
+C:\Users\acvca\source\repos\Sinfonia\Utileria\bin\Release\de\Microsoft.SqlServer.Types.resources.dll
+C:\Users\acvca\source\repos\Sinfonia\Utileria\bin\Release\es\Microsoft.SqlServer.Types.resources.dll
+C:\Users\acvca\source\repos\Sinfonia\Utileria\bin\Release\fr\Microsoft.SqlServer.Types.resources.dll
+C:\Users\acvca\source\repos\Sinfonia\Utileria\bin\Release\it\Microsoft.SqlServer.Types.resources.dll
+C:\Users\acvca\source\repos\Sinfonia\Utileria\bin\Release\ja\Microsoft.SqlServer.Types.resources.dll
+C:\Users\acvca\source\repos\Sinfonia\Utileria\bin\Release\ko\Microsoft.SqlServer.Types.resources.dll
+C:\Users\acvca\source\repos\Sinfonia\Utileria\bin\Release\pt\Microsoft.SqlServer.Types.resources.dll
+C:\Users\acvca\source\repos\Sinfonia\Utileria\bin\Release\ru\Microsoft.SqlServer.Types.resources.dll
+C:\Users\acvca\source\repos\Sinfonia\Utileria\bin\Release\zh-Hans\Microsoft.SqlServer.Types.resources.dll
+C:\Users\acvca\source\repos\Sinfonia\Utileria\bin\Release\zh-Hant\Microsoft.SqlServer.Types.resources.dll
+C:\Users\acvca\source\repos\Sinfonia\Utileria\obj\Release\Utileria.csproj.AssemblyReference.cache
+C:\Users\acvca\source\repos\Sinfonia\Utileria\obj\Release\Utileria.FrmAutorizaciones.resources
+C:\Users\acvca\source\repos\Sinfonia\Utileria\obj\Release\Utileria.frmLoader.resources
+C:\Users\acvca\source\repos\Sinfonia\Utileria\obj\Release\Utileria.LiberarBD.resources
+C:\Users\acvca\source\repos\Sinfonia\Utileria\obj\Release\Utileria.LiberarExistencia.resources
+C:\Users\acvca\source\repos\Sinfonia\Utileria\obj\Release\Utileria.Properties.Resources.resources
+C:\Users\acvca\source\repos\Sinfonia\Utileria\obj\Release\Utileria.TESTS.resources
+C:\Users\acvca\source\repos\Sinfonia\Utileria\obj\Release\Utileria.UsuarioIMEI.resources
+C:\Users\acvca\source\repos\Sinfonia\Utileria\obj\Release\Utileria.verifExistencia.resources
+C:\Users\acvca\source\repos\Sinfonia\Utileria\obj\Release\Utileria.csproj.GenerateResource.cache
+C:\Users\acvca\source\repos\Sinfonia\Utileria\obj\Release\Utileria.csproj.CoreCompileInputs.cache
+C:\Users\acvca\source\repos\Sinfonia\Utileria\obj\Release\Utileria.csproj.Up2Date
+C:\Users\acvca\source\repos\Sinfonia\Utileria\obj\Release\Utileria.dll
+C:\Users\acvca\source\repos\Sinfonia\Utileria\obj\Release\Utileria.pdb

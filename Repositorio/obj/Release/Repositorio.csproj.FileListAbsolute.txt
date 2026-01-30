@@ -258,3 +258,19 @@ C:\Source\Sinfonia 1.9.7 Ban-Santander\Repositorio\obj\Release\Repositorio.cspro
 C:\Source\Sinfonia 1.9.7 Ban-Santander\Repositorio\obj\Release\Repositorio.csproj.CopyComplete
 C:\Source\Sinfonia 1.9.7 Ban-Santander\Repositorio\obj\Release\Repositorio.dll
 C:\Source\Sinfonia 1.9.7 Ban-Santander\Repositorio\obj\Release\Repositorio.pdb
+C:\Users\acvca\source\repos\Sinfonia\Repositorio\bin\Release\logSinfonia.config
+C:\Users\acvca\source\repos\Sinfonia\Repositorio\bin\Release\Repositorio.dll
+C:\Users\acvca\source\repos\Sinfonia\Repositorio\bin\Release\Repositorio.pdb
+C:\Users\acvca\source\repos\Sinfonia\Repositorio\bin\Release\Bitacora.dll
+C:\Users\acvca\source\repos\Sinfonia\Repositorio\bin\Release\Core.dll
+C:\Users\acvca\source\repos\Sinfonia\Repositorio\bin\Release\DPUruNet.dll
+C:\Users\acvca\source\repos\Sinfonia\Repositorio\bin\Release\log4net.dll
+C:\Users\acvca\source\repos\Sinfonia\Repositorio\bin\Release\Bitacora.pdb
+C:\Users\acvca\source\repos\Sinfonia\Repositorio\bin\Release\Bitacora.dll.config
+C:\Users\acvca\source\repos\Sinfonia\Repositorio\bin\Release\Core.pdb
+C:\Users\acvca\source\repos\Sinfonia\Repositorio\bin\Release\log4net.xml
+C:\Users\acvca\source\repos\Sinfonia\Repositorio\obj\Release\Repositorio.csproj.AssemblyReference.cache
+C:\Users\acvca\source\repos\Sinfonia\Repositorio\obj\Release\Repositorio.csproj.CoreCompileInputs.cache
+C:\Users\acvca\source\repos\Sinfonia\Repositorio\obj\Release\Reposito.F4C96B80.Up2Date
+C:\Users\acvca\source\repos\Sinfonia\Repositorio\obj\Release\Repositorio.dll
+C:\Users\acvca\source\repos\Sinfonia\Repositorio\obj\Release\Repositorio.pdb

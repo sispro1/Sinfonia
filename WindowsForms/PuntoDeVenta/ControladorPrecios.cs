@@ -705,7 +705,8 @@ namespace WindowsForms.PuntoDeVenta
                                 where ac == idArticulo
                                 select ac).Count();
 
-               
+                //Cambio. 21/11/2025 Se colocó la región y se procede hacer cambio de la lógica para que tome primero los cupones. Y luego el resto.
+                #region ofertas,Cupones, etc.
 
                 //if (VariablesGlobales.idClienteCRM != 0)
                 //{
@@ -725,17 +726,13 @@ namespace WindowsForms.PuntoDeVenta
                 }
                 if (resOfertas.isSuccess())
                 {
+
+
                     List<ArticuloOferta> listaOfertas = new List<ArticuloOferta>();
                     listaOfertas = listaOfertasaux;
                     listaOfertas.AddRange(resOfertas.getResult().OrderBy(o => o.noOrden).ToList());
                     listaOfertas = listaOfertas.OrderBy(o => o.noOrden).ToList();
-                //    if (resOfertas.isSuccess())
-                //{
-                //    List<ArticuloOferta> listaOfertas = resOfertas.getResult().OrderBy(o => o.noOrden).ToList();
-
-
-
-                    //if (VariablesGlobales.idClienteCRM == 0 && (VariablesGlobales.costoclientes && existeArticulo)) listaOfertas.Clear();
+                    
 
                     if (listaOfertas.Count > 0)
                     {
@@ -761,10 +758,11 @@ namespace WindowsForms.PuntoDeVenta
                             }
                         }
 
-
+                        //Cambio temporal voy a forzar que el precio sea -1 para que entre en la sección de abajo.
 
                         precio = RNPreciosArticuloPuntoDeVenta.obtenerPrecioPorOfertas(listaOfertas, cantidad, VariablesGlobales.telefono, CantidadMayo);
-                        
+                        if (VariablesGlobales.listaArticulosCodigoBarras.Count != 0)
+                            precio = -1;
                     }
                     else
                     {
@@ -781,12 +779,12 @@ namespace WindowsForms.PuntoDeVenta
 
                             Result<List<ArticuloPrecio>> resPrecioArt = null;
 
-                            
-                                
-                                    resPrecioArt = iPrecios.consultaPrecioPorArticulo(idArticulo);
-                                
 
-                            
+
+                            resPrecioArt = iPrecios.consultaPrecioPorArticulo(idArticulo);
+
+
+
 
 
 
@@ -820,6 +818,7 @@ namespace WindowsForms.PuntoDeVenta
 
                                     if (existe)
                                     {
+                                        
                                         if (nivelPrecio < 3)
                                         {
                                             decimal cantidadmayoreo = (from ac in listaArticulosPrecioGanaGana
@@ -834,7 +833,7 @@ namespace WindowsForms.PuntoDeVenta
                                     }
                                 }
 
-                                if  (VariablesGlobales.idClienteCRM != 0 && VariablesGlobales.codigo!=null)
+                                if (VariablesGlobales.idClienteCRM != 0 && VariablesGlobales.codigo != null)
                                 {
                                     int cont = (from ac in VariablesGlobales.listaArticulosCodigoBarras
                                                 where ac == idArticulo
@@ -844,6 +843,10 @@ namespace WindowsForms.PuntoDeVenta
 
                                     if (existe)
                                     {
+
+                                        //Si la propiedad que agregue tiene valor se le aplica el porcentaje del valor al precio. Si no, continua igual
+
+
                                         if (nivelPrecio < 3)
                                         {
                                             decimal cantidadmayoreo = 1;
@@ -900,12 +903,15 @@ namespace WindowsForms.PuntoDeVenta
                         }
                     }
 
+
+
                 }
                 else
                 {
                     MessageBox.Show(Errores.SIN_CONSULTA_CATALOGO.Replace(":catalogo", "Ofertas"), "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
                 }
                 //}
+                #endregion
 
 
 

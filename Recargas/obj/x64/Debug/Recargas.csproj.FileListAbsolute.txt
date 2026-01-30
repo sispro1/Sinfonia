@@ -28,3 +28,18 @@ C:\Source\Sinfonia 1.8.3 Modificado\Recargas\obj\x64\Debug\Recargas.csproj.CoreC
 C:\Source\Sinfonia 1.8.3 Modificado\Recargas\obj\x64\Debug\Recargas.csproj.CopyComplete
 C:\Source\Sinfonia 1.8.3 Modificado\Recargas\obj\x64\Debug\Recargas.dll
 C:\Source\Sinfonia 1.8.3 Modificado\Recargas\obj\x64\Debug\Recargas.pdb
+C:\Users\acvca\source\repos\Sinfonia\Recargas\bin\x64\Debug\Recargas.dll
+C:\Users\acvca\source\repos\Sinfonia\Recargas\bin\x64\Debug\Recargas.pdb
+C:\Users\acvca\source\repos\Sinfonia\Recargas\bin\x64\Debug\Bitacora.dll
+C:\Users\acvca\source\repos\Sinfonia\Recargas\bin\x64\Debug\Core.dll
+C:\Users\acvca\source\repos\Sinfonia\Recargas\bin\x64\Debug\log4net.dll
+C:\Users\acvca\source\repos\Sinfonia\Recargas\bin\x64\Debug\DPUruNet.dll
+C:\Users\acvca\source\repos\Sinfonia\Recargas\bin\x64\Debug\Bitacora.pdb
+C:\Users\acvca\source\repos\Sinfonia\Recargas\bin\x64\Debug\Bitacora.dll.config
+C:\Users\acvca\source\repos\Sinfonia\Recargas\bin\x64\Debug\Core.pdb
+C:\Users\acvca\source\repos\Sinfonia\Recargas\bin\x64\Debug\log4net.xml
+C:\Users\acvca\source\repos\Sinfonia\Recargas\obj\x64\Debug\Recargas.csproj.AssemblyReference.cache
+C:\Users\acvca\source\repos\Sinfonia\Recargas\obj\x64\Debug\Recargas.csproj.CoreCompileInputs.cache
+C:\Users\acvca\source\repos\Sinfonia\Recargas\obj\x64\Debug\Recargas.csproj.Up2Date
+C:\Users\acvca\source\repos\Sinfonia\Recargas\obj\x64\Debug\Recargas.dll
+C:\Users\acvca\source\repos\Sinfonia\Recargas\obj\x64\Debug\Recargas.pdb

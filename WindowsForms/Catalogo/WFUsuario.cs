@@ -346,12 +346,12 @@ namespace WindowsForms.Catalogo
         {
             string alerta = "";
 
-            if (string.IsNullOrWhiteSpace(tbNomCajero.Text))
+            if (string.IsNullOrWhiteSpace(tbNomCajero.Text))//Nombre de la persona
             {
                 alerta = Errores.NO_VACIO_CAMPO.Replace(":campo", "Nombre del cajero") + "\n";
                 errorProvider.SetError(tbNomCajero, Errores.NO_VACIO);
             }
-            if (string.IsNullOrWhiteSpace(tbNombre.Text))
+            if (string.IsNullOrWhiteSpace(tbNombre.Text))//Nombre operativo
             {
                 alerta += Errores.NO_VACIO_CAMPO.Replace(":campo", "Nombre") + "\n";
                 errorProvider.SetError(tbNombre, Errores.NO_VACIO);
@@ -371,6 +371,11 @@ namespace WindowsForms.Catalogo
                 alerta += Errores.NO_VALIDA_CONTRASENA + "\n";
                 errorProvider.SetError(tbConfirmarContrasena, Errores.NO_VALIDA_CONTRASENA);
             }
+            if (tbContrasena.TextLength < 8 /*|| !tbContrasena.Text.Contains("!") || !tbContrasena.Text.Contains("?") || !tbContrasena.Text.Contains("¿")*/)
+            {
+                alerta += Errores.CONTRA_NO_VALIDA + "\n";
+                errorProvider.SetError(tbContrasena, Errores.CONTRA_NO_VALIDA);
+            }    
             if (Convert.ToInt32(cmbPerfil.SelectedValue) == 0)
             {
                 alerta += Errores.NO_VACIO_CAMPO.Replace(":campo", "Perfil") + "\n";

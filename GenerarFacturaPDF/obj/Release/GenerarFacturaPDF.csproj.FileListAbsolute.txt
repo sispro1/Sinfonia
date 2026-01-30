@@ -49,3 +49,14 @@ C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\GenerarFacturaPDF\obj\Release\Generar
 C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\GenerarFacturaPDF\obj\Release\GenerarFacturaPDF.csproj.CopyComplete
 C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\GenerarFacturaPDF\obj\Release\GenerarFacturaPDF.dll
 C:\Source\Sinfonia 1.9.1 ORIGINAL_CFDI 4.0\GenerarFacturaPDF\obj\Release\GenerarFacturaPDF.pdb
+C:\Users\acvca\source\repos\Sinfonia\GenerarFacturaPDF\bin\Release\GenerarFacturaPDF.dll
+C:\Users\acvca\source\repos\Sinfonia\GenerarFacturaPDF\bin\Release\GenerarFacturaPDF.pdb
+C:\Users\acvca\source\repos\Sinfonia\GenerarFacturaPDF\bin\Release\itextsharp.dll
+C:\Users\acvca\source\repos\Sinfonia\GenerarFacturaPDF\bin\Release\RazorEngine.dll
+C:\Users\acvca\source\repos\Sinfonia\GenerarFacturaPDF\bin\Release\System.Web.Razor.dll
+C:\Users\acvca\source\repos\Sinfonia\GenerarFacturaPDF\bin\Release\itextsharp.xml
+C:\Users\acvca\source\repos\Sinfonia\GenerarFacturaPDF\obj\Release\GenerarFacturaPDF.csproj.AssemblyReference.cache
+C:\Users\acvca\source\repos\Sinfonia\GenerarFacturaPDF\obj\Release\GenerarFacturaPDF.csproj.CoreCompileInputs.cache
+C:\Users\acvca\source\repos\Sinfonia\GenerarFacturaPDF\obj\Release\GenerarF.44595096.Up2Date
+C:\Users\acvca\source\repos\Sinfonia\GenerarFacturaPDF\obj\Release\GenerarFacturaPDF.dll
+C:\Users\acvca\source\repos\Sinfonia\GenerarFacturaPDF\obj\Release\GenerarFacturaPDF.pdb

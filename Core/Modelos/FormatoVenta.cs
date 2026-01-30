@@ -49,5 +49,7 @@ namespace Core.Modelos
         public string region { get; set; }
 
         public Decimal totalConcurso { get; set; }
+
+        public decimal monedero { get; set; }
     }
 }

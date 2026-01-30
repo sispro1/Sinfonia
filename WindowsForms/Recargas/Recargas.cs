@@ -463,6 +463,7 @@ namespace WindowsForms.Recargas
                 case 45:
                 case 46:
                 case 51:
+                case 55:
                     return "13";
                 case 1:
                 case 2:

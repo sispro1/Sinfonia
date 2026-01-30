@@ -43,3 +43,12 @@ C:\Source\Sinfonia 1.8.3 Modificado\Camara\obj\Release\Camara.csproj.CoreCompile
 C:\Source\Sinfonia 1.8.3 Modificado\Camara\obj\Release\Camara.csproj.CopyComplete
 C:\Source\Sinfonia 1.8.3 Modificado\Camara\obj\Release\Camara.dll
 C:\Source\Sinfonia 1.8.3 Modificado\Camara\obj\Release\Camara.pdb
+C:\Users\acvca\source\repos\Sinfonia\Camara\bin\Release\Camara.dll
+C:\Users\acvca\source\repos\Sinfonia\Camara\bin\Release\Camara.pdb
+C:\Users\acvca\source\repos\Sinfonia\Camara\bin\Release\AForge.Video.DirectShow.dll
+C:\Users\acvca\source\repos\Sinfonia\Camara\bin\Release\AForge.Video.dll
+C:\Users\acvca\source\repos\Sinfonia\Camara\obj\Release\Camara.csproj.AssemblyReference.cache
+C:\Users\acvca\source\repos\Sinfonia\Camara\obj\Release\Camara.csproj.CoreCompileInputs.cache
+C:\Users\acvca\source\repos\Sinfonia\Camara\obj\Release\Camara.csproj.Up2Date
+C:\Users\acvca\source\repos\Sinfonia\Camara\obj\Release\Camara.dll
+C:\Users\acvca\source\repos\Sinfonia\Camara\obj\Release\Camara.pdb

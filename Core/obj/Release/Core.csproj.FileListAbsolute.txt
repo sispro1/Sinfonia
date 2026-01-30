@@ -102,3 +102,11 @@ C:\Source\Sinfonia 1.9.7 Ban-Santander\Core\obj\Release\Core.csproj.CoreCompileI
 C:\Source\Sinfonia 1.9.7 Ban-Santander\Core\obj\Release\Core.csproj.CopyComplete
 C:\Source\Sinfonia 1.9.7 Ban-Santander\Core\obj\Release\Core.dll
 C:\Source\Sinfonia 1.9.7 Ban-Santander\Core\obj\Release\Core.pdb
+C:\Users\acvca\source\repos\Sinfonia\Core\bin\Release\Core.dll
+C:\Users\acvca\source\repos\Sinfonia\Core\bin\Release\Core.pdb
+C:\Users\acvca\source\repos\Sinfonia\Core\bin\Release\DPUruNet.dll
+C:\Users\acvca\source\repos\Sinfonia\Core\obj\Release\Core.csproj.AssemblyReference.cache
+C:\Users\acvca\source\repos\Sinfonia\Core\obj\Release\Core.csproj.CoreCompileInputs.cache
+C:\Users\acvca\source\repos\Sinfonia\Core\obj\Release\Core.csproj.Up2Date
+C:\Users\acvca\source\repos\Sinfonia\Core\obj\Release\Core.dll
+C:\Users\acvca\source\repos\Sinfonia\Core\obj\Release\Core.pdb

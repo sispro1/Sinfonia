@@ -725,3 +725,21 @@ C:\Source\Sinfonia 1.9.7 Ban-Santander\Facturacion\obj\Release\Facturacion.cspro
 C:\Source\Sinfonia 1.9.7 Ban-Santander\Facturacion\obj\Release\Facturacion.csproj.CopyComplete
 C:\Source\Sinfonia 1.9.7 Ban-Santander\Facturacion\obj\Release\Facturacion.dll
 C:\Source\Sinfonia 1.9.7 Ban-Santander\Facturacion\obj\Release\Facturacion.pdb
+C:\Users\acvca\source\repos\Sinfonia\Facturacion\obj\Release\Facturacion.csproj.AssemblyReference.cache
+C:\Users\acvca\source\repos\Sinfonia\Facturacion\obj\Release\Facturacion.BuscarCliente.resources
+C:\Users\acvca\source\repos\Sinfonia\Facturacion\obj\Release\Facturacion.CartaPorte.FormDetalles.resources
+C:\Users\acvca\source\repos\Sinfonia\Facturacion\obj\Release\Facturacion.FacturacionGlobal3.resources
+C:\Users\acvca\source\repos\Sinfonia\Facturacion\obj\Release\Facturacion.FacturacionGlobal2.resources
+C:\Users\acvca\source\repos\Sinfonia\Facturacion\obj\Release\Facturacion.FacturacionGlobal4.resources
+C:\Users\acvca\source\repos\Sinfonia\Facturacion\obj\Release\Facturacion.ReporteCartaPorte.resources
+C:\Users\acvca\source\repos\Sinfonia\Facturacion\obj\Release\Facturacion.SustituirFactura.resources
+C:\Users\acvca\source\repos\Sinfonia\Facturacion\obj\Release\Facturacion.FacturarVenta4.resources
+C:\Users\acvca\source\repos\Sinfonia\Facturacion\obj\Release\Facturacion.NotaGlobal.resources
+C:\Users\acvca\source\repos\Sinfonia\Facturacion\obj\Release\Facturacion.NotaVenta.resources
+C:\Users\acvca\source\repos\Sinfonia\Facturacion\obj\Release\Facturacion.FrmRegistrarEmisor.resources
+C:\Users\acvca\source\repos\Sinfonia\Facturacion\obj\Release\Facturacion.ReporteFacturas.resources
+C:\Users\acvca\source\repos\Sinfonia\Facturacion\obj\Release\Facturacion.Properties.Resources.resources
+C:\Users\acvca\source\repos\Sinfonia\Facturacion\obj\Release\Facturacion.ReporteNotas.resources
+C:\Users\acvca\source\repos\Sinfonia\Facturacion\obj\Release\Facturacion.WFFacturacionGlobalNueva.resources
+C:\Users\acvca\source\repos\Sinfonia\Facturacion\obj\Release\Facturacion.csproj.GenerateResource.cache
+C:\Users\acvca\source\repos\Sinfonia\Facturacion\obj\Release\Facturacion.csproj.CoreCompileInputs.cache

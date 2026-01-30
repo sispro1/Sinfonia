@@ -58,3 +58,11 @@ C:\Sinfonia 1.9.7 Ban-Santander\Rutinas\obj\Debug\Rutinas.csproj.CoreCompileInpu
 C:\Sinfonia 1.9.7 Ban-Santander\Rutinas\obj\Debug\Rutinas.csproj.Up2Date
 C:\Sinfonia 1.9.7 Ban-Santander\Rutinas\obj\Debug\Rutinas.exe
 C:\Sinfonia 1.9.7 Ban-Santander\Rutinas\obj\Debug\Rutinas.pdb
+C:\Users\acvca\source\repos\Sinfonia\Rutinas\bin\Debug\Rutinas.exe
+C:\Users\acvca\source\repos\Sinfonia\Rutinas\bin\Debug\Rutinas.pdb
+C:\Users\acvca\source\repos\Sinfonia\Rutinas\bin\Debug\Topshelf.dll
+C:\Users\acvca\source\repos\Sinfonia\Rutinas\obj\Debug\Rutinas.csproj.AssemblyReference.cache
+C:\Users\acvca\source\repos\Sinfonia\Rutinas\obj\Debug\Rutinas.csproj.CoreCompileInputs.cache
+C:\Users\acvca\source\repos\Sinfonia\Rutinas\obj\Debug\Rutinas.csproj.Up2Date
+C:\Users\acvca\source\repos\Sinfonia\Rutinas\obj\Debug\Rutinas.exe
+C:\Users\acvca\source\repos\Sinfonia\Rutinas\obj\Debug\Rutinas.pdb

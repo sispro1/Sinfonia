@@ -71,9 +71,9 @@ namespace WindowsForms.PuntoDeVenta
         { almacenCambiado(((Almacen)cmbAlmacen.SelectedItem).IdAlmacen); }
         public void cargarVendedor() {
            if (movimiento.Equals(EsquemaTipoVenta.Cotizacion))
-            {
+           {
                 Result<List<Usuario>> res;
-                res = iU.consultarPorPerfil(8);
+                res = iU.consultarPorPerfil(8);//Antes estaba el usuario 8 pero por algún motivo 
                 if (res.isSuccess())
                 {
                     List<Usuario> usuario = res.getResult();

@@ -142,6 +142,8 @@
       <HintPath>..\packages\PdfiumViewer.2.13.0.0\lib\net20\PdfiumViewer.dll</HintPath>
       <Private>True</Private>
     </Reference>
+    <Reference Include="PresentationCore" />
+    <Reference Include="PresentationFramework" />
     <Reference Include="Profact.TimbraCFDI, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
       <SpecificVersion>False</SpecificVersion>
       <HintPath>..\..\Source\Sinfonia 1.9.7 Ban-Santander\Facturacion\Profact.TimbraCFDI.dll</HintPath>
@@ -1410,6 +1412,7 @@
     </EmbeddedResource>
     <EmbeddedResource Include="Loader\WFLoader.resx">
       <DependentUpon>WFLoader.cs</DependentUpon>
+      <SubType>Designer</SubType>
     </EmbeddedResource>
     <EmbeddedResource Include="MovimientosAlmacen\WFMovimientoAlmacen.resx">
       <DependentUpon>WFMovimientoAlmacen.cs</DependentUpon>

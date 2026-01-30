@@ -26,3 +26,13 @@ C:\Source\Sinfonia 1.9.4_SANTANDER\DB\obj\Release\DB.csproj.CoreCompileInputs.ca
 C:\Source\Sinfonia 1.9.4_SANTANDER\DB\obj\Release\DB.csproj.CopyComplete
 C:\Source\Sinfonia 1.9.4_SANTANDER\DB\obj\Release\DB.exe
 C:\Source\Sinfonia 1.9.4_SANTANDER\DB\obj\Release\DB.pdb
+C:\Users\acvca\source\repos\Sinfonia\DB\bin\Release\DB.exe.config
+C:\Users\acvca\source\repos\Sinfonia\DB\bin\Release\DB.exe
+C:\Users\acvca\source\repos\Sinfonia\DB\bin\Release\DB.pdb
+C:\Users\acvca\source\repos\Sinfonia\DB\bin\Release\dbup-core.dll
+C:\Users\acvca\source\repos\Sinfonia\DB\bin\Release\dbup-sqlserver.dll
+C:\Users\acvca\source\repos\Sinfonia\DB\obj\Release\DB.csproj.AssemblyReference.cache
+C:\Users\acvca\source\repos\Sinfonia\DB\obj\Release\DB.csproj.CoreCompileInputs.cache
+C:\Users\acvca\source\repos\Sinfonia\DB\obj\Release\DB.csproj.Up2Date
+C:\Users\acvca\source\repos\Sinfonia\DB\obj\Release\DB.exe
+C:\Users\acvca\source\repos\Sinfonia\DB\obj\Release\DB.pdb

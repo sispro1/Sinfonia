@@ -26,3 +26,17 @@ C:\Source\Sinfonia 1.8.3 Modificado\FunGenerales\obj\x64\Debug\FunGenerales.cspr
 C:\Source\Sinfonia 1.8.3 Modificado\FunGenerales\obj\x64\Debug\FunGenerales.csproj.CopyComplete
 C:\Source\Sinfonia 1.8.3 Modificado\FunGenerales\obj\x64\Debug\FunGenerales.dll
 C:\Source\Sinfonia 1.8.3 Modificado\FunGenerales\obj\x64\Debug\FunGenerales.pdb
+C:\Users\acvca\source\repos\Sinfonia\FunGenerales\bin\x64\Debug\FunGenerales.dll
+C:\Users\acvca\source\repos\Sinfonia\FunGenerales\bin\x64\Debug\FunGenerales.pdb
+C:\Users\acvca\source\repos\Sinfonia\FunGenerales\bin\x64\Debug\Core.dll
+C:\Users\acvca\source\repos\Sinfonia\FunGenerales\bin\x64\Debug\DPUruNet.dll
+C:\Users\acvca\source\repos\Sinfonia\FunGenerales\bin\x64\Debug\Core.pdb
+C:\Users\acvca\source\repos\Sinfonia\FunGenerales\obj\x64\Debug\FunGenerales.csproj.AssemblyReference.cache
+C:\Users\acvca\source\repos\Sinfonia\FunGenerales\obj\x64\Debug\FunGenerales.Calendario.resources
+C:\Users\acvca\source\repos\Sinfonia\FunGenerales\obj\x64\Debug\FunGenerales.Comentario.resources
+C:\Users\acvca\source\repos\Sinfonia\FunGenerales\obj\x64\Debug\FunGenerales.Properties.Resources.resources
+C:\Users\acvca\source\repos\Sinfonia\FunGenerales\obj\x64\Debug\FunGenerales.csproj.GenerateResource.cache
+C:\Users\acvca\source\repos\Sinfonia\FunGenerales\obj\x64\Debug\FunGenerales.csproj.CoreCompileInputs.cache
+C:\Users\acvca\source\repos\Sinfonia\FunGenerales\obj\x64\Debug\FunGener.0220B5D9.Up2Date
+C:\Users\acvca\source\repos\Sinfonia\FunGenerales\obj\x64\Debug\FunGenerales.dll
+C:\Users\acvca\source\repos\Sinfonia\FunGenerales\obj\x64\Debug\FunGenerales.pdb

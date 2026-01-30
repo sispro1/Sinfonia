@@ -86,7 +86,7 @@
           <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
         </dsig:Transforms>
         <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-        <dsig:DigestValue>i5MfXWwas6+sye946iGGWZJrpQQeWwiP2YAl94Bzr4s=</dsig:DigestValue>
+        <dsig:DigestValue>QBJdHV0x1cYQmMrKfEsdsAwdx+k/aMQmllJmfrXiHEg=</dsig:DigestValue>
       </hash>
     </dependentAssembly>
   </dependency>
@@ -122,19 +122,19 @@
           <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
         </dsig:Transforms>
         <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-        <dsig:DigestValue>DI6/iE0gKxkEpp1yDp+mRHMmqFJFltCQCiX2TtKPJTc=</dsig:DigestValue>
+        <dsig:DigestValue>4plYydpFoptu7cmwSv0/cLwZLiD1+3uFMcOkO6h/ttw=</dsig:DigestValue>
       </hash>
     </dependentAssembly>
   </dependency>
   <dependency>
-    <dependentAssembly dependencyType="install" allowDelayedBinding="true" codebase="Core.dll" size="414208">
+    <dependentAssembly dependencyType="install" allowDelayedBinding="true" codebase="Core.dll" size="432128">
       <assemblyIdentity name="Core" version="1.0.0.0" language="neutral" processorArchitecture="msil" />
       <hash>
         <dsig:Transforms>
           <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
         </dsig:Transforms>
         <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-        <dsig:DigestValue>ZKCais8PGeOhBD6usj4pVUZPdGJ5aAqABo98BwgroJg=</dsig:DigestValue>
+        <dsig:DigestValue>rclErppfHPtWzsnrT6MhH3ANJi0nvIiuNTUXmt1brxU=</dsig:DigestValue>
       </hash>
     </dependentAssembly>
   </dependency>
@@ -254,19 +254,19 @@
           <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
         </dsig:Transforms>
         <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-        <dsig:DigestValue>TsWyEDuqM0WZgh6g1H7TZY13pSn4CP+dHYvUM28HqO0=</dsig:DigestValue>
+        <dsig:DigestValue>++b0SCpbRrmLpWN6VXpsf76YJo/bLJVUiv0pqQXxn3c=</dsig:DigestValue>
       </hash>
     </dependentAssembly>
   </dependency>
   <dependency>
-    <dependentAssembly dependencyType="install" allowDelayedBinding="true" codebase="Facturacion.dll" size="504320">
+    <dependentAssembly dependencyType="install" allowDelayedBinding="true" codebase="Facturacion.dll" size="621568">
       <assemblyIdentity name="Facturacion" version="1.0.0.0" language="neutral" processorArchitecture="msil" />
       <hash>
         <dsig:Transforms>
           <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
         </dsig:Transforms>
         <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-        <dsig:DigestValue>GFhURkWiBiE3oF1lpiI4t80/yUQO1rWgKySYQQqOwYI=</dsig:DigestValue>
+        <dsig:DigestValue>hwITdh0XntK7ej+KmNMLXNGL5jsofddf0xgJ+ipNQBg=</dsig:DigestValue>
       </hash>
     </dependentAssembly>
   </dependency>
@@ -278,7 +278,7 @@
           <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
         </dsig:Transforms>
         <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-        <dsig:DigestValue>LoSL7roOMJopmA+KT8rnaEzdxTIdxfLukW38EMPkSy4=</dsig:DigestValue>
+        <dsig:DigestValue>wLSOehPI+tNu59Dos3nLzc8AvwRMWXy43NvwvXJqQ3k=</dsig:DigestValue>
       </hash>
     </dependentAssembly>
   </dependency>
@@ -290,31 +290,31 @@
           <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
         </dsig:Transforms>
         <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-        <dsig:DigestValue>c5F3CnPzlfW6dIaX9VOm/8H4809Rm/xOtG5p3U5BcS8=</dsig:DigestValue>
+        <dsig:DigestValue>aLBCPqeuTbEHYco2cSlvfhRTuvU9lQm1QlP5q9XiYWg=</dsig:DigestValue>
       </hash>
     </dependentAssembly>
   </dependency>
   <dependency>
-    <dependentAssembly dependencyType="install" allowDelayedBinding="true" codebase="GeneradorFormatos.dll" size="81408">
+    <dependentAssembly dependencyType="install" allowDelayedBinding="true" codebase="GeneradorFormatos.dll" size="131584">
       <assemblyIdentity name="GeneradorFormatos" version="1.0.0.0" language="neutral" processorArchitecture="msil" />
       <hash>
         <dsig:Transforms>
           <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
         </dsig:Transforms>
         <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-        <dsig:DigestValue>IWvh+oLZ2jEDblSkZqMgIpIgyQVykbbx9dMyyEG5XjU=</dsig:DigestValue>
+        <dsig:DigestValue>eIfbLyeuaqxjyUlxGkC4W+/CKiC5J42N8YG2M/CeYHY=</dsig:DigestValue>
       </hash>
     </dependentAssembly>
   </dependency>
   <dependency>
-    <dependentAssembly dependencyType="install" allowDelayedBinding="true" codebase="GenerarFacturaPDF.dll" size="36864">
+    <dependentAssembly dependencyType="install" allowDelayedBinding="true" codebase="GenerarFacturaPDF.dll" size="72704">
       <assemblyIdentity name="GenerarFacturaPDF" version="1.0.0.0" language="neutral" processorArchitecture="msil" />
       <hash>
         <dsig:Transforms>
           <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
         </dsig:Transforms>
         <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-        <dsig:DigestValue>7FsscscMrbmhNOkqKTGtyxBvu7u3dOU69nlcyI0cAL0=</dsig:DigestValue>
+        <dsig:DigestValue>jVH4HgbuGIgUhSyo4dxcXLwOsfjrT517zIXN38xk8OQ=</dsig:DigestValue>
       </hash>
     </dependentAssembly>
   </dependency>
@@ -350,7 +350,7 @@
           <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
         </dsig:Transforms>
         <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-        <dsig:DigestValue>+qu+Y6VGfqfX6WUbB0bPCcctyyHVQ+0oUIDdmlXtJoU=</dsig:DigestValue>
+        <dsig:DigestValue>E959R3ZBPQaimdae5rEbUY+S93atKsDXeqlGbNvlprY=</dsig:DigestValue>
       </hash>
     </dependentAssembly>
   </dependency>
@@ -535,14 +535,14 @@
     </dependentAssembly>
   </dependency>
   <dependency>
-    <dependentAssembly dependencyType="install" allowDelayedBinding="true" codebase="Negocio.dll" size="40448">
+    <dependentAssembly dependencyType="install" allowDelayedBinding="true" codebase="Negocio.dll" size="46592">
       <assemblyIdentity name="Negocio" version="1.0.0.0" language="neutral" processorArchitecture="msil" />
       <hash>
         <dsig:Transforms>
           <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
         </dsig:Transforms>
         <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-        <dsig:DigestValue>bMtN9LJbWmxw68b0yo/i0g5jMkh7B/dgwZptwh9goIc=</dsig:DigestValue>
+        <dsig:DigestValue>47+cew4ivBjVco8TGjY9zIb6eUA1l4PPYfWsNCH9KR0=</dsig:DigestValue>
       </hash>
     </dependentAssembly>
   </dependency>
@@ -583,14 +583,14 @@
     </dependentAssembly>
   </dependency>
   <dependency>
-    <dependentAssembly dependencyType="install" allowDelayedBinding="true" codebase="Profact.TimbraCFDI.dll" size="6422528">
-      <assemblyIdentity name="Profact.TimbraCFDI" version="1.0.0.0" language="neutral" processorArchitecture="msil" />
+    <dependentAssembly dependencyType="install" allowDelayedBinding="true" codebase="Profact.TimbraCFDI.dll" size="10744320">
+      <assemblyIdentity name="Profact.TimbraCFDI" version="1.0.8937.19623" language="neutral" processorArchitecture="msil" />
       <hash>
         <dsig:Transforms>
           <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
         </dsig:Transforms>
         <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-        <dsig:DigestValue>d/LFGsJSeMPvJU/OlxCU1OO4VrUxBD9H7h2Wapd0JMM=</dsig:DigestValue>
+        <dsig:DigestValue>RNfQh9R3gYGqPj3h+XxPpqi3S3chHRJCaqXTVHxpsy4=</dsig:DigestValue>
       </hash>
     </dependentAssembly>
   </dependency>
@@ -619,26 +619,26 @@
     </dependentAssembly>
   </dependency>
   <dependency>
-    <dependentAssembly dependencyType="install" allowDelayedBinding="true" codebase="Recargas.dll" size="18944">
+    <dependentAssembly dependencyType="install" allowDelayedBinding="true" codebase="Recargas.dll" size="18432">
       <assemblyIdentity name="Recargas" version="1.0.0.0" language="neutral" processorArchitecture="msil" />
       <hash>
         <dsig:Transforms>
           <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
         </dsig:Transforms>
         <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-        <dsig:DigestValue>kE7CNawPb3ICayqriSsQpumTwOS56EUtdeCGYOI6Db4=</dsig:DigestValue>
+        <dsig:DigestValue>BOb5XUEiT+7sYesj2/f9Of1BSJuPjRL2BsKxhK0OwrE=</dsig:DigestValue>
       </hash>
     </dependentAssembly>
   </dependency>
   <dependency>
-    <dependentAssembly dependencyType="install" allowDelayedBinding="true" codebase="Reportes.dll" size="1375232">
+    <dependentAssembly dependencyType="install" allowDelayedBinding="true" codebase="Reportes.dll" size="1375744">
       <assemblyIdentity name="Reportes" version="1.0.0.0" language="neutral" processorArchitecture="msil" />
       <hash>
         <dsig:Transforms>
           <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
         </dsig:Transforms>
         <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-        <dsig:DigestValue>CuRKlRmbskPImRDulzSJC+FfbAZKDHzjBb59YSoo2MU=</dsig:DigestValue>
+        <dsig:DigestValue>ygfShjBISIwJv0mo7K40j9VbsDqH9ToE+thc592ebsA=</dsig:DigestValue>
       </hash>
     </dependentAssembly>
   </dependency>
@@ -650,19 +650,19 @@
           <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
         </dsig:Transforms>
         <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-        <dsig:DigestValue>mzne7XSCmRAtuowNx9iB7XCqE+ZZVHWkSzTnd6MpD6Y=</dsig:DigestValue>
+        <dsig:DigestValue>uuj6iCrO9Y8aVOnPXb5KXOubkqSukDfCII6YD9R9Fec=</dsig:DigestValue>
       </hash>
     </dependentAssembly>
   </dependency>
   <dependency>
-    <dependentAssembly dependencyType="install" allowDelayedBinding="true" codebase="Repositorio.dll" size="396800">
+    <dependentAssembly dependencyType="install" allowDelayedBinding="true" codebase="Repositorio.dll" size="406016">
       <assemblyIdentity name="Repositorio" version="1.0.0.0" language="neutral" processorArchitecture="msil" />
       <hash>
         <dsig:Transforms>
           <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
         </dsig:Transforms>
         <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-        <dsig:DigestValue>1Q7bAinrHggdxPOeIU596zRPWmAjxc+IjQq8e4dBVMY=</dsig:DigestValue>
+        <dsig:DigestValue>unCSgFjtGd9q+0yrdYmwaKBkwgBoW0s92DPO4oDTdcA=</dsig:DigestValue>
       </hash>
     </dependentAssembly>
   </dependency>
@@ -866,19 +866,19 @@
           <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
         </dsig:Transforms>
         <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-        <dsig:DigestValue>yAmvsit5MWGbdXW/0SCaDqsYu5wRh0Mfbd5tG02HKFE=</dsig:DigestValue>
+        <dsig:DigestValue>sRZlm2UxtqBKPxmQKntcE+buLiOiFDTkX0Fr7VLzEvA=</dsig:DigestValue>
       </hash>
     </dependentAssembly>
   </dependency>
   <dependency>
-    <dependentAssembly dependencyType="install" allowDelayedBinding="true" codebase="WindowsForms.exe" size="3248128">
+    <dependentAssembly dependencyType="install" allowDelayedBinding="true" codebase="WindowsForms.exe" size="3587584">
       <assemblyIdentity name="WindowsForms" version="1.0.0.0" language="neutral" processorArchitecture="x86" />
       <hash>
         <dsig:Transforms>
           <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
         </dsig:Transforms>
         <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-        <dsig:DigestValue>Y32Xu+56kL5SUNrGm8LXfljc9zQ+xzkwgCejIhcOi9k=</dsig:DigestValue>
+        <dsig:DigestValue>wCfTGVHOJ9IaQLVTs2te/XsO+xLropYS+gOfZFmTIC4=</dsig:DigestValue>
       </hash>
     </dependentAssembly>
   </dependency>

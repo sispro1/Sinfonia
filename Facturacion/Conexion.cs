@@ -134,7 +134,7 @@ namespace Facturacion
                 {
                     Command(sql);
                     cmd.CommandType = CommandType.Text;
-                    cmd.CommandTimeout = 1500;
+                    cmd.CommandTimeout = 15000;
                     reader = cmd.ExecuteReader();
                     return reader;
                 }

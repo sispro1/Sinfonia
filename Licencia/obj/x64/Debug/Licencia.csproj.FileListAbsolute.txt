@@ -18,3 +18,13 @@ C:\Source\Sinfonia 1.8.3 Modificado\Licencia\obj\x64\Debug\Licencia.csproj.CoreC
 C:\Source\Sinfonia 1.8.3 Modificado\Licencia\obj\x64\Debug\Licencia.csproj.CopyComplete
 C:\Source\Sinfonia 1.8.3 Modificado\Licencia\obj\x64\Debug\Licencia.dll
 C:\Source\Sinfonia 1.8.3 Modificado\Licencia\obj\x64\Debug\Licencia.pdb
+C:\Users\acvca\source\repos\Sinfonia\Licencia\bin\x64\Debug\Licencia.dll
+C:\Users\acvca\source\repos\Sinfonia\Licencia\bin\x64\Debug\Licencia.pdb
+C:\Users\acvca\source\repos\Sinfonia\Licencia\bin\x64\Debug\Core.dll
+C:\Users\acvca\source\repos\Sinfonia\Licencia\bin\x64\Debug\DPUruNet.dll
+C:\Users\acvca\source\repos\Sinfonia\Licencia\bin\x64\Debug\Core.pdb
+C:\Users\acvca\source\repos\Sinfonia\Licencia\obj\x64\Debug\Licencia.csproj.AssemblyReference.cache
+C:\Users\acvca\source\repos\Sinfonia\Licencia\obj\x64\Debug\Licencia.csproj.CoreCompileInputs.cache
+C:\Users\acvca\source\repos\Sinfonia\Licencia\obj\x64\Debug\Licencia.csproj.Up2Date
+C:\Users\acvca\source\repos\Sinfonia\Licencia\obj\x64\Debug\Licencia.dll
+C:\Users\acvca\source\repos\Sinfonia\Licencia\obj\x64\Debug\Licencia.pdb

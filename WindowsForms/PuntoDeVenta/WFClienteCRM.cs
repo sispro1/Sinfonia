@@ -21,7 +21,7 @@ namespace WindowsForms.PuntoDeVenta
 {
     public partial class WFClienteCRM : Form,IMensajesEnPuntoVenta
     {
-
+        bool yaenviado = false;
         string llavero = "";
 
         bool Guardar = true;
@@ -91,20 +91,19 @@ namespace WindowsForms.PuntoDeVenta
                 valido = true;
             }
 
-
-            if (txtNombre.Text == "")
+            if(string.IsNullOrWhiteSpace(txtNombre.Text) || txtNombre.TextLength < 3)
             {
-                MessageBox.Show("Debes llenar el campo nombre", "Aviso", MessageBoxButtons.OK, MessageBoxIcon.Asterisk);
+                MessageBox.Show("Debes llenar el campo nombre con sus datos", "Aviso", MessageBoxButtons.OK, MessageBoxIcon.Asterisk);
                 valido = false;
             }
-            if (txtPaterno.Text == "")
+            if(string.IsNullOrWhiteSpace(txtPaterno.Text) || txtPaterno.TextLength < 3)
             {
-                MessageBox.Show("Debes llenar el campo Apellido Paterno", "Aviso", MessageBoxButtons.OK, MessageBoxIcon.Asterisk);
+                MessageBox.Show("Debes llenar el campo Apellido Paterno con sus datos", "Aviso", MessageBoxButtons.OK, MessageBoxIcon.Asterisk);
                 valido = false;
             }
-            if (txtMaterno.Text == "")
+            if(string.IsNullOrWhiteSpace(txtMaterno.Text) || txtMaterno.TextLength < 3)            
             {
-                MessageBox.Show("Debes llenar el campo Apellido Materno", "Aviso", MessageBoxButtons.OK, MessageBoxIcon.Asterisk);
+                MessageBox.Show("Debes llenar el campo Apellido Materno con sus datos", "Aviso", MessageBoxButtons.OK, MessageBoxIcon.Asterisk);
                 valido = false;
             }
 
@@ -137,7 +136,7 @@ namespace WindowsForms.PuntoDeVenta
 
             if (Guardar)
             {
-                bool valido = verificar();
+                bool valido = verificar();//Sólo valida la longitud del número
 
 
                 if (valido)
@@ -228,7 +227,7 @@ namespace WindowsForms.PuntoDeVenta
                         bd.Cerrar();
 
                         MessageBox.Show("¡Se verificó correctamente el número telefónico!", "Correcto", MessageBoxButtons.OK, MessageBoxIcon.Information);
-
+                        VariablesGlobales.ClienteValidado = true;
 
                         this.Close();
 
@@ -316,78 +315,83 @@ namespace WindowsForms.PuntoDeVenta
 
         private bool EnviarNumeroAPI(string numeroVerificacion, string telefono)
         {
-
-            bool seEnvio = false;
-            // int numero = 1247;
-
-            //string acount = "ACd09ad985adeb0b606b8a901af3ba38c3";
-            //string auth = "QUNkMDlhZDk4NWFkZWIwYjYwNmI4YTkwMWFmM2JhMzhjMzoxOTZhMWI5M2UxN2Y2MmEwZGUxYjY4ZWY3MjU4NTA1Zg==";
-            //string from = "+15513653690";
-
-            //var options = new RestClientOptions("https://api.twilio.com")
+            //if(!yaenviado)
             //{
-            //    MaxTimeout = -1,
-            //};
-            //var client = new RestClient(options);
-            //var request = new RestRequest("/2010-04-01/Accounts/"+acount+"/Messages.json", Method.Post);
-            //request.AddHeader("Content-Type", "application/x-www-form-urlencoded");
-            //request.AddHeader("Authorization", "Basic "+auth+"");
-            //request.AddParameter("Body", "Tu número de verificación Gana Gana es:" + numeroVerificacion);
-            //request.AddParameter("To", "+52 "+telefono+"");
-            //request.AddParameter("From", from);
-            //RestResponse response = client.Execute(request);
-            //Console.WriteLine(response.Content);
+                bool seEnvio = false;
+                // int numero = 1247;
 
-            string message = "Numero de verificacion Gana Gana:" + numeroVerificacion + " +info en https://goo.su/lrZQpi";
+                //string acount = "ACd09ad985adeb0b606b8a901af3ba38c3";
+                //string auth = "QUNkMDlhZDk4NWFkZWIwYjYwNmI4YTkwMWFmM2JhMzhjMzoxOTZhMWI5M2UxN2Y2MmEwZGUxYjY4ZWY3MjU4NTA1Zg==";
+                //string from = "+15513653690";
 
-           // string message = "Tu numero de verificacion Gana Gana es: "+ numeroVerificacion + " revisa el Aviso de privacidad en (https://goo.su/lrZQpi)";
-            string tpoa = "SENDER";
-            string msisdn = "52"+telefono;
+                //var options = new RestClientOptions("https://api.twilio.com")
+                //{
+                //    MaxTimeout = -1,
+                //};
+                //var client = new RestClient(options);
+                //var request = new RestRequest("/2010-04-01/Accounts/"+acount+"/Messages.json", Method.Post);
+                //request.AddHeader("Content-Type", "application/x-www-form-urlencoded");
+                //request.AddHeader("Authorization", "Basic "+auth+"");
+                //request.AddParameter("Body", "Tu número de verificación Gana Gana es:" + numeroVerificacion);
+                //request.AddParameter("To", "+52 "+telefono+"");
+                //request.AddParameter("From", from);
+                //RestResponse response = client.Execute(request);
+                //Console.WriteLine(response.Content);
 
-            var options = new RestClientOptions("https://api.labsmobile.com")
-            {
-                MaxTimeout = -1,
-            };
-            var client = new RestClient(options);
-            var request = new RestRequest("/json/send", Method.Post);
-            request.AddHeader("Content-Type", "application/json");
-            request.AddHeader("Authorization", "Basic cHJvZ3JhbWFkb3JAY2FzYXZhcmdhcy5jb20ubXg6S2lmWnVCbHliQnFlRVB5S1FIMzdPejM4TGlja3RxdzQ=");
-            //var body = @"{" + "\n" +
-            //@"  ""message"": ""Test SMS""," + "\n" +
-            //@"  ""tpoa"":""SENDER""," + "\n" +
-            //@"  ""recipient"": [" + "\n" +
-            //@"    {" + "\n" +
-            //@"      ""msisdn"": ""5215566204787""" + "\n" +
-            //@"    }" + "\n" +
-            //@"  ]" + "\n" +
-            //@"}" + "\n" +
-            //@"";
+                string message = "Numero de verificacion Gana Gana:" + numeroVerificacion + " +info en https://goo.su/lrZQpi";
+
+               // string message = "Tu numero de verificacion Gana Gana es: "+ numeroVerificacion + " revisa el Aviso de privacidad en (https://goo.su/lrZQpi)";
+                string tpoa = "SENDER";
+                string msisdn = "52"+telefono;
+
+                var options = new RestClientOptions("https://api.labsmobile.com")
+                {
+                    MaxTimeout = -1,
+                };
+                var client = new RestClient(options);
+                var request = new RestRequest("/json/send", Method.Post);
+                request.AddHeader("Content-Type", "application/json");
+                request.AddHeader("Authorization", "Basic cHJvZ3JhbWFkb3JAY2FzYXZhcmdhcy5jb20ubXg6S2lmWnVCbHliQnFlRVB5S1FIMzdPejM4TGlja3RxdzQ=");
+                //var body = @"{" + "\n" +
+                //@"  ""message"": ""Test SMS""," + "\n" +
+                //@"  ""tpoa"":""SENDER""," + "\n" +
+                //@"  ""recipient"": [" + "\n" +
+                //@"    {" + "\n" +
+                //@"      ""msisdn"": ""5215566204787""" + "\n" +
+                //@"    }" + "\n" +
+                //@"  ]" + "\n" +
+                //@"}" + "\n" +
+                //@"";
             
 
-            // Crear el objeto con la estructura del JSON
-            var requestBody = new
-            {
-                message = message,
-                tpoa = tpoa,
-                recipient = new[]
+                // Crear el objeto con la estructura del JSON
+                var requestBody = new
                 {
-        new { msisdn = msisdn }
-    }
-            };
+                    message = message,
+                    tpoa = tpoa,
+                    recipient = new[]
+                    {
+                        new { msisdn = msisdn }
+                    }
+                };
 
-            // Serializar a JSON
-            string body = JsonSerializer.Serialize(requestBody);
+                // Serializar a JSON
+                string body = JsonSerializer.Serialize(requestBody);
 
 
-            request.AddStringBody(body, DataFormat.Json);
-            RestResponse response = client.Execute(request);
+                request.AddStringBody(body, DataFormat.Json);
+                RestResponse response = client.Execute(request);
 
-            if(response != null && response.IsSuccessStatusCode)
-                                            {
-                //MessageBox.Show("Pidele al cliente que te proporcione el número de verificación que le llego a su teléfono, El mensaje puede tardar  un poco en llegar", "Aviso", MessageBoxButtons.OK, MessageBoxIcon.Asterisk);
-                 seEnvio = true;
-            }
-            return seEnvio;
+                if(response != null && response.IsSuccessStatusCode)
+                                                {
+                    //MessageBox.Show("Pidele al cliente que te proporcione el número de verificación que le llego a su teléfono, El mensaje puede tardar  un poco en llegar", "Aviso", MessageBoxButtons.OK, MessageBoxIcon.Asterisk);
+                     seEnvio = true;
+                    yaenviado = seEnvio;
+                }
+                return seEnvio;
+            //}
+            //return yaenviado;
+
         }
 
 
@@ -400,12 +404,13 @@ namespace WindowsForms.PuntoDeVenta
             {
                 VariablesGlobales.idClienteCRM = cr.id;
                 VariablesGlobales.numeroCliente = cr.nombre;
-
+                VariablesGlobales.namecliente = txtNombre.Text;
                 VariablesGlobales.esEmpleado = verificarEmpleado(telefono);
 
                 bloquearCampos();//comentar
 
-
+                //Cambio ir a preguntar cada vez esto en vez de que pregunte cuando abre el punto de venta.
+                VariablesGlobales.mensajeTexto = ObtenerValidacionMensaje(); 
                 if (VariablesGlobales.mensajeTexto)
                 {
 
@@ -414,7 +419,8 @@ namespace WindowsForms.PuntoDeVenta
                 }
                 else
                 {
-                     contrato.Ejecutar2(null, telefono);
+
+                    //contrato.Ejecutar2(null, telefono);
                     this.Close();
                 }
 
@@ -489,7 +495,7 @@ namespace WindowsForms.PuntoDeVenta
         //    b = b;
         //}
 
-
+        //Verificar Empleado Telefono
         private bool verificarEmpleado(string telefono)
         {
             bool empleado = false;
@@ -521,7 +527,7 @@ namespace WindowsForms.PuntoDeVenta
 
             }
             catch (Exception ex)
-            {
+            {                
 
                 return false;
 
@@ -825,7 +831,7 @@ namespace WindowsForms.PuntoDeVenta
 
         {
 
-            CodigoRespuesta3 cr2 = null;
+            CodigoRespuesta4 cr2 = null;
 
             CodigoRespuesta3 cr = verificarClienteRegistrado(sTelefono);
             if (cr != null && cr.status)
@@ -847,20 +853,30 @@ namespace WindowsForms.PuntoDeVenta
 
 
                 int contador = validarClienteMovimientos(sTelefono);
-
-                if (contador < 3)
+                int limiteCompra = ObtenerLimiteCompra();
+                //if(limiteCompra >= 0)
+                //{
+                if (contador < 3/*limiteCompra*/)
                 {
                     VariablesGlobales.idClienteCRM = cr2.id;
                     VariablesGlobales.numeroCliente = cr2.nombre;
+                    VariablesGlobales.ClienteValidado = cr2.validado;
+                    VariablesGlobales.namecliente = cr2.namecliente;
                     VariablesGlobales.esEmpleado = verificarEmpleado(sTelefono);
+                    MessageBox.Show("BIENVENIDO '"+VariablesGlobales.namecliente+"'");
                 }
                 else
                 {
-                    MessageBox.Show("Este cliente ya ha sido registrado 3 veces este mismo día, NO SE REGISTRARÁ EN ESTA VENTA", "Error De Datos", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                    MessageBox.Show($"Este cliente ya ha sido registrado {contador} veces este mismo día, NO SE REGISTRARÁ EN ESTA VENTA", "Error De Datos", MessageBoxButtons.OK, MessageBoxIcon.Error);
                 }
+                //}
+                //else
+                //{
+                //    MessageBox.Show("No se pudo determinar limite de compra. Contactar con programacion con el numero telefonico del cliente");
+                //}
 
 
-
+                VariablesGlobales.mensajeTexto = ObtenerValidacionMensaje();
                 if (VariablesGlobales.mensajeTexto)
                 {
 
@@ -961,6 +977,60 @@ namespace WindowsForms.PuntoDeVenta
 
         /*TERMINA*/
 
+        private bool ObtenerValidacionMensaje()
+        {
+            Conexion.SqlServer BD = new Conexion.SqlServer();
+            try
+            {
+                string qry = "SELECT valor FROM variable_config WHERE nombre = 'MENSAJE_ACTIVO'";
+                BD.Conectar();
+                SqlDataReader TB = BD.consulta_sql(qry);
+                if(TB.Read())
+                {
+                    bool res = Convert.ToBoolean(TB.GetValue(0));
+                    BD.Cerrar();
+                    return res;
+                }
+                else
+                {
+                    return false;
+                }
+
+            }
+            catch (Exception ex) 
+            {
+                return false;
+            }
+        }
+
+        private int ObtenerLimiteCompra()
+        {
+            Conexion.SqlServer BD = new Conexion.SqlServer();
+            try
+            {
+                string qry = "SELECT valor FROM variable_config WHERE nombre = 'LIMITE_GANAGANA'";
+                BD.Conectar();
+                SqlDataReader TB = BD.consulta_sql(qry);
+                if(TB.Read())
+                {
+                    int res = Convert.ToInt32(TB.GetValue(0));
+                    BD.Cerrar();
+                    return res;
+
+                }
+                else
+                {
+                    BD.Cerrar();
+                    return -1;
+                }
+            }
+            catch (Exception ex)
+            {
+                //MessageBox.Show(ex.Message);
+                BD.Cerrar();
+                return -1;
+            }
+        }
 
         private int validarClienteMovimientos(string telefono)
         {
@@ -1049,7 +1119,7 @@ namespace WindowsForms.PuntoDeVenta
         public void verificarClientePorLlavero()
         {
 
-            CodigoRespuesta3 cr2 = null;
+            CodigoRespuesta4 cr2 = null;
 
             
 
@@ -1059,7 +1129,6 @@ namespace WindowsForms.PuntoDeVenta
             {
 
                 int contador = validarClienteMovimientosLlavero(llavero);
-
                 if (contador < 3)
                 {
                     VariablesGlobales.idClienteCRM = cr2.id;
@@ -1097,13 +1166,11 @@ namespace WindowsForms.PuntoDeVenta
                 }
 
             }
-
-
-            //else
-            //{
-            //    MessageBox.Show("El cliente no está registrado, llena los datos que se piden a continuación.", "Aviso", MessageBoxButtons.OK, MessageBoxIcon.Asterisk);
-            //    desbloquearCampos();
-            //}
+            else
+            {
+                //MessageBox.Show("El cliente no está registrado, llena los datos que se piden a continuación.", "Aviso", MessageBoxButtons.OK, MessageBoxIcon.Asterisk);
+                desbloquearCampos();
+            }
 
 
 
@@ -1152,7 +1219,7 @@ namespace WindowsForms.PuntoDeVenta
         public void verificarClientePorTelefono()
         {
 
-            CodigoRespuesta3 cr2 = null;
+            CodigoRespuesta4 cr2 = null;
 
 
 
@@ -1162,6 +1229,7 @@ namespace WindowsForms.PuntoDeVenta
             {
                 VariablesGlobales.idClienteCRM = cr2.id;
                 VariablesGlobales.numeroCliente = cr2.nombre;
+                //VariablesGlobales.namecliente = cr2.namecliente;
                // VariablesGlobales.esEmpleado = verificarEmpleadoPorLlavero(llavero);
                 MessageBox.Show("¡Cliente Gana Gana Identificado Correctamente!", "Correcto", MessageBoxButtons.OK, MessageBoxIcon.Information);
                 this.Close();
@@ -1169,11 +1237,11 @@ namespace WindowsForms.PuntoDeVenta
             }
 
 
-            //else
-            //{
-            //    MessageBox.Show("El cliente no está registrado, llena los datos que se piden a continuación.", "Aviso", MessageBoxButtons.OK, MessageBoxIcon.Asterisk);
-            //    desbloquearCampos();
-            //}
+            else
+            {
+                MessageBox.Show("El cliente no está registrado, llena los datos que se piden a continuación.", "Aviso", MessageBoxButtons.OK, MessageBoxIcon.Asterisk);
+                desbloquearCampos();
+            }
 
 
 
@@ -1359,9 +1427,9 @@ namespace WindowsForms.PuntoDeVenta
 
 
         
-        private CodigoRespuesta3 verificarClienteRegistradoLocal(string sTelefono)
+        private CodigoRespuesta4 verificarClienteRegistradoLocal(string sTelefono)
         {
-            CodigoRespuesta3 cr = null;
+            CodigoRespuesta4 cr = null;
             try
             {
                 //string cveSucursal = Sesion.usuario.cveSucursal.Length == 1 ? "0" + Sesion.usuario.cveSucursal : Sesion.usuario.cveSucursal;
@@ -1372,8 +1440,9 @@ namespace WindowsForms.PuntoDeVenta
 
                 try
                 {
-                    string sql = "select idClienteCRM,isnull(codigoCliente,''),isnull(validado,0) from clientesCRM where telefono1='" + sTelefono+"'";
-
+                    //05-12-2025 cambio para que salude al cliente
+                    //string sql = "select idClienteCRM,isnull(codigoCliente,''),isnull(validado,0),nombre from clientesCRM where telefono1='" + sTelefono+"'";
+                    string sql = "select idClienteCRM,isnull(codigoCliente,''),isnull(validado,0),nombre from clientesCRM where telefono1='"+sTelefono+"'";
                     bd.Conectar();
 
                     SqlDataReader dr = bd.consulta_sql(sql);
@@ -1381,7 +1450,7 @@ namespace WindowsForms.PuntoDeVenta
                     while (dr.Read())
                     {
 
-                        cr = new CodigoRespuesta3(true, 0, dr[1].ToString(), Convert.ToInt32(dr[0].ToString()),Convert.ToBoolean(dr[2].ToString()));
+                        cr = new CodigoRespuesta4(true, dr[1].ToString(), Convert.ToInt32(dr[0].ToString()), Convert.ToBoolean(dr[2].ToString()), dr[3].ToString());
 
                       
 
@@ -1414,9 +1483,9 @@ namespace WindowsForms.PuntoDeVenta
 
 
 
-        private CodigoRespuesta3 verificarClienteRegistradoLocalLlavero(string llavero)
+        private CodigoRespuesta4 verificarClienteRegistradoLocalLlavero(string llavero)
         {
-            CodigoRespuesta3 cr = null;
+            CodigoRespuesta4 cr = null;
             try
             {
                 //string cveSucursal = Sesion.usuario.cveSucursal.Length == 1 ? "0" + Sesion.usuario.cveSucursal : Sesion.usuario.cveSucursal;
@@ -1427,7 +1496,7 @@ namespace WindowsForms.PuntoDeVenta
 
                 try
                 {
-                    string sql = "select idClienteCRM,isnull(codigoCliente,''),isnull(validado,0) from clientesCRM where codigoLLavero='" + llavero + "'";
+                    string sql = "select idClienteCRM,isnull(codigoCliente,''),isnull(validado,0),nombre from clientesCRM where codigoLLavero='" + llavero + "'";
 
                     bd.Conectar();
 
@@ -1436,7 +1505,7 @@ namespace WindowsForms.PuntoDeVenta
                     while (dr.Read())
                     {
 
-                        cr = new CodigoRespuesta3(true, 0, dr[1].ToString(), Convert.ToInt32(dr[0].ToString()), Convert.ToBoolean(dr[2].ToString()));
+                        cr = new CodigoRespuesta4(true, dr[1].ToString(), Convert.ToInt32(dr[0].ToString()), Convert.ToBoolean(dr[2].ToString()), dr[3].ToString());
 
 
 

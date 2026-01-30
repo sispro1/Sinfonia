@@ -493,3 +493,35 @@ C:\Sinfonia 1.9.7 Ban-Santander\Utileria\obj\Debug\Utileria.csproj.CoreCompileIn
 C:\Sinfonia 1.9.7 Ban-Santander\Utileria\obj\Debug\Utileria.dll
 C:\Sinfonia 1.9.7 Ban-Santander\Utileria\obj\Debug\Utileria.pdb
 C:\Sinfonia 1.9.7 Ban-Santander\Utileria\obj\Debug\Utileria.csproj.Up2Date
+C:\Users\acvca\source\repos\Sinfonia\Utileria\bin\Debug\Utileria.dll
+C:\Users\acvca\source\repos\Sinfonia\Utileria\bin\Debug\Utileria.pdb
+C:\Users\acvca\source\repos\Sinfonia\Utileria\bin\Debug\Core.dll
+C:\Users\acvca\source\repos\Sinfonia\Utileria\bin\Debug\MySql.Data.dll
+C:\Users\acvca\source\repos\Sinfonia\Utileria\bin\Debug\DPUruNet.dll
+C:\Users\acvca\source\repos\Sinfonia\Utileria\bin\Debug\Microsoft.SqlServer.Types.dll
+C:\Users\acvca\source\repos\Sinfonia\Utileria\bin\Debug\Core.pdb
+C:\Users\acvca\source\repos\Sinfonia\Utileria\bin\Debug\MySql.Data.xml
+C:\Users\acvca\source\repos\Sinfonia\Utileria\bin\Debug\de\Microsoft.SqlServer.Types.resources.dll
+C:\Users\acvca\source\repos\Sinfonia\Utileria\bin\Debug\es\Microsoft.SqlServer.Types.resources.dll
+C:\Users\acvca\source\repos\Sinfonia\Utileria\bin\Debug\fr\Microsoft.SqlServer.Types.resources.dll
+C:\Users\acvca\source\repos\Sinfonia\Utileria\bin\Debug\it\Microsoft.SqlServer.Types.resources.dll
+C:\Users\acvca\source\repos\Sinfonia\Utileria\bin\Debug\ja\Microsoft.SqlServer.Types.resources.dll
+C:\Users\acvca\source\repos\Sinfonia\Utileria\bin\Debug\ko\Microsoft.SqlServer.Types.resources.dll
+C:\Users\acvca\source\repos\Sinfonia\Utileria\bin\Debug\pt\Microsoft.SqlServer.Types.resources.dll
+C:\Users\acvca\source\repos\Sinfonia\Utileria\bin\Debug\ru\Microsoft.SqlServer.Types.resources.dll
+C:\Users\acvca\source\repos\Sinfonia\Utileria\bin\Debug\zh-Hans\Microsoft.SqlServer.Types.resources.dll
+C:\Users\acvca\source\repos\Sinfonia\Utileria\bin\Debug\zh-Hant\Microsoft.SqlServer.Types.resources.dll
+C:\Users\acvca\source\repos\Sinfonia\Utileria\obj\Debug\Utileria.csproj.AssemblyReference.cache
+C:\Users\acvca\source\repos\Sinfonia\Utileria\obj\Debug\Utileria.FrmAutorizaciones.resources
+C:\Users\acvca\source\repos\Sinfonia\Utileria\obj\Debug\Utileria.frmLoader.resources
+C:\Users\acvca\source\repos\Sinfonia\Utileria\obj\Debug\Utileria.LiberarBD.resources
+C:\Users\acvca\source\repos\Sinfonia\Utileria\obj\Debug\Utileria.LiberarExistencia.resources
+C:\Users\acvca\source\repos\Sinfonia\Utileria\obj\Debug\Utileria.Properties.Resources.resources
+C:\Users\acvca\source\repos\Sinfonia\Utileria\obj\Debug\Utileria.TESTS.resources
+C:\Users\acvca\source\repos\Sinfonia\Utileria\obj\Debug\Utileria.UsuarioIMEI.resources
+C:\Users\acvca\source\repos\Sinfonia\Utileria\obj\Debug\Utileria.verifExistencia.resources
+C:\Users\acvca\source\repos\Sinfonia\Utileria\obj\Debug\Utileria.csproj.GenerateResource.cache
+C:\Users\acvca\source\repos\Sinfonia\Utileria\obj\Debug\Utileria.csproj.CoreCompileInputs.cache
+C:\Users\acvca\source\repos\Sinfonia\Utileria\obj\Debug\Utileria.csproj.Up2Date
+C:\Users\acvca\source\repos\Sinfonia\Utileria\obj\Debug\Utileria.dll
+C:\Users\acvca\source\repos\Sinfonia\Utileria\obj\Debug\Utileria.pdb

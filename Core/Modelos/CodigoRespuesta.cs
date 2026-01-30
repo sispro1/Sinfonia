@@ -7,6 +7,40 @@ using System.Text;
 namespace Core.Modelos
 {
     [DataContract]
+    public class CodigoRespuesta4
+    {
+        //Cambio 05/12/2025 Se genero otro código de respuesta porque el original ocupaba el 3 y ese no se podía modificar porque se utiliza en otros ambientes. 
+        //También menciona algo de saldo pero lo inicializan en 0 y no vuelve a mencionar
+        public CodigoRespuesta4(bool _status, string _nombre, int _id, bool _validado, string _namecliente)
+        {
+            this.status = _status;//No se para que lo usa 
+            this.nombre = _nombre;//No se para que lo usa
+            this.id = _id;          //idClienteCRM
+            this.validado = _validado;//Validado
+            this.namecliente = _namecliente;
+        }
+
+        [DataMember]
+        public bool status { get; private set; }
+
+        [DataMember]
+        public decimal saldo { get; private set; }
+
+        [DataMember]
+        public string nombre { get; private set; }
+
+        [DataMember]
+        public int id { get; private set; }
+
+        [DataMember]
+        public bool validado { get; private set; }
+
+        public string namecliente { get; private set; }
+    }
+
+
+
+    [DataContract]
     public class CodigoRespuesta
     {
         public CodigoRespuesta(bool _success, int _valid, string _message)

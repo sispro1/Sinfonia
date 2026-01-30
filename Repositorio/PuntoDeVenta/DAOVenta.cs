@@ -13,6 +13,7 @@ using System.Data;
 using System.Data.SqlClient;
 using System.Linq;
 using System.Text;
+using System.Windows.Forms;
 
 namespace Repositorio.PuntoDeVenta
 {
@@ -200,7 +201,12 @@ namespace Repositorio.PuntoDeVenta
                 catch (Exception e)
                 {
                     //Eliminar cambios
-                    if (sqlTrans != null) sqlTrans.Rollback();
+                    if (sqlTrans != null)
+                    {
+                        sqlTrans.Rollback();
+                        MessageBox.Show(e.Message + "Se hizo RollBack");
+                    }
+                    MessageBox.Show(e.Message);
                     iLogger.LogException("Venta: Guardar", e);
                     return new Result<string>(null, new Error(e.Message, "guardarVenta No controlada")); ;
                 }

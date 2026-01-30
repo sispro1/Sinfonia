@@ -35,24 +35,21 @@
             // 
             this.lblAviso.Font = new System.Drawing.Font("Arial", 72F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblAviso.ForeColor = System.Drawing.Color.Black;
-            this.lblAviso.Location = new System.Drawing.Point(13, 9);
-            this.lblAviso.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.lblAviso.Location = new System.Drawing.Point(12, -2);
             this.lblAviso.Name = "lblAviso";
-            this.lblAviso.Size = new System.Drawing.Size(1015, 546);
+            this.lblAviso.Size = new System.Drawing.Size(761, 600);
             this.lblAviso.TabIndex = 0;
-            this.lblAviso.Text = "Venta Terminada\r\nSin Cambio";
             this.lblAviso.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
             // 
             // WFAvisoPV
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackgroundImageLayout = System.Windows.Forms.ImageLayout.None;
-            this.ClientSize = new System.Drawing.Size(1041, 564);
+            this.ClientSize = new System.Drawing.Size(781, 607);
             this.ControlBox = false;
             this.Controls.Add(this.lblAviso);
             this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedDialog;
-            this.Margin = new System.Windows.Forms.Padding(4);
             this.Name = "WFAvisoPV";
             this.ShowIcon = false;
             this.ShowInTaskbar = false;

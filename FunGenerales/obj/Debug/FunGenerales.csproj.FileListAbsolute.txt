@@ -280,3 +280,17 @@ C:\Sinfonia 1.9.7 Ban-Santander\FunGenerales\obj\Debug\FunGenerales.csproj.CoreC
 C:\Sinfonia 1.9.7 Ban-Santander\FunGenerales\obj\Debug\FunGenerales.dll
 C:\Sinfonia 1.9.7 Ban-Santander\FunGenerales\obj\Debug\FunGenerales.pdb
 C:\Sinfonia 1.9.7 Ban-Santander\FunGenerales\obj\Debug\FunGener.0220B5D9.Up2Date
+C:\Users\acvca\source\repos\Sinfonia\FunGenerales\bin\Debug\FunGenerales.dll
+C:\Users\acvca\source\repos\Sinfonia\FunGenerales\bin\Debug\FunGenerales.pdb
+C:\Users\acvca\source\repos\Sinfonia\FunGenerales\bin\Debug\Core.dll
+C:\Users\acvca\source\repos\Sinfonia\FunGenerales\bin\Debug\DPUruNet.dll
+C:\Users\acvca\source\repos\Sinfonia\FunGenerales\bin\Debug\Core.pdb
+C:\Users\acvca\source\repos\Sinfonia\FunGenerales\obj\Debug\FunGenerales.csproj.AssemblyReference.cache
+C:\Users\acvca\source\repos\Sinfonia\FunGenerales\obj\Debug\FunGenerales.Calendario.resources
+C:\Users\acvca\source\repos\Sinfonia\FunGenerales\obj\Debug\FunGenerales.Comentario.resources
+C:\Users\acvca\source\repos\Sinfonia\FunGenerales\obj\Debug\FunGenerales.Properties.Resources.resources
+C:\Users\acvca\source\repos\Sinfonia\FunGenerales\obj\Debug\FunGenerales.csproj.GenerateResource.cache
+C:\Users\acvca\source\repos\Sinfonia\FunGenerales\obj\Debug\FunGenerales.csproj.CoreCompileInputs.cache
+C:\Users\acvca\source\repos\Sinfonia\FunGenerales\obj\Debug\FunGener.0220B5D9.Up2Date
+C:\Users\acvca\source\repos\Sinfonia\FunGenerales\obj\Debug\FunGenerales.dll
+C:\Users\acvca\source\repos\Sinfonia\FunGenerales\obj\Debug\FunGenerales.pdb

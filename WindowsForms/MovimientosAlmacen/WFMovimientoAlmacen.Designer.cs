@@ -156,7 +156,7 @@
             // 
             // btnImprimirEtiqueta
             // 
-            this.btnImprimirEtiqueta.Location = new System.Drawing.Point(795, 15);
+            this.btnImprimirEtiqueta.Location = new System.Drawing.Point(851, 23);
             this.btnImprimirEtiqueta.Margin = new System.Windows.Forms.Padding(4);
             this.btnImprimirEtiqueta.Name = "btnImprimirEtiqueta";
             this.btnImprimirEtiqueta.Size = new System.Drawing.Size(144, 28);
@@ -168,7 +168,7 @@
             // 
             // btnReimprimir
             // 
-            this.btnReimprimir.Location = new System.Drawing.Point(741, 15);
+            this.btnReimprimir.Location = new System.Drawing.Point(688, 8);
             this.btnReimprimir.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.btnReimprimir.Name = "btnReimprimir";
             this.btnReimprimir.Size = new System.Drawing.Size(149, 28);
@@ -185,7 +185,7 @@
             this.btnPartitura.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnPartitura.Font = new System.Drawing.Font("Arial", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnPartitura.ForeColor = System.Drawing.SystemColors.HighlightText;
-            this.btnPartitura.Location = new System.Drawing.Point(669, 14);
+            this.btnPartitura.Location = new System.Drawing.Point(761, 17);
             this.btnPartitura.Margin = new System.Windows.Forms.Padding(4);
             this.btnPartitura.Name = "btnPartitura";
             this.btnPartitura.Size = new System.Drawing.Size(100, 28);
@@ -204,7 +204,7 @@
             this.label8.Location = new System.Drawing.Point(27, 18);
             this.label8.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.label8.Name = "label8";
-            this.label8.Size = new System.Drawing.Size(42, 16);
+            this.label8.Size = new System.Drawing.Size(32, 14);
             this.label8.TabIndex = 12;
             this.label8.Text = "Folio:";
             // 
@@ -222,7 +222,7 @@
             // 
             // tbIDsArts
             // 
-            this.tbIDsArts.Location = new System.Drawing.Point(644, 12);
+            this.tbIDsArts.Location = new System.Drawing.Point(688, 6);
             this.tbIDsArts.Margin = new System.Windows.Forms.Padding(4);
             this.tbIDsArts.Name = "tbIDsArts";
             this.tbIDsArts.Size = new System.Drawing.Size(111, 22);
@@ -263,7 +263,7 @@
             this.label9.Location = new System.Drawing.Point(313, 26);
             this.label9.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.label9.Name = "label9";
-            this.label9.Size = new System.Drawing.Size(92, 16);
+            this.label9.Size = new System.Drawing.Size(68, 14);
             this.label9.TabIndex = 14;
             this.label9.Text = "DESCUENTO";
             // 
@@ -274,7 +274,7 @@
             this.tbTotalDesc.Location = new System.Drawing.Point(316, 46);
             this.tbTotalDesc.Margin = new System.Windows.Forms.Padding(4);
             this.tbTotalDesc.Name = "tbTotalDesc";
-            this.tbTotalDesc.Size = new System.Drawing.Size(147, 23);
+            this.tbTotalDesc.Size = new System.Drawing.Size(147, 20);
             this.tbTotalDesc.TabIndex = 13;
             // 
             // label20
@@ -284,7 +284,7 @@
             this.label20.Location = new System.Drawing.Point(167, 26);
             this.label20.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.label20.Name = "label20";
-            this.label20.Size = new System.Drawing.Size(123, 16);
+            this.label20.Size = new System.Drawing.Size(94, 14);
             this.label20.TabIndex = 12;
             this.label20.Text = "TOTAL UNIDADES";
             // 
@@ -294,7 +294,7 @@
             this.tbTotalCantidad.Location = new System.Drawing.Point(164, 46);
             this.tbTotalCantidad.Margin = new System.Windows.Forms.Padding(4);
             this.tbTotalCantidad.Name = "tbTotalCantidad";
-            this.tbTotalCantidad.Size = new System.Drawing.Size(147, 23);
+            this.tbTotalCantidad.Size = new System.Drawing.Size(147, 20);
             this.tbTotalCantidad.TabIndex = 1;
             // 
             // label19
@@ -304,7 +304,7 @@
             this.label19.Location = new System.Drawing.Point(925, 26);
             this.label19.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.label19.Name = "label19";
-            this.label19.Size = new System.Drawing.Size(52, 16);
+            this.label19.Size = new System.Drawing.Size(40, 14);
             this.label19.TabIndex = 11;
             this.label19.Text = "TOTAL";
             // 
@@ -315,7 +315,7 @@
             this.label17.Location = new System.Drawing.Point(769, 26);
             this.label17.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.label17.Name = "label17";
-            this.label17.Size = new System.Drawing.Size(37, 16);
+            this.label17.Size = new System.Drawing.Size(28, 14);
             this.label17.TabIndex = 9;
             this.label17.Text = "IEPS";
             // 
@@ -326,7 +326,7 @@
             this.label16.Location = new System.Drawing.Point(620, 26);
             this.label16.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.label16.Name = "label16";
-            this.label16.Size = new System.Drawing.Size(27, 16);
+            this.label16.Size = new System.Drawing.Size(24, 14);
             this.label16.TabIndex = 8;
             this.label16.Text = "IVA";
             // 
@@ -337,7 +337,7 @@
             this.label15.Location = new System.Drawing.Point(465, 26);
             this.label15.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.label15.Name = "label15";
-            this.label15.Size = new System.Drawing.Size(79, 16);
+            this.label15.Size = new System.Drawing.Size(61, 14);
             this.label15.TabIndex = 7;
             this.label15.Text = "SUBTOTAL";
             // 
@@ -348,7 +348,7 @@
             this.label14.Location = new System.Drawing.Point(11, 26);
             this.label14.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.label14.Name = "label14";
-            this.label14.Size = new System.Drawing.Size(133, 16);
+            this.label14.Size = new System.Drawing.Size(100, 14);
             this.label14.TabIndex = 6;
             this.label14.Text = "TOTAL ARTÍCULOS";
             // 
@@ -359,7 +359,7 @@
             this.tbTotal.Location = new System.Drawing.Point(924, 46);
             this.tbTotal.Margin = new System.Windows.Forms.Padding(4);
             this.tbTotal.Name = "tbTotal";
-            this.tbTotal.Size = new System.Drawing.Size(147, 23);
+            this.tbTotal.Size = new System.Drawing.Size(147, 20);
             this.tbTotal.TabIndex = 6;
             // 
             // tbIEPSTotales
@@ -369,7 +369,7 @@
             this.tbIEPSTotales.Location = new System.Drawing.Point(772, 46);
             this.tbIEPSTotales.Margin = new System.Windows.Forms.Padding(4);
             this.tbIEPSTotales.Name = "tbIEPSTotales";
-            this.tbIEPSTotales.Size = new System.Drawing.Size(149, 23);
+            this.tbIEPSTotales.Size = new System.Drawing.Size(149, 20);
             this.tbIEPSTotales.TabIndex = 4;
             // 
             // tbIVATotales
@@ -379,7 +379,7 @@
             this.tbIVATotales.Location = new System.Drawing.Point(620, 46);
             this.tbIVATotales.Margin = new System.Windows.Forms.Padding(4);
             this.tbIVATotales.Name = "tbIVATotales";
-            this.tbIVATotales.Size = new System.Drawing.Size(147, 23);
+            this.tbIVATotales.Size = new System.Drawing.Size(147, 20);
             this.tbIVATotales.TabIndex = 3;
             // 
             // tbSubtotal
@@ -389,7 +389,7 @@
             this.tbSubtotal.Location = new System.Drawing.Point(468, 46);
             this.tbSubtotal.Margin = new System.Windows.Forms.Padding(4);
             this.tbSubtotal.Name = "tbSubtotal";
-            this.tbSubtotal.Size = new System.Drawing.Size(147, 23);
+            this.tbSubtotal.Size = new System.Drawing.Size(147, 20);
             this.tbSubtotal.TabIndex = 2;
             // 
             // tbTotalArticulos
@@ -399,7 +399,7 @@
             this.tbTotalArticulos.Location = new System.Drawing.Point(12, 46);
             this.tbTotalArticulos.Margin = new System.Windows.Forms.Padding(4);
             this.tbTotalArticulos.Name = "tbTotalArticulos";
-            this.tbTotalArticulos.Size = new System.Drawing.Size(147, 23);
+            this.tbTotalArticulos.Size = new System.Drawing.Size(147, 20);
             this.tbTotalArticulos.TabIndex = 0;
             // 
             // gbListaArticulos
@@ -455,7 +455,7 @@
             this.label7.Location = new System.Drawing.Point(445, 133);
             this.label7.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.label7.Name = "label7";
-            this.label7.Size = new System.Drawing.Size(92, 16);
+            this.label7.Size = new System.Drawing.Size(68, 14);
             this.label7.TabIndex = 16;
             this.label7.Text = "DESCUENTO";
             this.label7.Visible = false;
@@ -467,7 +467,7 @@
             this.label18.Location = new System.Drawing.Point(719, 133);
             this.label18.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.label18.Name = "label18";
-            this.label18.Size = new System.Drawing.Size(92, 16);
+            this.label18.Size = new System.Drawing.Size(68, 14);
             this.label18.TabIndex = 10;
             this.label18.Text = "DESCUENTO";
             this.label18.Visible = false;
@@ -479,7 +479,7 @@
             this.tbIEPS.Margin = new System.Windows.Forms.Padding(4);
             this.tbIEPS.MaxLength = 6;
             this.tbIEPS.Name = "tbIEPS";
-            this.tbIEPS.Size = new System.Drawing.Size(77, 23);
+            this.tbIEPS.Size = new System.Drawing.Size(77, 20);
             this.tbIEPS.TabIndex = 30;
             // 
             // tbIVA
@@ -489,7 +489,7 @@
             this.tbIVA.Margin = new System.Windows.Forms.Padding(4);
             this.tbIVA.MaxLength = 6;
             this.tbIVA.Name = "tbIVA";
-            this.tbIVA.Size = new System.Drawing.Size(77, 23);
+            this.tbIVA.Size = new System.Drawing.Size(77, 20);
             this.tbIVA.TabIndex = 7;
             // 
             // tbDescuento
@@ -499,7 +499,7 @@
             this.tbDescuento.Margin = new System.Windows.Forms.Padding(4);
             this.tbDescuento.MaxLength = 8;
             this.tbDescuento.Name = "tbDescuento";
-            this.tbDescuento.Size = new System.Drawing.Size(77, 23);
+            this.tbDescuento.Size = new System.Drawing.Size(77, 20);
             this.tbDescuento.TabIndex = 6;
             this.tbDescuento.Visible = false;
             // 
@@ -524,7 +524,7 @@
             this.tbDescuentoTotales.Location = new System.Drawing.Point(719, 155);
             this.tbDescuentoTotales.Margin = new System.Windows.Forms.Padding(4);
             this.tbDescuentoTotales.Name = "tbDescuentoTotales";
-            this.tbDescuentoTotales.Size = new System.Drawing.Size(132, 23);
+            this.tbDescuentoTotales.Size = new System.Drawing.Size(132, 20);
             this.tbDescuentoTotales.TabIndex = 5;
             this.tbDescuentoTotales.Visible = false;
             // 
@@ -535,7 +535,7 @@
             this.lblPrecio.Location = new System.Drawing.Point(505, 337);
             this.lblPrecio.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.lblPrecio.Name = "lblPrecio";
-            this.lblPrecio.Size = new System.Drawing.Size(172, 16);
+            this.lblPrecio.Size = new System.Drawing.Size(130, 14);
             this.lblPrecio.TabIndex = 29;
             this.lblPrecio.Text = "PRECIO A UNIDAD VENTA";
             // 
@@ -546,7 +546,7 @@
             this.label12.Location = new System.Drawing.Point(257, 337);
             this.label12.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.label12.Name = "label12";
-            this.label12.Size = new System.Drawing.Size(141, 16);
+            this.label12.Size = new System.Drawing.Size(108, 14);
             this.label12.TabIndex = 28;
             this.label12.Text = "EXISTENCIA ACTUAL";
             // 
@@ -557,7 +557,7 @@
             this.label11.Location = new System.Drawing.Point(9, 337);
             this.label11.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.label11.Name = "label11";
-            this.label11.Size = new System.Drawing.Size(196, 16);
+            this.label11.Size = new System.Drawing.Size(148, 14);
             this.label11.TabIndex = 27;
             this.label11.Text = "RELACIÓN COMPRA - VENTA";
             // 
@@ -568,7 +568,7 @@
             this.chkPreciosCostosUnidad.Location = new System.Drawing.Point(756, 357);
             this.chkPreciosCostosUnidad.Margin = new System.Windows.Forms.Padding(4);
             this.chkPreciosCostosUnidad.Name = "chkPreciosCostosUnidad";
-            this.chkPreciosCostosUnidad.Size = new System.Drawing.Size(269, 20);
+            this.chkPreciosCostosUnidad.Size = new System.Drawing.Size(208, 18);
             this.chkPreciosCostosUnidad.TabIndex = 27;
             this.chkPreciosCostosUnidad.Text = "Precios y Costos a Unidad de Compra";
             this.chkPreciosCostosUnidad.UseVisualStyleBackColor = true;
@@ -580,7 +580,7 @@
             this.tbPrecioVentaCompra.Location = new System.Drawing.Point(508, 357);
             this.tbPrecioVentaCompra.Margin = new System.Windows.Forms.Padding(4);
             this.tbPrecioVentaCompra.Name = "tbPrecioVentaCompra";
-            this.tbPrecioVentaCompra.Size = new System.Drawing.Size(239, 23);
+            this.tbPrecioVentaCompra.Size = new System.Drawing.Size(239, 20);
             this.tbPrecioVentaCompra.TabIndex = 26;
             // 
             // tbExistenciaActual
@@ -590,7 +590,7 @@
             this.tbExistenciaActual.Location = new System.Drawing.Point(260, 357);
             this.tbExistenciaActual.Margin = new System.Windows.Forms.Padding(4);
             this.tbExistenciaActual.Name = "tbExistenciaActual";
-            this.tbExistenciaActual.Size = new System.Drawing.Size(239, 23);
+            this.tbExistenciaActual.Size = new System.Drawing.Size(239, 20);
             this.tbExistenciaActual.TabIndex = 25;
             // 
             // tbRelacionCompraVenta
@@ -600,7 +600,7 @@
             this.tbRelacionCompraVenta.Location = new System.Drawing.Point(12, 357);
             this.tbRelacionCompraVenta.Margin = new System.Windows.Forms.Padding(4);
             this.tbRelacionCompraVenta.Name = "tbRelacionCompraVenta";
-            this.tbRelacionCompraVenta.Size = new System.Drawing.Size(239, 23);
+            this.tbRelacionCompraVenta.Size = new System.Drawing.Size(239, 20);
             this.tbRelacionCompraVenta.TabIndex = 24;
             // 
             // dgvArticulos
@@ -661,7 +661,7 @@
             this.label10.Location = new System.Drawing.Point(843, 26);
             this.label10.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.label10.Name = "label10";
-            this.label10.Size = new System.Drawing.Size(69, 16);
+            this.label10.Size = new System.Drawing.Size(50, 14);
             this.label10.TabIndex = 19;
             this.label10.Text = "IMPORTE";
             // 
@@ -672,7 +672,7 @@
             this.lblIEPS.Location = new System.Drawing.Point(757, 26);
             this.lblIEPS.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.lblIEPS.Name = "lblIEPS";
-            this.lblIEPS.Size = new System.Drawing.Size(37, 16);
+            this.lblIEPS.Size = new System.Drawing.Size(28, 14);
             this.lblIEPS.TabIndex = 18;
             this.lblIEPS.Text = "IEPS";
             // 
@@ -683,7 +683,7 @@
             this.lblIVA.Location = new System.Drawing.Point(675, 26);
             this.lblIVA.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.lblIVA.Name = "lblIVA";
-            this.lblIVA.Size = new System.Drawing.Size(27, 16);
+            this.lblIVA.Size = new System.Drawing.Size(24, 14);
             this.lblIVA.TabIndex = 17;
             this.lblIVA.Text = "IVA";
             // 
@@ -694,7 +694,7 @@
             this.label6.Location = new System.Drawing.Point(581, 26);
             this.label6.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.label6.Name = "label6";
-            this.label6.Size = new System.Drawing.Size(87, 16);
+            this.label6.Size = new System.Drawing.Size(66, 14);
             this.label6.TabIndex = 15;
             this.label6.Text = "C. UNITARIO";
             // 
@@ -705,7 +705,7 @@
             this.label5.Location = new System.Drawing.Point(500, 26);
             this.label5.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.label5.Name = "label5";
-            this.label5.Size = new System.Drawing.Size(57, 16);
+            this.label5.Size = new System.Drawing.Size(45, 14);
             this.label5.TabIndex = 14;
             this.label5.Text = "UNIDAD";
             // 
@@ -716,7 +716,7 @@
             this.label4.Location = new System.Drawing.Point(411, 26);
             this.label4.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.label4.Name = "label4";
-            this.label4.Size = new System.Drawing.Size(44, 16);
+            this.label4.Size = new System.Drawing.Size(35, 14);
             this.label4.TabIndex = 13;
             this.label4.Text = "CANT";
             // 
@@ -727,7 +727,7 @@
             this.label3.Location = new System.Drawing.Point(151, 26);
             this.label3.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.label3.Name = "label3";
-            this.label3.Size = new System.Drawing.Size(139, 16);
+            this.label3.Size = new System.Drawing.Size(103, 14);
             this.label3.TabIndex = 12;
             this.label3.Text = "NOMBRE ARTÍCULO";
             // 
@@ -738,7 +738,7 @@
             this.label2.Location = new System.Drawing.Point(53, 26);
             this.label2.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.label2.Name = "label2";
-            this.label2.Size = new System.Drawing.Size(51, 16);
+            this.label2.Size = new System.Drawing.Size(41, 14);
             this.label2.TabIndex = 11;
             this.label2.Text = "CLAVE";
             // 
@@ -749,7 +749,7 @@
             this.label1.Location = new System.Drawing.Point(20, 26);
             this.label1.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(15, 16);
+            this.label1.Size = new System.Drawing.Size(13, 14);
             this.label1.TabIndex = 10;
             this.label1.Text = "#";
             // 
@@ -761,7 +761,7 @@
             this.tbImporte.Margin = new System.Windows.Forms.Padding(4);
             this.tbImporte.MaxLength = 8;
             this.tbImporte.Name = "tbImporte";
-            this.tbImporte.Size = new System.Drawing.Size(77, 23);
+            this.tbImporte.Size = new System.Drawing.Size(77, 20);
             this.tbImporte.TabIndex = 9;
             // 
             // tbCosto
@@ -771,7 +771,7 @@
             this.tbCosto.Margin = new System.Windows.Forms.Padding(4);
             this.tbCosto.MaxLength = 8;
             this.tbCosto.Name = "tbCosto";
-            this.tbCosto.Size = new System.Drawing.Size(77, 23);
+            this.tbCosto.Size = new System.Drawing.Size(77, 20);
             this.tbCosto.TabIndex = 5;
             // 
             // cmbUnidad
@@ -782,7 +782,7 @@
             this.cmbUnidad.Location = new System.Drawing.Point(503, 44);
             this.cmbUnidad.Margin = new System.Windows.Forms.Padding(4);
             this.cmbUnidad.Name = "cmbUnidad";
-            this.cmbUnidad.Size = new System.Drawing.Size(71, 24);
+            this.cmbUnidad.Size = new System.Drawing.Size(71, 22);
             this.cmbUnidad.TabIndex = 4;
             // 
             // tbCantidad
@@ -792,7 +792,7 @@
             this.tbCantidad.Margin = new System.Windows.Forms.Padding(4);
             this.tbCantidad.MaxLength = 10;
             this.tbCantidad.Name = "tbCantidad";
-            this.tbCantidad.Size = new System.Drawing.Size(77, 23);
+            this.tbCantidad.Size = new System.Drawing.Size(77, 20);
             this.tbCantidad.TabIndex = 3;
             // 
             // tbNombreArticulo
@@ -802,7 +802,7 @@
             this.tbNombreArticulo.Margin = new System.Windows.Forms.Padding(4);
             this.tbNombreArticulo.MaxLength = 100;
             this.tbNombreArticulo.Name = "tbNombreArticulo";
-            this.tbNombreArticulo.Size = new System.Drawing.Size(253, 23);
+            this.tbNombreArticulo.Size = new System.Drawing.Size(253, 20);
             this.tbNombreArticulo.TabIndex = 2;
             // 
             // tbClaveArticulo
@@ -812,7 +812,7 @@
             this.tbClaveArticulo.Margin = new System.Windows.Forms.Padding(4);
             this.tbClaveArticulo.MaxLength = 10;
             this.tbClaveArticulo.Name = "tbClaveArticulo";
-            this.tbClaveArticulo.Size = new System.Drawing.Size(84, 23);
+            this.tbClaveArticulo.Size = new System.Drawing.Size(84, 20);
             this.tbClaveArticulo.TabIndex = 1;
             // 
             // tbConsecutivo
@@ -822,13 +822,13 @@
             this.tbConsecutivo.Location = new System.Drawing.Point(12, 46);
             this.tbConsecutivo.Margin = new System.Windows.Forms.Padding(4);
             this.tbConsecutivo.Name = "tbConsecutivo";
-            this.tbConsecutivo.Size = new System.Drawing.Size(32, 23);
+            this.tbConsecutivo.Size = new System.Drawing.Size(32, 20);
             this.tbConsecutivo.TabIndex = 0;
             // 
             // cmbOrigen
             // 
             this.cmbOrigen.FormattingEnabled = true;
-            this.cmbOrigen.Location = new System.Drawing.Point(505, 10);
+            this.cmbOrigen.Location = new System.Drawing.Point(417, 27);
             this.cmbOrigen.Margin = new System.Windows.Forms.Padding(4);
             this.cmbOrigen.Name = "cmbOrigen";
             this.cmbOrigen.Size = new System.Drawing.Size(125, 24);
@@ -895,7 +895,7 @@
             this.lblTipo.Location = new System.Drawing.Point(840, 142);
             this.lblTipo.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.lblTipo.Name = "lblTipo";
-            this.lblTipo.Size = new System.Drawing.Size(34, 16);
+            this.lblTipo.Size = new System.Drawing.Size(27, 14);
             this.lblTipo.TabIndex = 38;
             this.lblTipo.Text = "Tipo";
             this.lblTipo.Visible = false;
@@ -908,7 +908,7 @@
             this.cmbTipo.Location = new System.Drawing.Point(840, 160);
             this.cmbTipo.Margin = new System.Windows.Forms.Padding(4);
             this.cmbTipo.Name = "cmbTipo";
-            this.cmbTipo.Size = new System.Drawing.Size(225, 24);
+            this.cmbTipo.Size = new System.Drawing.Size(225, 22);
             this.cmbTipo.TabIndex = 37;
             this.cmbTipo.Visible = false;
             // 
@@ -920,7 +920,7 @@
             this.lblAlmacenes.Location = new System.Drawing.Point(709, 116);
             this.lblAlmacenes.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.lblAlmacenes.Name = "lblAlmacenes";
-            this.lblAlmacenes.Size = new System.Drawing.Size(86, 16);
+            this.lblAlmacenes.Size = new System.Drawing.Size(69, 14);
             this.lblAlmacenes.TabIndex = 36;
             this.lblAlmacenes.Text = "Almacen(es)";
             this.lblAlmacenes.Visible = false;
@@ -932,7 +932,7 @@
             this.tbAlmacenes.Margin = new System.Windows.Forms.Padding(4);
             this.tbAlmacenes.MaxLength = 400;
             this.tbAlmacenes.Name = "tbAlmacenes";
-            this.tbAlmacenes.Size = new System.Drawing.Size(132, 23);
+            this.tbAlmacenes.Size = new System.Drawing.Size(132, 20);
             this.tbAlmacenes.TabIndex = 35;
             this.tbAlmacenes.Visible = false;
             this.tbAlmacenes.TextChanged += new System.EventHandler(this.controlLeave);
@@ -947,7 +947,7 @@
             this.cmbSucursalDestino.Location = new System.Drawing.Point(572, 135);
             this.cmbSucursalDestino.Margin = new System.Windows.Forms.Padding(4);
             this.cmbSucursalDestino.Name = "cmbSucursalDestino";
-            this.cmbSucursalDestino.Size = new System.Drawing.Size(132, 24);
+            this.cmbSucursalDestino.Size = new System.Drawing.Size(132, 22);
             this.cmbSucursalDestino.TabIndex = 34;
             this.cmbSucursalDestino.Visible = false;
             this.cmbSucursalDestino.SelectedIndexChanged += new System.EventHandler(this.controlLeave);
@@ -961,7 +961,7 @@
             this.lblSucursalDestino.Location = new System.Drawing.Point(568, 116);
             this.lblSucursalDestino.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.lblSucursalDestino.Name = "lblSucursalDestino";
-            this.lblSucursalDestino.Size = new System.Drawing.Size(114, 16);
+            this.lblSucursalDestino.Size = new System.Drawing.Size(89, 14);
             this.lblSucursalDestino.TabIndex = 33;
             this.lblSucursalDestino.Text = "Sucursal Destino";
             this.lblSucursalDestino.Visible = false;
@@ -987,7 +987,7 @@
             this.tbCliente.Margin = new System.Windows.Forms.Padding(4);
             this.tbCliente.MaxLength = 100;
             this.tbCliente.Name = "tbCliente";
-            this.tbCliente.Size = new System.Drawing.Size(132, 23);
+            this.tbCliente.Size = new System.Drawing.Size(132, 20);
             this.tbCliente.TabIndex = 31;
             this.tbCliente.Visible = false;
             this.tbCliente.KeyDown += new System.Windows.Forms.KeyEventHandler(this.tbClienteKeyDown);
@@ -1002,7 +1002,7 @@
             this.cmbAlmacenDestino.Location = new System.Drawing.Point(289, 135);
             this.cmbAlmacenDestino.Margin = new System.Windows.Forms.Padding(4);
             this.cmbAlmacenDestino.Name = "cmbAlmacenDestino";
-            this.cmbAlmacenDestino.Size = new System.Drawing.Size(132, 24);
+            this.cmbAlmacenDestino.Size = new System.Drawing.Size(132, 22);
             this.cmbAlmacenDestino.TabIndex = 30;
             this.cmbAlmacenDestino.Visible = false;
             this.cmbAlmacenDestino.SelectedIndexChanged += new System.EventHandler(this.controlLeave);
@@ -1016,7 +1016,7 @@
             this.lblAlmacenDestino.Location = new System.Drawing.Point(289, 116);
             this.lblAlmacenDestino.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.lblAlmacenDestino.Name = "lblAlmacenDestino";
-            this.lblAlmacenDestino.Size = new System.Drawing.Size(113, 16);
+            this.lblAlmacenDestino.Size = new System.Drawing.Size(88, 14);
             this.lblAlmacenDestino.TabIndex = 29;
             this.lblAlmacenDestino.Text = "Almacén Destino";
             this.lblAlmacenDestino.Visible = false;
@@ -1029,7 +1029,7 @@
             this.cmbAlmacenOrigen.Location = new System.Drawing.Point(148, 135);
             this.cmbAlmacenOrigen.Margin = new System.Windows.Forms.Padding(4);
             this.cmbAlmacenOrigen.Name = "cmbAlmacenOrigen";
-            this.cmbAlmacenOrigen.Size = new System.Drawing.Size(132, 24);
+            this.cmbAlmacenOrigen.Size = new System.Drawing.Size(132, 22);
             this.cmbAlmacenOrigen.TabIndex = 28;
             this.cmbAlmacenOrigen.Visible = false;
             this.cmbAlmacenOrigen.SelectedIndexChanged += new System.EventHandler(this.controlLeave);
@@ -1043,7 +1043,7 @@
             this.lblAlmacenOrigen.Location = new System.Drawing.Point(148, 116);
             this.lblAlmacenOrigen.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.lblAlmacenOrigen.Name = "lblAlmacenOrigen";
-            this.lblAlmacenOrigen.Size = new System.Drawing.Size(108, 16);
+            this.lblAlmacenOrigen.Size = new System.Drawing.Size(84, 14);
             this.lblAlmacenOrigen.TabIndex = 27;
             this.lblAlmacenOrigen.Text = "Almacén Origen";
             this.lblAlmacenOrigen.Visible = false;
@@ -1056,7 +1056,7 @@
             this.cmbSucursalOrigen.Location = new System.Drawing.Point(7, 135);
             this.cmbSucursalOrigen.Margin = new System.Windows.Forms.Padding(4);
             this.cmbSucursalOrigen.Name = "cmbSucursalOrigen";
-            this.cmbSucursalOrigen.Size = new System.Drawing.Size(132, 24);
+            this.cmbSucursalOrigen.Size = new System.Drawing.Size(132, 22);
             this.cmbSucursalOrigen.TabIndex = 26;
             this.cmbSucursalOrigen.Visible = false;
             // 
@@ -1068,7 +1068,7 @@
             this.lblSucursalOrigen.Location = new System.Drawing.Point(8, 116);
             this.lblSucursalOrigen.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.lblSucursalOrigen.Name = "lblSucursalOrigen";
-            this.lblSucursalOrigen.Size = new System.Drawing.Size(109, 16);
+            this.lblSucursalOrigen.Size = new System.Drawing.Size(85, 14);
             this.lblSucursalOrigen.TabIndex = 25;
             this.lblSucursalOrigen.Text = "Sucursal Origen";
             this.lblSucursalOrigen.Visible = false;
@@ -1080,7 +1080,7 @@
             this.chkSoloProveedor.Location = new System.Drawing.Point(713, 91);
             this.chkSoloProveedor.Margin = new System.Windows.Forms.Padding(4);
             this.chkSoloProveedor.Name = "chkSoloProveedor";
-            this.chkSoloProveedor.Size = new System.Drawing.Size(250, 20);
+            this.chkSoloProveedor.Size = new System.Drawing.Size(194, 18);
             this.chkSoloProveedor.TabIndex = 24;
             this.chkSoloProveedor.Text = "Mostrar artículo solo del proveedor";
             this.chkSoloProveedor.UseVisualStyleBackColor = true;
@@ -1095,7 +1095,7 @@
             this.lblCodigoAutorizacion.Location = new System.Drawing.Point(568, 68);
             this.lblCodigoAutorizacion.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.lblCodigoAutorizacion.Name = "lblCodigoAutorizacion";
-            this.lblCodigoAutorizacion.Size = new System.Drawing.Size(131, 16);
+            this.lblCodigoAutorizacion.Size = new System.Drawing.Size(100, 14);
             this.lblCodigoAutorizacion.TabIndex = 23;
             this.lblCodigoAutorizacion.Text = "Número De Factura";
             this.lblCodigoAutorizacion.Visible = false;
@@ -1107,7 +1107,7 @@
             this.tbCodigoAutorizacion.Margin = new System.Windows.Forms.Padding(4);
             this.tbCodigoAutorizacion.MaxLength = 10;
             this.tbCodigoAutorizacion.Name = "tbCodigoAutorizacion";
-            this.tbCodigoAutorizacion.Size = new System.Drawing.Size(132, 23);
+            this.tbCodigoAutorizacion.Size = new System.Drawing.Size(132, 20);
             this.tbCodigoAutorizacion.TabIndex = 12;
             this.tbCodigoAutorizacion.KeyPress += new System.Windows.Forms.KeyPressEventHandler(this.codigoAutorizacion_keypress);
             // 
@@ -1119,7 +1119,7 @@
             this.tbNombreProveedor.Margin = new System.Windows.Forms.Padding(4);
             this.tbNombreProveedor.MaxLength = 100;
             this.tbNombreProveedor.Name = "tbNombreProveedor";
-            this.tbNombreProveedor.Size = new System.Drawing.Size(132, 23);
+            this.tbNombreProveedor.Size = new System.Drawing.Size(132, 20);
             this.tbNombreProveedor.TabIndex = 21;
             this.tbNombreProveedor.Visible = false;
             this.tbNombreProveedor.TextChanged += new System.EventHandler(this.controlLeave);
@@ -1163,7 +1163,7 @@
             this.tbClave.Margin = new System.Windows.Forms.Padding(4);
             this.tbClave.MaxLength = 10;
             this.tbClave.Name = "tbClave";
-            this.tbClave.Size = new System.Drawing.Size(132, 23);
+            this.tbClave.Size = new System.Drawing.Size(132, 20);
             this.tbClave.TabIndex = 18;
             this.tbClave.Visible = false;
             this.tbClave.TextChanged += new System.EventHandler(this.controlLeave);
@@ -1192,7 +1192,7 @@
             this.lblObservaciones.Location = new System.Drawing.Point(148, 68);
             this.lblObservaciones.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.lblObservaciones.Name = "lblObservaciones";
-            this.lblObservaciones.Size = new System.Drawing.Size(102, 16);
+            this.lblObservaciones.Size = new System.Drawing.Size(81, 14);
             this.lblObservaciones.TabIndex = 16;
             this.lblObservaciones.Text = "Observaciones";
             this.lblObservaciones.Visible = false;
@@ -1205,7 +1205,7 @@
             this.lblCaja.Location = new System.Drawing.Point(8, 68);
             this.lblCaja.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.lblCaja.Name = "lblCaja";
-            this.lblCaja.Size = new System.Drawing.Size(36, 16);
+            this.lblCaja.Size = new System.Drawing.Size(28, 14);
             this.lblCaja.TabIndex = 15;
             this.lblCaja.Text = "Caja";
             this.lblCaja.Visible = false;
@@ -1217,7 +1217,7 @@
             this.tbCaja.Margin = new System.Windows.Forms.Padding(4);
             this.tbCaja.Name = "tbCaja";
             this.tbCaja.ReadOnly = true;
-            this.tbCaja.Size = new System.Drawing.Size(132, 23);
+            this.tbCaja.Size = new System.Drawing.Size(132, 20);
             this.tbCaja.TabIndex = 14;
             this.tbCaja.Visible = false;
             this.tbCaja.Leave += new System.EventHandler(this.controlLeave);
@@ -1230,7 +1230,7 @@
             this.cmbAlmacen.Location = new System.Drawing.Point(855, 38);
             this.cmbAlmacen.Margin = new System.Windows.Forms.Padding(4);
             this.cmbAlmacen.Name = "cmbAlmacen";
-            this.cmbAlmacen.Size = new System.Drawing.Size(77, 24);
+            this.cmbAlmacen.Size = new System.Drawing.Size(77, 22);
             this.cmbAlmacen.TabIndex = 13;
             this.cmbAlmacen.Visible = false;
             this.cmbAlmacen.SelectedIndexChanged += new System.EventHandler(this.controlLeave);
@@ -1244,7 +1244,7 @@
             this.lblAlmacen.Location = new System.Drawing.Point(851, 20);
             this.lblAlmacen.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.lblAlmacen.Name = "lblAlmacen";
-            this.lblAlmacen.Size = new System.Drawing.Size(61, 16);
+            this.lblAlmacen.Size = new System.Drawing.Size(49, 14);
             this.lblAlmacen.TabIndex = 13;
             this.lblAlmacen.Text = "Almacén";
             this.lblAlmacen.Visible = false;
@@ -1257,7 +1257,7 @@
             this.lblFolioFiscal.Location = new System.Drawing.Point(709, 20);
             this.lblFolioFiscal.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.lblFolioFiscal.Name = "lblFolioFiscal";
-            this.lblFolioFiscal.Size = new System.Drawing.Size(79, 16);
+            this.lblFolioFiscal.Size = new System.Drawing.Size(60, 14);
             this.lblFolioFiscal.TabIndex = 11;
             this.lblFolioFiscal.Text = "Folio Fiscal";
             this.lblFolioFiscal.Visible = false;
@@ -1269,7 +1269,7 @@
             this.tbFolioFiscal.Margin = new System.Windows.Forms.Padding(4);
             this.tbFolioFiscal.MaxLength = 50;
             this.tbFolioFiscal.Name = "tbFolioFiscal";
-            this.tbFolioFiscal.Size = new System.Drawing.Size(132, 23);
+            this.tbFolioFiscal.Size = new System.Drawing.Size(132, 20);
             this.tbFolioFiscal.TabIndex = 10;
             this.tbFolioFiscal.Visible = false;
             this.tbFolioFiscal.TextChanged += new System.EventHandler(this.controlLeave);
@@ -1285,7 +1285,7 @@
             this.tbReferencia.MaxLength = 10;
             this.tbReferencia.Name = "tbReferencia";
             this.tbReferencia.ReadOnly = true;
-            this.tbReferencia.Size = new System.Drawing.Size(132, 23);
+            this.tbReferencia.Size = new System.Drawing.Size(132, 20);
             this.tbReferencia.TabIndex = 9;
             this.tbReferencia.Visible = false;
             this.tbReferencia.TextChanged += new System.EventHandler(this.controlLeave);
@@ -1299,7 +1299,7 @@
             this.lblReferencia.Location = new System.Drawing.Point(568, 20);
             this.lblReferencia.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.lblReferencia.Name = "lblReferencia";
-            this.lblReferencia.Size = new System.Drawing.Size(76, 16);
+            this.lblReferencia.Size = new System.Drawing.Size(60, 14);
             this.lblReferencia.TabIndex = 8;
             this.lblReferencia.Text = "Referencia";
             this.lblReferencia.Visible = false;
@@ -1312,7 +1312,7 @@
             this.lblUsuario.Location = new System.Drawing.Point(427, 20);
             this.lblUsuario.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.lblUsuario.Name = "lblUsuario";
-            this.lblUsuario.Size = new System.Drawing.Size(55, 16);
+            this.lblUsuario.Size = new System.Drawing.Size(44, 14);
             this.lblUsuario.TabIndex = 7;
             this.lblUsuario.Text = "Usuario";
             this.lblUsuario.Visible = false;
@@ -1324,7 +1324,7 @@
             this.tbUsuario.Margin = new System.Windows.Forms.Padding(4);
             this.tbUsuario.Name = "tbUsuario";
             this.tbUsuario.ReadOnly = true;
-            this.tbUsuario.Size = new System.Drawing.Size(132, 23);
+            this.tbUsuario.Size = new System.Drawing.Size(132, 20);
             this.tbUsuario.TabIndex = 6;
             this.tbUsuario.Visible = false;
             this.tbUsuario.TextChanged += new System.EventHandler(this.controlLeave);
@@ -1337,7 +1337,7 @@
             this.tbFecha.Margin = new System.Windows.Forms.Padding(4);
             this.tbFecha.Name = "tbFecha";
             this.tbFecha.ReadOnly = true;
-            this.tbFecha.Size = new System.Drawing.Size(132, 23);
+            this.tbFecha.Size = new System.Drawing.Size(132, 20);
             this.tbFecha.TabIndex = 5;
             this.tbFecha.Visible = false;
             this.tbFecha.Leave += new System.EventHandler(this.controlLeave);
@@ -1349,7 +1349,7 @@
             this.tbTipoMov.Margin = new System.Windows.Forms.Padding(4);
             this.tbTipoMov.Name = "tbTipoMov";
             this.tbTipoMov.ReadOnly = true;
-            this.tbTipoMov.Size = new System.Drawing.Size(132, 23);
+            this.tbTipoMov.Size = new System.Drawing.Size(132, 20);
             this.tbTipoMov.TabIndex = 1;
             this.tbTipoMov.Visible = false;
             this.tbTipoMov.TextChanged += new System.EventHandler(this.controlLeave);
@@ -1363,7 +1363,7 @@
             this.lblTipoMov.Location = new System.Drawing.Point(8, 20);
             this.lblTipoMov.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.lblTipoMov.Name = "lblTipoMov";
-            this.lblTipoMov.Size = new System.Drawing.Size(129, 16);
+            this.lblTipoMov.Size = new System.Drawing.Size(98, 14);
             this.lblTipoMov.TabIndex = 0;
             this.lblTipoMov.Text = "Tipo de movimiento";
             this.lblTipoMov.Visible = false;
@@ -1376,7 +1376,7 @@
             this.lblFecha.Location = new System.Drawing.Point(289, 20);
             this.lblFecha.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.lblFecha.Name = "lblFecha";
-            this.lblFecha.Size = new System.Drawing.Size(47, 16);
+            this.lblFecha.Size = new System.Drawing.Size(37, 14);
             this.lblFecha.TabIndex = 4;
             this.lblFecha.Text = "Fecha";
             this.lblFecha.Visible = false;
@@ -1388,7 +1388,7 @@
             this.tbFolio.Margin = new System.Windows.Forms.Padding(4);
             this.tbFolio.Name = "tbFolio";
             this.tbFolio.ReadOnly = true;
-            this.tbFolio.Size = new System.Drawing.Size(132, 23);
+            this.tbFolio.Size = new System.Drawing.Size(132, 20);
             this.tbFolio.TabIndex = 3;
             this.tbFolio.Visible = false;
             this.tbFolio.TextChanged += new System.EventHandler(this.controlLeave);
@@ -1402,7 +1402,7 @@
             this.lblFolio.Location = new System.Drawing.Point(148, 20);
             this.lblFolio.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.lblFolio.Name = "lblFolio";
-            this.lblFolio.Size = new System.Drawing.Size(38, 16);
+            this.lblFolio.Size = new System.Drawing.Size(29, 14);
             this.lblFolio.TabIndex = 2;
             this.lblFolio.Text = "Folio";
             this.lblFolio.Visible = false;
@@ -1411,7 +1411,7 @@
             // 
             this.btnImprimirSello.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(128)))), ((int)(((byte)(0)))));
             this.btnImprimirSello.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
-            this.btnImprimirSello.Location = new System.Drawing.Point(530, 11);
+            this.btnImprimirSello.Location = new System.Drawing.Point(549, 6);
             this.btnImprimirSello.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.btnImprimirSello.Name = "btnImprimirSello";
             this.btnImprimirSello.Size = new System.Drawing.Size(139, 37);
@@ -1459,7 +1459,7 @@
             this.btnGuardar.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnGuardar.Font = new System.Drawing.Font("Arial", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnGuardar.ForeColor = System.Drawing.SystemColors.HighlightText;
-            this.btnGuardar.Location = new System.Drawing.Point(688, 15);
+            this.btnGuardar.Location = new System.Drawing.Point(788, 14);
             this.btnGuardar.Margin = new System.Windows.Forms.Padding(4);
             this.btnGuardar.Name = "btnGuardar";
             this.btnGuardar.Size = new System.Drawing.Size(100, 28);
@@ -1526,7 +1526,7 @@
             this.chkPre.Location = new System.Drawing.Point(259, 17);
             this.chkPre.Margin = new System.Windows.Forms.Padding(4);
             this.chkPre.Name = "chkPre";
-            this.chkPre.Size = new System.Drawing.Size(119, 20);
+            this.chkPre.Size = new System.Drawing.Size(116, 20);
             this.chkPre.TabIndex = 39;
             this.chkPre.Text = "PreMovimiento";
             this.chkPre.UseVisualStyleBackColor = true;
@@ -1559,7 +1559,7 @@
             this.chcompleto.Location = new System.Drawing.Point(284, 17);
             this.chcompleto.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.chcompleto.Name = "chcompleto";
-            this.chcompleto.Size = new System.Drawing.Size(103, 20);
+            this.chcompleto.Size = new System.Drawing.Size(100, 20);
             this.chcompleto.TabIndex = 40;
             this.chcompleto.Text = "COMPLETO";
             this.chcompleto.UseVisualStyleBackColor = true;
@@ -1570,8 +1570,9 @@
             this.btnQR.BackColor = System.Drawing.SystemColors.Highlight;
             this.btnQR.ForeColor = System.Drawing.SystemColors.ControlLightLight;
             this.btnQR.Location = new System.Drawing.Point(884, 14);
+            this.btnQR.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.btnQR.Name = "btnQR";
-            this.btnQR.Size = new System.Drawing.Size(101, 29);
+            this.btnQR.Size = new System.Drawing.Size(101, 30);
             this.btnQR.TabIndex = 39;
             this.btnQR.Text = "Ver QR";
             this.btnQR.UseVisualStyleBackColor = false;
@@ -1607,7 +1608,7 @@
             this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
             this.KeyPreview = true;
             this.Margin = new System.Windows.Forms.Padding(4);
-            this.MinimumSize = new System.Drawing.Size(1125, 724);
+            this.MinimumSize = new System.Drawing.Size(1125, 725);
             this.Name = "WFMovimientoAlmacen";
             this.Text = "Movimiento Almacen";
             this.KeyDown += new System.Windows.Forms.KeyEventHandler(this.accionAtajos);

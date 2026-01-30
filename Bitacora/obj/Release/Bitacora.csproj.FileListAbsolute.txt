@@ -294,3 +294,25 @@ C:\Source\Sinfonia 1.9.7 Ban-Santander\Bitacora\obj\Release\Bitacora.csproj.Core
 C:\Source\Sinfonia 1.9.7 Ban-Santander\Bitacora\obj\Release\Bitacora.csproj.CopyComplete
 C:\Source\Sinfonia 1.9.7 Ban-Santander\Bitacora\obj\Release\Bitacora.dll
 C:\Source\Sinfonia 1.9.7 Ban-Santander\Bitacora\obj\Release\Bitacora.pdb
+C:\Users\acvca\source\repos\Sinfonia\Bitacora\bin\Release\Bitacora.dll.config
+C:\Users\acvca\source\repos\Sinfonia\Bitacora\bin\Release\Bitacora.dll
+C:\Users\acvca\source\repos\Sinfonia\Bitacora\bin\Release\Bitacora.pdb
+C:\Users\acvca\source\repos\Sinfonia\Bitacora\bin\Release\Core.dll
+C:\Users\acvca\source\repos\Sinfonia\Bitacora\bin\Release\EntityFramework.dll
+C:\Users\acvca\source\repos\Sinfonia\Bitacora\bin\Release\EntityFramework.SqlServer.dll
+C:\Users\acvca\source\repos\Sinfonia\Bitacora\bin\Release\log4net.dll
+C:\Users\acvca\source\repos\Sinfonia\Bitacora\bin\Release\System.Data.SQLite.dll
+C:\Users\acvca\source\repos\Sinfonia\Bitacora\bin\Release\System.Data.SQLite.EF6.dll
+C:\Users\acvca\source\repos\Sinfonia\Bitacora\bin\Release\System.Data.SQLite.Linq.dll
+C:\Users\acvca\source\repos\Sinfonia\Bitacora\bin\Release\DPUruNet.dll
+C:\Users\acvca\source\repos\Sinfonia\Bitacora\bin\Release\Core.pdb
+C:\Users\acvca\source\repos\Sinfonia\Bitacora\bin\Release\EntityFramework.xml
+C:\Users\acvca\source\repos\Sinfonia\Bitacora\bin\Release\EntityFramework.SqlServer.xml
+C:\Users\acvca\source\repos\Sinfonia\Bitacora\bin\Release\log4net.xml
+C:\Users\acvca\source\repos\Sinfonia\Bitacora\bin\Release\System.Data.SQLite.xml
+C:\Users\acvca\source\repos\Sinfonia\Bitacora\bin\Release\System.Data.SQLite.dll.config
+C:\Users\acvca\source\repos\Sinfonia\Bitacora\obj\Release\Bitacora.csproj.AssemblyReference.cache
+C:\Users\acvca\source\repos\Sinfonia\Bitacora\obj\Release\Bitacora.csproj.CoreCompileInputs.cache
+C:\Users\acvca\source\repos\Sinfonia\Bitacora\obj\Release\Bitacora.csproj.Up2Date
+C:\Users\acvca\source\repos\Sinfonia\Bitacora\obj\Release\Bitacora.dll
+C:\Users\acvca\source\repos\Sinfonia\Bitacora\obj\Release\Bitacora.pdb

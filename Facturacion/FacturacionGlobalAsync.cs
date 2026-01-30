@@ -1220,11 +1220,11 @@ namespace Facturacion
                     bd.Conectar();
 
                     SqlParameter[] parametros =
-               {
+                    {
                     new SqlParameter("@idAnterior", id_cons),
                     new SqlParameter("@idNuevo", id_consolidacion),
 
-                };
+                    };
                     SqlDataReader dr2 = bd.consulta_sp("spSustituirConsolidacion", parametros);
 
                     while (dr2.Read())

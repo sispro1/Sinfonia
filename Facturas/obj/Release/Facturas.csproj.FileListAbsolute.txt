@@ -266,3 +266,23 @@ C:\Source\Sinfonia 1.9.7 Ban-Santander\Facturas\obj\Release\Facturas.csproj.Core
 C:\Source\Sinfonia 1.9.7 Ban-Santander\Facturas\obj\Release\Facturas.csproj.CopyComplete
 C:\Source\Sinfonia 1.9.7 Ban-Santander\Facturas\obj\Release\Facturas.dll
 C:\Source\Sinfonia 1.9.7 Ban-Santander\Facturas\obj\Release\Facturas.pdb
+C:\Users\acvca\source\repos\Sinfonia\Facturas\bin\Release\Facturas.dll.config
+C:\Users\acvca\source\repos\Sinfonia\Facturas\bin\Release\Facturas.dll
+C:\Users\acvca\source\repos\Sinfonia\Facturas\bin\Release\Facturas.pdb
+C:\Users\acvca\source\repos\Sinfonia\Facturas\bin\Release\BouncyCastle.Crypto.dll
+C:\Users\acvca\source\repos\Sinfonia\Facturas\bin\Release\cadenaoriginal_33.dll
+C:\Users\acvca\source\repos\Sinfonia\Facturas\bin\Release\Core.dll
+C:\Users\acvca\source\repos\Sinfonia\Facturas\bin\Release\detallista.dll
+C:\Users\acvca\source\repos\Sinfonia\Facturas\bin\Release\detallistaP.dll
+C:\Users\acvca\source\repos\Sinfonia\Facturas\bin\Release\DLLIntegral33_Comercial.dll
+C:\Users\acvca\source\repos\Sinfonia\Facturas\bin\Release\Newtonsoft.Json.dll
+C:\Users\acvca\source\repos\Sinfonia\Facturas\bin\Release\DPUruNet.dll
+C:\Users\acvca\source\repos\Sinfonia\Facturas\bin\Release\Core.pdb
+C:\Users\acvca\source\repos\Sinfonia\Facturas\bin\Release\DLLIntegral33_Comercial.dll.config
+C:\Users\acvca\source\repos\Sinfonia\Facturas\bin\Release\Newtonsoft.Json.pdb
+C:\Users\acvca\source\repos\Sinfonia\Facturas\bin\Release\Newtonsoft.Json.xml
+C:\Users\acvca\source\repos\Sinfonia\Facturas\obj\Release\Facturas.csproj.AssemblyReference.cache
+C:\Users\acvca\source\repos\Sinfonia\Facturas\obj\Release\Facturas.csproj.CoreCompileInputs.cache
+C:\Users\acvca\source\repos\Sinfonia\Facturas\obj\Release\Facturas.csproj.Up2Date
+C:\Users\acvca\source\repos\Sinfonia\Facturas\obj\Release\Facturas.dll
+C:\Users\acvca\source\repos\Sinfonia\Facturas\obj\Release\Facturas.pdb

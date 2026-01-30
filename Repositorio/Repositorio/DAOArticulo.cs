@@ -345,7 +345,7 @@ namespace Repositorio.Repositorio
             string claveAgrupador = dr.IsDBNull(dr.GetOrdinal("clave_agrupador")) ? "" : dr.GetString(dr.GetOrdinal("clave_agrupador"));
             string claveLineaNegocio = dr.GetString(dr.GetOrdinal("clave_linea_negocio"));
             decimal cantidadVenta = 0;
-            decimal porcentaje = dr.GetDecimal(dr.GetOrdinal("porcentaje")); ;
+            decimal porcentaje = dr.GetDecimal(dr.GetOrdinal("porcentaje")); 
             dr.GetSchemaTable().DefaultView.RowFilter = "ColumnName= 'cantidad_venta'";
             if(dr.GetSchemaTable().DefaultView.Count > 0)
                 cantidadVenta = dr.GetDecimal(dr.GetOrdinal("cantidad_venta"));

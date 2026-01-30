@@ -108,11 +108,12 @@ namespace WindowsForms.Catalogo
 
             if (VersionActual)
             {
-
+                //Cambio 19/11/2025 El Nombre del encabezado de sinfonía
                 menuStrip1.Enabled = false;
-                string nom = "Sucursal " + Sesion.usuario.sucursal;
+                string nom = "SUCURSAL " + Sesion.usuario.sucursal;
                 lblSucursal.Text = nom.ToUpper();
-                this.Text = this.Text + "   " + lblSucursal.Text;
+                //this.Text = this.Text + "   " + lblSucursal.Text;
+                this.Text = $"Sinfonia {Vers} Rev.1  ® - Abarrotes Casa Vargas S.A. de C.V. {nom}";
 
                 //Solo muestra el menu de ajustes de inventario a los perfiles Administrador y Auditoria
                 if (Sesion.usuario.idPerfil == 1 || Sesion.usuario.idPerfil == 10 || Sesion.usuario.idPerfil == 14 || Sesion.usuario.idPerfil == 15 || Sesion.usuario.idPerfil == 2)
@@ -301,7 +302,7 @@ namespace WindowsForms.Catalogo
                             }
                             else
                             {
-                                //MessageBox.Show("No se encontró informacion del tipo de conexión que utilizará la terminal, Favor de reportar a Programación", "Error De Sistema", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                                MessageBox.Show("No se encontró informacion del tipo de conexión que utilizará la terminal, Favor de reportar a Programación", "Error De Sistema", MessageBoxButtons.OK, MessageBoxIcon.Error);
 
                             }
 
@@ -321,7 +322,7 @@ namespace WindowsForms.Catalogo
                 }
                 else
                 {
-                    //MessageBox.Show("No se encontró informacion del AMBIENTE al que se conectará la terminal, Favor de reportar a Programación", "Error De Sistema", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                    MessageBox.Show("No se encontró informacion del AMBIENTE al que se conectará la terminal, Favor de reportar a Programación", "Error De Sistema", MessageBoxButtons.OK, MessageBoxIcon.Error);
                 }
             }
             else
@@ -798,6 +799,9 @@ namespace WindowsForms.Catalogo
 
                 if (mFH == 1)
                 {
+                    //PV_CV.MainWindow NpuntoDeVenta = new PV_CV.MainWindow();
+                    //NpuntoDeVenta.WindowStartupLocation = System.Windows.WindowStartupLocation.CenterScreen;
+                    //NpuntoDeVenta.ShowDialog();
                     ControladorPuntoVenta cPV = new ControladorPuntoVenta();
                     cPV.crearForm(tipoVenta);
                 }

@@ -243,7 +243,7 @@ namespace GeneradorFormatos.MovimientosAlmacen
             }
 
 
-            table.AddCell(getHeaderGeneral()); //ya
+            table.AddCell(getHeaderGeneral()); //ya PURA IMAGEN
             table.AddCell(getHeaderSucursal());//ya
             table.AddCell(getInfoVenta());//ya
 
@@ -326,6 +326,11 @@ namespace GeneradorFormatos.MovimientosAlmacen
             {
                 table.AddCell(getAhorroGana());
                 entroAhorro = true;
+            }
+
+            if(venta.monedero > 0m)
+            {
+                table.AddCell(getMonedero());
             }
 
             if ((venta.almacenados != null && venta.almacenados.Count > 0) || (venta.promoDefault != null && venta.promoDefault.Count > 0))
@@ -2115,6 +2120,23 @@ namespace GeneradorFormatos.MovimientosAlmacen
             table.AddCell(new Paragraph(leyenda, font10));
             table.AddCell(new Paragraph(leyenda2, font10N));
 
+
+            return table;
+        }
+
+        private PdfPTable getMonedero()
+        {
+
+            string leyenda = "Tus compras te recompensan por tu lealtad "+venta.nombreClienteCRM+" Hoy Acumulaste: ";
+            string leyenda2 = "$" + Math.Round(venta.monedero, 2);
+
+            PdfPTable table = new PdfPTable(1);
+            table.DefaultCell.Border = Rectangle.NO_BORDER;
+            table.DefaultCell.HorizontalAlignment = Element.ALIGN_CENTER;
+            table.DefaultCell.PaddingTop = 2;
+
+            table.AddCell(new Paragraph(leyenda, font10));
+            table.AddCell(new Paragraph(leyenda2,font10N));
 
             return table;
         }

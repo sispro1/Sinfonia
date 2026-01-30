@@ -130,3 +130,13 @@ C:\Source\Sinfonia 1.9.7 Ban-Santander\Licencia\obj\Release\Licencia.csproj.Core
 C:\Source\Sinfonia 1.9.7 Ban-Santander\Licencia\obj\Release\Licencia.csproj.CopyComplete
 C:\Source\Sinfonia 1.9.7 Ban-Santander\Licencia\obj\Release\Licencia.dll
 C:\Source\Sinfonia 1.9.7 Ban-Santander\Licencia\obj\Release\Licencia.pdb
+C:\Users\acvca\source\repos\Sinfonia\Licencia\bin\Release\Licencia.dll
+C:\Users\acvca\source\repos\Sinfonia\Licencia\bin\Release\Licencia.pdb
+C:\Users\acvca\source\repos\Sinfonia\Licencia\bin\Release\Core.dll
+C:\Users\acvca\source\repos\Sinfonia\Licencia\bin\Release\DPUruNet.dll
+C:\Users\acvca\source\repos\Sinfonia\Licencia\bin\Release\Core.pdb
+C:\Users\acvca\source\repos\Sinfonia\Licencia\obj\Release\Licencia.csproj.AssemblyReference.cache
+C:\Users\acvca\source\repos\Sinfonia\Licencia\obj\Release\Licencia.csproj.CoreCompileInputs.cache
+C:\Users\acvca\source\repos\Sinfonia\Licencia\obj\Release\Licencia.csproj.Up2Date
+C:\Users\acvca\source\repos\Sinfonia\Licencia\obj\Release\Licencia.dll
+C:\Users\acvca\source\repos\Sinfonia\Licencia\obj\Release\Licencia.pdb

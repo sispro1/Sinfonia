@@ -377,3 +377,26 @@ C:\Source\Sinfonia 1.9.7 Ban-Santander\FabricaEnlaceBanco\obj\Release\FabricaEnl
 C:\Source\Sinfonia 1.9.7 Ban-Santander\FabricaEnlaceBanco\obj\Release\FabricaEnlaceBanco.csproj.CopyComplete
 C:\Source\Sinfonia 1.9.7 Ban-Santander\FabricaEnlaceBanco\obj\Release\FabricaEnlaceBanco.dll
 C:\Source\Sinfonia 1.9.7 Ban-Santander\FabricaEnlaceBanco\obj\Release\FabricaEnlaceBanco.pdb
+C:\Users\acvca\source\repos\Sinfonia\FabricaEnlaceBanco\bin\Release\logSinfonia.config
+C:\Users\acvca\source\repos\Sinfonia\FabricaEnlaceBanco\bin\Release\FabricaEnlaceBanco.dll.config
+C:\Users\acvca\source\repos\Sinfonia\FabricaEnlaceBanco\bin\Release\FabricaEnlaceBanco.dll
+C:\Users\acvca\source\repos\Sinfonia\FabricaEnlaceBanco\bin\Release\FabricaEnlaceBanco.pdb
+C:\Users\acvca\source\repos\Sinfonia\FabricaEnlaceBanco\bin\Release\Core.dll
+C:\Users\acvca\source\repos\Sinfonia\FabricaEnlaceBanco\bin\Release\cpIntegracionEMV.dll
+C:\Users\acvca\source\repos\Sinfonia\FabricaEnlaceBanco\bin\Release\EglobalBBVA.dll
+C:\Users\acvca\source\repos\Sinfonia\FabricaEnlaceBanco\bin\Release\Repositorio.dll
+C:\Users\acvca\source\repos\Sinfonia\FabricaEnlaceBanco\bin\Release\DPUruNet.dll
+C:\Users\acvca\source\repos\Sinfonia\FabricaEnlaceBanco\bin\Release\Bitacora.dll
+C:\Users\acvca\source\repos\Sinfonia\FabricaEnlaceBanco\bin\Release\log4net.dll
+C:\Users\acvca\source\repos\Sinfonia\FabricaEnlaceBanco\bin\Release\Core.pdb
+C:\Users\acvca\source\repos\Sinfonia\FabricaEnlaceBanco\bin\Release\Repositorio.pdb
+C:\Users\acvca\source\repos\Sinfonia\FabricaEnlaceBanco\bin\Release\Bitacora.pdb
+C:\Users\acvca\source\repos\Sinfonia\FabricaEnlaceBanco\bin\Release\Bitacora.dll.config
+C:\Users\acvca\source\repos\Sinfonia\FabricaEnlaceBanco\bin\Release\log4net.xml
+C:\Users\acvca\source\repos\Sinfonia\FabricaEnlaceBanco\obj\Release\FabricaEnlaceBanco.csproj.AssemblyReference.cache
+C:\Users\acvca\source\repos\Sinfonia\FabricaEnlaceBanco\obj\Release\FabricaEnlaceBanco.Properties.Resources.resources
+C:\Users\acvca\source\repos\Sinfonia\FabricaEnlaceBanco\obj\Release\FabricaEnlaceBanco.csproj.GenerateResource.cache
+C:\Users\acvca\source\repos\Sinfonia\FabricaEnlaceBanco\obj\Release\FabricaEnlaceBanco.csproj.CoreCompileInputs.cache
+C:\Users\acvca\source\repos\Sinfonia\FabricaEnlaceBanco\obj\Release\FabricaE.5EEBEDE2.Up2Date
+C:\Users\acvca\source\repos\Sinfonia\FabricaEnlaceBanco\obj\Release\FabricaEnlaceBanco.dll
+C:\Users\acvca\source\repos\Sinfonia\FabricaEnlaceBanco\obj\Release\FabricaEnlaceBanco.pdb

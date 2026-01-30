@@ -70,6 +70,7 @@ namespace WindowsForms.Catalogo
             this.perfilesToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.clientesToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.nuevoClienteToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.clientesCRMToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.movimientosToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.almacénToolStripMenuItem1 = new System.Windows.Forms.ToolStripMenuItem();
             this.comprasMenu = new System.Windows.Forms.ToolStripMenuItem();
@@ -179,7 +180,6 @@ namespace WindowsForms.Catalogo
             this.bindingSource1 = new System.Windows.Forms.BindingSource(this.components);
             this.tableLayoutPanel1 = new System.Windows.Forms.TableLayoutPanel();
             this.lblSucursal = new System.Windows.Forms.Label();
-            this.clientesCRMToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.menuStrip1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.bindingSource1)).BeginInit();
             this.tableLayoutPanel1.SuspendLayout();
@@ -488,9 +488,16 @@ namespace WindowsForms.Catalogo
             // nuevoClienteToolStripMenuItem
             // 
             this.nuevoClienteToolStripMenuItem.Name = "nuevoClienteToolStripMenuItem";
-            this.nuevoClienteToolStripMenuItem.Size = new System.Drawing.Size(224, 26);
+            this.nuevoClienteToolStripMenuItem.Size = new System.Drawing.Size(179, 26);
             this.nuevoClienteToolStripMenuItem.Text = "Cliente";
             this.nuevoClienteToolStripMenuItem.Click += new System.EventHandler(this.nuevoClienteToolStripMenuItem_Click);
+            // 
+            // clientesCRMToolStripMenuItem
+            // 
+            this.clientesCRMToolStripMenuItem.Name = "clientesCRMToolStripMenuItem";
+            this.clientesCRMToolStripMenuItem.Size = new System.Drawing.Size(179, 26);
+            this.clientesCRMToolStripMenuItem.Text = "Clientes CRM";
+            this.clientesCRMToolStripMenuItem.Click += new System.EventHandler(this.clientesCRMToolStripMenuItem_Click);
             // 
             // movimientosToolStripMenuItem
             // 
@@ -1397,13 +1404,6 @@ namespace WindowsForms.Catalogo
             this.lblSucursal.Text = "Sucursal";
             this.lblSucursal.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
             // 
-            // clientesCRMToolStripMenuItem
-            // 
-            this.clientesCRMToolStripMenuItem.Name = "clientesCRMToolStripMenuItem";
-            this.clientesCRMToolStripMenuItem.Size = new System.Drawing.Size(224, 26);
-            this.clientesCRMToolStripMenuItem.Text = "Clientes CRM";
-            this.clientesCRMToolStripMenuItem.Click += new System.EventHandler(this.clientesCRMToolStripMenuItem_Click);
-            // 
             // WFMenu
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
@@ -1420,7 +1420,6 @@ namespace WindowsForms.Catalogo
             this.MaximizeBox = false;
             this.MinimumSize = new System.Drawing.Size(1213, 579);
             this.Name = "WFMenu";
-            this.Text = "Sinfonia 2.2.8  ® - Abarrotes Casa Vargas S.A. de C.V.";
             this.WindowState = System.Windows.Forms.FormWindowState.Maximized;
             this.FormClosing += new System.Windows.Forms.FormClosingEventHandler(this.form_Close);
             this.Load += new System.EventHandler(this.WFMenu_Load);

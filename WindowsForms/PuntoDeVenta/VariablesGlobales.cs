@@ -5,6 +5,7 @@ using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Text;
+using System.Windows.Controls;
 using WindowsForms.Recargas;
 
 namespace WindowsForms.PuntoDeVenta
@@ -34,6 +35,7 @@ namespace WindowsForms.PuntoDeVenta
         internal static bool _servicios;
 
         internal static bool _validoVeces;
+        internal static bool _ClienteValidado;
 
         internal static decimal _porcentajeGanaGana;
 
@@ -68,6 +70,7 @@ namespace WindowsForms.PuntoDeVenta
         private static string _telefono;
         private static string _token;
         private static string _tokenServicio;
+        private static string _namecliente;
 
 
         private static ArticuloRecargas _articuloRecarga;
@@ -251,6 +254,12 @@ namespace WindowsForms.PuntoDeVenta
             set { _telefono = value; }
         }
 
+        public static string namecliente
+        {
+            get { return _namecliente; }
+            set { _namecliente = value; }
+        }
+
         public static string numeroCliente
         {
             get { return _numeroCliente; }
@@ -288,6 +297,12 @@ namespace WindowsForms.PuntoDeVenta
         {
             get { return _validoVeces; }
             set { _validoVeces = value; }
+        }
+
+        public static bool ClienteValidado
+        {
+            get { return _ClienteValidado; }
+            set { _ClienteValidado = value; }
         }
 
         

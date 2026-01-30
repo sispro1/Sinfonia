@@ -242,6 +242,7 @@ namespace Core.Auxiliares
             HUELLA_OBLIGATORIA = "Se debe registrar su huella.",
             HUELLA_DESACTIVADA = "Huella desactivada.",
             CARGAR_USUARIO = "Error al cargar datos del usuario.",
-            CONTRA_NO_VALIDA = "La contraseña debe tener minimo 12 caracteres, y debe contener un numero y un caracter especial(.*+-_)";
+            //CONTRA_NO_VALIDA = "La contraseña debe tener minimo 8 caracteres, y debe contener un numero y un caracter especial(.*+-_)";
+            CONTRA_NO_VALIDA = "La contraseña debe tener minimo 8 caracteres";
     }
 }

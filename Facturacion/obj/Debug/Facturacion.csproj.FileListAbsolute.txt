@@ -876,3 +876,131 @@ C:\Source\Sinfonia\Facturacion\obj\Debug\Facturacion.csproj.CoreCompileInputs.ca
 C:\Source\Sinfonia\Facturacion\obj\Debug\Facturac.6B4EAF40.Up2Date
 C:\Source\Sinfonia\Facturacion\obj\Debug\Facturacion.dll
 C:\Source\Sinfonia\Facturacion\obj\Debug\Facturacion.pdb
+C:\Juan Carlos\Sinfonia\Facturacion\bin\Debug\logSinfonia.config
+C:\Juan Carlos\Sinfonia\Facturacion\bin\Debug\Facturacion.dll.config
+C:\Juan Carlos\Sinfonia\Facturacion\bin\Debug\Facturacion.dll
+C:\Juan Carlos\Sinfonia\Facturacion\bin\Debug\Facturacion.pdb
+C:\Juan Carlos\Sinfonia\Facturacion\bin\Debug\Core.dll
+C:\Juan Carlos\Sinfonia\Facturacion\bin\Debug\GenerarFacturaPDF.dll
+C:\Juan Carlos\Sinfonia\Facturacion\bin\Debug\itextsharp.dll
+C:\Juan Carlos\Sinfonia\Facturacion\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Juan Carlos\Sinfonia\Facturacion\bin\Debug\PdfiumViewer.dll
+C:\Juan Carlos\Sinfonia\Facturacion\bin\Debug\Repositorio.dll
+C:\Juan Carlos\Sinfonia\Facturacion\bin\Debug\RestSharp.dll
+C:\Juan Carlos\Sinfonia\Facturacion\bin\Debug\System.Buffers.dll
+C:\Juan Carlos\Sinfonia\Facturacion\bin\Debug\System.Memory.dll
+C:\Juan Carlos\Sinfonia\Facturacion\bin\Debug\System.Numerics.Vectors.dll
+C:\Juan Carlos\Sinfonia\Facturacion\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Juan Carlos\Sinfonia\Facturacion\bin\Debug\System.Text.Encodings.Web.dll
+C:\Juan Carlos\Sinfonia\Facturacion\bin\Debug\System.Text.Json.dll
+C:\Juan Carlos\Sinfonia\Facturacion\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Juan Carlos\Sinfonia\Facturacion\bin\Debug\System.ValueTuple.dll
+C:\Juan Carlos\Sinfonia\Facturacion\bin\Debug\DPUruNet.dll
+C:\Juan Carlos\Sinfonia\Facturacion\bin\Debug\RazorEngine.dll
+C:\Juan Carlos\Sinfonia\Facturacion\bin\Debug\Bitacora.dll
+C:\Juan Carlos\Sinfonia\Facturacion\bin\Debug\System.Web.Razor.dll
+C:\Juan Carlos\Sinfonia\Facturacion\bin\Debug\log4net.dll
+C:\Juan Carlos\Sinfonia\Facturacion\bin\Debug\Core.pdb
+C:\Juan Carlos\Sinfonia\Facturacion\bin\Debug\GenerarFacturaPDF.pdb
+C:\Juan Carlos\Sinfonia\Facturacion\bin\Debug\Repositorio.pdb
+C:\Juan Carlos\Sinfonia\Facturacion\bin\Debug\itextsharp.xml
+C:\Juan Carlos\Sinfonia\Facturacion\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Juan Carlos\Sinfonia\Facturacion\bin\Debug\PdfiumViewer.xml
+C:\Juan Carlos\Sinfonia\Facturacion\bin\Debug\RestSharp.xml
+C:\Juan Carlos\Sinfonia\Facturacion\bin\Debug\System.Buffers.xml
+C:\Juan Carlos\Sinfonia\Facturacion\bin\Debug\System.Memory.xml
+C:\Juan Carlos\Sinfonia\Facturacion\bin\Debug\System.Numerics.Vectors.xml
+C:\Juan Carlos\Sinfonia\Facturacion\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Juan Carlos\Sinfonia\Facturacion\bin\Debug\System.Text.Encodings.Web.xml
+C:\Juan Carlos\Sinfonia\Facturacion\bin\Debug\System.Text.Json.xml
+C:\Juan Carlos\Sinfonia\Facturacion\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Juan Carlos\Sinfonia\Facturacion\bin\Debug\System.ValueTuple.xml
+C:\Juan Carlos\Sinfonia\Facturacion\bin\Debug\Bitacora.pdb
+C:\Juan Carlos\Sinfonia\Facturacion\bin\Debug\Bitacora.dll.config
+C:\Juan Carlos\Sinfonia\Facturacion\bin\Debug\log4net.xml
+C:\Juan Carlos\Sinfonia\Facturacion\bin\Debug\nl\PdfiumViewer.resources.dll
+C:\Juan Carlos\Sinfonia\Facturacion\obj\Debug\Facturacion.csproj.AssemblyReference.cache
+C:\Juan Carlos\Sinfonia\Facturacion\obj\Debug\Facturacion.BuscarCliente.resources
+C:\Juan Carlos\Sinfonia\Facturacion\obj\Debug\Facturacion.CartaPorte.FormDetalles.resources
+C:\Juan Carlos\Sinfonia\Facturacion\obj\Debug\Facturacion.FacturacionGlobal3.resources
+C:\Juan Carlos\Sinfonia\Facturacion\obj\Debug\Facturacion.FacturacionGlobal2.resources
+C:\Juan Carlos\Sinfonia\Facturacion\obj\Debug\Facturacion.FacturacionGlobal4.resources
+C:\Juan Carlos\Sinfonia\Facturacion\obj\Debug\Facturacion.ReporteCartaPorte.resources
+C:\Juan Carlos\Sinfonia\Facturacion\obj\Debug\Facturacion.SustituirFactura.resources
+C:\Juan Carlos\Sinfonia\Facturacion\obj\Debug\Facturacion.FacturarVenta4.resources
+C:\Juan Carlos\Sinfonia\Facturacion\obj\Debug\Facturacion.NotaGlobal.resources
+C:\Juan Carlos\Sinfonia\Facturacion\obj\Debug\Facturacion.NotaVenta.resources
+C:\Juan Carlos\Sinfonia\Facturacion\obj\Debug\Facturacion.FrmRegistrarEmisor.resources
+C:\Juan Carlos\Sinfonia\Facturacion\obj\Debug\Facturacion.ReporteFacturas.resources
+C:\Juan Carlos\Sinfonia\Facturacion\obj\Debug\Facturacion.Properties.Resources.resources
+C:\Juan Carlos\Sinfonia\Facturacion\obj\Debug\Facturacion.ReporteNotas.resources
+C:\Juan Carlos\Sinfonia\Facturacion\obj\Debug\Facturacion.WFFacturacionGlobalNueva.resources
+C:\Juan Carlos\Sinfonia\Facturacion\obj\Debug\Facturacion.csproj.GenerateResource.cache
+C:\Juan Carlos\Sinfonia\Facturacion\obj\Debug\Facturacion.csproj.CoreCompileInputs.cache
+C:\Juan Carlos\Sinfonia\Facturacion\obj\Debug\Facturac.6B4EAF40.Up2Date
+C:\Juan Carlos\Sinfonia\Facturacion\obj\Debug\Facturacion.dll
+C:\Juan Carlos\Sinfonia\Facturacion\obj\Debug\Facturacion.pdb
+C:\Users\acvca\source\repos\Sinfonia\Facturacion\bin\Debug\logSinfonia.config
+C:\Users\acvca\source\repos\Sinfonia\Facturacion\bin\Debug\Facturacion.dll.config
+C:\Users\acvca\source\repos\Sinfonia\Facturacion\bin\Debug\Facturacion.dll
+C:\Users\acvca\source\repos\Sinfonia\Facturacion\bin\Debug\Facturacion.pdb
+C:\Users\acvca\source\repos\Sinfonia\Facturacion\bin\Debug\Core.dll
+C:\Users\acvca\source\repos\Sinfonia\Facturacion\bin\Debug\GenerarFacturaPDF.dll
+C:\Users\acvca\source\repos\Sinfonia\Facturacion\bin\Debug\itextsharp.dll
+C:\Users\acvca\source\repos\Sinfonia\Facturacion\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\acvca\source\repos\Sinfonia\Facturacion\bin\Debug\PdfiumViewer.dll
+C:\Users\acvca\source\repos\Sinfonia\Facturacion\bin\Debug\Repositorio.dll
+C:\Users\acvca\source\repos\Sinfonia\Facturacion\bin\Debug\RestSharp.dll
+C:\Users\acvca\source\repos\Sinfonia\Facturacion\bin\Debug\System.Buffers.dll
+C:\Users\acvca\source\repos\Sinfonia\Facturacion\bin\Debug\System.Memory.dll
+C:\Users\acvca\source\repos\Sinfonia\Facturacion\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\acvca\source\repos\Sinfonia\Facturacion\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\acvca\source\repos\Sinfonia\Facturacion\bin\Debug\System.Text.Encodings.Web.dll
+C:\Users\acvca\source\repos\Sinfonia\Facturacion\bin\Debug\System.Text.Json.dll
+C:\Users\acvca\source\repos\Sinfonia\Facturacion\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\acvca\source\repos\Sinfonia\Facturacion\bin\Debug\System.ValueTuple.dll
+C:\Users\acvca\source\repos\Sinfonia\Facturacion\bin\Debug\DPUruNet.dll
+C:\Users\acvca\source\repos\Sinfonia\Facturacion\bin\Debug\RazorEngine.dll
+C:\Users\acvca\source\repos\Sinfonia\Facturacion\bin\Debug\Bitacora.dll
+C:\Users\acvca\source\repos\Sinfonia\Facturacion\bin\Debug\System.Web.Razor.dll
+C:\Users\acvca\source\repos\Sinfonia\Facturacion\bin\Debug\log4net.dll
+C:\Users\acvca\source\repos\Sinfonia\Facturacion\bin\Debug\Core.pdb
+C:\Users\acvca\source\repos\Sinfonia\Facturacion\bin\Debug\GenerarFacturaPDF.pdb
+C:\Users\acvca\source\repos\Sinfonia\Facturacion\bin\Debug\Repositorio.pdb
+C:\Users\acvca\source\repos\Sinfonia\Facturacion\bin\Debug\itextsharp.xml
+C:\Users\acvca\source\repos\Sinfonia\Facturacion\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\acvca\source\repos\Sinfonia\Facturacion\bin\Debug\PdfiumViewer.xml
+C:\Users\acvca\source\repos\Sinfonia\Facturacion\bin\Debug\RestSharp.xml
+C:\Users\acvca\source\repos\Sinfonia\Facturacion\bin\Debug\System.Buffers.xml
+C:\Users\acvca\source\repos\Sinfonia\Facturacion\bin\Debug\System.Memory.xml
+C:\Users\acvca\source\repos\Sinfonia\Facturacion\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\acvca\source\repos\Sinfonia\Facturacion\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\acvca\source\repos\Sinfonia\Facturacion\bin\Debug\System.Text.Encodings.Web.xml
+C:\Users\acvca\source\repos\Sinfonia\Facturacion\bin\Debug\System.Text.Json.xml
+C:\Users\acvca\source\repos\Sinfonia\Facturacion\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\acvca\source\repos\Sinfonia\Facturacion\bin\Debug\System.ValueTuple.xml
+C:\Users\acvca\source\repos\Sinfonia\Facturacion\bin\Debug\Bitacora.pdb
+C:\Users\acvca\source\repos\Sinfonia\Facturacion\bin\Debug\Bitacora.dll.config
+C:\Users\acvca\source\repos\Sinfonia\Facturacion\bin\Debug\log4net.xml
+C:\Users\acvca\source\repos\Sinfonia\Facturacion\bin\Debug\nl\PdfiumViewer.resources.dll
+C:\Users\acvca\source\repos\Sinfonia\Facturacion\obj\Debug\Facturacion.csproj.AssemblyReference.cache
+C:\Users\acvca\source\repos\Sinfonia\Facturacion\obj\Debug\Facturacion.BuscarCliente.resources
+C:\Users\acvca\source\repos\Sinfonia\Facturacion\obj\Debug\Facturacion.CartaPorte.FormDetalles.resources
+C:\Users\acvca\source\repos\Sinfonia\Facturacion\obj\Debug\Facturacion.FacturacionGlobal3.resources
+C:\Users\acvca\source\repos\Sinfonia\Facturacion\obj\Debug\Facturacion.FacturacionGlobal2.resources
+C:\Users\acvca\source\repos\Sinfonia\Facturacion\obj\Debug\Facturacion.FacturacionGlobal4.resources
+C:\Users\acvca\source\repos\Sinfonia\Facturacion\obj\Debug\Facturacion.ReporteCartaPorte.resources
+C:\Users\acvca\source\repos\Sinfonia\Facturacion\obj\Debug\Facturacion.SustituirFactura.resources
+C:\Users\acvca\source\repos\Sinfonia\Facturacion\obj\Debug\Facturacion.FacturarVenta4.resources
+C:\Users\acvca\source\repos\Sinfonia\Facturacion\obj\Debug\Facturacion.NotaGlobal.resources
+C:\Users\acvca\source\repos\Sinfonia\Facturacion\obj\Debug\Facturacion.NotaVenta.resources
+C:\Users\acvca\source\repos\Sinfonia\Facturacion\obj\Debug\Facturacion.FrmRegistrarEmisor.resources
+C:\Users\acvca\source\repos\Sinfonia\Facturacion\obj\Debug\Facturacion.ReporteFacturas.resources
+C:\Users\acvca\source\repos\Sinfonia\Facturacion\obj\Debug\Facturacion.Properties.Resources.resources
+C:\Users\acvca\source\repos\Sinfonia\Facturacion\obj\Debug\Facturacion.ReporteNotas.resources
+C:\Users\acvca\source\repos\Sinfonia\Facturacion\obj\Debug\Facturacion.WFFacturacionGlobalNueva.resources
+C:\Users\acvca\source\repos\Sinfonia\Facturacion\obj\Debug\Facturacion.csproj.GenerateResource.cache
+C:\Users\acvca\source\repos\Sinfonia\Facturacion\obj\Debug\Facturacion.csproj.CoreCompileInputs.cache
+C:\Users\acvca\source\repos\Sinfonia\Facturacion\obj\Debug\Facturac.6B4EAF40.Up2Date
+C:\Users\acvca\source\repos\Sinfonia\Facturacion\obj\Debug\Facturacion.dll
+C:\Users\acvca\source\repos\Sinfonia\Facturacion\obj\Debug\Facturacion.pdb

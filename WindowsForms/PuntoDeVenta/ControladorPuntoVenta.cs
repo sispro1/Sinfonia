@@ -33,12 +33,15 @@ namespace WindowsForms.PuntoDeVenta
             try
             {
                 WFPuntoDeVenta puntoDeVenta = new WFPuntoDeVenta(new GenerarPDF(), new DAOBitacoraImpresion(), _movimiento, new DAOVenta(), new DAORecetaVenta(), new DAOMovimientoAlmacen(), new DAOMovimientosAlmacenEncabezado(), new DAOMovimientoAlmacenDetalle(), new DAOAlmacen(), new DAOCliente(), new DAODatosFacturacion(), new DAOUnidadDeMedida(), new DAOArticulo(), new DAOArticuloPrecio(), new DAOImpuesto(), new DAOFormaDePago(), new DAOArticuloAdicionales(), new DAOPromocion(), new DAOVariableConfiguracion(), new DAOArticuloOferta(), new DAOPrecioAgrupador(), new DAOUsuario(), new DAOArticuloExistencia(), new DAOCaja(), new DAODenominacion(), new DAOMovimientoCaja(), new DAOMovimientoCajaConcepto(), new GestorFoliador(), new DAOSucursal(), new DAOArticuloProveedor(), new DAOCotizacion(), new DAOCatalogosEstaticos(), new DAOTiraBanco(), new DAOValeDevolucion(), new DAOCotizacion(), new DAOProductoRecargas(), new DAORecargasConfig(), new DAORecarga(), new DAOTransaccionBanco(), new DAOValeDevolucionTransaccion(), new DAOUsuarioSantander(), new DAODinamicas(), new DAOPremio());
-                puntoDeVenta.StartPosition  = FormStartPosition.CenterScreen;
+                puntoDeVenta.StartPosition = FormStartPosition.CenterScreen;
                 if (!puntoDeVenta.errorCargar)
                 {
                     puntoDeVenta.ShowDialog();
                 }
-                    
+                
+
+
+
             }
             catch (Exception ex)
             {

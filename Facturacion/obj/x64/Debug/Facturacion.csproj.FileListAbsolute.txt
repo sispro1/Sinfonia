@@ -121,3 +121,23 @@ C:\Source\Sinfonia 1.8.3 Modificado\Facturacion\obj\x64\Debug\Facturacion.csproj
 C:\Source\Sinfonia 1.8.3 Modificado\Facturacion\obj\x64\Debug\Facturacion.csproj.CopyComplete
 C:\Source\Sinfonia 1.8.3 Modificado\Facturacion\obj\x64\Debug\Facturacion.dll
 C:\Source\Sinfonia 1.8.3 Modificado\Facturacion\obj\x64\Debug\Facturacion.pdb
+C:\Users\acvca\source\repos\Sinfonia\Facturacion\obj\x64\Debug\Facturacion.csproj.AssemblyReference.cache
+C:\Users\acvca\source\repos\Sinfonia\Facturacion\obj\x64\Debug\Facturacion.BuscarCliente.resources
+C:\Users\acvca\source\repos\Sinfonia\Facturacion\obj\x64\Debug\Facturacion.CartaPorte.FormDetalles.resources
+C:\Users\acvca\source\repos\Sinfonia\Facturacion\obj\x64\Debug\Facturacion.FacturacionGlobal3.resources
+C:\Users\acvca\source\repos\Sinfonia\Facturacion\obj\x64\Debug\Facturacion.FacturacionGlobal2.resources
+C:\Users\acvca\source\repos\Sinfonia\Facturacion\obj\x64\Debug\Facturacion.FacturacionGlobal4.resources
+C:\Users\acvca\source\repos\Sinfonia\Facturacion\obj\x64\Debug\Facturacion.ReporteCartaPorte.resources
+C:\Users\acvca\source\repos\Sinfonia\Facturacion\obj\x64\Debug\Facturacion.SustituirFactura.resources
+C:\Users\acvca\source\repos\Sinfonia\Facturacion\obj\x64\Debug\Facturacion.FacturarVenta4.resources
+C:\Users\acvca\source\repos\Sinfonia\Facturacion\obj\x64\Debug\Facturacion.NotaGlobal.resources
+C:\Users\acvca\source\repos\Sinfonia\Facturacion\obj\x64\Debug\Facturacion.NotaVenta.resources
+C:\Users\acvca\source\repos\Sinfonia\Facturacion\obj\x64\Debug\Facturacion.FrmRegistrarEmisor.resources
+C:\Users\acvca\source\repos\Sinfonia\Facturacion\obj\x64\Debug\Facturacion.ReporteFacturas.resources
+C:\Users\acvca\source\repos\Sinfonia\Facturacion\obj\x64\Debug\Facturacion.Properties.Resources.resources
+C:\Users\acvca\source\repos\Sinfonia\Facturacion\obj\x64\Debug\Facturacion.ReporteNotas.resources
+C:\Users\acvca\source\repos\Sinfonia\Facturacion\obj\x64\Debug\Facturacion.WFFacturacionGlobalNueva.resources
+C:\Users\acvca\source\repos\Sinfonia\Facturacion\obj\x64\Debug\Facturacion.csproj.GenerateResource.cache
+C:\Users\acvca\source\repos\Sinfonia\Facturacion\obj\x64\Debug\Facturacion.csproj.CoreCompileInputs.cache
+C:\Users\acvca\source\repos\Sinfonia\Facturacion\obj\x64\Debug\Facturacion.dll
+C:\Users\acvca\source\repos\Sinfonia\Facturacion\obj\x64\Debug\Facturacion.pdb

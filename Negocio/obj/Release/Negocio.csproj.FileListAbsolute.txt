@@ -292,3 +292,21 @@ C:\Source\Sinfonia 1.9.7 Ban-Santander\Negocio\obj\Release\Negocio.csproj.CoreCo
 C:\Source\Sinfonia 1.9.7 Ban-Santander\Negocio\obj\Release\Negocio.csproj.CopyComplete
 C:\Source\Sinfonia 1.9.7 Ban-Santander\Negocio\obj\Release\Negocio.dll
 C:\Source\Sinfonia 1.9.7 Ban-Santander\Negocio\obj\Release\Negocio.pdb
+C:\Users\acvca\source\repos\Sinfonia\Negocio\bin\Release\logSinfonia.config
+C:\Users\acvca\source\repos\Sinfonia\Negocio\bin\Release\Negocio.dll
+C:\Users\acvca\source\repos\Sinfonia\Negocio\bin\Release\Negocio.pdb
+C:\Users\acvca\source\repos\Sinfonia\Negocio\bin\Release\Core.dll
+C:\Users\acvca\source\repos\Sinfonia\Negocio\bin\Release\Repositorio.dll
+C:\Users\acvca\source\repos\Sinfonia\Negocio\bin\Release\DPUruNet.dll
+C:\Users\acvca\source\repos\Sinfonia\Negocio\bin\Release\Bitacora.dll
+C:\Users\acvca\source\repos\Sinfonia\Negocio\bin\Release\log4net.dll
+C:\Users\acvca\source\repos\Sinfonia\Negocio\bin\Release\Core.pdb
+C:\Users\acvca\source\repos\Sinfonia\Negocio\bin\Release\Repositorio.pdb
+C:\Users\acvca\source\repos\Sinfonia\Negocio\bin\Release\Bitacora.pdb
+C:\Users\acvca\source\repos\Sinfonia\Negocio\bin\Release\Bitacora.dll.config
+C:\Users\acvca\source\repos\Sinfonia\Negocio\bin\Release\log4net.xml
+C:\Users\acvca\source\repos\Sinfonia\Negocio\obj\Release\Negocio.csproj.AssemblyReference.cache
+C:\Users\acvca\source\repos\Sinfonia\Negocio\obj\Release\Negocio.csproj.CoreCompileInputs.cache
+C:\Users\acvca\source\repos\Sinfonia\Negocio\obj\Release\Negocio.csproj.Up2Date
+C:\Users\acvca\source\repos\Sinfonia\Negocio\obj\Release\Negocio.dll
+C:\Users\acvca\source\repos\Sinfonia\Negocio\obj\Release\Negocio.pdb

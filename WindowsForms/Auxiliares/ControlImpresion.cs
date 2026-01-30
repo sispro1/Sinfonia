@@ -350,7 +350,7 @@ namespace WindowsForms.Auxiliares
                                 {
                                     generarFormato(nombreArchivo, esReimpresionVale);
                                     enviarImprimirDotMatrix(nombreArchivo);
-                                    File.Delete(nombreArchivo);
+                                    //File.Delete(nombreArchivo);
                                 }
                                 else
                                 {

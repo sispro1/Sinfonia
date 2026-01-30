@@ -7,3 +7,12 @@ C:\Source\Sinfonia 1.8.3 ORIGINAL\Camara\obj\x64\Debug\Camara.csproj.CoreCompile
 C:\Source\Sinfonia 1.8.3 ORIGINAL\Camara\obj\x64\Debug\Camara.csproj.CopyComplete
 C:\Source\Sinfonia 1.8.3 ORIGINAL\Camara\obj\x64\Debug\Camara.dll
 C:\Source\Sinfonia 1.8.3 ORIGINAL\Camara\obj\x64\Debug\Camara.pdb
+C:\Users\acvca\source\repos\Sinfonia\Camara\bin\x64\Debug\Camara.dll
+C:\Users\acvca\source\repos\Sinfonia\Camara\bin\x64\Debug\Camara.pdb
+C:\Users\acvca\source\repos\Sinfonia\Camara\bin\x64\Debug\AForge.Video.DirectShow.dll
+C:\Users\acvca\source\repos\Sinfonia\Camara\bin\x64\Debug\AForge.Video.dll
+C:\Users\acvca\source\repos\Sinfonia\Camara\obj\x64\Debug\Camara.csproj.AssemblyReference.cache
+C:\Users\acvca\source\repos\Sinfonia\Camara\obj\x64\Debug\Camara.csproj.CoreCompileInputs.cache
+C:\Users\acvca\source\repos\Sinfonia\Camara\obj\x64\Debug\Camara.csproj.Up2Date
+C:\Users\acvca\source\repos\Sinfonia\Camara\obj\x64\Debug\Camara.dll
+C:\Users\acvca\source\repos\Sinfonia\Camara\obj\x64\Debug\Camara.pdb

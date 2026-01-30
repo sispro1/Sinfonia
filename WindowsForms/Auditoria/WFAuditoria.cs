@@ -5,6 +5,8 @@ using FunGenerales;
 using System.Data.SqlClient;
 using System.Collections.Generic;
 using System.Linq;
+using Reportes;
+//using PV_CV.Modelos;
 
 namespace WindowsForms.Auditoria
 {
@@ -1339,25 +1341,34 @@ namespace WindowsForms.Auditoria
                           select a).Distinct().ToList();
 
             }
+            //No hay articulos con esa familia y Linea que esten activos
 
-            string LISTID = "";
+            if(idsAux.Count > 0)
 
-            foreach (int item in idsAux)
             {
-                LISTID += item + ",";
+                string LISTID = "";
+
+                foreach (int item in idsAux)
+                {
+                    LISTID += item + ",";
+                }
+
+                LISTID = LISTID.Trim(',');
+
+                //foreach (string item in querys)
+                //{
+                TB = BD.Tabla("SELECT line.clave + '   ' + line.descripcion, a.clave, a.desc_super FROM articulo a INNER JOIN linea_negocio line ON a.id_linea_negocio = line.id_linea_negocio inner join familia f on a.id_familia = f.id_familia WHERE a.activo = '1' AND a.id_articulo IN(" + LISTID + ")  ORDER BY line.clave, a.clave");
+
+                while (TB.Read()) dgvArticulos.Rows.Add(TB.GetString(0), TB.GetString(1), TB.GetString(2));
+                TB.Close();
+                lbCantidad.Text = dgvArticulos.Rows.Count.ToString();
+                Funciones.DG(dgvArticulos);
+                //}
             }
-
-            LISTID = LISTID.Trim(',');
-
-            //foreach (string item in querys)
-            //{
-            TB = BD.Tabla("SELECT line.clave + '   ' + line.descripcion, a.clave, a.desc_super FROM articulo a INNER JOIN linea_negocio line ON a.id_linea_negocio = line.id_linea_negocio inner join familia f on a.id_familia = f.id_familia WHERE a.activo = '1' AND a.id_articulo IN(" + LISTID + ")  ORDER BY line.clave, a.clave");
-
-            while (TB.Read()) dgvArticulos.Rows.Add(TB.GetString(0), TB.GetString(1), TB.GetString(2));
-            TB.Close();
-            lbCantidad.Text = dgvArticulos.Rows.Count.ToString();
-            Funciones.DG(dgvArticulos);
-            //}
+            else
+            {
+                MessageBox.Show("NO HAY ARTICULOS CON ESA LÍNEA Y FAMILIA QUE ESTEN ACTIVOS");
+            }
 
 
 

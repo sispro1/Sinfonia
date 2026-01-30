@@ -19,6 +19,7 @@ using System.Linq;
 using System.Text;
 using System.Windows.Forms;
 using WindowsForms.Auxiliares;
+using System.Data;
 using System.Data.SqlClient;
 using Newtonsoft.Json;
 using RestSharp;
@@ -642,7 +643,7 @@ namespace WindowsForms.PuntoDeVenta
 
 
                                         //}
-                                         if (formaPago.descripcion.Equals("SANTANDER"))
+                                        if (formaPago.descripcion.Equals("SANTANDER"))
                                         {
 
 
@@ -681,7 +682,7 @@ namespace WindowsForms.PuntoDeVenta
                                                     Terminal.CostoServicio,
                                                     1);
 
-
+                                                    //Sí se coloca monto que retirar.
                                                     if ((Terminal.amountCashback == "" ? 0 : Convert.ToDecimal(Terminal.amountCashback)) > 0)
                                                     {
                                                         VariablesGlobales.cobroCashback = true;
@@ -808,11 +809,11 @@ namespace WindowsForms.PuntoDeVenta
                                                 if (!mesesActivo)
                                                 {
                                                     MessageBox.Show(
-         "El monto mínimo para Meses Sin Intereses es de $3500.",
-         "Información", // Título de la ventana
-         MessageBoxButtons.OK, // Botón que se mostrará
-         MessageBoxIcon.Information // Icono del cuadro de mensaje
-     );
+                                                         "El monto mínimo para Meses Sin Intereses es de $3500.",
+                                                         "Información", // Título de la ventana
+                                                         MessageBoxButtons.OK, // Botón que se mostrará
+                                                         MessageBoxIcon.Information // Icono del cuadro de mensaje
+                                                     );
                                                 }
 
                                                 else
@@ -822,11 +823,11 @@ namespace WindowsForms.PuntoDeVenta
                                                         mesesActivo = false;
 
                                                         MessageBox.Show(
-         "No puedes Pagar a Meses Sin Intereses si compras Huevo, Cigarros, o Azucar.",
-         "Información", // Título de la ventana
-         MessageBoxButtons.OK, // Botón que se mostrará
-         MessageBoxIcon.Information // Icono del cuadro de mensaje
-     );
+                                                             "No puedes Pagar a Meses Sin Intereses si compras Huevo, Cigarros, o Azucar.",
+                                                             "Información", // Título de la ventana
+                                                             MessageBoxButtons.OK, // Botón que se mostrará
+                                                             MessageBoxIcon.Information // Icono del cuadro de mensaje
+                                                         );
                                                     }
                                                 }
 
@@ -1128,6 +1129,7 @@ namespace WindowsForms.PuntoDeVenta
                                             cobrando = false; desbloquearCamposCobro();
                                         }
                                     }
+
                                     else if (formaPago.id == 3)
                                     {
                                         //bool existeReferencia = ValidarReferencia(tbReferencia.Text, tbImporte.Text);
@@ -1310,7 +1312,51 @@ namespace WindowsForms.PuntoDeVenta
                                         }
 
                                     }
+
+                                    if (formaPago.descripcion == "MONEDERO")
+                                    {                                        
+                                        if (VariablesGlobales.idClienteCRM > 0 && activoMonedero())
+                                        {
+                                            decimal saldo = consultarSaldo(VariablesGlobales.idClienteCRM);
+                                            if (saldo > 0m)
+                                            {
+                                                //MessageBox.Show("Usted cuenta con un saldo de $"+saldo+" ¿Desea utilizarlo?");
+                                                DialogResult dRes = MessageBox.Show("Usted cuenta con un saldo de $"+saldo+" ¿Desea utilizarlo?", "Saldo", MessageBoxButtons.YesNo, MessageBoxIcon.Question);
+                                                if(dRes == DialogResult.Yes)
+                                                {
+                                                    tbImporte.Text = saldo.ToString();
+                                                    actualizarPuntos(saldo, VariablesGlobales.idClienteCRM);
+                                                }
+                                                else
+                                                {
+                                                    agregar = false;
+                                                }
+
+                                            }
+                                            else
+                                            {
+                                                MessageBox.Show("Usted no cuenta con saldo suficiente. Utilice otra forma de pago");
+                                                agregar = false;
+                                                agregoPago = false;
+                                            }
+
+                                        }
+                                        else
+                                        {
+                                            MessageBox.Show("Para utilizar los puntos debe registrarse como cliente GanaGana y tener saldo suficiente.");
+                                            agregar = false;
+                                            agregoPago = false;
+                                        }
+
+                                    }
+
+
+
+                                    
+                                    
                                 }
+
+
                             }
                             else
                             {
@@ -2489,35 +2535,40 @@ namespace WindowsForms.PuntoDeVenta
 
             await Terminal.cpIntegraEMV.dbgStartTxEMV(importe.ToString());
 
-
-            if (Terminal.cpIntegraEMV.chkPp_CdError() == "")
-            {
-                transSantander.NumTdc = Terminal.cpIntegraEMV.chkCc_Number();
-                transSantander.NomTdc = Terminal.cpIntegraEMV.chkCc_Name();
-                transSantander.Mes = Terminal.cpIntegraEMV.chkCc_ExpMonth();
-                transSantander.Anio = Terminal.cpIntegraEMV.chkCc_ExpYear();
-
-                merchant = await Terminal.cpIntegraEMV.dbgGetMerchantBanda(DatosSantander.OPERATION_TYPE);
-
-
-
-                if (merchant == "")
+            try
+            { 
+                if (Terminal.cpIntegraEMV.chkPp_CdError() == "")
                 {
-                    MessageBox.Show("No existen afiliaciones configuradas para el comercio");
-                    return;
+                    transSantander.NumTdc = Terminal.cpIntegraEMV.chkCc_Number();
+                    transSantander.NomTdc = Terminal.cpIntegraEMV.chkCc_Name();
+                    transSantander.Mes = Terminal.cpIntegraEMV.chkCc_ExpMonth();
+                    transSantander.Anio = Terminal.cpIntegraEMV.chkCc_ExpYear();
+
+                    merchant = await Terminal.cpIntegraEMV.dbgGetMerchantBanda(DatosSantander.OPERATION_TYPE);
+
+
+
+                    if (merchant == "")
+                    {
+                        MessageBox.Show("No existen afiliaciones configuradas para el comercio");
+                        return;
+                    }
+                    transSantander.merchant = merchant;
+                    transSantander.referencia = obtenerReferenciaUnico();
+                    transSantander.monto = importe;
+
+                    LecturaCorrecta(merchant);
                 }
-                transSantander.merchant = merchant;
-                transSantander.referencia = obtenerReferenciaUnico();
-                transSantander.monto = importe;
-
-                LecturaCorrecta(merchant);
+                else
+                {
+                    string a = " DescError = " + Terminal.cpIntegraEMV.chkPp_CdError() + " CodError =  " + Terminal.cpIntegraEMV.chkPp_DsError();
+                    LecturaNoCorrecta(a);
+                }
             }
-            else
+            catch(Exception ex)
             {
-                string a = " DescError = " + Terminal.cpIntegraEMV.chkPp_CdError() + " CodError =  " + Terminal.cpIntegraEMV.chkPp_DsError();
-                LecturaNoCorrecta(a);
+                MessageBox.Show("Error en la lectura de la terminal.");
             }
-
         }
 
         private void LimpiaCashback()
@@ -2531,7 +2582,6 @@ namespace WindowsForms.PuntoDeVenta
             //nombreTDC = "";
             //numeroTDC = "";
         }
-
 
         private void LecturaNoCorrecta(string a)
         {
@@ -2624,106 +2674,76 @@ namespace WindowsForms.PuntoDeVenta
                         transSantander.getRspDsOperationType = Terminal.cpIntegraEMV.getRspDsOperationType();
 
                         bool existeNAut = revisarNoAutorizacion(transSantander.NOperacion, transSantander.NAutorizacion);
-                        if (!existeNAut) { 
-                        if (Terminal.cashBackApplied)
-                        {
-                            decimal tempValue = 0;
-                            //TxtParametros.Text += "\r\nMonto Total:\t$ " + Terminal.amountTotalCashback + " " + txtCurrency.Text;
-
-
-                            decimal.TryParse(Terminal.amountTotalCashback, out tempValue);
-                            //TxtParametros.Text += "\r\nVenta:\t\t$ " + tempValue.ToString("N2") + " " + txtCurrency.Text;
-                            transSantander.MontoTotal = tempValue;
-                            tempValue = 0;
-                            decimal.TryParse(Terminal.amountCashback, out tempValue);
-                            //TxtParametros.Text += "\r\nRetiro:\t\t$ " + tempValue.ToString("N2") + " " + txtCurrency.Text;
-                            transSantander.MontoCashback = tempValue;
-
-                            tempValue = 0;
-                            decimal.TryParse(Terminal.cpIntegraEMV.dbgGetCostServiceCashBack(), out tempValue);
-                            //  TxtParametros.Text += "\r\nCosto servicio:\t$ " + tempValue.ToString("N2") + " " + txtCurrency.Text;
-                            transSantander.CostoServicio = tempValue;
-                        }
-
-
-
-                        if (Terminal.cpIntegraEMV.getRspVoucherCliente() != "")
-                        {
-                            VComercio = Terminal.cpIntegraEMV.getRspVoucherComercio();
-                            VCliente = Terminal.cpIntegraEMV.getRspVoucherCliente() + Terminal.cpIntegraEMV.getRspFeTxLeyenda(); //(Este parametro se usa solamente si se requiere factura electronica)
-                        }
-
-                        imprVoucher(); //descomentar
-                        CobroExitoso();
-
-                        //******************************************************************************************
-                        //Se solicita la Firma en Panel
-                        StringBuilder textoAgua = new StringBuilder();
-                        textoAgua.Append("Folio: " + Terminal.cpIntegraEMV.getRspOperationNumber());
-                        textoAgua.Append("\nAuth: " + Terminal.cpIntegraEMV.getRspAuth());
-                        textoAgua.Append("\nImporte: " + Terminal.cpIntegraEMV.getTx_Amount());
-                        textoAgua.Append("\nFecha: " + Terminal.cpIntegraEMV.getRspDate());
-                        textoAgua.Append("\nMerchant: " + Terminal.cpIntegraEMV.getRspDsMerchant());
-                        textoAgua.Append("\n ");
-                        textoAgua.Append("\n___________________");
-                        textoAgua.Append("\nFIRMA DIGITALIZADA:");
-
-                        bool IsChipAndPin = false;
-                        bool esQPS = false;
-                        string cadenaHexFirma = string.Empty;
-                        string strHexFirmaPanel = string.Empty;
-                        string ipFirmaPanel = Terminal.Url; ;
-
-                        if (Terminal.cpIntegraEMV.chkCc_IsPin().Equals("01"))
-                            IsChipAndPin = true;
-
-                        if (Terminal.cpIntegraEMV.getRspVoucher().Contains("@cnn Autorizado sin Firma ") && !IsChipAndPin)
-                            esQPS = true;
-
-
-                        //Se detecta el dispositivo desde donde se ejecuta PcPay
-                        if (Terminal.cpIntegraEMV.EsTouch())
-                        {
-                            //Se llama el Form para la firma
-                            Terminal.cpIntegraEMV.ObtieneFirmaPanel(textoAgua.ToString());
-
-                            //Se valida si hay error
-                            //Si no hay error, se obtiene la cadena string de la firma digital
-                            if (string.IsNullOrEmpty(Terminal.cpIntegraEMV.Error()))
+                        if (!existeNAut) 
+                        { 
+                            if (Terminal.cashBackApplied)
                             {
-                                strHexFirmaPanel = Terminal.cpIntegraEMV.TextoHEXFirmaPanel();
+                                decimal tempValue = 0;
+                                //TxtParametros.Text += "\r\nMonto Total:\t$ " + Terminal.amountTotalCashback + " " + txtCurrency.Text;
 
-                                //Se guarda la firma en base de datos
-                                numeroOperacion = Terminal.cpIntegraEMV.getRspOperationNumber();
-                                if (Terminal.cpIntegraEMV.sndGuardaFirmaPanel(strHexFirmaPanel, ipFirmaPanel, numeroOperacion, Terminal.cpIntegraEMV.chkPp_Serial()))
-                                {
-                                    //txtMail.Visible = true;
-                                    //lblMail.Visible = true;
-                                    //btnMail.Visible = true;
-                                    //this.chbMailAutomatico.Visible = false;
 
-                                }
-                                else
-                                    MessageBox.Show("No se pudo guardar la firma correctamente");
+                                decimal.TryParse(Terminal.amountTotalCashback, out tempValue);
+                                //TxtParametros.Text += "\r\nVenta:\t\t$ " + tempValue.ToString("N2") + " " + txtCurrency.Text;
+                                transSantander.MontoTotal = tempValue;
+                                tempValue = 0;
+                                decimal.TryParse(Terminal.amountCashback, out tempValue);
+                                //TxtParametros.Text += "\r\nRetiro:\t\t$ " + tempValue.ToString("N2") + " " + txtCurrency.Text;
+                                transSantander.MontoCashback = tempValue;
+
+                                tempValue = 0;
+                                decimal.TryParse(Terminal.cpIntegraEMV.dbgGetCostServiceCashBack(), out tempValue);
+                                //  TxtParametros.Text += "\r\nCosto servicio:\t$ " + tempValue.ToString("N2") + " " + txtCurrency.Text;
+                                transSantander.CostoServicio = tempValue;
                             }
-                            else
-                                MessageBox.Show("No se pudo obtener la firma desde el dispositivo" + Terminal.cpIntegraEMV.Error());
 
 
-                        }
-                        else
-                        {
-                            if (Terminal.cpIntegraEMV.getRspSoportaFirmaPanel())
+
+                            if (Terminal.cpIntegraEMV.getRspVoucherCliente() != "")
                             {
+                                VComercio = Terminal.cpIntegraEMV.getRspVoucherComercio();
+                                VCliente = Terminal.cpIntegraEMV.getRspVoucherCliente() + Terminal.cpIntegraEMV.getRspFeTxLeyenda(); //(Este parametro se usa solamente si se requiere factura electronica)
+                            }
 
-                                //se pide la firma en la PinPad
-                                strHexFirmaPanel = Terminal.cpIntegraEMV.sndObtieneFirmaPanel(false, textoAgua.ToString(), Terminal.cpIntegraEMV.getRspVoucher(),
-                                                                                             IsChipAndPin, Terminal.cpIntegraEMV.chkPp_Trademark(), 1, esQPS);
+                            imprVoucher(); //descomentar
+                            CobroExitoso();
+
+                            //******************************************************************************************
+                            //Se solicita la Firma en Panel
+                            StringBuilder textoAgua = new StringBuilder();
+                            textoAgua.Append("Folio: " + Terminal.cpIntegraEMV.getRspOperationNumber());
+                            textoAgua.Append("\nAuth: " + Terminal.cpIntegraEMV.getRspAuth());
+                            textoAgua.Append("\nImporte: " + Terminal.cpIntegraEMV.getTx_Amount());
+                            textoAgua.Append("\nFecha: " + Terminal.cpIntegraEMV.getRspDate());
+                            textoAgua.Append("\nMerchant: " + Terminal.cpIntegraEMV.getRspDsMerchant());
+                            textoAgua.Append("\n ");
+                            textoAgua.Append("\n___________________");
+                            textoAgua.Append("\nFIRMA DIGITALIZADA:");
+
+                            bool IsChipAndPin = false;
+                            bool esQPS = false;
+                            string cadenaHexFirma = string.Empty;
+                            string strHexFirmaPanel = string.Empty;
+                            string ipFirmaPanel = Terminal.Url; ;
+
+                            if (Terminal.cpIntegraEMV.chkCc_IsPin().Equals("01"))
+                                IsChipAndPin = true;
+
+                            if (Terminal.cpIntegraEMV.getRspVoucher().Contains("@cnn Autorizado sin Firma ") && !IsChipAndPin)
+                                esQPS = true;
+
+
+                            //Se detecta el dispositivo desde donde se ejecuta PcPay
+                            if (Terminal.cpIntegraEMV.EsTouch())
+                            {
+                                //Se llama el Form para la firma
+                                Terminal.cpIntegraEMV.ObtieneFirmaPanel(textoAgua.ToString());
 
                                 //Se valida si hay error
                                 //Si no hay error, se obtiene la cadena string de la firma digital
-                                if (!strHexFirmaPanel.Contains("Error"))
+                                if (string.IsNullOrEmpty(Terminal.cpIntegraEMV.Error()))
                                 {
+                                    strHexFirmaPanel = Terminal.cpIntegraEMV.TextoHEXFirmaPanel();
+
                                     //Se guarda la firma en base de datos
                                     numeroOperacion = Terminal.cpIntegraEMV.getRspOperationNumber();
                                     if (Terminal.cpIntegraEMV.sndGuardaFirmaPanel(strHexFirmaPanel, ipFirmaPanel, numeroOperacion, Terminal.cpIntegraEMV.chkPp_Serial()))
@@ -2731,7 +2751,7 @@ namespace WindowsForms.PuntoDeVenta
                                         //txtMail.Visible = true;
                                         //lblMail.Visible = true;
                                         //btnMail.Visible = true;
-                                        //chbMailAutomatico.Visible = true;
+                                        //this.chbMailAutomatico.Visible = false;
 
                                     }
                                     else
@@ -2739,22 +2759,54 @@ namespace WindowsForms.PuntoDeVenta
                                 }
                                 else
                                     MessageBox.Show("No se pudo obtener la firma desde el dispositivo" + Terminal.cpIntegraEMV.Error());
+
+
                             }
                             else
                             {
-                                // MessageBox.Show("El dispositivo NO soporta firma en panel");
+                                if (Terminal.cpIntegraEMV.getRspSoportaFirmaPanel())
+                                {
+
+                                    //se pide la firma en la PinPad
+                                    strHexFirmaPanel = Terminal.cpIntegraEMV.sndObtieneFirmaPanel(false, textoAgua.ToString(), Terminal.cpIntegraEMV.getRspVoucher(),
+                                                                                                 IsChipAndPin, Terminal.cpIntegraEMV.chkPp_Trademark(), 1, esQPS);
+
+                                    //Se valida si hay error
+                                    //Si no hay error, se obtiene la cadena string de la firma digital
+                                    if (!strHexFirmaPanel.Contains("Error"))
+                                    {
+                                        //Se guarda la firma en base de datos
+                                        numeroOperacion = Terminal.cpIntegraEMV.getRspOperationNumber();
+                                        if (Terminal.cpIntegraEMV.sndGuardaFirmaPanel(strHexFirmaPanel, ipFirmaPanel, numeroOperacion, Terminal.cpIntegraEMV.chkPp_Serial()))
+                                        {
+                                            //txtMail.Visible = true;
+                                            //lblMail.Visible = true;
+                                            //btnMail.Visible = true;
+                                            //chbMailAutomatico.Visible = true;
+
+                                        }
+                                        else
+                                            MessageBox.Show("No se pudo guardar la firma correctamente");
+                                    }
+                                    else
+                                        MessageBox.Show("No se pudo obtener la firma desde el dispositivo" + Terminal.cpIntegraEMV.Error());
+                                }
+                                else
+                                {
+                                    // MessageBox.Show("El dispositivo NO soporta firma en panel");
+                                }
+
                             }
-
                         }
-                }
-                else{
-                    string b = "se recibe un numero de autorización duplicado, revisa con contabilidad si se aplico el cobro al cliente";
-                            transSantander.response = "error";
-                    LecturaNoCorrecta(b);
-                }
+                        else
+                        {
+                            string b = "se recibe un numero de autorización duplicado, revisa con contabilidad si se aplico el cobro al cliente";
+                                    transSantander.response = "error";
+                            LecturaNoCorrecta(b);
+                        }
 
 
-                        break;
+                    break;
 
                     case "denied":
                         string a = Terminal.cpIntegraEMV.getRspDsResponse() + " NOperacion = " + Terminal.cpIntegraEMV.getRspOperationNumber() +
@@ -3326,7 +3378,7 @@ namespace WindowsForms.PuntoDeVenta
 
                 //}
 
-                    if (vPV.validarAgregarPago(((FormaDePago)cmbTipoDePago.SelectedItem).referencia) && valido)
+                if (vPV.validarAgregarPago(((FormaDePago)cmbTipoDePago.SelectedItem).referencia) && valido)
                 {
                     
                     
@@ -3335,7 +3387,13 @@ namespace WindowsForms.PuntoDeVenta
                         agregarAlGridAsync();
                     }
                 }
+                if(agregoPago)
+                {
+                    e.Handled = true;
+                    cmbTipoDePago.Focus();
+                }
             }
+
         }
 
         private bool validarValeMorralla()
@@ -3461,6 +3519,76 @@ namespace WindowsForms.PuntoDeVenta
                 }
             }
         }
+
+        public void actualizarPuntos(decimal saldo, int idcCRM)
+        {
+            saldo = 0m;
+            Ejecuta("UPDATE clientesCRM SET saldo = "+saldo+" WHERE idClienteCRM = "+idcCRM+"");
+        }
+
+        private bool activoMonedero()
+        {
+            bool res = false;
+            SqlDataReader tb = Tabla("SELECT valor FROM variable_config WHERE nombre = 'MONEDERO'");
+            if (tb.Read())
+            {
+                res = Convert.ToBoolean(tb.GetValue(0));
+            }
+            return res;
+        }
+
+        public decimal consultarSaldo(int idcCRM)
+        {
+            Conexion.SqlServer bd = new Conexion.SqlServer();
+            decimal saldo = 0m;
+            try
+            {
+                SqlDataReader tb = Tabla("SELECT saldo FROM clientesCRM WHERE idClienteCRM = " + idcCRM + "");
+                if (tb.Read())
+                {
+                    saldo = tb.GetDecimal(0);
+                }
+            }
+            catch (Exception ex)
+            {
+                saldo = -1m;
+                MessageBox.Show(ex.Message);
+            }
+            
+            return saldo;
+            
+        }
+
+        public void Ejecuta(string Consulta, Int32 TO = 0)
+        {
+            SqlConnection Conecta = new SqlConnection(Core.Auxiliares.CadenaConexionBD.obtenerCadenaConexion());
+            Conecta.Open();
+            SqlCommand Comando = new SqlCommand(Consulta, Conecta);
+            Comando.CommandTimeout = TO;
+            Comando.ExecuteNonQuery();
+            Conecta.Close();
+        }
+
+        public SqlDataReader Tabla(string Consulta, bool Leer = false, bool Suc = false, Int32 TO = 0)
+        {
+            SqlConnection Conecta = new SqlConnection(Core.Auxiliares.CadenaConexionBD.obtenerCadenaConexion());
+            Conecta.Open();
+            SqlCommand Comando = new SqlCommand(Consulta, Conecta);
+
+            Comando.CommandTimeout = TO;
+            if (Leer)
+            {
+                SqlDataReader Regis = Comando.ExecuteReader(CommandBehavior.CloseConnection);
+                Regis.Read();
+                return Regis;
+            }
+            else
+            {
+                return Comando.ExecuteReader(CommandBehavior.CloseConnection);
+            }
+        }
+
+
         public void actualizarMontos(decimal _aPagar, bool vieneDeProrrateo)
         {
             aPagar = Herramientas.formatoDecimal(_aPagar);

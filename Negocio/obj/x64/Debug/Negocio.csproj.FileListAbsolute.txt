@@ -52,3 +52,21 @@ C:\Source\Sinfonia 1.8.3 Modificado\Negocio\obj\x64\Debug\Negocio.csproj.CoreCom
 C:\Source\Sinfonia 1.8.3 Modificado\Negocio\obj\x64\Debug\Negocio.csproj.CopyComplete
 C:\Source\Sinfonia 1.8.3 Modificado\Negocio\obj\x64\Debug\Negocio.dll
 C:\Source\Sinfonia 1.8.3 Modificado\Negocio\obj\x64\Debug\Negocio.pdb
+C:\Users\acvca\source\repos\Sinfonia\Negocio\bin\x64\Debug\logSinfonia.config
+C:\Users\acvca\source\repos\Sinfonia\Negocio\bin\x64\Debug\Negocio.dll
+C:\Users\acvca\source\repos\Sinfonia\Negocio\bin\x64\Debug\Negocio.pdb
+C:\Users\acvca\source\repos\Sinfonia\Negocio\bin\x64\Debug\Core.dll
+C:\Users\acvca\source\repos\Sinfonia\Negocio\bin\x64\Debug\Repositorio.dll
+C:\Users\acvca\source\repos\Sinfonia\Negocio\bin\x64\Debug\DPUruNet.dll
+C:\Users\acvca\source\repos\Sinfonia\Negocio\bin\x64\Debug\Bitacora.dll
+C:\Users\acvca\source\repos\Sinfonia\Negocio\bin\x64\Debug\log4net.dll
+C:\Users\acvca\source\repos\Sinfonia\Negocio\bin\x64\Debug\Core.pdb
+C:\Users\acvca\source\repos\Sinfonia\Negocio\bin\x64\Debug\Repositorio.pdb
+C:\Users\acvca\source\repos\Sinfonia\Negocio\bin\x64\Debug\Bitacora.pdb
+C:\Users\acvca\source\repos\Sinfonia\Negocio\bin\x64\Debug\Bitacora.dll.config
+C:\Users\acvca\source\repos\Sinfonia\Negocio\bin\x64\Debug\log4net.xml
+C:\Users\acvca\source\repos\Sinfonia\Negocio\obj\x64\Debug\Negocio.csproj.AssemblyReference.cache
+C:\Users\acvca\source\repos\Sinfonia\Negocio\obj\x64\Debug\Negocio.csproj.CoreCompileInputs.cache
+C:\Users\acvca\source\repos\Sinfonia\Negocio\obj\x64\Debug\Negocio.csproj.Up2Date
+C:\Users\acvca\source\repos\Sinfonia\Negocio\obj\x64\Debug\Negocio.dll
+C:\Users\acvca\source\repos\Sinfonia\Negocio\obj\x64\Debug\Negocio.pdb

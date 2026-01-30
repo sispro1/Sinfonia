@@ -326,7 +326,7 @@ namespace Facturacion
                     //             "AND datos_facturacion.id_colonia = colonia.id_colonia AND rfc = '" + rfc + "'";
 
 
-                    string sql = "SELECT id_cliente,cli.nombre,razon_social,rfc,email,CONCAT(calle,' ',no_exterior,' ',no_interior,' ',col.nombre,', ',edo.nombre,', ',mun.nombre,' CP ',cp.nombre) AS 'direccion',cp.nombre 'DireccionFiscal',isnull(reg.c_RegimenFiscal,0) as 'id_Regimen_Fiscal' from cliente cli inner join  datos_facturacion df on cli.id_datos_facturacion=df.id_datos_facturacion inner join  cp on df.id_cp=cp.id_cp inner join estado edo on df.id_estado = edo.id_estado inner join municipio mun on df.id_municipio=mun.id_municipio inner join  colonia col on df.id_colonia=col.id_colonia left outer join  cat_RegimenFiscal reg on df.id_Regimen_Fiscal=reg.id_RegimenFiscal" +
+                    string sql = "SELECT id_cliente,cli.nombre,razon_social,rfc,email,CONCAT(calle,' ',no_exterior,' ',no_interior,' ',col.nombre,', ',edo.nombre,', ',mun.nombre,' CP ',cp.nombre) AS 'direccion',cp.nombre 'DireccionFiscal',isnull(reg.c_RegimenFiscal,0) as 'id_Regimen_Fiscal' from cliente cli inner join  datos_facturacion df on cli.id_datos_facturacion=df.id_datos_facturacion inner join  cp on df.id_cp=cp.id_cp inner join estado edo on df.id_estado = edo.id_estado inner join municipio mun on df.id_municipio=mun.id_municipio inner join  colonia col on df.id_colonia=col.id_colonia left outer join  cat_RegimenFiscal reg on df.id_Regimen_Fiscal=reg.id_RegimenFiscal" + 
                         " where rfc = '" + rfc + "'";
                     bd.Conectar();
 
@@ -595,8 +595,8 @@ namespace Facturacion
                                                         dr[20].ToString(),
                                                         dr[23].ToString(),
                                                         dr[24].ToString(),
-                                            dr[25].ToString(),
-                                            dr[26].ToString()
+                                                        dr[25].ToString(),
+                                                        dr[26].ToString()
                                                     );
 
                                                     ta = ta + 1;
@@ -1023,6 +1023,8 @@ namespace Facturacion
                 //Creamos un comprobante por medio de la entidad Comprobante
                 Profact.TimbraCFDI40.Comprobante Comprobante = new Profact.TimbraCFDI40.Comprobante();
 
+                
+
                 //Llenamos datos del comprobante
                 //TIPO DE COMPROBANTE 
                 //Ingreso: Factura 1, Rec honorarios 4, rec de arrendamiento 5, Rec donativos 7, Nota de cargo 3
@@ -1114,6 +1116,15 @@ namespace Facturacion
                     Comprobante.MetodoPago = "PPD";
                 }
 
+                
+                if(Sesion.usuario.idSucursal == 55)
+                {
+                    if(Comprobante.Receptor.Rfc == "BED080804B33")
+                    {
+                        Comprobante.FormaPago = "99";
+                        Comprobante.MetodoPago = "PPD";
+                    }
+                }
 
 
                 //if (comprobante.FormaPagoNom == "CONSUMO INTERNO")
@@ -1397,7 +1408,7 @@ namespace Facturacion
 
 
                    // Generamos el archivo pdf
-                        try
+                    try
                     {
                         //if (!genPDF.GenerarPDF(pdf, xml, qr, comprobante.UsoCFDINom, comprobante.FormaPagoNom, "factura", ""))
                         //{
@@ -1417,7 +1428,7 @@ namespace Facturacion
                     }
 
                  //   Guardamos los datos de facturacion
-                        if (!guardar_factura(folioFiscal, Comprobante.SubTotal, SumIVA, SumIEPS, Comprobante.Descuento, Comprobante.Total))
+                    if (!guardar_factura(folioFiscal, Comprobante.SubTotal, SumIVA, SumIEPS, Comprobante.Descuento, Comprobante.Total))
                     {
                         error = ", no se guardaron los datos de facturación";
                     }

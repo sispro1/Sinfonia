@@ -479,7 +479,8 @@ namespace WindowsForms.PuntoDeVenta
             }
             else
             {
-                MessageBox.Show("Articulos: " + res.getError()._message, "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                MessageBox.Show("ControladorImprimirVenta\nconsultaArticulosTicketCombo","Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                //MessageBox.Show("Articulos: " + res.getError()._message, "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
 
             return venta;
@@ -526,7 +527,7 @@ namespace WindowsForms.PuntoDeVenta
             control.imprimir();
         }
 
-        public static void imprimirTicketCombo(string folio, string nombreUsuario, TotalesPV totales, List<ArticuloPuntoVenta> listaVentaSuper, List<ArticuloPuntoVenta> listaVentaMayoreo, List<ArticuloPuntoVenta> listaPromociones, List<ArticuloPuntoVenta> listaComboVenta, List<ArticuloPuntoVenta> listaComboDetalles, IGeneradorFormatos generador, IBitacoraImpresionDAO iBitacora, IVariablesConfiguracion iVC, List<KeyValuePair<string, decimal>> formasPago, EsquemaModulos modulo, List<Almacen> almacens, bool concursoActivo, int totalIntentos, bool success, DateTime fechaTicket, string region, decimal totalconcurso, bool concursoNestleActivo, List<int> ltsArticulosParticipantes,List<ArticulosPromoTiempo> lstArticulosPromoTiempo, List<ArticulosPromoTiempo> lstArticulosPromoTiempoDefault,decimal ahorroGana)
+        public static void imprimirTicketCombo(string folio, string nombreUsuario, TotalesPV totales, List<ArticuloPuntoVenta> listaVentaSuper, List<ArticuloPuntoVenta> listaVentaMayoreo, List<ArticuloPuntoVenta> listaPromociones, List<ArticuloPuntoVenta> listaComboVenta, List<ArticuloPuntoVenta> listaComboDetalles, IGeneradorFormatos generador, IBitacoraImpresionDAO iBitacora, IVariablesConfiguracion iVC, List<KeyValuePair<string, decimal>> formasPago, EsquemaModulos modulo, List<Almacen> almacens, bool concursoActivo, int totalIntentos, bool success, DateTime fechaTicket, string region, decimal totalconcurso, bool concursoNestleActivo, List<int> ltsArticulosParticipantes,List<ArticulosPromoTiempo> lstArticulosPromoTiempo, List<ArticulosPromoTiempo> lstArticulosPromoTiempoDefault,decimal ahorroGana,decimal monedero)
         {
             FormatoVenta venta = new FormatoVenta();
             venta.sucursal = Sesion.usuario.sucursal;
@@ -571,6 +572,8 @@ namespace WindowsForms.PuntoDeVenta
             venta.articulos = totales.totalCantidadArticulos;
             venta.total = totales.totalIU;
             venta.totalConcurso = totalconcurso;
+
+            venta.monedero = monedero;
             ControlImpresion control = new ControlImpresion(EsquemaImpresion.ventaTicket, venta, generador, iBitacora, modulo);
             control.imprimir();
         }

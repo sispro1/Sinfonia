@@ -7,14 +7,14 @@
     <framework targetVersion="4.8" profile="Full" supportedRuntime="4.0.30319" />
   </compatibleFrameworks>
   <dependency>
-    <dependentAssembly dependencyType="install" codebase="WindowsForms.exe.manifest" size="54081">
+    <dependentAssembly dependencyType="install" codebase="WindowsForms.exe.manifest" size="54090">
       <assemblyIdentity name="WindowsForms.exe" version="1.0.0.1" publicKeyToken="0000000000000000" language="neutral" processorArchitecture="x86" type="win32" />
       <hash>
         <dsig:Transforms>
           <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
         </dsig:Transforms>
         <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-        <dsig:DigestValue>5zqEV/Lk/Btey/vsitPfkMcOkUjF9rsGVij1hA/N96M=</dsig:DigestValue>
+        <dsig:DigestValue>a45x6LNcTVuwsW3ZrVZr2u+hImG0P0w/I9eKEdeL2oo=</dsig:DigestValue>
       </hash>
     </dependentAssembly>
   </dependency>

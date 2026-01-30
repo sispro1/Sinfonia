@@ -71,3 +71,13 @@ C:\Sinfonia 1.9.7 Ban-Santander\DB\obj\Debug\DB.csproj.CoreCompileInputs.cache
 C:\Sinfonia 1.9.7 Ban-Santander\DB\obj\Debug\DB.csproj.Up2Date
 C:\Sinfonia 1.9.7 Ban-Santander\DB\obj\Debug\DB.exe
 C:\Sinfonia 1.9.7 Ban-Santander\DB\obj\Debug\DB.pdb
+C:\Users\acvca\source\repos\Sinfonia\DB\bin\Debug\DB.exe.config
+C:\Users\acvca\source\repos\Sinfonia\DB\bin\Debug\DB.exe
+C:\Users\acvca\source\repos\Sinfonia\DB\bin\Debug\DB.pdb
+C:\Users\acvca\source\repos\Sinfonia\DB\bin\Debug\dbup-core.dll
+C:\Users\acvca\source\repos\Sinfonia\DB\bin\Debug\dbup-sqlserver.dll
+C:\Users\acvca\source\repos\Sinfonia\DB\obj\Debug\DB.csproj.AssemblyReference.cache
+C:\Users\acvca\source\repos\Sinfonia\DB\obj\Debug\DB.csproj.CoreCompileInputs.cache
+C:\Users\acvca\source\repos\Sinfonia\DB\obj\Debug\DB.csproj.Up2Date
+C:\Users\acvca\source\repos\Sinfonia\DB\obj\Debug\DB.exe
+C:\Users\acvca\source\repos\Sinfonia\DB\obj\Debug\DB.pdb

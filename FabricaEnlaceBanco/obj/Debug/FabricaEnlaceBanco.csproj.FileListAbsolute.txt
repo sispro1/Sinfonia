@@ -439,3 +439,49 @@ C:\Source\Sinfonia\FabricaEnlaceBanco\obj\Debug\FabricaEnlaceBanco.csproj.CoreCo
 C:\Source\Sinfonia\FabricaEnlaceBanco\obj\Debug\FabricaE.5EEBEDE2.Up2Date
 C:\Source\Sinfonia\FabricaEnlaceBanco\obj\Debug\FabricaEnlaceBanco.dll
 C:\Source\Sinfonia\FabricaEnlaceBanco\obj\Debug\FabricaEnlaceBanco.pdb
+C:\Juan Carlos\Sinfonia\FabricaEnlaceBanco\bin\Debug\logSinfonia.config
+C:\Juan Carlos\Sinfonia\FabricaEnlaceBanco\bin\Debug\FabricaEnlaceBanco.dll.config
+C:\Juan Carlos\Sinfonia\FabricaEnlaceBanco\bin\Debug\FabricaEnlaceBanco.dll
+C:\Juan Carlos\Sinfonia\FabricaEnlaceBanco\bin\Debug\FabricaEnlaceBanco.pdb
+C:\Juan Carlos\Sinfonia\FabricaEnlaceBanco\bin\Debug\Core.dll
+C:\Juan Carlos\Sinfonia\FabricaEnlaceBanco\bin\Debug\cpIntegracionEMV.dll
+C:\Juan Carlos\Sinfonia\FabricaEnlaceBanco\bin\Debug\EglobalBBVA.dll
+C:\Juan Carlos\Sinfonia\FabricaEnlaceBanco\bin\Debug\Repositorio.dll
+C:\Juan Carlos\Sinfonia\FabricaEnlaceBanco\bin\Debug\DPUruNet.dll
+C:\Juan Carlos\Sinfonia\FabricaEnlaceBanco\bin\Debug\Bitacora.dll
+C:\Juan Carlos\Sinfonia\FabricaEnlaceBanco\bin\Debug\log4net.dll
+C:\Juan Carlos\Sinfonia\FabricaEnlaceBanco\bin\Debug\Core.pdb
+C:\Juan Carlos\Sinfonia\FabricaEnlaceBanco\bin\Debug\Repositorio.pdb
+C:\Juan Carlos\Sinfonia\FabricaEnlaceBanco\bin\Debug\Bitacora.pdb
+C:\Juan Carlos\Sinfonia\FabricaEnlaceBanco\bin\Debug\Bitacora.dll.config
+C:\Juan Carlos\Sinfonia\FabricaEnlaceBanco\bin\Debug\log4net.xml
+C:\Juan Carlos\Sinfonia\FabricaEnlaceBanco\obj\Debug\FabricaEnlaceBanco.csproj.AssemblyReference.cache
+C:\Juan Carlos\Sinfonia\FabricaEnlaceBanco\obj\Debug\FabricaEnlaceBanco.Properties.Resources.resources
+C:\Juan Carlos\Sinfonia\FabricaEnlaceBanco\obj\Debug\FabricaEnlaceBanco.csproj.GenerateResource.cache
+C:\Juan Carlos\Sinfonia\FabricaEnlaceBanco\obj\Debug\FabricaEnlaceBanco.csproj.CoreCompileInputs.cache
+C:\Juan Carlos\Sinfonia\FabricaEnlaceBanco\obj\Debug\FabricaE.5EEBEDE2.Up2Date
+C:\Juan Carlos\Sinfonia\FabricaEnlaceBanco\obj\Debug\FabricaEnlaceBanco.dll
+C:\Juan Carlos\Sinfonia\FabricaEnlaceBanco\obj\Debug\FabricaEnlaceBanco.pdb
+C:\Users\acvca\source\repos\Sinfonia\FabricaEnlaceBanco\bin\Debug\logSinfonia.config
+C:\Users\acvca\source\repos\Sinfonia\FabricaEnlaceBanco\bin\Debug\FabricaEnlaceBanco.dll.config
+C:\Users\acvca\source\repos\Sinfonia\FabricaEnlaceBanco\bin\Debug\FabricaEnlaceBanco.dll
+C:\Users\acvca\source\repos\Sinfonia\FabricaEnlaceBanco\bin\Debug\FabricaEnlaceBanco.pdb
+C:\Users\acvca\source\repos\Sinfonia\FabricaEnlaceBanco\bin\Debug\Core.dll
+C:\Users\acvca\source\repos\Sinfonia\FabricaEnlaceBanco\bin\Debug\cpIntegracionEMV.dll
+C:\Users\acvca\source\repos\Sinfonia\FabricaEnlaceBanco\bin\Debug\EglobalBBVA.dll
+C:\Users\acvca\source\repos\Sinfonia\FabricaEnlaceBanco\bin\Debug\Repositorio.dll
+C:\Users\acvca\source\repos\Sinfonia\FabricaEnlaceBanco\bin\Debug\DPUruNet.dll
+C:\Users\acvca\source\repos\Sinfonia\FabricaEnlaceBanco\bin\Debug\Bitacora.dll
+C:\Users\acvca\source\repos\Sinfonia\FabricaEnlaceBanco\bin\Debug\log4net.dll
+C:\Users\acvca\source\repos\Sinfonia\FabricaEnlaceBanco\bin\Debug\Core.pdb
+C:\Users\acvca\source\repos\Sinfonia\FabricaEnlaceBanco\bin\Debug\Repositorio.pdb
+C:\Users\acvca\source\repos\Sinfonia\FabricaEnlaceBanco\bin\Debug\Bitacora.pdb
+C:\Users\acvca\source\repos\Sinfonia\FabricaEnlaceBanco\bin\Debug\Bitacora.dll.config
+C:\Users\acvca\source\repos\Sinfonia\FabricaEnlaceBanco\bin\Debug\log4net.xml
+C:\Users\acvca\source\repos\Sinfonia\FabricaEnlaceBanco\obj\Debug\FabricaEnlaceBanco.csproj.AssemblyReference.cache
+C:\Users\acvca\source\repos\Sinfonia\FabricaEnlaceBanco\obj\Debug\FabricaEnlaceBanco.Properties.Resources.resources
+C:\Users\acvca\source\repos\Sinfonia\FabricaEnlaceBanco\obj\Debug\FabricaEnlaceBanco.csproj.GenerateResource.cache
+C:\Users\acvca\source\repos\Sinfonia\FabricaEnlaceBanco\obj\Debug\FabricaEnlaceBanco.csproj.CoreCompileInputs.cache
+C:\Users\acvca\source\repos\Sinfonia\FabricaEnlaceBanco\obj\Debug\FabricaE.5EEBEDE2.Up2Date
+C:\Users\acvca\source\repos\Sinfonia\FabricaEnlaceBanco\obj\Debug\FabricaEnlaceBanco.dll
+C:\Users\acvca\source\repos\Sinfonia\FabricaEnlaceBanco\obj\Debug\FabricaEnlaceBanco.pdb

@@ -109,9 +109,9 @@ namespace WindowsForms.PuntoDeVenta
             this.label12 = new System.Windows.Forms.Label();
             this.pictureBox2 = new System.Windows.Forms.PictureBox();
             this.pictureBox1 = new System.Windows.Forms.PictureBox();
-            this.pbGaleriaPromocion = new System.Windows.Forms.PictureBox();
             this.label1 = new System.Windows.Forms.Label();
             this.lblOportunidades = new System.Windows.Forms.Label();
+            this.pbGaleriaPromocion = new System.Windows.Forms.PictureBox();
             this.timer1 = new System.Windows.Forms.Timer(this.components);
             this.gpPago.SuspendLayout();
             this.tableLayoutPanel1.SuspendLayout();
@@ -143,10 +143,9 @@ namespace WindowsForms.PuntoDeVenta
             // 
             this.cmbAlmacen.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.cmbAlmacen.FormattingEnabled = true;
-            this.cmbAlmacen.Location = new System.Drawing.Point(811, 54);
-            this.cmbAlmacen.Margin = new System.Windows.Forms.Padding(4);
+            this.cmbAlmacen.Location = new System.Drawing.Point(609, 43);
             this.cmbAlmacen.Name = "cmbAlmacen";
-            this.cmbAlmacen.Size = new System.Drawing.Size(215, 33);
+            this.cmbAlmacen.Size = new System.Drawing.Size(162, 28);
             this.cmbAlmacen.TabIndex = 6;
             // 
             // btnGuardar
@@ -159,10 +158,10 @@ namespace WindowsForms.PuntoDeVenta
             this.btnGuardar.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(128)))), ((int)(((byte)(0)))));
             this.btnGuardar.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnGuardar.ForeColor = System.Drawing.SystemColors.HighlightText;
-            this.btnGuardar.Location = new System.Drawing.Point(3, 902);
-            this.btnGuardar.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.btnGuardar.Location = new System.Drawing.Point(2, 733);
+            this.btnGuardar.Margin = new System.Windows.Forms.Padding(2);
             this.btnGuardar.Name = "btnGuardar";
-            this.btnGuardar.Size = new System.Drawing.Size(725, 94);
+            this.btnGuardar.Size = new System.Drawing.Size(544, 76);
             this.btnGuardar.TabIndex = 41;
             this.btnGuardar.Text = "GUARDAR COTIZACIÓN";
             this.btnGuardar.UseVisualStyleBackColor = false;
@@ -178,11 +177,10 @@ namespace WindowsForms.PuntoDeVenta
             this.gpPago.Controls.Add(this.tableLayoutPanel1);
             this.gpPago.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.gpPago.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(128)))), ((int)(((byte)(0)))));
-            this.gpPago.Location = new System.Drawing.Point(26, 859);
-            this.gpPago.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.gpPago.Location = new System.Drawing.Point(18, 699);
+            this.gpPago.Margin = new System.Windows.Forms.Padding(2);
             this.gpPago.Name = "gpPago";
-            this.gpPago.Padding = new System.Windows.Forms.Padding(4);
-            this.gpPago.Size = new System.Drawing.Size(778, 3);
+            this.gpPago.Size = new System.Drawing.Size(586, 1);
             this.gpPago.TabIndex = 38;
             this.gpPago.TabStop = false;
             this.gpPago.Text = "Pago";
@@ -204,8 +202,7 @@ namespace WindowsForms.PuntoDeVenta
             this.tableLayoutPanel1.Controls.Add(this.label23, 1, 2);
             this.tableLayoutPanel1.Controls.Add(this.lblAPagar, 2, 1);
             this.tableLayoutPanel1.Controls.Add(this.lblPorPagarTexto, 1, 3);
-            this.tableLayoutPanel1.Location = new System.Drawing.Point(8, 22);
-            this.tableLayoutPanel1.Margin = new System.Windows.Forms.Padding(4);
+            this.tableLayoutPanel1.Location = new System.Drawing.Point(6, 18);
             this.tableLayoutPanel1.Name = "tableLayoutPanel1";
             this.tableLayoutPanel1.RowCount = 5;
             this.tableLayoutPanel1.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 11F));
@@ -213,7 +210,7 @@ namespace WindowsForms.PuntoDeVenta
             this.tableLayoutPanel1.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 28F));
             this.tableLayoutPanel1.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 24F));
             this.tableLayoutPanel1.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 12F));
-            this.tableLayoutPanel1.Size = new System.Drawing.Size(741, 7);
+            this.tableLayoutPanel1.Size = new System.Drawing.Size(558, 6);
             this.tableLayoutPanel1.TabIndex = 70;
             // 
             // lblPorPagarMonto
@@ -223,9 +220,10 @@ namespace WindowsForms.PuntoDeVenta
             | System.Windows.Forms.AnchorStyles.Right)));
             this.lblPorPagarMonto.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblPorPagarMonto.ForeColor = System.Drawing.SystemColors.HotTrack;
-            this.lblPorPagarMonto.Location = new System.Drawing.Point(373, 2);
+            this.lblPorPagarMonto.Location = new System.Drawing.Point(280, 2);
+            this.lblPorPagarMonto.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.lblPorPagarMonto.Name = "lblPorPagarMonto";
-            this.lblPorPagarMonto.Size = new System.Drawing.Size(309, 1);
+            this.lblPorPagarMonto.Size = new System.Drawing.Size(233, 1);
             this.lblPorPagarMonto.TabIndex = 7;
             this.lblPorPagarMonto.Text = "00";
             // 
@@ -236,9 +234,10 @@ namespace WindowsForms.PuntoDeVenta
             | System.Windows.Forms.AnchorStyles.Right)));
             this.label22.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label22.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(128)))), ((int)(((byte)(0)))));
-            this.label22.Location = new System.Drawing.Point(31, 0);
+            this.label22.Location = new System.Drawing.Point(23, 0);
+            this.label22.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.label22.Name = "label22";
-            this.label22.Size = new System.Drawing.Size(336, 1);
+            this.label22.Size = new System.Drawing.Size(253, 1);
             this.label22.TabIndex = 0;
             this.label22.Text = "A PAGAR";
             // 
@@ -249,9 +248,10 @@ namespace WindowsForms.PuntoDeVenta
             | System.Windows.Forms.AnchorStyles.Right)));
             this.lblPagado.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblPagado.ForeColor = System.Drawing.SystemColors.HotTrack;
-            this.lblPagado.Location = new System.Drawing.Point(373, 1);
+            this.lblPagado.Location = new System.Drawing.Point(280, 1);
+            this.lblPagado.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.lblPagado.Name = "lblPagado";
-            this.lblPagado.Size = new System.Drawing.Size(309, 1);
+            this.lblPagado.Size = new System.Drawing.Size(233, 1);
             this.lblPagado.TabIndex = 6;
             this.lblPagado.Text = "00";
             // 
@@ -262,9 +262,10 @@ namespace WindowsForms.PuntoDeVenta
             | System.Windows.Forms.AnchorStyles.Right)));
             this.label23.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label23.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(128)))), ((int)(((byte)(0)))));
-            this.label23.Location = new System.Drawing.Point(31, 1);
+            this.label23.Location = new System.Drawing.Point(23, 1);
+            this.label23.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.label23.Name = "label23";
-            this.label23.Size = new System.Drawing.Size(336, 1);
+            this.label23.Size = new System.Drawing.Size(253, 1);
             this.label23.TabIndex = 2;
             this.label23.Text = "PAGADO";
             // 
@@ -275,9 +276,10 @@ namespace WindowsForms.PuntoDeVenta
             | System.Windows.Forms.AnchorStyles.Right)));
             this.lblAPagar.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblAPagar.ForeColor = System.Drawing.SystemColors.HotTrack;
-            this.lblAPagar.Location = new System.Drawing.Point(373, 0);
+            this.lblAPagar.Location = new System.Drawing.Point(280, 0);
+            this.lblAPagar.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.lblAPagar.Name = "lblAPagar";
-            this.lblAPagar.Size = new System.Drawing.Size(309, 1);
+            this.lblAPagar.Size = new System.Drawing.Size(233, 1);
             this.lblAPagar.TabIndex = 5;
             this.lblAPagar.Text = "00";
             // 
@@ -288,9 +290,10 @@ namespace WindowsForms.PuntoDeVenta
             | System.Windows.Forms.AnchorStyles.Right)));
             this.lblPorPagarTexto.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblPorPagarTexto.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(128)))), ((int)(((byte)(0)))));
-            this.lblPorPagarTexto.Location = new System.Drawing.Point(31, 2);
+            this.lblPorPagarTexto.Location = new System.Drawing.Point(23, 2);
+            this.lblPorPagarTexto.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.lblPorPagarTexto.Name = "lblPorPagarTexto";
-            this.lblPorPagarTexto.Size = new System.Drawing.Size(336, 1);
+            this.lblPorPagarTexto.Size = new System.Drawing.Size(253, 1);
             this.lblPorPagarTexto.TabIndex = 4;
             this.lblPorPagarTexto.Text = "POR PAGAR";
             // 
@@ -303,11 +306,10 @@ namespace WindowsForms.PuntoDeVenta
             this.gpFormaPago.Controls.Add(this.tableLayoutPanel6);
             this.gpFormaPago.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.gpFormaPago.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(128)))), ((int)(((byte)(0)))));
-            this.gpFormaPago.Location = new System.Drawing.Point(810, 859);
-            this.gpFormaPago.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.gpFormaPago.Location = new System.Drawing.Point(608, 699);
+            this.gpFormaPago.Margin = new System.Windows.Forms.Padding(2);
             this.gpFormaPago.Name = "gpFormaPago";
-            this.gpFormaPago.Padding = new System.Windows.Forms.Padding(4);
-            this.gpFormaPago.Size = new System.Drawing.Size(790, 3);
+            this.gpFormaPago.Size = new System.Drawing.Size(592, 1);
             this.gpFormaPago.TabIndex = 36;
             this.gpFormaPago.TabStop = false;
             this.gpFormaPago.Text = "Forma de Pago";
@@ -331,8 +333,7 @@ namespace WindowsForms.PuntoDeVenta
             this.tableLayoutPanel6.Controls.Add(this.label20, 3, 0);
             this.tableLayoutPanel6.Controls.Add(this.tbImporte, 3, 1);
             this.tableLayoutPanel6.Controls.Add(this.lblReferencia, 1, 2);
-            this.tableLayoutPanel6.Location = new System.Drawing.Point(8, 23);
-            this.tableLayoutPanel6.Margin = new System.Windows.Forms.Padding(4);
+            this.tableLayoutPanel6.Location = new System.Drawing.Point(6, 19);
             this.tableLayoutPanel6.Name = "tableLayoutPanel6";
             this.tableLayoutPanel6.RowCount = 6;
             this.tableLayoutPanel6.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 8.288169F));
@@ -341,7 +342,7 @@ namespace WindowsForms.PuntoDeVenta
             this.tableLayoutPanel6.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 13.8756F));
             this.tableLayoutPanel6.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 52.15311F));
             this.tableLayoutPanel6.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 3.827751F));
-            this.tableLayoutPanel6.Size = new System.Drawing.Size(762, 121);
+            this.tableLayoutPanel6.Size = new System.Drawing.Size(574, 98);
             this.tableLayoutPanel6.TabIndex = 69;
             // 
             // DGVFormaDePago
@@ -365,13 +366,13 @@ namespace WindowsForms.PuntoDeVenta
             this.DGVFormaDePago.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             this.tableLayoutPanel6.SetColumnSpan(this.DGVFormaDePago, 3);
             this.DGVFormaDePago.EnableHeadersVisualStyles = false;
-            this.DGVFormaDePago.Location = new System.Drawing.Point(19, 53);
-            this.DGVFormaDePago.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.DGVFormaDePago.Location = new System.Drawing.Point(14, 43);
+            this.DGVFormaDePago.Margin = new System.Windows.Forms.Padding(2);
             this.DGVFormaDePago.Name = "DGVFormaDePago";
             this.DGVFormaDePago.ReadOnly = true;
             this.DGVFormaDePago.RowHeadersWidth = 51;
             this.DGVFormaDePago.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
-            this.DGVFormaDePago.Size = new System.Drawing.Size(738, 59);
+            this.DGVFormaDePago.Size = new System.Drawing.Size(556, 47);
             this.DGVFormaDePago.TabIndex = 8;
             // 
             // label19
@@ -381,9 +382,10 @@ namespace WindowsForms.PuntoDeVenta
             | System.Windows.Forms.AnchorStyles.Right)));
             this.label19.AutoSize = true;
             this.label19.ForeColor = System.Drawing.SystemColors.HotTrack;
-            this.label19.Location = new System.Drawing.Point(19, 0);
+            this.label19.Location = new System.Drawing.Point(14, 0);
+            this.label19.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.label19.Name = "label19";
-            this.label19.Size = new System.Drawing.Size(407, 10);
+            this.label19.Size = new System.Drawing.Size(307, 8);
             this.label19.TabIndex = 0;
             this.label19.Text = "Tipo de pago";
             // 
@@ -393,11 +395,11 @@ namespace WindowsForms.PuntoDeVenta
             | System.Windows.Forms.AnchorStyles.Left) 
             | System.Windows.Forms.AnchorStyles.Right)));
             this.tableLayoutPanel6.SetColumnSpan(this.tbReferencia, 3);
-            this.tbReferencia.Location = new System.Drawing.Point(19, 37);
-            this.tbReferencia.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.tbReferencia.Location = new System.Drawing.Point(14, 30);
+            this.tbReferencia.Margin = new System.Windows.Forms.Padding(2);
             this.tbReferencia.MaxLength = 13;
             this.tbReferencia.Name = "tbReferencia";
-            this.tbReferencia.Size = new System.Drawing.Size(738, 30);
+            this.tbReferencia.Size = new System.Drawing.Size(556, 26);
             this.tbReferencia.TabIndex = 5;
             // 
             // cmbTipoDePago
@@ -408,10 +410,10 @@ namespace WindowsForms.PuntoDeVenta
             this.cmbTipoDePago.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
             this.cmbTipoDePago.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F);
             this.cmbTipoDePago.FormattingEnabled = true;
-            this.cmbTipoDePago.Location = new System.Drawing.Point(19, 12);
-            this.cmbTipoDePago.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.cmbTipoDePago.Location = new System.Drawing.Point(14, 10);
+            this.cmbTipoDePago.Margin = new System.Windows.Forms.Padding(2);
             this.cmbTipoDePago.Name = "cmbTipoDePago";
-            this.cmbTipoDePago.Size = new System.Drawing.Size(407, 26);
+            this.cmbTipoDePago.Size = new System.Drawing.Size(307, 23);
             this.cmbTipoDePago.TabIndex = 1;
             // 
             // label20
@@ -421,9 +423,10 @@ namespace WindowsForms.PuntoDeVenta
             | System.Windows.Forms.AnchorStyles.Right)));
             this.label20.AutoSize = true;
             this.label20.ForeColor = System.Drawing.SystemColors.HotTrack;
-            this.label20.Location = new System.Drawing.Point(473, 0);
+            this.label20.Location = new System.Drawing.Point(356, 0);
+            this.label20.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.label20.Name = "label20";
-            this.label20.Size = new System.Drawing.Size(284, 10);
+            this.label20.Size = new System.Drawing.Size(214, 8);
             this.label20.TabIndex = 2;
             this.label20.Text = "Importe";
             // 
@@ -432,10 +435,10 @@ namespace WindowsForms.PuntoDeVenta
             this.tbImporte.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
             | System.Windows.Forms.AnchorStyles.Left) 
             | System.Windows.Forms.AnchorStyles.Right)));
-            this.tbImporte.Location = new System.Drawing.Point(473, 12);
-            this.tbImporte.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.tbImporte.Location = new System.Drawing.Point(356, 10);
+            this.tbImporte.Margin = new System.Windows.Forms.Padding(2);
             this.tbImporte.Name = "tbImporte";
-            this.tbImporte.Size = new System.Drawing.Size(284, 30);
+            this.tbImporte.Size = new System.Drawing.Size(214, 26);
             this.tbImporte.TabIndex = 3;
             // 
             // lblReferencia
@@ -445,9 +448,10 @@ namespace WindowsForms.PuntoDeVenta
             | System.Windows.Forms.AnchorStyles.Right)));
             this.lblReferencia.AutoSize = true;
             this.lblReferencia.ForeColor = System.Drawing.SystemColors.HotTrack;
-            this.lblReferencia.Location = new System.Drawing.Point(19, 27);
+            this.lblReferencia.Location = new System.Drawing.Point(14, 22);
+            this.lblReferencia.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.lblReferencia.Name = "lblReferencia";
-            this.lblReferencia.Size = new System.Drawing.Size(407, 8);
+            this.lblReferencia.Size = new System.Drawing.Size(307, 6);
             this.lblReferencia.TabIndex = 4;
             this.lblReferencia.Text = "Referencia";
             // 
@@ -460,12 +464,11 @@ namespace WindowsForms.PuntoDeVenta
             this.gpPrecioSugerido.Controls.Add(this.tableLayoutPanel4);
             this.gpPrecioSugerido.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.gpPrecioSugerido.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(128)))), ((int)(((byte)(0)))));
-            this.gpPrecioSugerido.Location = new System.Drawing.Point(1289, 737);
-            this.gpPrecioSugerido.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.gpPrecioSugerido.Location = new System.Drawing.Point(967, 600);
+            this.gpPrecioSugerido.Margin = new System.Windows.Forms.Padding(2);
             this.gpPrecioSugerido.Name = "gpPrecioSugerido";
-            this.gpPrecioSugerido.Padding = new System.Windows.Forms.Padding(4);
             this.tableLayoutPanel7.SetRowSpan(this.gpPrecioSugerido, 2);
-            this.gpPrecioSugerido.Size = new System.Drawing.Size(527, 118);
+            this.gpPrecioSugerido.Size = new System.Drawing.Size(395, 95);
             this.gpPrecioSugerido.TabIndex = 34;
             this.gpPrecioSugerido.TabStop = false;
             this.gpPrecioSugerido.Text = "Precio Sugerido";
@@ -488,15 +491,14 @@ namespace WindowsForms.PuntoDeVenta
             this.tableLayoutPanel4.Controls.Add(this.label17, 4, 1);
             this.tableLayoutPanel4.Controls.Add(this.label15, 1, 1);
             this.tableLayoutPanel4.Controls.Add(this.lbPrecioVenta, 1, 2);
-            this.tableLayoutPanel4.Location = new System.Drawing.Point(12, 23);
-            this.tableLayoutPanel4.Margin = new System.Windows.Forms.Padding(4);
+            this.tableLayoutPanel4.Location = new System.Drawing.Point(9, 19);
             this.tableLayoutPanel4.Name = "tableLayoutPanel4";
             this.tableLayoutPanel4.RowCount = 4;
             this.tableLayoutPanel4.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 13.11475F));
             this.tableLayoutPanel4.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 86.88525F));
-            this.tableLayoutPanel4.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 41F));
-            this.tableLayoutPanel4.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 7F));
-            this.tableLayoutPanel4.Size = new System.Drawing.Size(489, 87);
+            this.tableLayoutPanel4.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 33F));
+            this.tableLayoutPanel4.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 6F));
+            this.tableLayoutPanel4.Size = new System.Drawing.Size(367, 70);
             this.tableLayoutPanel4.TabIndex = 29;
             // 
             // lbPrecioSugerido
@@ -505,10 +507,9 @@ namespace WindowsForms.PuntoDeVenta
             this.lbPrecioSugerido.Dock = System.Windows.Forms.DockStyle.Fill;
             this.lbPrecioSugerido.Font = new System.Drawing.Font("Microsoft Sans Serif", 28F);
             this.lbPrecioSugerido.ForeColor = System.Drawing.SystemColors.HotTrack;
-            this.lbPrecioSugerido.Location = new System.Drawing.Point(258, 38);
-            this.lbPrecioSugerido.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.lbPrecioSugerido.Location = new System.Drawing.Point(193, 30);
             this.lbPrecioSugerido.Name = "lbPrecioSugerido";
-            this.lbPrecioSugerido.Size = new System.Drawing.Size(219, 41);
+            this.lbPrecioSugerido.Size = new System.Drawing.Size(164, 33);
             this.lbPrecioSugerido.TabIndex = 3;
             this.lbPrecioSugerido.Text = "--";
             this.lbPrecioSugerido.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
@@ -519,9 +520,10 @@ namespace WindowsForms.PuntoDeVenta
             this.label17.Dock = System.Windows.Forms.DockStyle.Fill;
             this.label17.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label17.ForeColor = System.Drawing.SystemColors.GrayText;
-            this.label17.Location = new System.Drawing.Point(257, 5);
+            this.label17.Location = new System.Drawing.Point(192, 4);
+            this.label17.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.label17.Name = "label17";
-            this.label17.Size = new System.Drawing.Size(221, 33);
+            this.label17.Size = new System.Drawing.Size(166, 26);
             this.label17.TabIndex = 2;
             this.label17.Text = "Precio Sugerido";
             this.label17.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
@@ -532,9 +534,10 @@ namespace WindowsForms.PuntoDeVenta
             this.label15.Dock = System.Windows.Forms.DockStyle.Fill;
             this.label15.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label15.ForeColor = System.Drawing.SystemColors.GrayText;
-            this.label15.Location = new System.Drawing.Point(8, 5);
+            this.label15.Location = new System.Drawing.Point(6, 4);
+            this.label15.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.label15.Name = "label15";
-            this.label15.Size = new System.Drawing.Size(233, 33);
+            this.label15.Size = new System.Drawing.Size(175, 26);
             this.label15.TabIndex = 0;
             this.label15.Text = "Precio Venta";
             this.label15.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
@@ -545,9 +548,10 @@ namespace WindowsForms.PuntoDeVenta
             this.lbPrecioVenta.Dock = System.Windows.Forms.DockStyle.Fill;
             this.lbPrecioVenta.Font = new System.Drawing.Font("Microsoft Sans Serif", 28F);
             this.lbPrecioVenta.ForeColor = System.Drawing.SystemColors.HotTrack;
-            this.lbPrecioVenta.Location = new System.Drawing.Point(8, 38);
+            this.lbPrecioVenta.Location = new System.Drawing.Point(6, 30);
+            this.lbPrecioVenta.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.lbPrecioVenta.Name = "lbPrecioVenta";
-            this.lbPrecioVenta.Size = new System.Drawing.Size(233, 41);
+            this.lbPrecioVenta.Size = new System.Drawing.Size(175, 33);
             this.lbPrecioVenta.TabIndex = 1;
             this.lbPrecioVenta.Text = "--";
             this.lbPrecioVenta.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
@@ -561,12 +565,10 @@ namespace WindowsForms.PuntoDeVenta
             this.gpNombreProducto.Controls.Add(this.tableLayoutPanel3);
             this.gpNombreProducto.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.gpNombreProducto.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(128)))), ((int)(((byte)(0)))));
-            this.gpNombreProducto.Location = new System.Drawing.Point(1290, 456);
-            this.gpNombreProducto.Margin = new System.Windows.Forms.Padding(4);
+            this.gpNombreProducto.Location = new System.Drawing.Point(968, 371);
             this.gpNombreProducto.Name = "gpNombreProducto";
-            this.gpNombreProducto.Padding = new System.Windows.Forms.Padding(4);
             this.tableLayoutPanel7.SetRowSpan(this.gpNombreProducto, 4);
-            this.gpNombreProducto.Size = new System.Drawing.Size(525, 275);
+            this.gpNombreProducto.Size = new System.Drawing.Size(393, 224);
             this.gpNombreProducto.TabIndex = 31;
             this.gpNombreProducto.TabStop = false;
             this.gpNombreProducto.Text = "Nombre del Producto";
@@ -584,15 +586,14 @@ namespace WindowsForms.PuntoDeVenta
             this.tableLayoutPanel3.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 2.099738F));
             this.tableLayoutPanel3.Controls.Add(this.DGVNombreDeProducto, 1, 0);
             this.tableLayoutPanel3.Controls.Add(this.lbRelacion, 1, 2);
-            this.tableLayoutPanel3.Location = new System.Drawing.Point(8, 31);
-            this.tableLayoutPanel3.Margin = new System.Windows.Forms.Padding(4);
+            this.tableLayoutPanel3.Location = new System.Drawing.Point(6, 25);
             this.tableLayoutPanel3.Name = "tableLayoutPanel3";
             this.tableLayoutPanel3.RowCount = 3;
             this.tableLayoutPanel3.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 50F));
             this.tableLayoutPanel3.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 50F));
-            this.tableLayoutPanel3.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 39F));
-            this.tableLayoutPanel3.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 20F));
-            this.tableLayoutPanel3.Size = new System.Drawing.Size(509, 241);
+            this.tableLayoutPanel3.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 32F));
+            this.tableLayoutPanel3.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 16F));
+            this.tableLayoutPanel3.Size = new System.Drawing.Size(381, 197);
             this.tableLayoutPanel3.TabIndex = 70;
             // 
             // DGVNombreDeProducto
@@ -617,13 +618,13 @@ namespace WindowsForms.PuntoDeVenta
             this.tableLayoutPanel3.SetColumnSpan(this.DGVNombreDeProducto, 2);
             this.DGVNombreDeProducto.Enabled = false;
             this.DGVNombreDeProducto.EnableHeadersVisualStyles = false;
-            this.DGVNombreDeProducto.Location = new System.Drawing.Point(14, 4);
-            this.DGVNombreDeProducto.Margin = new System.Windows.Forms.Padding(4);
+            this.DGVNombreDeProducto.Location = new System.Drawing.Point(10, 3);
             this.DGVNombreDeProducto.Name = "DGVNombreDeProducto";
             this.DGVNombreDeProducto.RowHeadersWidth = 51;
             this.tableLayoutPanel3.SetRowSpan(this.DGVNombreDeProducto, 2);
-            this.DGVNombreDeProducto.Size = new System.Drawing.Size(479, 194);
+            this.DGVNombreDeProducto.Size = new System.Drawing.Size(359, 158);
             this.DGVNombreDeProducto.TabIndex = 0;
+            this.DGVNombreDeProducto.TabStop = false;
             // 
             // lbRelacion
             // 
@@ -634,9 +635,10 @@ namespace WindowsForms.PuntoDeVenta
             this.tableLayoutPanel3.SetColumnSpan(this.lbRelacion, 2);
             this.lbRelacion.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lbRelacion.ForeColor = System.Drawing.SystemColors.HotTrack;
-            this.lbRelacion.Location = new System.Drawing.Point(13, 202);
+            this.lbRelacion.Location = new System.Drawing.Point(9, 164);
+            this.lbRelacion.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.lbRelacion.Name = "lbRelacion";
-            this.lbRelacion.Size = new System.Drawing.Size(481, 39);
+            this.lbRelacion.Size = new System.Drawing.Size(361, 33);
             this.lbRelacion.TabIndex = 1;
             this.lbRelacion.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
             // 
@@ -649,12 +651,11 @@ namespace WindowsForms.PuntoDeVenta
             this.groupBox2.Controls.Add(this.tableLayoutPanel5);
             this.groupBox2.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.groupBox2.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(128)))), ((int)(((byte)(0)))));
-            this.groupBox2.Location = new System.Drawing.Point(26, 737);
-            this.groupBox2.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.groupBox2.Location = new System.Drawing.Point(18, 600);
+            this.groupBox2.Margin = new System.Windows.Forms.Padding(2);
             this.groupBox2.Name = "groupBox2";
-            this.groupBox2.Padding = new System.Windows.Forms.Padding(4);
             this.tableLayoutPanel7.SetRowSpan(this.groupBox2, 2);
-            this.groupBox2.Size = new System.Drawing.Size(1252, 118);
+            this.groupBox2.Size = new System.Drawing.Size(941, 95);
             this.groupBox2.TabIndex = 30;
             this.groupBox2.TabStop = false;
             // 
@@ -675,14 +676,13 @@ namespace WindowsForms.PuntoDeVenta
             this.tableLayoutPanel5.Controls.Add(this.lblTotalArticulos, 2, 1);
             this.tableLayoutPanel5.Controls.Add(this.lblTotales1, 1, 1);
             this.tableLayoutPanel5.Font = new System.Drawing.Font("Microsoft Sans Serif", 36F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.tableLayoutPanel5.Location = new System.Drawing.Point(8, 23);
-            this.tableLayoutPanel5.Margin = new System.Windows.Forms.Padding(4);
+            this.tableLayoutPanel5.Location = new System.Drawing.Point(6, 19);
             this.tableLayoutPanel5.Name = "tableLayoutPanel5";
             this.tableLayoutPanel5.RowCount = 3;
             this.tableLayoutPanel5.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 21.73913F));
             this.tableLayoutPanel5.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 69.56522F));
             this.tableLayoutPanel5.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 8.695652F));
-            this.tableLayoutPanel5.Size = new System.Drawing.Size(1233, 87);
+            this.tableLayoutPanel5.Size = new System.Drawing.Size(927, 70);
             this.tableLayoutPanel5.TabIndex = 48;
             // 
             // lblTotal
@@ -692,9 +692,10 @@ namespace WindowsForms.PuntoDeVenta
             | System.Windows.Forms.AnchorStyles.Right)));
             this.lblTotal.Font = new System.Drawing.Font("Microsoft Sans Serif", 36F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblTotal.ForeColor = System.Drawing.SystemColors.HotTrack;
-            this.lblTotal.Location = new System.Drawing.Point(1236, 18);
+            this.lblTotal.Location = new System.Drawing.Point(929, 15);
+            this.lblTotal.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.lblTotal.Name = "lblTotal";
-            this.lblTotal.Size = new System.Drawing.Size(1, 60);
+            this.lblTotal.Size = new System.Drawing.Size(1, 48);
             this.lblTotal.TabIndex = 11;
             this.lblTotal.Text = "00.00";
             // 
@@ -706,9 +707,10 @@ namespace WindowsForms.PuntoDeVenta
             this.lblTotales2.AutoEllipsis = true;
             this.lblTotales2.Font = new System.Drawing.Font("Microsoft Sans Serif", 36F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblTotales2.ForeColor = System.Drawing.SystemColors.HotTrack;
-            this.lblTotales2.Location = new System.Drawing.Point(1236, 18);
+            this.lblTotales2.Location = new System.Drawing.Point(929, 15);
+            this.lblTotales2.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.lblTotales2.Name = "lblTotales2";
-            this.lblTotales2.Size = new System.Drawing.Size(1, 60);
+            this.lblTotales2.Size = new System.Drawing.Size(1, 48);
             this.lblTotales2.TabIndex = 9;
             this.lblTotales2.Text = "Total: ";
             this.lblTotales2.TextAlign = System.Drawing.ContentAlignment.TopRight;
@@ -720,9 +722,10 @@ namespace WindowsForms.PuntoDeVenta
             | System.Windows.Forms.AnchorStyles.Right)));
             this.lblTotalArticulos.Font = new System.Drawing.Font("Microsoft Sans Serif", 36F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblTotalArticulos.ForeColor = System.Drawing.SystemColors.GrayText;
-            this.lblTotalArticulos.Location = new System.Drawing.Point(1236, 18);
+            this.lblTotalArticulos.Location = new System.Drawing.Point(929, 15);
+            this.lblTotalArticulos.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.lblTotalArticulos.Name = "lblTotalArticulos";
-            this.lblTotalArticulos.Size = new System.Drawing.Size(1, 60);
+            this.lblTotalArticulos.Size = new System.Drawing.Size(1, 48);
             this.lblTotalArticulos.TabIndex = 10;
             this.lblTotalArticulos.Text = "00";
             // 
@@ -731,9 +734,10 @@ namespace WindowsForms.PuntoDeVenta
             this.lblTotales1.AutoEllipsis = true;
             this.lblTotales1.Font = new System.Drawing.Font("Microsoft Sans Serif", 36F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblTotales1.ForeColor = System.Drawing.SystemColors.HotTrack;
-            this.lblTotales1.Location = new System.Drawing.Point(3, 18);
+            this.lblTotales1.Location = new System.Drawing.Point(2, 15);
+            this.lblTotales1.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.lblTotales1.Name = "lblTotales1";
-            this.lblTotales1.Size = new System.Drawing.Size(1226, 59);
+            this.lblTotales1.Size = new System.Drawing.Size(920, 48);
             this.lblTotales1.TabIndex = 0;
             this.lblTotales1.Text = "Artículos: 00        Total: 00.00";
             this.lblTotales1.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
@@ -746,11 +750,10 @@ namespace WindowsForms.PuntoDeVenta
             this.tbRFCCliente.CharacterCasing = System.Windows.Forms.CharacterCasing.Upper;
             this.tableLayoutPanel7.SetColumnSpan(this.tbRFCCliente, 2);
             this.tbRFCCliente.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.tbRFCCliente.Location = new System.Drawing.Point(27, 54);
-            this.tbRFCCliente.Margin = new System.Windows.Forms.Padding(4);
+            this.tbRFCCliente.Location = new System.Drawing.Point(19, 43);
             this.tbRFCCliente.MaxLength = 13;
             this.tbRFCCliente.Name = "tbRFCCliente";
-            this.tbRFCCliente.Size = new System.Drawing.Size(248, 30);
+            this.tbRFCCliente.Size = new System.Drawing.Size(187, 26);
             this.tbRFCCliente.TabIndex = 4;
             // 
             // lbRFC
@@ -758,10 +761,9 @@ namespace WindowsForms.PuntoDeVenta
             this.lbRFC.AutoSize = true;
             this.lbRFC.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lbRFC.ForeColor = System.Drawing.SystemColors.HotTrack;
-            this.lbRFC.Location = new System.Drawing.Point(27, 22);
-            this.lbRFC.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.lbRFC.Location = new System.Drawing.Point(19, 18);
             this.lbRFC.Name = "lbRFC";
-            this.lbRFC.Size = new System.Drawing.Size(118, 25);
+            this.lbRFC.Size = new System.Drawing.Size(95, 20);
             this.lbRFC.TabIndex = 27;
             this.lbRFC.Text = "RFC Cliente";
             // 
@@ -770,10 +772,9 @@ namespace WindowsForms.PuntoDeVenta
             this.label2.AutoSize = true;
             this.label2.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label2.ForeColor = System.Drawing.SystemColors.HotTrack;
-            this.label2.Location = new System.Drawing.Point(328, 22);
-            this.label2.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label2.Location = new System.Drawing.Point(246, 18);
             this.label2.Name = "label2";
-            this.label2.Size = new System.Drawing.Size(193, 25);
+            this.label2.Size = new System.Drawing.Size(156, 20);
             this.label2.TabIndex = 32;
             this.label2.Text = "Razón Social Cliente";
             // 
@@ -785,10 +786,9 @@ namespace WindowsForms.PuntoDeVenta
             this.tbRZCliente.CharacterCasing = System.Windows.Forms.CharacterCasing.Upper;
             this.tableLayoutPanel7.SetColumnSpan(this.tbRZCliente, 2);
             this.tbRZCliente.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.tbRZCliente.Location = new System.Drawing.Point(328, 54);
-            this.tbRZCliente.Margin = new System.Windows.Forms.Padding(4);
+            this.tbRZCliente.Location = new System.Drawing.Point(246, 43);
             this.tbRZCliente.Name = "tbRZCliente";
-            this.tbRZCliente.Size = new System.Drawing.Size(429, 30);
+            this.tbRZCliente.Size = new System.Drawing.Size(322, 26);
             this.tbRZCliente.TabIndex = 5;
             // 
             // label3
@@ -796,10 +796,9 @@ namespace WindowsForms.PuntoDeVenta
             this.label3.AutoSize = true;
             this.label3.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label3.ForeColor = System.Drawing.SystemColors.HotTrack;
-            this.label3.Location = new System.Drawing.Point(811, 22);
-            this.label3.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label3.Location = new System.Drawing.Point(609, 18);
             this.label3.Name = "label3";
-            this.label3.Size = new System.Drawing.Size(89, 25);
+            this.label3.Size = new System.Drawing.Size(71, 20);
             this.label3.TabIndex = 35;
             this.label3.Text = "Almacen";
             // 
@@ -808,10 +807,9 @@ namespace WindowsForms.PuntoDeVenta
             this.label4.AutoSize = true;
             this.label4.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label4.ForeColor = System.Drawing.SystemColors.HotTrack;
-            this.label4.Location = new System.Drawing.Point(1087, 22);
-            this.label4.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label4.Location = new System.Drawing.Point(816, 18);
             this.label4.Name = "label4";
-            this.label4.Size = new System.Drawing.Size(98, 25);
+            this.label4.Size = new System.Drawing.Size(79, 20);
             this.label4.TabIndex = 40;
             this.label4.Text = "Vendedor";
             // 
@@ -824,10 +822,9 @@ namespace WindowsForms.PuntoDeVenta
             // 
             this.label25.AutoSize = true;
             this.label25.ForeColor = System.Drawing.SystemColors.HotTrack;
-            this.label25.Location = new System.Drawing.Point(143, 769);
-            this.label25.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label25.Location = new System.Drawing.Point(107, 625);
             this.label25.Name = "label25";
-            this.label25.Size = new System.Drawing.Size(0, 16);
+            this.label25.Size = new System.Drawing.Size(0, 13);
             this.label25.TabIndex = 39;
             // 
             // labelAtajos
@@ -839,9 +836,10 @@ namespace WindowsForms.PuntoDeVenta
             this.tableLayoutPanel7.SetColumnSpan(this.labelAtajos, 18);
             this.labelAtajos.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F);
             this.labelAtajos.ForeColor = System.Drawing.SystemColors.HotTrack;
-            this.labelAtajos.Location = new System.Drawing.Point(3, 864);
+            this.labelAtajos.Location = new System.Drawing.Point(2, 702);
+            this.labelAtajos.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.labelAtajos.Name = "labelAtajos";
-            this.labelAtajos.Size = new System.Drawing.Size(1813, 36);
+            this.labelAtajos.Size = new System.Drawing.Size(1360, 29);
             this.labelAtajos.TabIndex = 46;
             this.labelAtajos.Text = resources.GetString("labelAtajos.Text");
             this.labelAtajos.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
@@ -858,12 +856,10 @@ namespace WindowsForms.PuntoDeVenta
             this.gpVenta.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.gpVenta.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.gpVenta.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(128)))), ((int)(((byte)(0)))));
-            this.gpVenta.Location = new System.Drawing.Point(27, 94);
-            this.gpVenta.Margin = new System.Windows.Forms.Padding(4);
+            this.gpVenta.Location = new System.Drawing.Point(19, 76);
             this.gpVenta.Name = "gpVenta";
-            this.gpVenta.Padding = new System.Windows.Forms.Padding(4);
             this.tableLayoutPanel7.SetRowSpan(this.gpVenta, 10);
-            this.gpVenta.Size = new System.Drawing.Size(1250, 637);
+            this.gpVenta.Size = new System.Drawing.Size(939, 519);
             this.gpVenta.TabIndex = 1;
             this.gpVenta.TabStop = false;
             // 
@@ -895,8 +891,7 @@ namespace WindowsForms.PuntoDeVenta
             this.tableLayoutPanel2.Controls.Add(this.label6, 4, 0);
             this.tableLayoutPanel2.Controls.Add(this.label7, 7, 0);
             this.tableLayoutPanel2.Controls.Add(this.tbNombreArticulo, 4, 1);
-            this.tableLayoutPanel2.Location = new System.Drawing.Point(12, 23);
-            this.tableLayoutPanel2.Margin = new System.Windows.Forms.Padding(4);
+            this.tableLayoutPanel2.Location = new System.Drawing.Point(9, 19);
             this.tableLayoutPanel2.Name = "tableLayoutPanel2";
             this.tableLayoutPanel2.RowCount = 5;
             this.tableLayoutPanel2.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 5.611372F));
@@ -904,16 +899,15 @@ namespace WindowsForms.PuntoDeVenta
             this.tableLayoutPanel2.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 2.665091F));
             this.tableLayoutPanel2.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 83.50617F));
             this.tableLayoutPanel2.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 1.776727F));
-            this.tableLayoutPanel2.Size = new System.Drawing.Size(1236, 605);
+            this.tableLayoutPanel2.Size = new System.Drawing.Size(927, 493);
             this.tableLayoutPanel2.TabIndex = 70;
             // 
             // pictureBox5
             // 
             this.pictureBox5.Image = global::WindowsForms.Properties.Resources.iconoCR;
-            this.pictureBox5.Location = new System.Drawing.Point(244, 4);
-            this.pictureBox5.Margin = new System.Windows.Forms.Padding(4);
+            this.pictureBox5.Location = new System.Drawing.Point(183, 3);
             this.pictureBox5.Name = "pictureBox5";
-            this.pictureBox5.Size = new System.Drawing.Size(20, 18);
+            this.pictureBox5.Size = new System.Drawing.Size(15, 15);
             this.pictureBox5.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
             this.pictureBox5.TabIndex = 71;
             this.pictureBox5.TabStop = false;
@@ -952,23 +946,22 @@ namespace WindowsForms.PuntoDeVenta
             dataGridViewCellStyle6.WrapMode = System.Windows.Forms.DataGridViewTriState.False;
             this.DGVVenta.DefaultCellStyle = dataGridViewCellStyle6;
             this.DGVVenta.EnableHeadersVisualStyles = false;
-            this.DGVVenta.Location = new System.Drawing.Point(13, 89);
-            this.DGVVenta.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.DGVVenta.Location = new System.Drawing.Point(10, 73);
+            this.DGVVenta.Margin = new System.Windows.Forms.Padding(2);
             this.DGVVenta.Name = "DGVVenta";
             this.DGVVenta.ReadOnly = true;
             this.DGVVenta.RowHeadersWidth = 51;
             this.DGVVenta.RowTemplate.Height = 26;
             this.DGVVenta.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
-            this.DGVVenta.Size = new System.Drawing.Size(1204, 501);
+            this.DGVVenta.Size = new System.Drawing.Size(904, 407);
             this.DGVVenta.TabIndex = 18;
             // 
             // pictureBox3
             // 
             this.pictureBox3.Image = global::WindowsForms.Properties.Resources.iconoCR;
-            this.pictureBox3.Location = new System.Drawing.Point(911, 4);
-            this.pictureBox3.Margin = new System.Windows.Forms.Padding(4);
+            this.pictureBox3.Location = new System.Drawing.Point(684, 3);
             this.pictureBox3.Name = "pictureBox3";
-            this.pictureBox3.Size = new System.Drawing.Size(20, 18);
+            this.pictureBox3.Size = new System.Drawing.Size(15, 15);
             this.pictureBox3.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
             this.pictureBox3.TabIndex = 27;
             this.pictureBox3.TabStop = false;
@@ -980,10 +973,10 @@ namespace WindowsForms.PuntoDeVenta
             | System.Windows.Forms.AnchorStyles.Right)));
             this.cmbUnidad.Enabled = false;
             this.cmbUnidad.FormattingEnabled = true;
-            this.cmbUnidad.Location = new System.Drawing.Point(1078, 35);
-            this.cmbUnidad.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.cmbUnidad.Location = new System.Drawing.Point(809, 29);
+            this.cmbUnidad.Margin = new System.Windows.Forms.Padding(2);
             this.cmbUnidad.Name = "cmbUnidad";
-            this.cmbUnidad.Size = new System.Drawing.Size(139, 33);
+            this.cmbUnidad.Size = new System.Drawing.Size(105, 28);
             this.cmbUnidad.TabIndex = 15;
             // 
             // label5
@@ -992,10 +985,9 @@ namespace WindowsForms.PuntoDeVenta
             this.label5.Dock = System.Windows.Forms.DockStyle.Left;
             this.label5.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label5.ForeColor = System.Drawing.SystemColors.HotTrack;
-            this.label5.Location = new System.Drawing.Point(14, 0);
-            this.label5.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label5.Location = new System.Drawing.Point(11, 0);
             this.label5.Name = "label5";
-            this.label5.Size = new System.Drawing.Size(145, 33);
+            this.label5.Size = new System.Drawing.Size(116, 27);
             this.label5.TabIndex = 8;
             this.label5.Text = "Código Artículo";
             this.label5.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
@@ -1006,10 +998,9 @@ namespace WindowsForms.PuntoDeVenta
             this.label8.Dock = System.Windows.Forms.DockStyle.Left;
             this.label8.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label8.ForeColor = System.Drawing.SystemColors.HotTrack;
-            this.label8.Location = new System.Drawing.Point(1079, 0);
-            this.label8.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label8.Location = new System.Drawing.Point(810, 0);
             this.label8.Name = "label8";
-            this.label8.Size = new System.Drawing.Size(74, 33);
+            this.label8.Size = new System.Drawing.Size(60, 27);
             this.label8.TabIndex = 14;
             this.label8.Text = "Unidad";
             this.label8.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
@@ -1021,10 +1012,10 @@ namespace WindowsForms.PuntoDeVenta
             | System.Windows.Forms.AnchorStyles.Right)));
             this.tbCodigoArticulo.CharacterCasing = System.Windows.Forms.CharacterCasing.Upper;
             this.tableLayoutPanel2.SetColumnSpan(this.tbCodigoArticulo, 2);
-            this.tbCodigoArticulo.Location = new System.Drawing.Point(13, 35);
-            this.tbCodigoArticulo.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.tbCodigoArticulo.Location = new System.Drawing.Point(10, 29);
+            this.tbCodigoArticulo.Margin = new System.Windows.Forms.Padding(2);
             this.tbCodigoArticulo.Name = "tbCodigoArticulo";
-            this.tbCodigoArticulo.Size = new System.Drawing.Size(254, 30);
+            this.tbCodigoArticulo.Size = new System.Drawing.Size(191, 26);
             this.tbCodigoArticulo.TabIndex = 2;
             // 
             // tbCant
@@ -1033,10 +1024,10 @@ namespace WindowsForms.PuntoDeVenta
             | System.Windows.Forms.AnchorStyles.Left) 
             | System.Windows.Forms.AnchorStyles.Right)));
             this.tbCant.CharacterCasing = System.Windows.Forms.CharacterCasing.Upper;
-            this.tbCant.Location = new System.Drawing.Point(968, 35);
-            this.tbCant.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.tbCant.Location = new System.Drawing.Point(727, 29);
+            this.tbCant.Margin = new System.Windows.Forms.Padding(2);
             this.tbCant.Name = "tbCant";
-            this.tbCant.Size = new System.Drawing.Size(92, 30);
+            this.tbCant.Size = new System.Drawing.Size(69, 26);
             this.tbCant.TabIndex = 3;
             // 
             // label6
@@ -1045,10 +1036,9 @@ namespace WindowsForms.PuntoDeVenta
             this.label6.Dock = System.Windows.Forms.DockStyle.Left;
             this.label6.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label6.ForeColor = System.Drawing.SystemColors.HotTrack;
-            this.label6.Location = new System.Drawing.Point(299, 0);
-            this.label6.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label6.Location = new System.Drawing.Point(225, 0);
             this.label6.Name = "label6";
-            this.label6.Size = new System.Drawing.Size(151, 33);
+            this.label6.Size = new System.Drawing.Size(122, 27);
             this.label6.TabIndex = 10;
             this.label6.Text = "Nombre Artículo";
             this.label6.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
@@ -1059,10 +1049,9 @@ namespace WindowsForms.PuntoDeVenta
             this.label7.Dock = System.Windows.Forms.DockStyle.Left;
             this.label7.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label7.ForeColor = System.Drawing.SystemColors.HotTrack;
-            this.label7.Location = new System.Drawing.Point(969, 0);
-            this.label7.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label7.Location = new System.Drawing.Point(728, 0);
             this.label7.Name = "label7";
-            this.label7.Size = new System.Drawing.Size(54, 33);
+            this.label7.Size = new System.Drawing.Size(43, 27);
             this.label7.TabIndex = 12;
             this.label7.Text = "Cant";
             this.label7.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
@@ -1075,20 +1064,19 @@ namespace WindowsForms.PuntoDeVenta
             this.tbNombreArticulo.CharacterCasing = System.Windows.Forms.CharacterCasing.Upper;
             this.tableLayoutPanel2.SetColumnSpan(this.tbNombreArticulo, 2);
             this.tbNombreArticulo.Enabled = false;
-            this.tbNombreArticulo.Location = new System.Drawing.Point(298, 35);
-            this.tbNombreArticulo.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.tbNombreArticulo.Location = new System.Drawing.Point(224, 29);
+            this.tbNombreArticulo.Margin = new System.Windows.Forms.Padding(2);
             this.tbNombreArticulo.Name = "tbNombreArticulo";
-            this.tbNombreArticulo.Size = new System.Drawing.Size(639, 30);
+            this.tbNombreArticulo.Size = new System.Drawing.Size(480, 26);
             this.tbNombreArticulo.TabIndex = 11;
             // 
             // cmbVendedor
             // 
             this.cmbVendedor.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.cmbVendedor.FormattingEnabled = true;
-            this.cmbVendedor.Location = new System.Drawing.Point(1087, 54);
-            this.cmbVendedor.Margin = new System.Windows.Forms.Padding(4);
+            this.cmbVendedor.Location = new System.Drawing.Point(816, 43);
             this.cmbVendedor.Name = "cmbVendedor";
-            this.cmbVendedor.Size = new System.Drawing.Size(172, 33);
+            this.cmbVendedor.Size = new System.Drawing.Size(130, 28);
             this.cmbVendedor.TabIndex = 7;
             this.cmbVendedor.LostFocus += new System.EventHandler(this.cmbVendedor_lostFocus);
             // 
@@ -1135,13 +1123,12 @@ namespace WindowsForms.PuntoDeVenta
             this.tableLayoutPanel7.Controls.Add(this.btnGuardar, 17, 17);
             this.tableLayoutPanel7.Controls.Add(this.gpNombreProducto, 12, 10);
             this.tableLayoutPanel7.Controls.Add(this.labelAtajos, 0, 17);
-            this.tableLayoutPanel7.Controls.Add(this.pbGaleriaPromocion, 12, 6);
             this.tableLayoutPanel7.Controls.Add(this.label1, 12, 1);
             this.tableLayoutPanel7.Controls.Add(this.gpFormaPago, 8, 16);
             this.tableLayoutPanel7.Controls.Add(this.lblOportunidades, 12, 4);
+            this.tableLayoutPanel7.Controls.Add(this.pbGaleriaPromocion, 12, 6);
             this.tableLayoutPanel7.ForeColor = System.Drawing.Color.Gray;
             this.tableLayoutPanel7.Location = new System.Drawing.Point(1, 2);
-            this.tableLayoutPanel7.Margin = new System.Windows.Forms.Padding(4);
             this.tableLayoutPanel7.Name = "tableLayoutPanel7";
             this.tableLayoutPanel7.RowCount = 19;
             this.tableLayoutPanel7.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 1.280203F));
@@ -1163,13 +1150,13 @@ namespace WindowsForms.PuntoDeVenta
             this.tableLayoutPanel7.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 0.7259528F));
             this.tableLayoutPanel7.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 3.629764F));
             this.tableLayoutPanel7.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 8.892922F));
-            this.tableLayoutPanel7.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 25F));
-            this.tableLayoutPanel7.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 25F));
-            this.tableLayoutPanel7.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 25F));
-            this.tableLayoutPanel7.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 25F));
-            this.tableLayoutPanel7.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 25F));
-            this.tableLayoutPanel7.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 25F));
-            this.tableLayoutPanel7.Size = new System.Drawing.Size(1829, 998);
+            this.tableLayoutPanel7.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 20F));
+            this.tableLayoutPanel7.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 20F));
+            this.tableLayoutPanel7.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 20F));
+            this.tableLayoutPanel7.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 20F));
+            this.tableLayoutPanel7.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 20F));
+            this.tableLayoutPanel7.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 20F));
+            this.tableLayoutPanel7.Size = new System.Drawing.Size(1372, 811);
             this.tableLayoutPanel7.TabIndex = 51;
             // 
             // groupBox1
@@ -1182,11 +1169,10 @@ namespace WindowsForms.PuntoDeVenta
             this.groupBox1.Controls.Add(this.comboBox1);
             this.groupBox1.Controls.Add(this.label12);
             this.groupBox1.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(128)))), ((int)(((byte)(0)))));
-            this.groupBox1.Location = new System.Drawing.Point(734, 902);
-            this.groupBox1.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.groupBox1.Location = new System.Drawing.Point(550, 733);
+            this.groupBox1.Margin = new System.Windows.Forms.Padding(2);
             this.groupBox1.Name = "groupBox1";
-            this.groupBox1.Padding = new System.Windows.Forms.Padding(4);
-            this.groupBox1.Size = new System.Drawing.Size(4, 54);
+            this.groupBox1.Size = new System.Drawing.Size(3, 44);
             this.groupBox1.TabIndex = 64;
             this.groupBox1.TabStop = false;
             this.groupBox1.Text = "Forma de Pago";
@@ -1218,8 +1204,8 @@ namespace WindowsForms.PuntoDeVenta
             this.dataGridView1.DefaultCellStyle = dataGridViewCellStyle2;
             this.dataGridView1.Enabled = false;
             this.dataGridView1.EnableHeadersVisualStyles = false;
-            this.dataGridView1.Location = new System.Drawing.Point(13, 111);
-            this.dataGridView1.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.dataGridView1.Location = new System.Drawing.Point(10, 90);
+            this.dataGridView1.Margin = new System.Windows.Forms.Padding(2);
             this.dataGridView1.Name = "dataGridView1";
             dataGridViewCellStyle3.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
             dataGridViewCellStyle3.BackColor = System.Drawing.SystemColors.Control;
@@ -1230,44 +1216,40 @@ namespace WindowsForms.PuntoDeVenta
             dataGridViewCellStyle3.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
             this.dataGridView1.RowHeadersDefaultCellStyle = dataGridViewCellStyle3;
             this.dataGridView1.RowHeadersWidth = 51;
-            this.dataGridView1.Size = new System.Drawing.Size(377, 114);
+            this.dataGridView1.Size = new System.Drawing.Size(283, 93);
             this.dataGridView1.TabIndex = 8;
             // 
             // textBox1
             // 
-            this.textBox1.Location = new System.Drawing.Point(17, 97);
-            this.textBox1.Margin = new System.Windows.Forms.Padding(4);
+            this.textBox1.Location = new System.Drawing.Point(13, 79);
             this.textBox1.Name = "textBox1";
-            this.textBox1.Size = new System.Drawing.Size(501, 22);
+            this.textBox1.Size = new System.Drawing.Size(377, 20);
             this.textBox1.TabIndex = 5;
             // 
             // labelRef
             // 
             this.labelRef.AutoSize = true;
             this.labelRef.ForeColor = System.Drawing.SystemColors.HotTrack;
-            this.labelRef.Location = new System.Drawing.Point(13, 76);
-            this.labelRef.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.labelRef.Location = new System.Drawing.Point(10, 62);
             this.labelRef.Name = "labelRef";
-            this.labelRef.Size = new System.Drawing.Size(73, 16);
+            this.labelRef.Size = new System.Drawing.Size(59, 13);
             this.labelRef.TabIndex = 4;
             this.labelRef.Text = "Referencia";
             // 
             // textBox2
             // 
-            this.textBox2.Location = new System.Drawing.Point(341, 47);
-            this.textBox2.Margin = new System.Windows.Forms.Padding(4);
+            this.textBox2.Location = new System.Drawing.Point(256, 38);
             this.textBox2.Name = "textBox2";
-            this.textBox2.Size = new System.Drawing.Size(177, 22);
+            this.textBox2.Size = new System.Drawing.Size(134, 20);
             this.textBox2.TabIndex = 3;
             // 
             // label11
             // 
             this.label11.AutoSize = true;
             this.label11.ForeColor = System.Drawing.SystemColors.HotTrack;
-            this.label11.Location = new System.Drawing.Point(337, 25);
-            this.label11.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label11.Location = new System.Drawing.Point(253, 20);
             this.label11.Name = "label11";
-            this.label11.Size = new System.Drawing.Size(52, 16);
+            this.label11.Size = new System.Drawing.Size(42, 13);
             this.label11.TabIndex = 2;
             this.label11.Text = "Importe";
             // 
@@ -1275,58 +1257,38 @@ namespace WindowsForms.PuntoDeVenta
             // 
             this.comboBox1.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
             this.comboBox1.FormattingEnabled = true;
-            this.comboBox1.Location = new System.Drawing.Point(17, 47);
-            this.comboBox1.Margin = new System.Windows.Forms.Padding(4);
+            this.comboBox1.Location = new System.Drawing.Point(13, 38);
             this.comboBox1.Name = "comboBox1";
-            this.comboBox1.Size = new System.Drawing.Size(287, 24);
+            this.comboBox1.Size = new System.Drawing.Size(216, 21);
             this.comboBox1.TabIndex = 1;
             // 
             // label12
             // 
             this.label12.AutoSize = true;
             this.label12.ForeColor = System.Drawing.SystemColors.HotTrack;
-            this.label12.Location = new System.Drawing.Point(13, 25);
-            this.label12.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label12.Location = new System.Drawing.Point(10, 20);
             this.label12.Name = "label12";
-            this.label12.Size = new System.Drawing.Size(89, 16);
+            this.label12.Size = new System.Drawing.Size(70, 13);
             this.label12.TabIndex = 0;
             this.label12.Text = "Tipo de pago";
             // 
             // pictureBox2
             // 
             this.pictureBox2.Image = global::WindowsForms.Properties.Resources.iconoCR;
-            this.pictureBox2.Location = new System.Drawing.Point(253, 26);
-            this.pictureBox2.Margin = new System.Windows.Forms.Padding(4);
+            this.pictureBox2.Location = new System.Drawing.Point(189, 21);
             this.pictureBox2.Name = "pictureBox2";
-            this.pictureBox2.Size = new System.Drawing.Size(20, 18);
+            this.pictureBox2.Size = new System.Drawing.Size(15, 15);
             this.pictureBox2.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
             this.pictureBox2.TabIndex = 43;
             this.pictureBox2.TabStop = false;
             // 
             // pictureBox1
             // 
-            this.pictureBox1.Location = new System.Drawing.Point(735, 26);
-            this.pictureBox1.Margin = new System.Windows.Forms.Padding(4);
+            this.pictureBox1.Location = new System.Drawing.Point(551, 21);
             this.pictureBox1.Name = "pictureBox1";
-            this.pictureBox1.Size = new System.Drawing.Size(21, 20);
+            this.pictureBox1.Size = new System.Drawing.Size(16, 16);
             this.pictureBox1.TabIndex = 65;
             this.pictureBox1.TabStop = false;
-            // 
-            // pbGaleriaPromocion
-            // 
-            this.pbGaleriaPromocion.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
-            | System.Windows.Forms.AnchorStyles.Left) 
-            | System.Windows.Forms.AnchorStyles.Right)));
-            this.tableLayoutPanel7.SetColumnSpan(this.pbGaleriaPromocion, 6);
-            this.pbGaleriaPromocion.Image = global::WindowsForms.Properties.Resources.Logo_ACV_R_horizontal_;
-            this.pbGaleriaPromocion.Location = new System.Drawing.Point(1290, 317);
-            this.pbGaleriaPromocion.Margin = new System.Windows.Forms.Padding(4);
-            this.pbGaleriaPromocion.Name = "pbGaleriaPromocion";
-            this.tableLayoutPanel7.SetRowSpan(this.pbGaleriaPromocion, 2);
-            this.pbGaleriaPromocion.Size = new System.Drawing.Size(525, 98);
-            this.pbGaleriaPromocion.SizeMode = System.Windows.Forms.PictureBoxSizeMode.CenterImage;
-            this.pbGaleriaPromocion.TabIndex = 45;
-            this.pbGaleriaPromocion.TabStop = false;
             // 
             // label1
             // 
@@ -1336,10 +1298,11 @@ namespace WindowsForms.PuntoDeVenta
             this.label1.AutoSize = true;
             this.tableLayoutPanel7.SetColumnSpan(this.label1, 6);
             this.label1.Font = new System.Drawing.Font("Microsoft Sans Serif", 16F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label1.Location = new System.Drawing.Point(1289, 12);
+            this.label1.Location = new System.Drawing.Point(967, 10);
+            this.label1.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.label1.Name = "label1";
             this.tableLayoutPanel7.SetRowSpan(this.label1, 3);
-            this.label1.Size = new System.Drawing.Size(527, 78);
+            this.label1.Size = new System.Drawing.Size(395, 63);
             this.label1.TabIndex = 66;
             this.label1.Text = "P.V. Súper";
             this.label1.TextAlign = System.Drawing.ContentAlignment.TopCenter;
@@ -1353,14 +1316,28 @@ namespace WindowsForms.PuntoDeVenta
             this.tableLayoutPanel7.SetColumnSpan(this.lblOportunidades, 6);
             this.lblOportunidades.Font = new System.Drawing.Font("Microsoft Sans Serif", 14F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblOportunidades.ForeColor = System.Drawing.Color.Black;
-            this.lblOportunidades.Location = new System.Drawing.Point(1290, 90);
-            this.lblOportunidades.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.lblOportunidades.Location = new System.Drawing.Point(968, 73);
             this.lblOportunidades.Name = "lblOportunidades";
             this.tableLayoutPanel7.SetRowSpan(this.lblOportunidades, 2);
-            this.lblOportunidades.Size = new System.Drawing.Size(525, 223);
+            this.lblOportunidades.Size = new System.Drawing.Size(393, 181);
             this.lblOportunidades.TabIndex = 67;
             this.lblOportunidades.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
             this.lblOportunidades.Visible = false;
+            // 
+            // pbGaleriaPromocion
+            // 
+            this.pbGaleriaPromocion.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
+            | System.Windows.Forms.AnchorStyles.Left) 
+            | System.Windows.Forms.AnchorStyles.Right)));
+            this.tableLayoutPanel7.SetColumnSpan(this.pbGaleriaPromocion, 6);
+            this.pbGaleriaPromocion.Image = global::WindowsForms.Properties.Resources.Logo_ACV_R_horizontal_;
+            this.pbGaleriaPromocion.Location = new System.Drawing.Point(968, 257);
+            this.pbGaleriaPromocion.Name = "pbGaleriaPromocion";
+            this.tableLayoutPanel7.SetRowSpan(this.pbGaleriaPromocion, 2);
+            this.pbGaleriaPromocion.Size = new System.Drawing.Size(393, 81);
+            this.pbGaleriaPromocion.SizeMode = System.Windows.Forms.PictureBoxSizeMode.CenterImage;
+            this.pbGaleriaPromocion.TabIndex = 45;
+            this.pbGaleriaPromocion.TabStop = false;
             // 
             // timer1
             // 
@@ -1368,18 +1345,17 @@ namespace WindowsForms.PuntoDeVenta
             // 
             // WFPuntoDeVenta
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.SystemColors.Control;
-            this.ClientSize = new System.Drawing.Size(1827, 922);
+            this.ClientSize = new System.Drawing.Size(1370, 749);
             this.ControlBox = false;
             this.Controls.Add(this.tableLayoutPanel7);
             this.Controls.Add(this.label25);
             this.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
             this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.SizableToolWindow;
             this.KeyPreview = true;
-            this.Margin = new System.Windows.Forms.Padding(4);
-            this.MinimumSize = new System.Drawing.Size(1362, 721);
+            this.MinimumSize = new System.Drawing.Size(1026, 593);
             this.Name = "WFPuntoDeVenta";
             this.Text = "Punto De Venta";
             this.WindowState = System.Windows.Forms.FormWindowState.Maximized;

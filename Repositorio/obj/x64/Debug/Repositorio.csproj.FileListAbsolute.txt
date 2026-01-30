@@ -46,3 +46,19 @@ C:\Source\Sinfonia 1.8.3 Modificado\Repositorio\obj\x64\Debug\Repositorio.csproj
 C:\Source\Sinfonia 1.8.3 Modificado\Repositorio\obj\x64\Debug\Repositorio.csproj.CopyComplete
 C:\Source\Sinfonia 1.8.3 Modificado\Repositorio\obj\x64\Debug\Repositorio.dll
 C:\Source\Sinfonia 1.8.3 Modificado\Repositorio\obj\x64\Debug\Repositorio.pdb
+C:\Users\acvca\source\repos\Sinfonia\Repositorio\bin\x64\Debug\logSinfonia.config
+C:\Users\acvca\source\repos\Sinfonia\Repositorio\bin\x64\Debug\Repositorio.dll
+C:\Users\acvca\source\repos\Sinfonia\Repositorio\bin\x64\Debug\Repositorio.pdb
+C:\Users\acvca\source\repos\Sinfonia\Repositorio\bin\x64\Debug\Bitacora.dll
+C:\Users\acvca\source\repos\Sinfonia\Repositorio\bin\x64\Debug\Core.dll
+C:\Users\acvca\source\repos\Sinfonia\Repositorio\bin\x64\Debug\DPUruNet.dll
+C:\Users\acvca\source\repos\Sinfonia\Repositorio\bin\x64\Debug\log4net.dll
+C:\Users\acvca\source\repos\Sinfonia\Repositorio\bin\x64\Debug\Bitacora.pdb
+C:\Users\acvca\source\repos\Sinfonia\Repositorio\bin\x64\Debug\Bitacora.dll.config
+C:\Users\acvca\source\repos\Sinfonia\Repositorio\bin\x64\Debug\Core.pdb
+C:\Users\acvca\source\repos\Sinfonia\Repositorio\bin\x64\Debug\log4net.xml
+C:\Users\acvca\source\repos\Sinfonia\Repositorio\obj\x64\Debug\Repositorio.csproj.AssemblyReference.cache
+C:\Users\acvca\source\repos\Sinfonia\Repositorio\obj\x64\Debug\Repositorio.csproj.CoreCompileInputs.cache
+C:\Users\acvca\source\repos\Sinfonia\Repositorio\obj\x64\Debug\Reposito.F4C96B80.Up2Date
+C:\Users\acvca\source\repos\Sinfonia\Repositorio\obj\x64\Debug\Repositorio.dll
+C:\Users\acvca\source\repos\Sinfonia\Repositorio\obj\x64\Debug\Repositorio.pdb

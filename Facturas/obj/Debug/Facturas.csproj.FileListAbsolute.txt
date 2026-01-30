@@ -339,3 +339,23 @@ C:\Sinfonia 1.9.7 Ban-Santander\Facturas\obj\Debug\Facturas.csproj.CoreCompileIn
 C:\Sinfonia 1.9.7 Ban-Santander\Facturas\obj\Debug\Facturas.dll
 C:\Sinfonia 1.9.7 Ban-Santander\Facturas\obj\Debug\Facturas.pdb
 C:\Sinfonia 1.9.7 Ban-Santander\Facturas\obj\Debug\Facturas.csproj.Up2Date
+C:\Users\acvca\source\repos\Sinfonia\Facturas\bin\Debug\Facturas.dll.config
+C:\Users\acvca\source\repos\Sinfonia\Facturas\bin\Debug\Facturas.dll
+C:\Users\acvca\source\repos\Sinfonia\Facturas\bin\Debug\Facturas.pdb
+C:\Users\acvca\source\repos\Sinfonia\Facturas\bin\Debug\BouncyCastle.Crypto.dll
+C:\Users\acvca\source\repos\Sinfonia\Facturas\bin\Debug\cadenaoriginal_33.dll
+C:\Users\acvca\source\repos\Sinfonia\Facturas\bin\Debug\Core.dll
+C:\Users\acvca\source\repos\Sinfonia\Facturas\bin\Debug\detallista.dll
+C:\Users\acvca\source\repos\Sinfonia\Facturas\bin\Debug\detallistaP.dll
+C:\Users\acvca\source\repos\Sinfonia\Facturas\bin\Debug\DLLIntegral33_Comercial.dll
+C:\Users\acvca\source\repos\Sinfonia\Facturas\bin\Debug\Newtonsoft.Json.dll
+C:\Users\acvca\source\repos\Sinfonia\Facturas\bin\Debug\DPUruNet.dll
+C:\Users\acvca\source\repos\Sinfonia\Facturas\bin\Debug\Core.pdb
+C:\Users\acvca\source\repos\Sinfonia\Facturas\bin\Debug\DLLIntegral33_Comercial.dll.config
+C:\Users\acvca\source\repos\Sinfonia\Facturas\bin\Debug\Newtonsoft.Json.pdb
+C:\Users\acvca\source\repos\Sinfonia\Facturas\bin\Debug\Newtonsoft.Json.xml
+C:\Users\acvca\source\repos\Sinfonia\Facturas\obj\Debug\Facturas.csproj.AssemblyReference.cache
+C:\Users\acvca\source\repos\Sinfonia\Facturas\obj\Debug\Facturas.csproj.CoreCompileInputs.cache
+C:\Users\acvca\source\repos\Sinfonia\Facturas\obj\Debug\Facturas.csproj.Up2Date
+C:\Users\acvca\source\repos\Sinfonia\Facturas\obj\Debug\Facturas.dll
+C:\Users\acvca\source\repos\Sinfonia\Facturas\obj\Debug\Facturas.pdb
