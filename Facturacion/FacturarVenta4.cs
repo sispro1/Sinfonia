@@ -542,25 +542,27 @@ namespace Facturacion
                                             MessageBox.Show("El ticket ya fue facturado", "Error De Datos", MessageBoxButtons.OK, MessageBoxIcon.Error);
                                             return;
                                         }
-                                        else if (dr[18].ToString() != "0")
+                                        else if (dr[18].ToString() != "0")//De la consulta de arriba la columna 18 significa si hay un número de consolidación, si es diferente de 0 es que ya está en la global
                                         {
-
+                                            //La primera vez siempre va entrar en este if porque se inicializa la variable con false
                                             if (!aceptoTicket)
-                                            {
+                                            {//Le dice al usuario que el ticket ya está consolidado y le pregunta si quiere facturarar
                                                 DialogResult dRes = MessageBox.Show("Este ticket ya fue facturado en una consolidación ¿Desea Facturarlo?", "Limpiar", MessageBoxButtons.YesNo, MessageBoxIcon.Question);
                                                 if (dRes == DialogResult.Yes)
                                                 {
-
+                                                    //Si si quiere facturar busca primero si hay facturas pendientes. Esto significa que va a buscar en la tabla de facturas por cancelar
+                                                    //facturas que estén estus en 0 y devuelve el count si es mayor a 0 entra
                                                     if (VerificarFacturaPendiente())
                                                     {
                                                         MessageBox.Show("Aun no se timbra una consolidación pendiente, Intentalo de nuevo en 5 minutos", "Error De Datos", MessageBoxButtons.OK, MessageBoxIcon.Error);
                                                         return;
                                                     }
-
+                                                    //cambia la variable para que la siguiente partida entre en el otro if
                                                     aceptoTicket = true;
-                                                    uuidAcepto = dr[1].ToString();
-                                                    id_cons = Convert.ToInt32(dr[18].ToString());
-                                                    if (BuscarTicketFPSAT(dr[20].ToString()))
+                                                    uuidAcepto = dr[1].ToString(); //Alamcena el folio
+                                                    id_cons = Convert.ToInt32(dr[18].ToString());//Toma el id de consolidación
+                                                    if (BuscarTicketFPSAT(dr[20].ToString()))//Veulve a buscar si hay forma de pago diferentes aunque no sé si es necesario si es la primer vez que entra,
+                                                                                            //estaría comparado con nada
                                                     {
                                                         bd.Cerrar();
                                                         txtTicket.Clear();
@@ -617,9 +619,9 @@ namespace Facturacion
                                                     return;
                                                 }
                                             }
-
+                                            //Luego entra este if si la varaible es true y el folio del ticket es el mismo supongo que es la partida por cada artículo.
                                             else if (aceptoTicket && uuidAcepto == dr[1].ToString())
-                                            {
+                                            {   //Busca si hay formas de pago diferentes
                                                 if (BuscarTicketFPSAT(dr[20].ToString()))
                                                 {
                                                     bd.Cerrar();
@@ -1433,7 +1435,7 @@ namespace Facturacion
                         error = ", no se guardaron los datos de facturación";
                     }
 
-
+                    //Aquía ctualiza la tabla facturas por cancelar
                     if (aceptoTicket && id_cons != 0)
                     {
                         FacturacionGlobalAsync objFact = new FacturacionGlobalAsync(id_cons);

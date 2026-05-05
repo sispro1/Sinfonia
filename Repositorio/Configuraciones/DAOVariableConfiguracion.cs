@@ -173,6 +173,30 @@ namespace Repositorio.Configuraciones
             return result;
         }
 
+
+        void IVariablesConfiguracion.guardarN(string nombre, string valor)
+        {
+            try
+            {
+                using (IDbConnection conn = DatabaseExtensions.GetDefaultDbConnectionFromConfig())
+                {
+                    using (conn.ExecuteProcedureReader("spActualizaVariableConfiguracionN",
+                        new DbParameterDefinition(DbType.String, "@nombre", nombre),
+                        new DbParameterDefinition(DbType.String, "@valor", valor))) 
+                    { 
+                    } 
+                    
+                }
+            }
+            catch (Exception ex)
+            {
+                iLogger.LogException("Variables configuracion: Guardar", ex);
+            }
+        }
+
+
+
+
         /// <summary>
         /// Crear las variables de configuracion por default de una caja
         /// </summary>

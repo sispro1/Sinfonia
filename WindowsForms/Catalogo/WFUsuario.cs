@@ -371,11 +371,15 @@ namespace WindowsForms.Catalogo
                 alerta += Errores.NO_VALIDA_CONTRASENA + "\n";
                 errorProvider.SetError(tbConfirmarContrasena, Errores.NO_VALIDA_CONTRASENA);
             }
-            if (tbContrasena.TextLength < 8 /*|| !tbContrasena.Text.Contains("!") || !tbContrasena.Text.Contains("?") || !tbContrasena.Text.Contains("¿")*/)
-            {
-                alerta += Errores.CONTRA_NO_VALIDA + "\n";
-                errorProvider.SetError(tbContrasena, Errores.CONTRA_NO_VALIDA);
-            }    
+
+            //Es complicado meter esto porque cuando se intenta desactivar un usuario con una contraseña que no cumplía entonce da error, por lo que tendría actualizar la contra con una que cumpla y volver a dar de baja.
+            //Tal vez funcione sí cuando esté actualizando los datos del usuario y detecte que se va a desactivar y sea vendedor o cualquiera de las dos no lo tome en cuenta. 
+            //Además tendría que poner el filtro en las otras don ventanas donde es posible modificar la contraseña
+            //if (tbContrasena.TextLength < 8)
+            //{
+            //    alerta += Errores.CONTRA_NO_VALIDA + "\n";
+            //    errorProvider.SetError(tbContrasena, Errores.CONTRA_NO_VALIDA);
+            //}    
             if (Convert.ToInt32(cmbPerfil.SelectedValue) == 0)
             {
                 alerta += Errores.NO_VACIO_CAMPO.Replace(":campo", "Perfil") + "\n";

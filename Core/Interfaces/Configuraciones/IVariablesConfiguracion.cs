@@ -13,6 +13,9 @@ namespace Core.Interfaces.Configuraciones
         Result<VariableConfiguracion> obtenerVariableSN(string nombre);
         Result<List<VariableConfiguracion>> obtenerVariablesPorCaja(int idSucursal, int idCaja);
         Result<int> guardar(int idVariableConfig, string valor);
+
+        void guardarN(string nombre, string valor);
+
         Result<int> crearVariablesConfiguracion(int idCaja, int idSucursal);
         Result<int> crearVariablesConfiguracionGlobales(int idSucursal);
         Result<List<VariableConfiguracion>> obtenerVariablesGlobales(int idSucursal);

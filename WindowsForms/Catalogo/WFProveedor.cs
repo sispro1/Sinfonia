@@ -220,30 +220,30 @@ namespace WindowsForms.Catalogo
                 else
                 {
                     DatosFacturacion datosFacturacion = new DatosFacturacion(rfc, razonSocial, noExt, noInt, estado, municipio, colonia, email, idCP, usoCFDI, calle,1);
-                    Result<int> result = iDatosFacturacion.guardar(datosFacturacion);
-                    if (result.isSuccess())
-                    {
-                        int idDatosFacturacion = result.getResult();
-                        Proveedor proveedor = new Proveedor(clave, nombre, idDatosFacturacion, telefono, nombreGerenteVentas, telGerenteVentas, nombreResponsableTrafico, telResponsableTrafico, nombreRepresentanteVentas, telRepresentanteVentas, true);
-                        result = iProveedor.guardar(proveedor);
-                        if (result.isSuccess())
-                        {
-                            cargarInformacion(proveedor, datosFacturacion);
-                            chkActivo.Enabled = true;
-                            limpiarCampos();
-                            MessageBox.Show("Guardado exitoso.", "Guardado", MessageBoxButtons.OK, MessageBoxIcon.Asterisk);
-                        }
-                        else
-                        {
-                            Error error = result.getError();
-                            MessageBox.Show(Errores.SIN_GUARDAR, "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
-                        }
-                    }
-                    else
-                    {
-                        Error error = result.getError();
-                        MessageBox.Show(Errores.SIN_GUARDAR, "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
-                    }
+                    //Result<int> result = iDatosFacturacion.guardar(datosFacturacion);
+                    //if (result.isSuccess())
+                    //{
+                    //    int idDatosFacturacion = result.getResult();
+                    //    Proveedor proveedor = new Proveedor(clave, nombre, idDatosFacturacion, telefono, nombreGerenteVentas, telGerenteVentas, nombreResponsableTrafico, telResponsableTrafico, nombreRepresentanteVentas, telRepresentanteVentas, true);
+                    //    result = iProveedor.guardar(proveedor);
+                    //    if (result.isSuccess())
+                    //    {
+                    //        cargarInformacion(proveedor, datosFacturacion);
+                    //        chkActivo.Enabled = true;
+                    //        limpiarCampos();
+                    //        MessageBox.Show("Guardado exitoso.", "Guardado", MessageBoxButtons.OK, MessageBoxIcon.Asterisk);
+                    //    }
+                    //    else
+                    //    {
+                    //        Error error = result.getError();
+                    //        MessageBox.Show(Errores.SIN_GUARDAR, "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                    //    }
+                    //}
+                    //else
+                    //{
+                    //    Error error = result.getError();
+                    //    MessageBox.Show(Errores.SIN_GUARDAR, "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                    //}
                 }
             }
         }

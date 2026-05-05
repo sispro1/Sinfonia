@@ -32,6 +32,10 @@ namespace Core.Interfaces.GeneradorFormatos
 
         void generarFormato(FormatoPromociones origen);
 
+
+
+        void generarFormatoTira(FormatoPromociones origen, String ruta);
+
         void generarFormatoReimpresion(ParametrosBanamex origen);
         /// <summary>
         /// Metodo que configura el generador de formatos

@@ -5,6 +5,17 @@ using System.Text;
 
 namespace Core.Modelos
 {
+
+    public class PreOrdenes
+
+    {
+
+        public List<PreOrden> PreOrdenC = new List<PreOrden>();
+
+        public List<PreOrdenT> PreOrdenT = new List<PreOrdenT>();
+
+    }
+
     public class PreOrden
     {
         public int idPreOrden { get; set; }
@@ -51,5 +62,14 @@ namespace Core.Modelos
         //public bool isSuccess(){
         //    return string.IsNullOrWhiteSpace(errores);
         //}
+    }
+
+    public class PreOrdenT
+    {
+        public int idPreOrden { get; set; }
+
+        public String folio { get; set; }
+        public String Sucursal_Origen { get; set; }
+        public DateTime fecha { get; set; }
     }
 }

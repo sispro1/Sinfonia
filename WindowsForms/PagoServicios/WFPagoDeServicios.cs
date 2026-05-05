@@ -319,6 +319,8 @@ namespace WindowsForms.PagoServicios
                 txtConfirmarMonto.TextChanged += txtConfirmarMonto_TextChanged;
             }
         }
+
+       
     }
 
 

@@ -10,6 +10,7 @@ namespace Core.Interfaces.MovimientoAlmacen
 {
     public interface IOrdenCompraDetalle
     {
+        Result<List<ListaIDs>> cotejar(List<ListaIDs>lstOrden, List<ListaIDs>lstGrid,List<ListaIDsCantidad> lstGridCantidad);
         Result<DataTable> consultarListaArticulos(string query);
         Result<bool> actualizarIngresado(List<ListaIDs> lstIDs, int idMovimientoAlmacen, SqlConnection sqlConn, SqlTransaction sqlTrans);
         Result<int> guardar(OrdenCompraDetalle ordenCompraDetalle);

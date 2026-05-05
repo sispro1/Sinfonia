@@ -1,5 +1,6 @@
 ﻿using Core.Interfaces.Configuraciones;
 using Core.Modelos;
+using Core.Modelos.AWS;
 using iTextSharp.text;
 using iTextSharp.text.pdf;
 using iTextSharp.text.pdf.draw;
@@ -63,7 +64,7 @@ namespace GeneradorFormatos.MovimientosCaja
             table.AddCell(getHeader());
             table.AddCell(getMovimientos());
             table.AddCell(getTotalCaja());
-            table.AddCell(getFooter());
+            table.AddCell(getFooter2());
             table.AddCell(getDesgloceImpuestos());
 
             return table;
@@ -409,6 +410,78 @@ namespace GeneradorFormatos.MovimientosCaja
 
             return footer;
         }
+
+        public PdfPTable getFooter2()
+        {
+            float paddingFirmas = tipoAncho ? 30f : 10f;
+            float paddingTop = tipoAncho ? 50f : 35f;
+
+            PdfPTable footer = new PdfPTable(1);
+            footer.WidthPercentage = 100;
+            footer.DefaultCell.Border = Rectangle.NO_BORDER;
+
+            PdfPTable firmas1 = new PdfPTable(2);
+            firmas1.WidthPercentage = 100;
+
+            PdfPCell c = new PdfPCell();
+            Paragraph p = new Paragraph("ENTREGÓ\n\n\n\n", font);
+            p.Alignment = Element.ALIGN_CENTER;
+            c.AddElement(p);
+
+            c.AddElement(new LineSeparator());
+
+            p = new Paragraph("Nombre\n\n\n\n", font);
+            p.Alignment = Element.ALIGN_CENTER;
+
+            c.AddElement(p);
+
+            c.AddElement(new LineSeparator());
+            p = new Paragraph("Firma", font);
+            p.Alignment = Element.ALIGN_CENTER;
+
+            c.AddElement(p);
+
+            c.Border = iTextSharp.text.Rectangle.NO_BORDER;
+            c.VerticalAlignment = Element.ALIGN_TOP;
+            c.HorizontalAlignment = Element.ALIGN_CENTER;
+            //c.PaddingTop = paddingTop;
+            c.PaddingLeft = paddingFirmas;
+            c.PaddingRight = paddingFirmas;
+            firmas1.AddCell(c);
+
+            c = new PdfPCell();
+
+            p = new Paragraph("RECIBIÓ\n\n\n\n", font);
+            p.Alignment = Element.ALIGN_CENTER;
+
+            c.AddElement(p);
+
+            c.AddElement(new LineSeparator());
+
+            p = new Paragraph("Nombre\n\n\n\n", font);
+            p.Alignment = Element.ALIGN_CENTER;
+
+            c.AddElement(p);
+
+            c.AddElement(new LineSeparator());
+            p = new Paragraph("Firma", font);
+            p.Alignment = Element.ALIGN_CENTER;
+            
+            c.AddElement(p);
+
+            c.Border = iTextSharp.text.Rectangle.NO_BORDER;
+            c.VerticalAlignment = Element.ALIGN_TOP;
+            c.HorizontalAlignment = Element.ALIGN_CENTER;
+            //c.PaddingTop = paddingTop;
+            c.PaddingLeft = paddingFirmas;
+            c.PaddingRight = paddingFirmas;
+
+            firmas1.AddCell(c);
+            footer.AddCell(firmas1);
+
+            return footer;
+        }
+
 
         private PdfPTable getDesgloceImpuestos()
         {

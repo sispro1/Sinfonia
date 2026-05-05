@@ -76,3 +76,12 @@ C:\Source\Sinfonia\Camara\obj\Debug\Camara.csproj.CoreCompileInputs.cache
 C:\Source\Sinfonia\Camara\obj\Debug\Camara.csproj.Up2Date
 C:\Source\Sinfonia\Camara\obj\Debug\Camara.dll
 C:\Source\Sinfonia\Camara\obj\Debug\Camara.pdb
+C:\Users\acvca\source\repos\Sinfonia\Camara\bin\Debug\Camara.dll
+C:\Users\acvca\source\repos\Sinfonia\Camara\bin\Debug\Camara.pdb
+C:\Users\acvca\source\repos\Sinfonia\Camara\bin\Debug\AForge.Video.DirectShow.dll
+C:\Users\acvca\source\repos\Sinfonia\Camara\bin\Debug\AForge.Video.dll
+C:\Users\acvca\source\repos\Sinfonia\Camara\obj\Debug\Camara.csproj.AssemblyReference.cache
+C:\Users\acvca\source\repos\Sinfonia\Camara\obj\Debug\Camara.csproj.CoreCompileInputs.cache
+C:\Users\acvca\source\repos\Sinfonia\Camara\obj\Debug\Camara.csproj.Up2Date
+C:\Users\acvca\source\repos\Sinfonia\Camara\obj\Debug\Camara.dll
+C:\Users\acvca\source\repos\Sinfonia\Camara\obj\Debug\Camara.pdb

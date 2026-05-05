@@ -2,6 +2,7 @@
 using Core.Interfaces.Articulo;
 using Core.Interfaces.Configuraciones;
 using Core.Modelos;
+using DocumentFormat.OpenXml.Vml.Spreadsheet;
 using Negocio.PuntoDeVenta;
 using System;
 using System.Collections.Generic;
@@ -678,7 +679,7 @@ namespace WindowsForms.PuntoDeVenta
 
         private void agregarArticuloAGrid(ArticuloPuntoVenta artPVAct,bool esSuper)
         {
-            //DGVVenta.Rows.Add(artPVAct.claveArticulo, artPVAct.nombreArticulo, artPVAct.unidad, artPVAct.cantidad.ToString("0.##"), artPVAct.idUnidad, decimal.Parse(artPVAct.precioUnitario.ToString("N2"), NumberStyles.Currency), decimal.Parse(artPVAct.importe.ToString("N2"), NumberStyles.Currency), artPVAct.idAgrupador, artPVAct.idArticulo, artPVAct.esPromocion, artPVAct.idCotizacion, artPVAct.tasaIVA, artPVAct.tasaIEPS, artPVAct.receta == null ? "" : artPVAct.receta.folio, artPVAct.precioUnitarioSinImpuestos);
+                //DGVVenta.Rows.Add(artPVAct.claveArticulo, artPVAct.nombreArticulo, artPVAct.unidad, artPVAct.cantidad.ToString("0.##"), artPVAct.idUnidad, decimal.Parse(artPVAct.precioUnitario.ToString("N2"), NumberStyles.Currency), decimal.Parse(artPVAct.importe.ToString("N2"), NumberStyles.Currency), artPVAct.idAgrupador, artPVAct.idArticulo, artPVAct.esPromocion, artPVAct.idCotizacion, artPVAct.tasaIVA, artPVAct.tasaIEPS, artPVAct.receta == null ? "" : artPVAct.receta.folio, artPVAct.precioUnitarioSinImpuestos);
             DGVVenta.Rows.Add(artPVAct.claveArticulo, artPVAct.nombreArticulo, artPVAct.unidad, artPVAct.cantidad.ToString("0.##"), artPVAct.idUnidad, artPVAct.precioUnitarioUI, artPVAct.importeUI, artPVAct.idAgrupador, artPVAct.idArticulo, artPVAct.esPromocion, artPVAct.idCotizacion, artPVAct.tasaIVA, artPVAct.tasaIEPS, artPVAct.receta == null ? "" : artPVAct.receta.folio, artPVAct.precioUnitarioSinImpuestos,esSuper);
         }
 
@@ -1173,7 +1174,7 @@ namespace WindowsForms.PuntoDeVenta
 
             return 0;
         }
-
+        //precios especiales obtener
         internal List<int> obtenerOfertasEspeciales(List<ArticuloPuntoVenta> lista, bool esMayoreo)
         {
             List<int> listaId = new List<int>();

@@ -1,4 +1,5 @@
-﻿using Core.Modelos;
+﻿using Core.Auxiliares;
+using Core.Modelos;
 using System;
 using System.Collections.Generic;
 using System.Data.SqlClient;
@@ -19,6 +20,9 @@ namespace Core.Interfaces.MovimientoAlmacen
         List<Premovimiento> consultaPremovimientosPendientes();
 
 
-        List<PreOrden> consultaPreOrdenPendientes();
+        PreOrdenes consultaPreOrdenPendientes(EsquemaMovimientosAlmacen mov);
+
+        //List<PreOrden> consultaPreOrdenPendientes();
+
     }
 }

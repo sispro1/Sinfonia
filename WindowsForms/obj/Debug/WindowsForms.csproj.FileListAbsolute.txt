@@ -4394,6 +4394,7 @@ C:\Users\acvca\source\repos\Sinfonia\WindowsForms\bin\Debug\FunGenerales.dll
 C:\Users\acvca\source\repos\Sinfonia\WindowsForms\bin\Debug\GeneradorFormatos.dll
 C:\Users\acvca\source\repos\Sinfonia\WindowsForms\bin\Debug\GenerarFacturaPDF.dll
 C:\Users\acvca\source\repos\Sinfonia\WindowsForms\bin\Debug\Gma.QrCodeNet.Encoding.dll
+C:\Users\acvca\source\repos\Sinfonia\WindowsForms\bin\Debug\itextsharp.dll
 C:\Users\acvca\source\repos\Sinfonia\WindowsForms\bin\Debug\Licencia.dll
 C:\Users\acvca\source\repos\Sinfonia\WindowsForms\bin\Debug\log4net.dll
 C:\Users\acvca\source\repos\Sinfonia\WindowsForms\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
@@ -4425,7 +4426,6 @@ C:\Users\acvca\source\repos\Sinfonia\WindowsForms\bin\Debug\Utileria.dll
 C:\Users\acvca\source\repos\Sinfonia\WindowsForms\bin\Debug\AForge.Video.DirectShow.dll
 C:\Users\acvca\source\repos\Sinfonia\WindowsForms\bin\Debug\AForge.Video.dll
 C:\Users\acvca\source\repos\Sinfonia\WindowsForms\bin\Debug\EglobalBBVA.dll
-C:\Users\acvca\source\repos\Sinfonia\WindowsForms\bin\Debug\itextsharp.dll
 C:\Users\acvca\source\repos\Sinfonia\WindowsForms\bin\Debug\DLLIntegral33_Comercial.dll
 C:\Users\acvca\source\repos\Sinfonia\WindowsForms\bin\Debug\RazorEngine.dll
 C:\Users\acvca\source\repos\Sinfonia\WindowsForms\bin\Debug\QPOSDesktopLib.dll
@@ -4459,6 +4459,7 @@ C:\Users\acvca\source\repos\Sinfonia\WindowsForms\bin\Debug\Repositorio.pdb
 C:\Users\acvca\source\repos\Sinfonia\WindowsForms\bin\Debug\Utileria.pdb
 C:\Users\acvca\source\repos\Sinfonia\WindowsForms\bin\Debug\EntityFramework.xml
 C:\Users\acvca\source\repos\Sinfonia\WindowsForms\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\acvca\source\repos\Sinfonia\WindowsForms\bin\Debug\itextsharp.xml
 C:\Users\acvca\source\repos\Sinfonia\WindowsForms\bin\Debug\log4net.xml
 C:\Users\acvca\source\repos\Sinfonia\WindowsForms\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
 C:\Users\acvca\source\repos\Sinfonia\WindowsForms\bin\Debug\MySql.Data.xml
@@ -4476,7 +4477,6 @@ C:\Users\acvca\source\repos\Sinfonia\WindowsForms\bin\Debug\System.Text.Encoding
 C:\Users\acvca\source\repos\Sinfonia\WindowsForms\bin\Debug\System.Text.Json.xml
 C:\Users\acvca\source\repos\Sinfonia\WindowsForms\bin\Debug\System.Threading.Tasks.Extensions.xml
 C:\Users\acvca\source\repos\Sinfonia\WindowsForms\bin\Debug\System.ValueTuple.xml
-C:\Users\acvca\source\repos\Sinfonia\WindowsForms\bin\Debug\itextsharp.xml
 C:\Users\acvca\source\repos\Sinfonia\WindowsForms\bin\Debug\DLLIntegral33_Comercial.dll.config
 C:\Users\acvca\source\repos\Sinfonia\WindowsForms\bin\Debug\nl\PdfiumViewer.resources.dll
 C:\Users\acvca\source\repos\Sinfonia\WindowsForms\bin\Debug\de\Microsoft.SqlServer.Types.resources.dll

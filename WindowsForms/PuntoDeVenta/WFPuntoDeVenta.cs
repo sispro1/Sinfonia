@@ -394,7 +394,7 @@ namespace WindowsForms.PuntoDeVenta
                     }
                 }
 
-
+                //valida pago servicio sucursal
                 if (validarPagoServicio())
                 {
                     VariablesGlobales.serviciosActivo = true;
@@ -457,7 +457,7 @@ namespace WindowsForms.PuntoDeVenta
                 {
                     llenarlistaArticulosPrecioGanaGana();
                 }
-
+                
                 llenarlistaArticulosCodigoBarras();
 
                 cargarDatos();
@@ -2332,6 +2332,7 @@ namespace WindowsForms.PuntoDeVenta
                                             //        // Aquí haces lo que necesites con "valor"
                                             //    }
                                             //}
+
 
                                             //switch (valor)
                                             //{
@@ -4371,7 +4372,7 @@ namespace WindowsForms.PuntoDeVenta
                 MessageBox.Show("Error en boton de guardar cotización", "Error De Punto De Venta", MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
         }
-
+        
         public void mostrarMensajeMB(string mensaje)
         {
             try
@@ -4520,6 +4521,7 @@ namespace WindowsForms.PuntoDeVenta
         {
             try
             {
+                //Bloquea maximizar y minimizar desde el sistema
                 const Int32 WM_NCLBUTTONCLK = 162;
                 const Int32 WM_NCLBUTTONDBLCLK = 163;
 
@@ -4650,90 +4652,92 @@ namespace WindowsForms.PuntoDeVenta
         /// </summary>
         /// <param name="sender"></param>
         /// <param name="e"></param>
-        //private void bwTerminarRecarga_RunWorkerCompleted(object sender, RunWorkerCompletedEventArgs e)
-        //{
-        //    try
-        //    {
-        //        wfTerminacion.Close();
+        /*private void bwTerminarRecarga_RunWorkerCompleted(object sender, RunWorkerCompletedEventArgs e)
+        {
+            try
+            {
+                wfTerminacion.Close();
 
-        //        if (e.Error != null)
-        //        {
-        //            ventaCanceladaPorUSuario = false;
-        //            MessageBox.Show(e.Error.Message);
-        //            accionCancelarVenta(true);
-        //        }
-        //        else
-        //        {
-        //            Result<XDocument> respuesta = (Result<XDocument>)e.Result;
+                if (e.Error != null)
+                {
+                    ventaCanceladaPorUSuario = false;
+                    MessageBox.Show(e.Error.Message);
+                    accionCancelarVenta(true);
+                }
+                else
+                {
+                    Result<XDocument> respuesta = (Result<XDocument>)e.Result;
 
-        //            if (respuesta.isSuccess())
-        //            {
-        //                rec.complete(respuesta.getResult());
+                    if (respuesta.isSuccess())
+                    {
+                        rec.complete(respuesta.getResult());
 
-        //                if (rec.idEstatus == (int)EsquemaCodigoRespuesta.en_proceso)
-        //                {
-        //                    MessageBox.Show(EsquemaCodigoRespuesta.llamar_proveedor.texto().Replace(":idTransaccion", recargasServicios.requestId), "", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                        if (rec.idEstatus == (int)EsquemaCodigoRespuesta.en_proceso)
+                        {
+                            MessageBox.Show(EsquemaCodigoRespuesta.llamar_proveedor.texto().Replace(":idTransaccion", recargasServicios.requestId), "", MessageBoxButtons.OK, MessageBoxIcon.Information);
 
-        //                    if (bandera == 0)
-        //                    {
-        //                        guardarVenta();
+                            if (bandera == 0)
+                            {
+                                guardarVenta();
 
-        //                        //totalConcurso = ctlT.obtenerTotalConcurso();
+                                //totalConcurso = ctlT.obtenerTotalConcurso();
 
-        //                        //int totalIntentos = CalcularNumeroOportunidades(totalConcurso);
+                                //int totalIntentos = CalcularNumeroOportunidades(totalConcurso);
 
 
 
-        //                        //loader = new WFLoader(sFolioVenta, totalIntentos, totalConcurso, 0);
-        //                        //loader.codigoVerificado += checarRespuestaIntentos;
-        //                        //loader.Show();
-        //                    }
-        //                    else
-        //                    {
-        //                        MessageBox.Show("La venta ya se cobro y se volvió a presionar Enter, por favor consulte con sistemas si la venta se registró y cancele este movimiento cerrando y volviendo a abrir esta ventana de punto de venta para evitar duplicar la información", "Advertencia De Punto De Venta", MessageBoxButtons.OK, MessageBoxIcon.Warning);
-        //                    }
-        //                }
-        //                else if (terminarRecarga((EsquemaCodigoRespuesta)rec.idEstatus))
-        //                {
-        //                    if (bandera == 0)
-        //                    {
-        //                        guardarVenta();
-                                
-        //                    }
-        //                    else
-        //                    {
-        //                        MessageBox.Show("La venta ya se cobro y se volvió a presionar Enter, por favor consulte con sistemas si la venta se registró y cancele este movimiento cerrando y volviendo a abrir esta ventana de punto de venta para evitar duplicar la información", "Advertencia De Punto De Venta", MessageBoxButtons.OK, MessageBoxIcon.Warning);
-        //                    }
-        //                }
-        //                else
-        //                {
-        //                    MessageBox.Show(((EsquemaCodigoRespuesta)rec.idEstatus).texto(), "Respuesta recarga", MessageBoxButtons.OK, MessageBoxIcon.Asterisk);
+                                //loader = new WFLoader(sFolioVenta, totalIntentos, totalConcurso, 0);
+                                //loader.codigoVerificado += checarRespuestaIntentos;
+                                //loader.Show();
+                            }
+                            else
+                            {
+                                MessageBox.Show("La venta ya se cobro y se volvió a presionar Enter, por favor consulte con sistemas si la venta se registró y cancele este movimiento cerrando y volviendo a abrir esta ventana de punto de venta para evitar duplicar la información", "Advertencia De Punto De Venta", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                            }
+                        }
+                        else if (terminarRecarga((EsquemaCodigoRespuesta)rec.idEstatus))
+                        {
+                            if (bandera == 0)
+                            {
+                                guardarVenta();
 
-        //                    Result<int> resRec = iR.actualizar(rec);
+                            }
+                            else
+                            {
+                                MessageBox.Show("La venta ya se cobro y se volvió a presionar Enter, por favor consulte con sistemas si la venta se registró y cancele este movimiento cerrando y volviendo a abrir esta ventana de punto de venta para evitar duplicar la información", "Advertencia De Punto De Venta", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                            }
+                        }
+                        else
+                        {
+                            MessageBox.Show(((EsquemaCodigoRespuesta)rec.idEstatus).texto(), "Respuesta recarga", MessageBoxButtons.OK, MessageBoxIcon.Asterisk);
 
-        //                    if (!resRec.isSuccess())
-        //                    {
-        //                        MessageBox.Show(resRec.getError()._message, "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
-        //                    }
+                            Result<int> resRec = iR.actualizar(rec);
 
-        //                    ventaCanceladaPorUSuario = false;
-        //                    accionCancelarVenta(true);
-        //                }
-        //            }
-        //            else
-        //            {
-        //                ventaCanceladaPorUSuario = false;
-        //                MessageBox.Show(respuesta.getError()._message, "Respuesta recarga", MessageBoxButtons.OK, MessageBoxIcon.Asterisk);
-        //                accionCancelarVenta(true);
-        //            }
-        //        }
-        //    }
-        //    catch (Exception)
-        //    {
-        //        MessageBox.Show("Error en terminación de recarga RunWorkerCompleted", "Error De Punto De Venta", MessageBoxButtons.OK, MessageBoxIcon.Error);
-        //    }
-        //}
+                            if (!resRec.isSuccess())
+                            {
+                                MessageBox.Show(resRec.getError()._message, "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                            }
 
+                            ventaCanceladaPorUSuario = false;
+                            accionCancelarVenta(true);
+                        }
+                    }
+                    else
+                    {
+                        ventaCanceladaPorUSuario = false;
+                        MessageBox.Show(respuesta.getError()._message, "Respuesta recarga", MessageBoxButtons.OK, MessageBoxIcon.Asterisk);
+                        accionCancelarVenta(true);
+                    }
+                }
+            }
+            catch (Exception)
+            {
+                MessageBox.Show("Error en terminación de recarga RunWorkerCompleted", "Error De Punto De Venta", MessageBoxButtons.OK, MessageBoxIcon.Error);
+            }
+        }*/
+
+
+        // Función para bloquear el punto de venta en caso de que se llegue al monto máximo permitido en caja, o desbloquearlo si ya no se supera dicho monto
         private void bloquearPuntoVenta(bool bloquear)
         {
             try
@@ -4953,7 +4957,7 @@ namespace WindowsForms.PuntoDeVenta
                 }
                 else
                 {
-                    MessageBox.Show("Error al obtener el artículo de recarga", "Error De Datos", MessageBoxButtons.OK, MessageBoxIcon.Hand);
+                    MessageBox.Show("Error al obtener el artículo de servicios 'No está en la tabla de artículos'", "Error De Datos", MessageBoxButtons.OK, MessageBoxIcon.Hand);
                 }
             }
             catch (Exception ex)
@@ -5630,152 +5634,154 @@ namespace WindowsForms.PuntoDeVenta
                             #region MONEDERO
 
                             string pre_avisoVT = "";
+                            decimal monedero = 0m;
 
                             //Cambio 28/11/2025. De esta parte en adelante se calculará el monedero. ACTUALIZACION. Hay que cambiar la presentación de la finalización porque parece que si se logró cuando no
-
-                            decimal monedero = 0m;
-                            if (!formasPago.Any(f => f.Key == "CREDITO"))
+                            if (activoMonedero())
                             {
-                                List<ArticuloPuntoVenta> listaPIVOTE1 = new List<ArticuloPuntoVenta>();
-
-                                foreach (ArticuloPuntoVenta APV in listaVentaSuper)
+                                if (!formasPago.Any(f => f.Key == "CREDITO"))
                                 {
-                                    bool revOFC = false;
+                                    List<ArticuloPuntoVenta> listaPIVOTE1 = new List<ArticuloPuntoVenta>();
 
-                                    if (VariablesGlobales.idClienteCRM > 0)
+                                    foreach (ArticuloPuntoVenta APV in listaVentaSuper)
                                     {
-                                        revOFC = revisarOfertaC(APV, VariablesGlobales.idClienteCRM);
-                                    }
-                                    bool revXZ = revisarXZ(APV);
-                                    bool revOF = revisarOferta(APV);
-                                    if (!(APV.claveLineaNegocio == "T" || APV.claveLineaNegocio == "H" || APV.claveLineaNegocio == "U" || APV.claveLineaNegocio == "I"))
-                                    {
-                                        if (!revXZ && !revOFC && !revOF)
-                                            listaPIVOTE1.Add(APV);
-                                    }
-                                }
+                                        bool revOFC = false;
 
-                                foreach (ArticuloPuntoVenta APV in listaVentaMayoreo)
-                                {
-                                    bool revOFC = false;
-
-                                    if (VariablesGlobales.idClienteCRM > 0)
-                                    {
-                                        revOFC = revisarOfertaC(APV, VariablesGlobales.idClienteCRM);
-                                    }
-                                    bool revXZ = revisarXZ(APV);
-                                    bool revOF = revisarOferta(APV);
-                                    if (!(APV.claveLineaNegocio == "T" || APV.claveLineaNegocio == "H" || APV.claveLineaNegocio == "U" || APV.claveLineaNegocio == "I"))
-                                    {
-                                        if (!revXZ && !revOFC && !revOF)
-                                            listaPIVOTE1.Add(APV);
-                                    }
-                                }
-
-
-
-                                //decimal total = totales.total;
-                                decimal total = listaPIVOTE1.Sum(p => p.importeUI);
-                                //decimal monedero = 0m;
-                                string movimiento = folioVenta.Substring(0, 1);
-                                //string pre_avisoVT = "";
-
-                                if (total >= 100m && !(formasPago.Any(efp => efp.Key == "PUNTOS")) && activoMonedero() /*&& Validacion()*/)
-                                {
-                                    if (VariablesGlobales.mensajeTexto)
-                                    {
-                                        if (VariablesGlobales.idClienteCRM > 0 && VariablesGlobales.ClienteValidado)
+                                        if (VariablesGlobales.idClienteCRM > 0)
                                         {
-                                            monedero = .01m * total;
+                                            revOFC = revisarOfertaC(APV, VariablesGlobales.idClienteCRM);
+                                        }
+                                        bool revXZ = revisarXZ(APV);
+                                        bool revOF = revisarOferta(APV);
+                                        if (!(APV.claveLineaNegocio == "T" || APV.claveLineaNegocio == "H" || APV.claveLineaNegocio == "U" || APV.claveLineaNegocio == "I"))
+                                        {
+                                            if (!revXZ && !revOFC && !revOF)
+                                                listaPIVOTE1.Add(APV);
+                                        }
+                                    }
 
-                                            pre_avisoVT = "Venta terminada\r\nSin cambio\nUsted ha acumulado " + monedero.ToString("C") + " pesos";
+                                    foreach (ArticuloPuntoVenta APV in listaVentaMayoreo)
+                                    {
+                                        bool revOFC = false;
 
-                                            if (cambio < 0)
+                                        if (VariablesGlobales.idClienteCRM > 0)
+                                        {
+                                            revOFC = revisarOfertaC(APV, VariablesGlobales.idClienteCRM);
+                                        }
+                                        bool revXZ = revisarXZ(APV);
+                                        bool revOF = revisarOferta(APV);
+                                        if (!(APV.claveLineaNegocio == "T" || APV.claveLineaNegocio == "H" || APV.claveLineaNegocio == "U" || APV.claveLineaNegocio == "I"))
+                                        {
+                                            if (!revXZ && !revOFC && !revOF)
+                                                listaPIVOTE1.Add(APV);
+                                        }
+                                    }
+
+
+
+                                    //decimal total = totales.total;
+                                    decimal total = listaPIVOTE1.Sum(p => p.importeUI);
+                                    //decimal monedero = 0m;
+                                    string movimiento = folioVenta.Substring(0, 1);
+                                    //string pre_avisoVT = "";
+
+                                    if (total >= 100m && !(formasPago.Any(efp => efp.Key == "PUNTOS"))  /*&& Validacion()*/)
+                                    {
+                                        if (VariablesGlobales.mensajeTexto)
+                                        {
+                                            if (VariablesGlobales.idClienteCRM > 0 && VariablesGlobales.ClienteValidado)
                                             {
-                                                pre_avisoVT = "Venta terminada\r\nCambio: $" + (cambio * -1) + "\nUsted ha acumulado " + monedero.ToString("C") + " pesos";
-                                            }
+                                                monedero = .01m * total;
 
-                                            try
+                                                pre_avisoVT = "Venta terminada\r\nSin cambio\nUsted ha acumulado " + monedero.ToString("C") + " pesos";
+
+                                                if (cambio < 0)
+                                                {
+                                                    pre_avisoVT = "Venta terminada\r\nCambio: $" + (cambio * -1) + "\nUsted ha acumulado " + monedero.ToString("C") + " pesos";
+                                                }
+
+                                                try
+                                                {
+                                                    guardarMonedero(monedero, folioVenta, fechaTicket, total, movimiento);
+
+                                                }
+                                                catch (Exception ex)
+                                                {
+                                                    pre_avisoVT = "Venta finalizada.\n Error en el monedero electrónico";
+                                                }
+
+
+
+                                                //Antes de mostrar avisos de venta terminada mostrar los posibles premios por dinamic
+                                                if (existeDinamica)
+                                                {
+                                                    mostrarPremiosObtenidos(folioVenta);
+                                                }
+
+                                                //mostrarMensajePV(TipoMensajePV.terminadoExitoso, "Venta terminada");
+                                                //aviso.mostrarAviso(TipoAvisoPV.ventaTerminada, avisoVT);
+                                            }
+                                            else
                                             {
-                                                guardarMonedero(monedero, folioVenta, fechaTicket, total, movimiento);
-
+                                                MessageBox.Show("PARA SER ACREEDOR AL MONEDERO TIENE QUE DARSE DE ALTA EN LA VENTANA DE CLIENTE CRM");
                                             }
-                                            catch (Exception ex)
-                                            {
-                                                pre_avisoVT = "Venta finalizada.\n Error en el monedero electrónico";
-                                            }
-
-
-
-                                            //Antes de mostrar avisos de venta terminada mostrar los posibles premios por dinamic
-                                            if (existeDinamica)
-                                            {
-                                                mostrarPremiosObtenidos(folioVenta);
-                                            }
-
-                                            //mostrarMensajePV(TipoMensajePV.terminadoExitoso, "Venta terminada");
-                                            //aviso.mostrarAviso(TipoAvisoPV.ventaTerminada, avisoVT);
                                         }
                                         else
                                         {
-                                            MessageBox.Show("PARA SER ACREEDOR AL MONEDERO TIENE QUE DARSE DE ALTA EN LA VENTANA DE CLIENTE CRM");
+                                            if (VariablesGlobales.idClienteCRM > 0)
+                                            {
+                                                monedero = .01m * total;
+                                                pre_avisoVT = "Venta terminada\r\nSin cambio\nUsted ha acumulado " + monedero.ToString("C") + " pesos";
+
+                                                if (cambio < 0)
+                                                {
+                                                    pre_avisoVT = "Venta terminada\r\nCambio: $" + (cambio * -1) + "\nUsted ha acumulado " + monedero.ToString("C") + " pesos";
+                                                }
+
+                                                try
+                                                {
+                                                    guardarMonedero(monedero, folioVenta, fechaTicket, total, movimiento);
+
+                                                }
+                                                catch (Exception ex)
+                                                {
+                                                    pre_avisoVT = "Venta finalizada.\n Error en el monedero electrónico";
+                                                }
+
+                                                //Antes de mostrar avisos de venta terminada mostrar los posibles premios por dinamic
+                                                if (existeDinamica)
+                                                {
+                                                    mostrarPremiosObtenidos(folioVenta);
+                                                }
+
+                                                //mostrarMensajePV(TipoMensajePV.terminadoExitoso, "Venta terminada");
+                                                //aviso.mostrarAviso(TipoAvisoPV.ventaTerminada, avisoVT);
+
+                                            }
+                                            else
+                                            {
+                                                MessageBox.Show("PARA SER ACREEDOR AL MONEDERO TIENE QUE VALIDARCE EN LA VENTANA DE CLIENTE CRM");
+                                            }
                                         }
+
+
                                     }
                                     else
                                     {
-                                        if (VariablesGlobales.idClienteCRM > 0)
+                                        pre_avisoVT = "Venta terminada\r\nSin cambio";
+
+                                        if (cambio < 0)
                                         {
-                                            monedero = .01m * total;
-                                            pre_avisoVT = "Venta terminada\r\nSin cambio\nUsted ha acumulado " + monedero.ToString("C") + " pesos";
-
-                                            if (cambio < 0)
-                                            {
-                                                pre_avisoVT = "Venta terminada\r\nCambio: $" + (cambio * -1) + "\nUsted ha acumulado " + monedero.ToString("C") + " pesos";
-                                            }
-
-                                            try
-                                            {
-                                                guardarMonedero(monedero, folioVenta, fechaTicket, total, movimiento);
-
-                                            }
-                                            catch (Exception ex)
-                                            {
-                                                pre_avisoVT = "Venta finalizada.\n Error en el monedero electrónico";
-                                            }
-
-                                            //Antes de mostrar avisos de venta terminada mostrar los posibles premios por dinamic
-                                            if (existeDinamica)
-                                            {
-                                                mostrarPremiosObtenidos(folioVenta);
-                                            }
-
-                                            //mostrarMensajePV(TipoMensajePV.terminadoExitoso, "Venta terminada");
-                                            //aviso.mostrarAviso(TipoAvisoPV.ventaTerminada, avisoVT);
-
+                                            pre_avisoVT = "Venta terminada\r\nCambio: $" + (cambio * -1);
                                         }
-                                        else
+
+                                        //Antes de mostrar avisos de venta terminada mostrar los posibles premios por dinamic
+                                        if (existeDinamica)
                                         {
-                                            MessageBox.Show("PARA SER ACREEDOR AL MONEDERO TIENE QUE VALIDARCE EN LA VENTANA DE CLIENTE CRM");
+                                            mostrarPremiosObtenidos(folioVenta);
                                         }
+
                                     }
-
-
-                                }
-                                else
-                                {
-                                    pre_avisoVT = "Venta terminada\r\nSin cambio";
-
-                                    if (cambio < 0)
-                                    {
-                                        pre_avisoVT = "Venta terminada\r\nCambio: $" + (cambio * -1);
-                                    }
-
-                                    //Antes de mostrar avisos de venta terminada mostrar los posibles premios por dinamic
-                                    if (existeDinamica)
-                                    {
-                                        mostrarPremiosObtenidos(folioVenta);
-                                    }
-
                                 }
                             }
 
@@ -5940,10 +5946,24 @@ namespace WindowsForms.PuntoDeVenta
         private bool activoMonedero()
         {
             bool res = false;
-            SqlDataReader tb = Tabla("SELECT valor FROM variable_config WHERE nombre = 'MONEDERO'");
-            if(tb.Read())
+            SqlDataReader tb = null;
+            try
             {
-                res = Convert.ToBoolean(tb.GetValue(0));
+                tb = Tabla("SELECT valor FROM variable_config WHERE nombre = 'MONEDERO'");
+                if (tb.Read())
+                {
+                    res = Convert.ToBoolean(tb.GetValue(0));
+                }
+                
+
+            }
+            catch {
+                MessageBox.Show("No se ha podido verificar el monedero");
+                res = false;
+            }
+            finally
+            {
+                if (tb != null) tb.Close();
             }
             return res;
         }
@@ -7578,6 +7598,7 @@ namespace WindowsForms.PuntoDeVenta
             //    actualizarGrid();
 
         }
+        
     }
 
 

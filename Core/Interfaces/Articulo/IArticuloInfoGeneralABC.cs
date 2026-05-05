@@ -12,6 +12,8 @@ namespace Core.Interfaces.Articulo
         Core.Modelos.Result<int> guardar(Core.Modelos.Articulo a);
         Core.Modelos.Result<int> Actualizar(Core.Modelos.Articulo a);
         Core.Modelos.Result<Core.Modelos.Articulo> consultaPorClave(String clave);
+
+        Core.Modelos.Result<Core.Modelos.Articulo> consultaPorClaveC(String clave);
         Core.Modelos.Result<Core.Modelos.Articulo> consultaPorClavePromociones(String clave, int idProveedor);
         Core.Modelos.Result<Core.Modelos.Articulo> consultaPorId(int id);
         Core.Modelos.Result<Core.Modelos.Articulo> consultaPorDescSup(String descSup);

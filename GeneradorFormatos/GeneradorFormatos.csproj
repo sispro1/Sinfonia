@@ -80,6 +80,7 @@
     <Compile Include="MovimientosAlmacen\PlantillaCompra.cs" />
     <Compile Include="MovimientosAlmacen\PlantillaMovimiento.cs" />
     <Compile Include="MovimientosAlmacen\PlantillaBoleto.cs" />
+    <Compile Include="MovimientosAlmacen\PlantillaTicketPromociones.cs" />
     <Compile Include="MovimientosAlmacen\PlantillaVale.cs" />
     <Compile Include="MovimientosAlmacen\PlantillaVenta Original.cs" />
     <Compile Include="MovimientosAlmacen\PlantillaVentaNuevo.cs" />

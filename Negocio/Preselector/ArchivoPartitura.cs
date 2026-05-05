@@ -554,8 +554,9 @@ namespace Negocio.Preselector
         public static void generarPartitura(ArchivoPretransferencia archivo, String ruta)
         {
             Type t  = archivo.GetType();
-            var doc = archivo.XmlStringSerialize<ArchivoPretransferencia>();           
-
+            var doc = archivo.XmlStringSerialize<ArchivoPretransferencia>();
+            if(Sesion.usuario.nombreUsuario != "MASTER")
+            ruta = ruta.Substring(0, ruta.LastIndexOf("\\")) + "\\" + archivo.Folio + ".xml";
             // guarda el documento en la ruta indicada
             XDocument.Parse(doc).Save(ruta, SaveOptions.DisableFormatting);
         }
@@ -591,6 +592,42 @@ namespace Negocio.Preselector
 
             return result;
         }
+
+
+        public static List<PretransferenciaDetalle> cargarPartituraOrdenTransfer(int idPremov)
+        {
+
+            // Carga el documento de la ruta indicada, debe ser un xml valido, si no lanza una excepción, entonces debe de ir dentro de un try catch
+
+
+            // parsea el documento obtenido en la clase deseada, este debe de poner en un try catch, para que si no jala, se cache la excepción y se avise que el documento no machea con el tipo de la clase
+            
+
+            ArchivoPretransferencia archivo = null;
+
+            try
+            {
+                archivo = convertirArchivoOrdenT(idPremov);
+            }
+            catch (Exception e)
+            {
+                throw new Exception(Errores.CARGA_PARTITURA, e);
+            }
+
+            //Console.WriteLine("Correcto: " + ArchivoCompositor.validacionArchivoOrdenCompra(ordenCompra));
+            Pretransferencia ordenTransferencia = validarPretransferencia(archivo);
+
+            if (!ordenTransferencia.isSuccess())
+            {
+                throw new Exception(ordenTransferencia.errores);
+            }
+
+            //List<OrdenCompraDetalle> detalles = validarOrdenCompraDetalle(archivo);
+            List<PretransferenciaDetalle> result = crearPretransferencia(ordenTransferencia);
+
+            return result;
+        }
+
 
         private static ArchivoOrdenCompra convertirArchivoOrden(int idPremov)
         {
@@ -700,5 +737,120 @@ namespace Negocio.Preselector
 
             return obj;
         }
+
+
+
+
+        private static ArchivoPretransferencia convertirArchivoOrdenT(int idPremov)
+        {
+            ArchivoPretransferencia obj = new ArchivoPretransferencia();
+
+
+            try
+            {
+                Conexion.SqlServer bd = new Conexion.SqlServer();
+
+                string sql = "select * from preOrden_transferencia where id_preOrden_transferencia=" + idPremov;
+
+                bd.Conectar();
+
+                SqlDataReader dr = bd.consulta_sql(sql);
+
+                while (dr.Read())
+                {
+                    string folio = dr[2].ToString();
+                    decimal subtotal = Convert.ToDecimal(dr[3].ToString());
+                    decimal descuento = Convert.ToDecimal(dr[4].ToString());
+                    decimal totalNeto = Convert.ToDecimal(dr[5].ToString());
+                    DateTime fecha = Convert.ToDateTime(dr[6].ToString());
+                    string cvs_origen = dr[7].ToString();
+                    string cvs_destino = dr[8].ToString();
+                    DateTime vigencia = Convert.ToDateTime(dr[9].ToString());
+                    string estado = "Pendiente";
+
+                    obj.ClaveSucursal = Sesion.usuario.cveSucursal;
+                    obj.Folio = folio;
+                    obj.Observaciones = "";
+                    obj.Subtotal = subtotal;
+                    obj.Descuento = descuento;
+                    obj.TotalNeto = totalNeto;
+                    obj.Fecha = fecha;
+                    obj.ClaveSucursalOrigen = cvs_origen;
+                    obj.ClaveSucursalDestino = cvs_destino;
+                    obj.FechaFinVigencia = vigencia;
+                    obj.Estado = estado;
+
+                    // permiteFactura = Convert.ToBoolean(dr[0].ToString());
+                }
+
+                bd.Cerrar();
+                //  return permiteFactura;
+            }
+            catch (Exception)
+            {
+                //  MessageBox.Show("No se cargo los datos de la variable FACTURAR_MES_ANTERIOR", "Error De Datos", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                // return false;
+            }
+
+            List<ArchivoArticulo> articulos = new List<ArchivoArticulo>();
+
+            try
+            {
+                Conexion.SqlServer bd = new Conexion.SqlServer();
+
+                string sql = "select pre.*,iva.tasa,ieps.tasa from preOrden_Transferencia_Detalle pre inner join articulo art on pre.clave=art.clave inner join impuesto iva on art.id_iva_venta=iva.id_impuesto inner join impuesto ieps on art.id_ieps_venta=ieps.id_impuesto where id_preOrden_Transferencia=" + idPremov + " order by clave";
+
+                bd.Conectar();
+
+                SqlDataReader dr = bd.consulta_sql(sql);
+                int cont = 1;
+                while (dr.Read())
+                {
+
+                    ArchivoArticulo archivo = new ArchivoArticulo();
+
+                    string clave = dr[2].ToString();
+                    decimal cantidad = Convert.ToDecimal(dr[3].ToString());
+                    decimal unitario = Convert.ToDecimal(dr[4].ToString());
+                    string unidadMedida = dr[5].ToString();
+                    decimal descuento = Convert.ToDecimal(dr[6].ToString());
+                    decimal importe = Convert.ToDecimal(dr[7].ToString());
+                    decimal iva = Convert.ToDecimal(dr[8].ToString());
+                    decimal ieps = Convert.ToDecimal(dr[9].ToString());
+                    int consecutivo = cont;
+
+                    archivo.ClaveArticulo = clave;
+                    archivo.Consecutivo = (uint)consecutivo;
+                    archivo.Cantidad = cantidad;
+                    archivo.CostoUnitario = unitario;
+                    archivo.DescripcionUnidadMedida = unidadMedida;
+                    archivo.Descuento = descuento;
+                    archivo.Importe = importe;
+                    archivo.Iva = iva;
+                    archivo.Ieps = ieps;
+
+
+
+                    cont++;
+
+                    // permiteFactura = Convert.ToBoolean(dr[0].ToString());
+
+                    articulos.Add(archivo);
+                }
+
+                bd.Cerrar();
+                //  return permiteFactura;
+            }
+            catch (Exception)
+            {
+                //  MessageBox.Show("No se cargo los datos de la variable FACTURAR_MES_ANTERIOR", "Error De Datos", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                // return false;
+            }
+
+            obj.Articulos = articulos;
+
+            return obj;
+        }
+
     }
 }

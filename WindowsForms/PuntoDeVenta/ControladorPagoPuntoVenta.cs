@@ -224,11 +224,13 @@ namespace WindowsForms.PuntoDeVenta
         }
 
 
-       public void  desbloquearCamposCobro()
+        public void  desbloquearCamposCobro()
         {
             cmbTipoDePago.Enabled = true;
             tbImporte.Enabled = true;
         }
+
+        //agrega al grid forma de pago
         public async Task agregarAlGridAsync()
         
         {
@@ -277,23 +279,24 @@ namespace WindowsForms.PuntoDeVenta
 
 
 
-
-
+                //pago venta
+                
                 if (!(lstSuperInicial.Count == 0 && lstMayoreoInicial.Count == 0 && lstCombosInicial.Count==0 ) || (!esAnticipo && esCredito))
                 {
 
-
+                    //Verifica que el Importe sea un numero
                     if (Decimal.TryParse(tbImporte.Text, out importe))
                     {
+                        //Calcula la comisión. Creo que en general no se usa. pero carga los datos de la definición de la forma de pago
                         decimal comisionCalculada = (importe * formaPago.porcentajeCargo / (100 + formaPago.porcentajeCargo));
-
+                        //De la forma de pago si se puede volver a usar en la misma venta
                         if (formaPago.repetirForma)
                         {
                             agregar = true;
                             agregoPago = true;
                         }
-                        else
-                            if (existeEnLista())
+                        //Determina si la forma de pago ya está en el grid. El else asegura que al menos entre 1 vez a la forma de pago aunque no se repíta.
+                        else if (existeEnLista())
                         {
                             agregar = false;
                             agregoPago = false;
@@ -304,8 +307,9 @@ namespace WindowsForms.PuntoDeVenta
                             agregar = true;
                             agregoPago = true;
                         }
-
+                        //Algunas condiciones las cuales no deberían ocurrir para que no se cobre de más al cliente.
                         if (agregar)
+
                             if ((aPagar - pagado) <= 0)
                             {
                                 agregar = false;
@@ -331,6 +335,7 @@ namespace WindowsForms.PuntoDeVenta
 
                         if (agregar)
                         {
+                            //Es un poco redeundante ponerlo así bastaría solo poner por descripción a menos la forma 6 no siempre sea vales por devolcion y viceversa
                             if (formaPago.id == 6 || formaPago.descripcion.Equals("VALES POR DEVOLUCION"))
                             {
                                 bool sinResultados = false;
@@ -447,9 +452,10 @@ namespace WindowsForms.PuntoDeVenta
 
 
                         }
-
+                        //Todo este agregar contempla formas de pago convecionales
                         if (agregar)
                         {
+                            //Segun yo nunca entra a esta parte
                             if (formaPago.pideBanco)
                             {
                                 WFBancoPV wfBanco = new WFBancoPV(new DAOBanco());
@@ -539,110 +545,113 @@ namespace WindowsForms.PuntoDeVenta
                                 }
                                 else
                                 {
+                                    //forma de pago tarjeta
                                     if (formaPago.esTarjeta)
                                     {
 
+                                        /*
+                                        if (formaPago.descripcion.Contains("VALES DESPENSA"))
+                                        {
 
-                                        //if (formaPago.descripcion.Contains("VALES DESPENSA"))
-                                        //{
+                                            string usuario = "";
+                                            string referenciaMensaje = obtenerReferenciaUnico();
+                                            Result<VariableConfiguracion> res = iVariableConfig.obtenerVariableSN(Sesion.usuario.idSucursal, "USUARIO_CLIP");
+                                            if (res.isSuccess())
+                                            {
+                                                usuario = res.getResult().valor;
+                                            }
+                                            else
+                                            {
+                                                MessageBox.Show(res.getError()._message, "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                                            }
 
-                                        //    string usuario = "";
-                                        //    string referenciaMensaje = obtenerReferenciaUnico();
-                                        //    Result<VariableConfiguracion> res = iVariableConfig.obtenerVariableSN(Sesion.usuario.idSucursal, "USUARIO_CLIP");
-                                        //    if (res.isSuccess())
-                                        //    {
-                                        //        usuario = res.getResult().valor;
-                                        //    }
-                                        //    else
-                                        //    {
-                                        //        MessageBox.Show(res.getError()._message, "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
-                                        //    }
-
-                                        //    ParametrosClip param = new ParametrosClip(importe, usuario, referenciaMensaje, "Caja:" + Sesion.usuario.noCaja + " - " + DateTime.Now.ToShortTimeString());
-
-
-                                        //    RespuestaEnviarClip respuesta = enviarAClip(param);
-
-                                        //    if (respuesta != null)
-                                        //    {
-
-                                        //        DialogResult dr = MessageBox.Show("¿Ya se realizo la transacción?", "Title", MessageBoxButtons.YesNoCancel, MessageBoxIcon.Information);
-
-                                        //        if (dr == DialogResult.Yes)
-                                        //        {
-                                        //            transaccionClip = null;
-                                        //            WFClipPV obj = new WFClipPV(referenciaMensaje);
-
-                                        //            referenciaClip = referenciaMensaje;
-                                        //            obj.transaccionConsultada += transaccionConsultada;
-                                        //            //WFClipPV obj = new WFClipPV(respuesta.payment_request_code);
-                                        //            obj.StartPosition = FormStartPosition.CenterScreen;
-                                        //            obj.ShowDialog();
-
-                                        //            if (transaccionClip != null)
-                                        //            {
-                                        //                ITransaccionBanco iTrans = new DAOTransaccionBanco();
-                                        //                ////////////////////////////////////////////////
-                                        //                ///
+                                            ParametrosClip param = new ParametrosClip(importe, usuario, referenciaMensaje, "Caja:" + Sesion.usuario.noCaja + " - " + DateTime.Now.ToShortTimeString());
 
 
+                                            RespuestaEnviarClip respuesta = enviarAClip(param);
 
+                                            if (respuesta != null)
+                                            {
 
-                                        //                TransaccionBanco transaccion = new TransaccionBanco(
-                                        //    Sesion.usuario.idSucursal,
-                                        //    Sesion.usuario.idCaja,
-                                        //    importe,
-                                        //    importe - ((importe * 100) / (100 + formaPago.porcentajeCargo)),
-                                        //    "TPV",
-                                        //    transaccionClip.merchant_invoice,
-                                        //    "",
-                                        //    transaccionClip.receipt_no,
-                                        //    Sesion.usuario.idUsuario,
-                                        //    0, 0
-                                        //    );
+                                                DialogResult dr = MessageBox.Show("¿Ya se realizo la transacción?", "Title", MessageBoxButtons.YesNoCancel, MessageBoxIcon.Information);
+
+                                                if (dr == DialogResult.Yes)
+                                                {
+                                                    transaccionClip = null;
+                                                    WFClipPV obj = new WFClipPV(referenciaMensaje);
+
+                                                    referenciaClip = referenciaMensaje;
+                                                    obj.transaccionConsultada += transaccionConsultada;
+                                                    //WFClipPV obj = new WFClipPV(respuesta.payment_request_code);
+                                                    obj.StartPosition = FormStartPosition.CenterScreen;
+                                                    obj.ShowDialog();
+
+                                                    if (transaccionClip != null)
+                                                    {
+                                                        ITransaccionBanco iTrans = new DAOTransaccionBanco();
+                                                        ////////////////////////////////////////////////
+                                                        ///
 
 
 
-                                        //                Result<int> resp = iTrans.guardar(transaccion);
-                                        //                if (resp.isSuccess())
-                                        //                {
-                                        //                    idTransaccion = resp.getResult();
-                                        //                    lstIDsTPV.Add(new ListaIDs(idTransaccion));
+
+                                                        TransaccionBanco transaccion = new TransaccionBanco(
+                                            Sesion.usuario.idSucursal,
+                                            Sesion.usuario.idCaja,
+                                            importe,
+                                            importe - ((importe * 100) / (100 + formaPago.porcentajeCargo)),
+                                            "TPV",
+                                            transaccionClip.merchant_invoice,
+                                            "",
+                                            transaccionClip.receipt_no,
+                                            Sesion.usuario.idUsuario,
+                                            0, 0
+                                            );
 
 
-                                        //                    Result<int> respT = iTrans.guardarClip(transaccionClip, idTransaccion);
+
+                                                        Result<int> resp = iTrans.guardar(transaccion);
+                                                        if (resp.isSuccess())
+                                                        {
+                                                            idTransaccion = resp.getResult();
+                                                            lstIDsTPV.Add(new ListaIDs(idTransaccion));
 
 
-                                        //                }
+                                                            Result<int> respT = iTrans.guardarClip(transaccionClip, idTransaccion);
 
 
-                                        //                ////////////////////////////////////////////////
+                                                        }
 
 
-                                        //            }
-                                        //            else
-                                        //            {
-                                        //                agregar = false;
-                                        //                agregoPago = false;
-                                        //            }
-                                        //        }
-                                        //        else
-                                        //        {
-                                        //            agregar = false;
-                                        //            agregoPago = false;
-                                        //        }
+                                                        ////////////////////////////////////////////////
 
 
-                                        //    }
-                                        //    else
-                                        //    {
-                                        //        MessageBox.Show("No se Puede conectar con la terminal Clip", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
-                                        //        agregar = false;
-                                        //        agregoPago = false;
-                                        //    }
+                                                    }
+                                                    else
+                                                    {
+                                                        agregar = false;
+                                                        agregoPago = false;
+                                                    }
+                                                }
+                                                else
+                                                {
+                                                    agregar = false;
+                                                    agregoPago = false;
+                                                }
 
 
-                                        //}
+                                            }
+                                            else
+                                            {
+                                                MessageBox.Show("No se Puede conectar con la terminal Clip", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                                                agregar = false;
+                                                agregoPago = false;
+                                            }
+
+
+                                        }
+                                        */
+
                                         if (formaPago.descripcion.Equals("SANTANDER"))
                                         {
 
@@ -748,7 +757,8 @@ namespace WindowsForms.PuntoDeVenta
                                         else
                                         if (formaPago.descripcion.Equals("BANAMEX"))
                                         {
-
+                                            //busca configuraciones de la terminal
+                                            #region configuracion terminal banamex
                                             int meses = 0;
                                             try
                                             {
@@ -787,10 +797,12 @@ namespace WindowsForms.PuntoDeVenta
 
                                                 throw;
                                             }
+                                            #endregion
 
 
-
-
+                                            //busca si la terminal cuenta con meses sin interes
+                                            //Considero que es una falta de eficiencia como está. Primero debe comparar sí el monto entra dentro del mínimo para después ir a buscar la configuración
+                                            #region configuracion meses_sin_intereses
                                             bool mesesActivo = false;
 
                                             Result<VariableConfiguracion> resu = iVariableConfig.obtenerVariableSN(Sesion.usuario.idSucursal, "MESSES_SIN_INTERESES");
@@ -800,7 +812,7 @@ namespace WindowsForms.PuntoDeVenta
                                             }
 
 
-
+                                            
                                             if (mesesActivo)
                                             {
                                                 mesesActivo = importe < 3500 ? false:true;
@@ -832,12 +844,10 @@ namespace WindowsForms.PuntoDeVenta
                                                 }
 
                                             }
+                                            #endregion
+
 
                                             bool eligioMeses = false;
-
-
-
-
                                             Banamex.amount = importe.ToString();
 
                                             string Trama = "";
@@ -855,7 +865,7 @@ namespace WindowsForms.PuntoDeVenta
                                                     eligioMeses = false;
                                                 }
                                             }
-
+                                            //Por como está la estructura al parecer no permite elegir meses sin interes y aparte retirar.
                                             if (eligioMeses)
                                             {
                                                 int numeroMeses = meses;
@@ -863,7 +873,8 @@ namespace WindowsForms.PuntoDeVenta
                                             }
                                             else
                                             {
-
+                                                //Revisa si esta activo el retiro de efectivo
+                                                #region configura retiro
                                                 bool activarCashback;
 
                                                 Result<VariableConfiguracion> resc = iVariableConfig.obtenerVariableSN(Sesion.usuario.idSucursal, "CASHBACK_ACTIVO");
@@ -875,43 +886,49 @@ namespace WindowsForms.PuntoDeVenta
                                                 {
                                                     activarCashback = false;
                                                 }
+                                                #endregion
 
+                                                //Abre un monton de ventanas para lo del cashback
+                                                if (activarCashback) 
+                                                { 
 
+                                                    preCashBack pre = new preCashBack();
+                                                    Banamex.cashBackApplied = false;
+                                                    //Banamex.amountCashback = 0;
 
-                                                if (activarCashback) { 
+                                                    pre.ShowDialog();
 
-                                                preCashBack pre = new preCashBack();
-                                                Banamex.cashBackApplied = false;
-                                                //Banamex.amountCashback = 0;
-
-                                                pre.ShowDialog();
-
-                                                if (Banamex.aplicaCashBack)
-                                                {
-                                                    //Obtenemos Cashback
-
-                                                    Cashback form2 = new Cashback();
-                                                    form2.signo = "$";
-                                                    form2.currency = descripcionMoneda; //txtCurrency.Text;
-                                                    form2.ShowDialog();
-
-                                                    //si se seleccionó un monto para retirar
-                                                    if (Banamex.cashBackApplied)
+                                                    if (Banamex.aplicaCashBack)
                                                     {
+                                                        //Obtenemos Cashback
 
-                                                        CashBackConfirmacion form3 = new CashBackConfirmacion();
-                                                        form3.signoMoneda = "$";
-                                                        form3.currency = "MXN";
-                                                        form3.amount = importe.ToString();
-                                                        form3.ShowDialog();
+                                                        Cashback form2 = new Cashback();
+                                                        form2.signo = "$";
+                                                        form2.currency = descripcionMoneda; //txtCurrency.Text;
+                                                        form2.ShowDialog();
 
-
-
+                                                        //si se seleccionó un monto para retirar
                                                         if (Banamex.cashBackApplied)
                                                         {
-                                                            // Cobro con cashback
 
-                                                            Trama = obtenerTrama(Banamex.cashBackApplied);
+                                                            CashBackConfirmacion form3 = new CashBackConfirmacion();
+                                                            form3.signoMoneda = "$";
+                                                            form3.currency = "MXN";
+                                                            form3.amount = importe.ToString();
+                                                            form3.ShowDialog();
+
+
+
+                                                            if (Banamex.cashBackApplied)
+                                                            {
+                                                                // Cobro con cashback
+
+                                                                Trama = obtenerTrama(Banamex.cashBackApplied);
+                                                            }
+                                                            else
+                                                            {
+                                                                Trama = obtenerTrama(Banamex.cashBackApplied);
+                                                            }
                                                         }
                                                         else
                                                         {
@@ -922,26 +939,17 @@ namespace WindowsForms.PuntoDeVenta
                                                     {
                                                         Trama = obtenerTrama(Banamex.cashBackApplied);
                                                     }
-                                                }
-                                                else
-                                                {
-                                                    Trama = obtenerTrama(Banamex.cashBackApplied);
-                                                }
 
-                                            }
+                                                }
+                                                
                                                 else
                                                 {
                                                     Trama = obtenerTrama(false);
                                                 }
-                                            }
-                                            
-
+                                            }                                            
                                             System.Windows.Forms.Cursor.Current = System.Windows.Forms.Cursors.WaitCursor;
-
+                                            //Envia la informacion al banco que raro que no tenga try
                                             string response = StartClient(Trama, "127.0.0.1", 11000);
-
-
-
 
                                             /*---------------------------------------------------------------------------------------------*/
                                             response = response.Replace("|Respuesta=", "").Replace("|dcs_form=T060S000|", "");
@@ -953,6 +961,8 @@ namespace WindowsForms.PuntoDeVenta
                                                 if (lstRespuesta[0].Contains("trn_internal_respcode"))
                                                 {
                                                     string[] res = lstRespuesta[0].Split('=');
+
+                                                    //Considero que aquí debería haber un try
 
                                                     if (res[1] == "-1")
                                                     {
@@ -984,14 +994,14 @@ namespace WindowsForms.PuntoDeVenta
 
                                                         }
                                                                                            //falta cashback y comision
-
+                                                        //Guarda la transaccion
                                                         Result<int> resp = iTrans.guardar(transaccion);
                                                         if (resp.isSuccess())
                                                         {
                                                             idTransaccion = resp.getResult();
                                                             lstIDsTPV.Add(new ListaIDs(idTransaccion));
 
-
+                                                            //Me sorprende que el try no tenga catch y aunque esté comentado no había nada.
                                                             try
                                                             {
                                                                 Result<int> respT = iTrans.guardarBanamex(transBanamex, idTransaccion);
@@ -999,21 +1009,23 @@ namespace WindowsForms.PuntoDeVenta
                                                             }
                                                             catch( Exception ex)
                                                             {
-
+                                                                
+                                                                //MessageBox.Show("No fue posible continuar con la transaccion comunicarse con contabilidad si ya fue cobrado el monto");
+                                                                //throw;
                                                             }
-                                                            //if (respT.isSuccess())
-                                                            //{
-                                                            //    agregar = true;
-                                                            //    if (esCredito)
-                                                            //    {
-                                                            //        agregoPago = true;
-                                                            //    }
-                                                            //}
-                                                            //else
-                                                            //{
-                                                            //    agregar = false;
-                                                            //    agregoPago = false;
-                                                            //}
+                                                            /*if (respT.isSuccess())
+                                                            {
+                                                                agregar = true;
+                                                                if (esCredito)
+                                                                {
+                                                                    agregoPago = true;
+                                                                }
+                                                            }
+                                                            else
+                                                            {
+                                                                agregar = false;
+                                                                agregoPago = false;
+                                                            }*/
                                                             agregar = true;
 
                                                         }
@@ -1368,19 +1380,24 @@ namespace WindowsForms.PuntoDeVenta
                         }
                         else
                         {
-                            cobrando = false; desbloquearCamposCobro();
+                            cobrando = false; 
+                            desbloquearCamposCobro();
                             //desbloquearCamposCobro();
                         }
+
+                        //Si la ejecucon entra a alguna forma de pago inmediatamente debe llegar hasta aquí porque solo puede haber una forma de pago por corrida. 
 
                         if (agregar)
                         {
                             agregar = true;
                             agregoPago = true;
+                            //Sí la lista de forma de pago está en 0
                             if (lsFPV.Count == 0)
                             {
                                 Result<string> resAES = null;
                                 string artsSinExtS = string.Empty;
                                 string artsSinExtM = string.Empty;
+                                //Hace una revisón de los articulos donde sí tienen existencia                                
                                 if (lstSuperInicial.Count > 0)
                                 {
                                     List<ListaIDsCantidad> lstArtsCantSuper = new List<ListaIDsCantidad>();
@@ -1432,6 +1449,7 @@ namespace WindowsForms.PuntoDeVenta
 
                             if (agregar)
                             {
+                                //Revisa si la forma de pago son vales casa vargas
                                 if (cmbTipoDePago.SelectedValue.ToString() == "7")
                                 {
                                     if (ValFolioACV(tbReferencia.Text.Trim()) > 0)
@@ -1476,18 +1494,20 @@ namespace WindowsForms.PuntoDeVenta
                                     {
                                         tbReferencia.Text = referenciaClip;
                                     }
+                                    //Coloca la forma de en el grid una vez que ya se cobro
                                     FormaPagoPuntoVenta fppv = new FormaPagoPuntoVenta((FormaDePago)cmbTipoDePago.SelectedItem, tbReferencia.Text, Convert.ToDecimal(tbImporte.Text), idBanco, idValeDevolucion, cmbTipoDePago.SelectedText, idTransaccion, comisionCalculada);
                                     lsFPV.Add(fppv);
-                                    //if (VariablesGlobales.cobroCashback)
-                                    //{
-                                    //    fppv = new FormaPagoPuntoVenta((FormaDePago)cmbTipoDePago.SelectedItem, tbReferencia.Text, Convert.ToDecimal(VariablesGlobales.montoCashback), idBanco, idValeDevolucion, "Cashback", idTransaccion, VariablesGlobales.costoServicio);
-                                    //    lsFPV.Add(fppv);
-                                    //}
+                                    /*if (VariablesGlobales.cobroCashback)
+                                    {
+                                        fppv = new FormaPagoPuntoVenta((FormaDePago)cmbTipoDePago.SelectedItem, tbReferencia.Text, Convert.ToDecimal(VariablesGlobales.montoCashback), idBanco, idValeDevolucion, "Cashback", idTransaccion, VariablesGlobales.costoServicio);
+                                        lsFPV.Add(fppv);
+                                    }*/
                                     DGVFormaDePago.Rows.Add(cmbTipoDePago.SelectedValue, cmbTipoDePago.Text, Convert.ToDecimal(tbImporte.Text));
                                     limpiarCampos();
                                     cambioEnComisiones(obtenerTotalComision(), pagado, true);
                                     actualizarMontos(aPagar, false);
-                                    cobrando = false; desbloquearCamposCobro();
+                                    cobrando = false; 
+                                    desbloquearCamposCobro();
                                 }
                             }
                             else
@@ -1513,6 +1533,7 @@ namespace WindowsForms.PuntoDeVenta
                         cobrando = false; desbloquearCamposCobro();
 
                     }
+                    //Si no se puede convertir marca error.
                     else
                     {
                         MessageBox.Show(Errores.NO_DECIMAL__POSITIVO_CAMPO.Replace(":campo", "Importe"), "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
@@ -2446,23 +2467,18 @@ namespace WindowsForms.PuntoDeVenta
 
 
         private string obtenerTrama(bool esCashback)
-        {
-
-            
-
-
-
+        {            
             string trama = "";
             int contadorCaracteres = 0;
             //if (tipo == TipoTrama.VENTA)
             //{
-                if (!esCashback)
-                {
-                    trama = "|dcs_form=T060S000|trn_cur_id1=484|trn_amount=@monto|trn_usr_id=@usr|trn_password=@pwd";
-                }
-                else
-                {
-                    trama = "|dcs_form=T060S000|trn_cur_id1=484|trn_amount=@monto|trn_cashback_amount=@Cashbackmonto|trn_usr_id=@usr|trn_password=@pwd";
+            if (!esCashback)
+            {
+                trama = "|dcs_form=T060S000|trn_cur_id1=484|trn_amount=@monto|trn_usr_id=@usr|trn_password=@pwd";
+            }
+            else
+            {
+                trama = "|dcs_form=T060S000|trn_cur_id1=484|trn_amount=@monto|trn_cashback_amount=@Cashbackmonto|trn_usr_id=@usr|trn_password=@pwd";
                 decimal comision = 0;
 
                 comision = VariablesGlobales.esEmpleado ? 3 : 10;
@@ -2801,8 +2817,9 @@ namespace WindowsForms.PuntoDeVenta
                         else
                         {
                             string b = "se recibe un numero de autorización duplicado, revisa con contabilidad si se aplico el cobro al cliente";
+                            string b1 = "No se pudo detenerminar el numero de autirizacion,revisa con contabilidad si se aplico el cobro al cliente";
                                     transSantander.response = "error";
-                            LecturaNoCorrecta(b);
+                            LecturaNoCorrecta(b1);
                         }
 
 
@@ -3588,10 +3605,12 @@ namespace WindowsForms.PuntoDeVenta
             }
         }
 
-
+        //Ni idea porque tendría que venir de prorateo
         public void actualizarMontos(decimal _aPagar, bool vieneDeProrrateo)
         {
+            //Del total a pagar con todo y ajustes salva 2 decimales
             aPagar = Herramientas.formatoDecimal(_aPagar);
+            //Varaible donde coloca lo que ya se pago por si se llega a utilizar más de una forma de pago
             pagado = 0;
             foreach (FormaPagoPuntoVenta p in lsFPV)
             {
@@ -3599,23 +3618,27 @@ namespace WindowsForms.PuntoDeVenta
                 pagado += p.cantidad;
             }
             porPagar = aPagar - pagado;
-            if (!vieneDeProrrateo)
-                totalSinComisionActual = porPagar;
+            if (!vieneDeProrrateo) totalSinComisionActual = porPagar;
+            
             totales.cambio = porPagar;
             totales.pagado = pagado;
 
             lblAPagar.Text = "$ " + aPagar.ToString("0.00");
             lblPagado.Text = "$ " + pagado.ToString("0.00");
+
             if (porPagar >= 0)
             {
                 lblPorPagarTexto.Text = "POR PAGAR";
                 lblPorPagarMonto.Text = "$ " + porPagar.ToString("0.00");
+                //Se me hace raro que comparen aPagar creo que es un hecho que siempre es mayor a 0
                 if (porPagar == 0 && aPagar > 0)
+                {
                     if (!vieneDeProrrateo)
                     {
                         ventaPagada();
                         agregoPago = false;
                     }
+                }
                 if (completarImporte)
                 {
                     cambioPorSistema = true;

@@ -65,6 +65,7 @@ namespace WindowsForms.MovimientosAlmacen
         TextBox tbImporte;
         TextBox tbIVA;
         TextBox tbIEPS;
+        TextBox tbClaveP;
         ComboBox cmbUnidad;
         Label lblIVA;
         Label lblIEPS;
@@ -96,6 +97,7 @@ namespace WindowsForms.MovimientosAlmacen
         decimal costoUnitarioActual = -1;
         decimal iepsActual = -1;
         bool PermiteAgregar = false;
+        string Proveedor = "";
 
         int PremovimientoAlmacen = 0;
 
@@ -121,7 +123,7 @@ namespace WindowsForms.MovimientosAlmacen
         const int _claveFamilia = 17;
         const int _claveAgrupador = 18;
         const int _claveLinea = 19;
-        public ControladorDetalle(IMovimientoAlmacenEncabezado _iMAE, IMovimientoAlmacenDetalle _iMAD, IOrdenCompraABC _iOC, IOrdenCompraDetalle _iOCD, IPretransferenciaABC _iPretrans, IArticuloInfoGeneralABC _iAIG, OrigenMovimiento _orgMov, List<Control> _lstControles, DataGridView _dgvArticulos, TextBox _tbClave, TextBox _tbNombre, TextBox _tbCantidad, TextBox _tbCosto, TextBox _tbDescuento, TextBox _tbImporte, Label _lblIVA, TextBox _tbIVA, Label _lblIEPS, TextBox _tbIEPS, ComboBox _cmbUnidad, Button _btnAgregar, Button _btnEliminar, Button _btnLimpiarDetalle, IArticuloExistenciaABC _iAE, IUnidadesDeMedida _iUM, IArticuloProveedorABC _iAP, IArticuloAdicionalesABC _iAA, int _Premovimiento,bool _permiteAgregar)
+        public ControladorDetalle(IMovimientoAlmacenEncabezado _iMAE, IMovimientoAlmacenDetalle _iMAD, IOrdenCompraABC _iOC, IOrdenCompraDetalle _iOCD, IPretransferenciaABC _iPretrans, IArticuloInfoGeneralABC _iAIG, OrigenMovimiento _orgMov, List<Control> _lstControles, DataGridView _dgvArticulos, TextBox _tbClave, TextBox _tbNombre, TextBox _tbCantidad, TextBox _tbCosto, TextBox _tbDescuento, TextBox _tbImporte, Label _lblIVA, TextBox _tbIVA, Label _lblIEPS, TextBox _tbIEPS, ComboBox _cmbUnidad, Button _btnAgregar, Button _btnEliminar, Button _btnLimpiarDetalle, IArticuloExistenciaABC _iAE, IUnidadesDeMedida _iUM, IArticuloProveedorABC _iAP, IArticuloAdicionalesABC _iAA, int _Premovimiento,bool _permiteAgregar,TextBox _Proveedor)
         {
             this.PermiteAgregar = _permiteAgregar;
             this.iMAE = _iMAE;
@@ -155,6 +157,7 @@ namespace WindowsForms.MovimientosAlmacen
             this.btnEliminar = _btnEliminar;
             this.btnLimpiarDetalle = _btnLimpiarDetalle;
             this.PremovimientoAlmacen = _Premovimiento;
+            this.tbClaveP = _Proveedor;
             //EVENTOS
             dgvArticulos.CellDoubleClick += dgvArticulosDobleClic;
             dgvArticulos.SelectionChanged += dgvArticulosSelectionChanged;
@@ -608,8 +611,9 @@ namespace WindowsForms.MovimientosAlmacen
             decimal cant = Convert.ToDecimal(dgvArticulos.Rows[index].Cells[_Cantidad].Value);
             decimal iva = Convert.ToDecimal(dgvArticulos.Rows[index].Cells[_IVA_CALCULADO].Value);
             decimal ieps = Convert.ToDecimal(dgvArticulos.Rows[index].Cells[_IEPS_CALCULADO].Value);
+            //No entiendo muy bien la necesidad de la condición. Si normalmente la relación de venta siempre es 1 entonces estaría poniendo el máximo el mismo por la cantidad.
             if (idUnidadCompra == Convert.ToInt32(dgvArticulos.Rows[index].Cells[_IdUnidadMedida].Value))
-                cantidadAEditar = cant * relacionVentaActual;
+                cantidadAEditar = (cant * relacionVentaActual);
             else
                 cantidadAEditar = cant;
 
@@ -1400,6 +1404,7 @@ namespace WindowsForms.MovimientosAlmacen
         public void permisoAgregarArticulo()
         {
 
+            
             EsquemaModulos mod = obtenerModuloActual();
             EsquemaPermisos permiso = EsquemaPermisos.alta;
             var titulo = "Agregar artículo";
@@ -1432,9 +1437,8 @@ namespace WindowsForms.MovimientosAlmacen
 
                 if (agregar)
                 {
-
-
-                    if ((mod == EsquemaModulos.transferenciaSucursalSalida) && !PermiteAgregar)
+                   
+                    if ((mod == EsquemaModulos.transferenciaSucursalSalida) && !PermiteAgregar || (mod == EsquemaModulos.compras) && !PermiteAgregar && !tbClave.Text.StartsWith("XZ") && tbClaveP.Text != "BIM001")
                     {
 
 
@@ -1452,7 +1456,9 @@ namespace WindowsForms.MovimientosAlmacen
                     }
                     else
                     {
+                        
                         agregarArticuloALista();
+                        
                     }
                 }
                 else
@@ -1471,6 +1477,7 @@ namespace WindowsForms.MovimientosAlmacen
                         }
                     }
                     else
+                    
                     {
 
                         agregarArticuloALista();
@@ -1797,6 +1804,7 @@ namespace WindowsForms.MovimientosAlmacen
             if (dgvArticulos.CurrentRow != null)
             {
                 string clave = dgvArticulos.CurrentRow.Cells[_Clave].Value.ToString();
+                //MessageBox.Show("Sí eliminas este artículo tendras que utilizar otra orden de compra para darle entrada. Si no se entregan los artículos regresa al preselector y escribe el nombre del proveedor, selecciona la orden y los articulos que SÍ entran","Aviso",MessageBoxButtons.OK,MessageBoxIcon.Asterisk);                
                 DialogResult dRes = MessageBox.Show("¿Seguro que desea eliminar :clave?".Replace(":clave", clave), "Salir", MessageBoxButtons.YesNo, MessageBoxIcon.Question);
                 if (dRes == DialogResult.Yes)
                 {
@@ -2039,7 +2047,9 @@ namespace WindowsForms.MovimientosAlmacen
         }
         private void btnEliminarClic(object sender, EventArgs e)
         {
+            //if(ema != EsquemaMovimientosAlmacen.Compra) 
             eliminarArticulo();
+
         }
         private void btnAgregarClic(object sender, EventArgs e)
         {

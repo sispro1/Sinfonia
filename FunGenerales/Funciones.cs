@@ -1,14 +1,17 @@
 ﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Windows.Forms;
-using System.Data.SqlClient;
-using System.Drawing;
-using System.IO;
 //using Microsoft.Office.Interop.Outlook;
 //using Outlook = Microsoft.Office.Interop.Outlook;
 using System.Collections;
+using System.Collections.Generic;
+using System.Data.SqlClient;
+using System.Drawing;
+using System.IO;
+using System.Linq;
+using System.Net.Http;
+using System.Net.NetworkInformation;
+using System.Text;
+using System.Threading.Tasks;
+using System.Windows.Forms;
 
 namespace FunGenerales
 {
@@ -1692,6 +1695,91 @@ namespace FunGenerales
             Escaneo.Text = "";
         }
 
+
+        public static bool Conecta(string IP)
+        {
+            Ping Ping = new Ping();
+            try
+            {
+                if (Ping.Send(IP, 1000).Status == IPStatus.Success)
+                {
+                    return true;
+                }
+                else
+                {
+                    return false;
+                }
+            }
+            catch
+            {
+                return false;
+            }
+        }
+
+
+
+        //public static async Task EnvWeb(string Cve, string Cadena, Int16 Tipo)
+        //{
+        //    var url = "http://" + Variables.IPWeb + ":3002/insertChange";
+        //    var content = new StringContent("{\"idStore\":\"" + Cve + "\", \"query\":\"" + Cadena.Replace("\r\n", "; ") + "\", \"typeRequest\":\"" + Tipo + "\"}", Encoding.UTF8, "application/json");
+        //    using (var client = new HttpClient())
+        //    {
+        //        try
+        //        {
+        //            var response = await client.PostAsync(url, content);
+        //            var responseString = await response.Content.ReadAsStringAsync();
+        //            Console.WriteLine($"Response: {responseString}");
+        //            if (responseString.IndexOf("Error") > 0) Variables.Error = true; else Variables.Error = false;
+        //        }
+        //        catch (Exception ex)
+        //        {
+        //            MessageBox.Show($"Web: {ex.Message}");
+        //            Variables.Error = true;
+        //        }
+        //    }
+        //    if (Variables.Error)
+        //    {
+        //        string Archivo = @"C:\REPORTES\SQL\" + Cve + "_" + DateTime.Now.ToString("dd-MM-yy_HH-mm-ss") + ".sql";
+        //        using (System.IO.StreamWriter Reporte = new System.IO.StreamWriter(new FileStream(Archivo, FileMode.Create), Encoding.Unicode))
+        //        {
+        //            Reporte.WriteLine(Cadena);
+        //        }
+        //    }
+        //}
+
+        public static async Task EnvWeb(string Cve, string Cadena, Int16 Tipo)
+        {
+            var url = "http://" + Variables.IPWeb + ":3002/insertChange";
+            Cadena = Cadena.Replace("\r\n", "; ");
+            var content = new StringContent("{\"idStore\":\"" + Cve + "\", \"query\":\"" + Cadena + "\", \"typeRequest\":\"" + Tipo + "\"}", Encoding.UTF8, "application/json");
+            using (var client = new HttpClient())
+            {
+                try
+                {
+                    var response = await client.PostAsync(url, content);
+                    var responseString = await response.Content.ReadAsStringAsync();
+                    Console.WriteLine($"Response: {responseString}");
+                    if (responseString.IndexOf("Error") > 0) Variables.Error = true; else Variables.Error = false;
+                }
+                catch (Exception ex)
+                {
+                    MessageBox.Show($"Web: {ex.Message}");
+                    Variables.Error = true;
+                }
+            }
+            if (Variables.Error)
+            {
+                string Archivo = @"C:\TSuc\" + Cve + "_" + DateTime.Now.ToString("dd-MM-yy_HH-mm-ss") + ".sql";
+                using (System.IO.StreamWriter Reporte = new System.IO.StreamWriter(new FileStream(Archivo, FileMode.Create), Encoding.Unicode))
+                {
+                    Reporte.WriteLine(Cadena);
+                }
+            }
+            else
+            {
+                MessageBox.Show("SE ENVIO LA INFORMACION A LA SUCURSAL");
+            }
+        }
 
     }
 }

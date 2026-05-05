@@ -134,9 +134,19 @@ namespace WindowsForms.Preselector
             }
 
 
-            if (movimiento == EsquemaMovimientosAlmacen.Compra)
+            if (movimiento == EsquemaMovimientosAlmacen.Compra || movimiento == EsquemaMovimientosAlmacen.TransferenciaSucursalEntrada)
             {
                 btnPreOrden.Visible = true;
+                if(Sesion.usuario.idPerfil == 1 || Sesion.usuario.idPerfil == 14)
+                {
+                    btnArchivo.Enabled = true;
+                }
+                else
+                {
+                    btnArchivo.Enabled = false;
+
+                }
+
             }
             else
             {
@@ -211,7 +221,7 @@ namespace WindowsForms.Preselector
             }
             else if (e.Control && e.KeyCode == Keys.K)
             {
-                if (btnArchivo.Visible)
+                if (btnArchivo.Enabled)
                 {
                     archivo(sender,e);
                 }                
@@ -223,7 +233,7 @@ namespace WindowsForms.Preselector
                     consulta(sender,e);
                 }                
             }else if(e.Control && e.KeyCode == Keys.P){
-                if (btnArchivo.Visible)
+                if (btnArchivo.Enabled)
                 {
                     archivo(sender, e);
                 }
@@ -1179,12 +1189,25 @@ namespace WindowsForms.Preselector
 
         private void button1_Click(object sender, EventArgs e)
         {
-            EsquemaMovimientosAlmacen movimientoAlmacen = 0;
+            if(plantilla.movimiento != "Compras")
+            {
+                EsquemaMovimientosAlmacen movimientoAlmacen = 0;
 
-            movimientoAlmacen = EsquemaMovimientosAlmacen.Compra;
-            WFPreselectorCompra preselector = new WFPreselectorCompra(movimientoAlmacen, new DAOProveedor(), new DAOPretransferencia(), new DAOMovimientosAlmacenEncabezado(), new DAOMovimientoAlmacenDetalle(), new DAOOrdenCompra(), new DAOFacturacion(), new DAOOrdenCompraDetalle(), new DAOPretrasnferenciaDetalle(), new DAOMovimientoAlmacenTipo());
-            preselector.StartPosition = FormStartPosition.CenterScreen;
-            preselector.ShowDialog();
+                movimientoAlmacen = EsquemaMovimientosAlmacen.TransferenciaSucursalEntrada;
+                WFPreselectorCompra preselector = new WFPreselectorCompra(movimientoAlmacen, new DAOProveedor(), new DAOPretransferencia(), new DAOMovimientosAlmacenEncabezado(), new DAOMovimientoAlmacenDetalle(), new DAOOrdenCompra(), new DAOFacturacion(), new DAOOrdenCompraDetalle(), new DAOPretrasnferenciaDetalle(), new DAOMovimientoAlmacenTipo());
+                preselector.StartPosition = FormStartPosition.CenterScreen;
+                preselector.ShowDialog();
+            }
+            else
+            {
+                EsquemaMovimientosAlmacen movimientoAlmacen = 0;
+
+                movimientoAlmacen = EsquemaMovimientosAlmacen.Compra;
+                WFPreselectorCompra preselector = new WFPreselectorCompra(movimientoAlmacen, new DAOProveedor(), new DAOPretransferencia(), new DAOMovimientosAlmacenEncabezado(), new DAOMovimientoAlmacenDetalle(), new DAOOrdenCompra(), new DAOFacturacion(), new DAOOrdenCompraDetalle(), new DAOPretrasnferenciaDetalle(), new DAOMovimientoAlmacenTipo());
+                preselector.StartPosition = FormStartPosition.CenterScreen;
+                preselector.ShowDialog();
+
+            }
         }
     }
 

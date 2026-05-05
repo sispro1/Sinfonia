@@ -147,6 +147,37 @@ namespace Repositorio.Repositorio
                 return new Result<Core.Modelos.Articulo>(null, new Error(Errores.SIN_RESULTADOS, clave, new Error(e.Message, clave)));
             }
         }
+
+
+
+        public Result<Core.Modelos.Articulo> consultaPorClaveC(string clave)
+        {
+            Core.Modelos.Articulo a = null;
+            try
+            {
+                using (IDbConnection conn = DatabaseExtensions.GetDefaultDbConnectionFromConfig())
+                {
+                    IDataReader dr = conn.ExecuteProcedureReader("spConsultarArticuloPorClaveC", new DbParameterDefinition(DbType.String, "@clave", clave));
+                    if (dr.Read())
+                    {
+                        a = crearArticulo(dr);
+                        return new Result<Core.Modelos.Articulo>(a, null);
+                    }
+                    else
+                    {
+                        return new Result<Core.Modelos.Articulo>(null, new Error(Errores.SIN_RESULTADOS, clave));
+                    }
+                }
+            }
+            catch (Exception e)
+            {
+                iLogger.LogException("Articulo: Consulta por clave", e);
+                return new Result<Core.Modelos.Articulo>(null, new Error(Errores.SIN_RESULTADOS, clave, new Error(e.Message, clave)));
+            }
+        }
+
+
+
         public Result<Core.Modelos.Articulo> consultaPorClavePromociones(string clave, int idProveedor)
         {
             Core.Modelos.Articulo a = null;

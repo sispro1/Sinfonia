@@ -1135,4 +1135,3 @@ C:\Users\acvca\source\repos\Sinfonia\Reports\obj\Debug\Reports.csproj.CoreCompil
 C:\Users\acvca\source\repos\Sinfonia\Reports\obj\Debug\Reports.csproj.Up2Date
 C:\Users\acvca\source\repos\Sinfonia\Reports\obj\Debug\Reports.exe
 C:\Users\acvca\source\repos\Sinfonia\Reports\obj\Debug\Reports.pdb
-C:\Users\acvca\source\repos\Sinfonia\Reports\obj\Debug\Reports.exe.config

@@ -78,14 +78,15 @@ namespace WindowsForms.Catalogo
         ControlAutorizacionesIU ctlAutorizaciones;
         EsquemaTipoVenta tipoVenta = 0;
         IAutorizacion iAutorizacion;
-        IUsuario iU;
-        ICajaRepositorio iC; IVariablesConfiguracion iVC;
-        RootCliente cr = null;
-        RootTicket rt = null;
+        IUsuario iU;            //Interfaz que controla todo lo relacionado con los usuarios (consultas, altas, bajas)
+        ICajaRepositorio iC;    //Lo mismo de arriba pero con las cajas
+        IVariablesConfiguracion iVC;    //Interfaz que controla las variables definidas en la tabla variable_cofig
+        RootCliente cr = null;          //Clase que almacena los datos de los clientes que consulta del un servico, tal vez era para el aniversario
+        RootTicket rt = null;           //Clase que almacena los datos del ticket que consulta de un servico, tal vez era para el aniversario
 
-        Result<Tuple<string, string>> res;
+        Result<Tuple<string, string>> res; //Esta clase engloba TODAS las respuestas a bases de datos en uno mismo para no estar creando diferentes tipos de variable para comprobar
 
-        String Vers = "2.2.8";
+        String Vers = "2.2.9";
 
         public WFMenu(Caja _caja, IAutorizacion _iAutorizacion, IUsuario _iU)
         {
@@ -93,8 +94,8 @@ namespace WindowsForms.Catalogo
             this.iU = _iU;
             this.c = _caja;
             this.iAutorizacion = _iAutorizacion;
-            ocultarOpcionesPV();
-            ocultarMovimientosAlmacen();
+            ocultarOpcionesPV(); //Delimita las funciones que se muestran dependiendo del tipo de caja
+            ocultarMovimientosAlmacen();//Delimita si se pueden ver los movimientos de compra, venta, merma, etc. Depediendo del tipo de caja
             timer1.Enabled = true;
         }
 
@@ -104,7 +105,7 @@ namespace WindowsForms.Catalogo
 
             bool VersionActual = verificarVersion();
 
-          // VersionActual = true;
+            //VersionActual = true;
 
             if (VersionActual)
             {
@@ -113,7 +114,7 @@ namespace WindowsForms.Catalogo
                 string nom = "SUCURSAL " + Sesion.usuario.sucursal;
                 lblSucursal.Text = nom.ToUpper();
                 //this.Text = this.Text + "   " + lblSucursal.Text;
-                this.Text = $"Sinfonia {Vers} Rev.1  ® - Abarrotes Casa Vargas S.A. de C.V. {nom}";
+                this.Text = $"Sinfonia {Vers} ® - Abarrotes Casa Vargas S.A. de C.V. {nom}";
 
                 //Solo muestra el menu de ajustes de inventario a los perfiles Administrador y Auditoria
                 if (Sesion.usuario.idPerfil == 1 || Sesion.usuario.idPerfil == 10 || Sesion.usuario.idPerfil == 14 || Sesion.usuario.idPerfil == 15 || Sesion.usuario.idPerfil == 2)
@@ -189,6 +190,7 @@ namespace WindowsForms.Catalogo
 
                 if (Sesion.usuario.idPerfil == 2)
                 {
+                    iVC.guardarN("FACTURAR_MES_ANTERIOR", "false");
                     utileríaToolStripMenuItem.Visible = true;
                     actualizarProductosDeRecargasToolStripMenuItem.Visible = false;
                     asignarIMEIDeUsuarioToolStripMenuItem.Visible = false;
@@ -234,6 +236,7 @@ namespace WindowsForms.Catalogo
                 }
                 if (validarCajaVenta(c.idTipoCaja))
                 {
+                    //cargar parametros santander
                     await cargarParametrosSantanderAsync();
                 }
                 menuStrip1.Enabled = true;

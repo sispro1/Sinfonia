@@ -124,6 +124,14 @@ namespace GenerarFacturaPDF
         {
             try
             {
+
+
+
+
+
+
+
+
                 //Paso 1 - xml timbrado lo pasamos a clase
                 Comprobante oComprobante;
 
@@ -542,10 +550,49 @@ namespace GenerarFacturaPDF
 
                     document.Add(tablaPago);
 
-                    if (!File.Exists(qr))
+                    //if (!File.Exists(qr))
+                    //{
+                    //    Thread.Sleep(10000);
+                    //}
+
+
+
+                    int intentosMaximos = 10;
+                    Image qrImageP = null;
+
+                    for (int i = 0; i < intentosMaximos; i++)
                     {
-                        Thread.Sleep(10000);
+                        if (System.IO.File.Exists(qr))
+                        {
+                            // 1. Verificar que el archivo no esté en blanco (0 bytes)
+                            long tamañoArchivo = new System.IO.FileInfo(qr).Length;
+
+                            if (tamañoArchivo > 0)
+                            {
+
+                                try
+                                {
+                                    // 2. Intentar cargar la imagen para ver si no está corrupta
+                                    qrImageP = Image.GetInstance(qr);
+                                    break;
+                                }
+                                catch (Exception)
+                                {
+                                    // Si entra aquí, el archivo existe pero está incompleto o corrupto
+                                    // (Windows lo está cerrando o se guardó mal)
+                                }
+                            }
+                        }
+                        System.Threading.Thread.Sleep(500);
                     }
+
+
+
+
+
+
+
+
 
                     Font fontVerySmall = new Font(bf, 6);
                     // Crear tabla para el footer (2 columnas: QR y texto)
@@ -554,10 +601,10 @@ namespace GenerarFacturaPDF
                     footerTable.SetWidths(new float[] { 25, 75 });
 
                     // --- Columna 1: Código QR ---
-                    Image qrImage = Image.GetInstance(qr);
-                    qrImage.ScaleToFit(120, 120);
+                    //Image qrImage = Image.GetInstance(qr);
+                    qrImageP.ScaleToFit(120, 120);
 
-                    PdfPCell qrCell = new PdfPCell(qrImage);
+                    PdfPCell qrCell = new PdfPCell(qrImageP);
                     qrCell.Border = Rectangle.NO_BORDER;
                     qrCell.HorizontalAlignment = Element.ALIGN_CENTER;
                     footerTable.AddCell(qrCell);

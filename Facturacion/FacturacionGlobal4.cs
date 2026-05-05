@@ -1,16 +1,17 @@
-﻿using System;
-using System.Collections;
-using System.Drawing;
-using System.Windows.Forms;
-using System.Data.SqlClient;
-using System.Threading;
-using Core.Modelos;
+﻿using Core.Modelos;
 using Profact.TimbraCFDI40;
-using System.Xml.Serialization;
-using System.IO;
-using System.Xml;
+using System;
+using System.Collections;
 using System.Collections.Generic;
+using System.Data;
+using System.Data.SqlClient;
+using System.Drawing;
+using System.IO;
 using System.Linq;
+using System.Threading;
+using System.Windows.Forms;
+using System.Xml;
+using System.Xml.Serialization;
 using static Facturacion.DatosFacturacion;
 
 namespace Facturacion
@@ -56,7 +57,14 @@ namespace Facturacion
         {
             var bmp      = new Bitmap(Facturacion.Properties.Resources.sinfonia);
             this.Icon    = Icon.FromHandle(bmp.GetHicon());
-            dtpFec.Value = DateTime.Now;
+            //Cambio. El punto es que cada vez que entren a la ventana seleccione el día en el que no hay consolidación, forzando a que sólo se haga para el día.
+            dtpFec.Value = ultima_consolidacion();
+
+            if (Sesion.usuario.idUsuario == 1)
+            {
+                dtpFec.Enabled = true;
+            }
+            //dtpFec.Value = DateTime.Now;
         }
 
         protected override bool ProcessCmdKey(ref Message msg, Keys keyData)
@@ -251,6 +259,7 @@ namespace Facturacion
                     {
                         ldc.Start();
                     }
+                    cmdGenerarFacturaGlobal.PerformClick();
                 }
                 else
                 {
@@ -271,6 +280,32 @@ namespace Facturacion
 
                 MessageBox.Show("Error al consolidar ventas " +ex.Message, "Error De Datos", MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
+        }
+
+       
+        private DateTime ultima_consolidacion()
+        {
+            DateTime dt = DateTime.Now.Date;
+            SqlDataReader tb = null;
+            try
+            {
+                tb = Tabla("SELECT MIN(CAST(fecha_registro AS date)) as Fecha FROM movimiento_almacen MA inner join movimiento_almacen_detalle MAD on MA.id_movimiento_almacen = MAD.id_movimiento_almacen WHERE id_consolidacion is null and id_movimiento_almacen_tipo = (select id_movimiento_almacen_tipo from movimiento_almacen_tipo where clave = 'V') and devuelto is null and id_facturacion is null and MAD.fecha_devuelto is null");
+                if(tb.Read())
+                {
+                    
+                    dt = Convert.ToDateTime(tb.GetValue(0));
+                    dt = tb.IsDBNull(0) ? DateTime.Now.Date : Convert.ToDateTime(tb.GetValue(0));
+                }
+            }
+            catch
+            {
+                
+            }
+            finally
+            {
+                if(tb != null) { tb.Close(); }
+            }
+            return dt;
         }
 
         private void limpiar_totales()
@@ -1336,7 +1371,42 @@ namespace Facturacion
                 return false;
             }
         }
+
+
+        public void Ejecuta(string Consulta, Int32 TO = 0)
+        {
+            SqlConnection Conecta = new SqlConnection(Core.Auxiliares.CadenaConexionBD.obtenerCadenaConexion());
+            Conecta.Open();
+            SqlCommand Comando = new SqlCommand(Consulta, Conecta);
+            Comando.CommandTimeout = TO;
+            Comando.ExecuteNonQuery();
+            Conecta.Close();
+        }
+
+        public SqlDataReader Tabla(string Consulta, bool Leer = false, bool Suc = false, Int32 TO = 0)
+        {
+            SqlConnection Conecta = new SqlConnection(Core.Auxiliares.CadenaConexionBD.obtenerCadenaConexion());
+            Conecta.Open();
+            SqlCommand Comando = new SqlCommand(Consulta, Conecta);
+
+            Comando.CommandTimeout = TO;
+            if (Leer)
+            {
+                SqlDataReader Regis = Comando.ExecuteReader(CommandBehavior.CloseConnection);
+                Regis.Read();
+                return Regis;
+            }
+            else
+            {
+                return Comando.ExecuteReader(CommandBehavior.CloseConnection);
+            }
+        }
+
+
+
     }
+
+
 
 
 

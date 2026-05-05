@@ -273,8 +273,6 @@ namespace GeneradorFormatos.MovimientosAlmacen
             }
         }
 
-
-
         public void generarFormato(FormatoPromociones origen)
         {
             if (ruta != null)
@@ -285,7 +283,42 @@ namespace GeneradorFormatos.MovimientosAlmacen
 
                 try
                 {
-                    PlantillaTicketPromociones ticket = new PlantillaTicketPromociones(font, origen);
+                    PlantillaTicketPromociones ticket = new PlantillaTicketPromociones(origen);
+                    writer = PdfWriter.GetInstance(document, new FileStream(ruta, FileMode.OpenOrCreate));
+
+                    document.Open();
+                    document.Add(ticket.obtenerPlantilla());
+                }
+                finally
+                {
+                    document.Close();
+                    document.Dispose();
+
+                    if (writer != null)
+                    {
+                        writer.Close();
+                        writer.Dispose();
+                    }
+                }
+            }
+            else
+            {
+                throw new Exception(Errores.CONFIGURAR_GENERADOR, null);
+            }
+        }
+
+
+        public void generarFormatoTira(FormatoPromociones origen, String ruta)
+        {
+            if (ruta != null)
+            {
+                //Document document = new Document(PageSize.LETTER, 1, 1, 1, 1);
+                Document document = new Document(PageSize.LETTER, 1, 1, 1, 1);
+                PdfWriter writer = null;
+
+                try
+                {
+                    PlantillaTicketPromociones ticket = new PlantillaTicketPromociones(origen);
                     writer = PdfWriter.GetInstance(document, new FileStream(ruta, FileMode.OpenOrCreate));
 
                     document.Open();

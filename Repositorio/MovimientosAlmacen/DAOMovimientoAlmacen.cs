@@ -50,13 +50,14 @@ namespace Repositorio.MovimientosAlmacen
                     Result<bool> resAPC = null;
                     if (ma.mae.idMovimientoAlmacenTipo.Equals(Convert.ToInt32(EsquemaMovimientosAlmacen.Compra)))
                     {
-                        resAPC = iArticuloProveedor.actualizarCostosPorCompra(lstrticuloProveedorCosto, sqlConn, sqlTrans);
+                        resAPC = iArticuloProveedor.actualizarCostosPorCompra(lstrticuloProveedorCosto, sqlConn, sqlTrans);//Actualiza costo. Aquí se actualizan los costos cuando se hace una recepción
                         residCompraOrdenes = iMAE.guardarIdCompraEnOrdenCompra(idMovimientoAlmacen, lstOrigenes, sqlConn, sqlTrans);
                     }
                     else {
                         residCompraOrdenes = new Result<bool>(true, null);
                     }
                     Result<bool> resA = new Result<bool>(true, null);
+                    Result<List<ListaIDs>> resOCDG = new Result<List<ListaIDs>>(lstIDsArtsPre,null);
                     Result<bool> resOCD = new Result<bool>(true, null);
                     Result<bool> resOC = new Result<bool>(true, null);
                     Result<bool> resFF = new Result<bool>(true, null);
@@ -80,7 +81,9 @@ namespace Repositorio.MovimientosAlmacen
                         foreach (MovimientoAlmacenDetalle detalle in ma.mad)
                             lstIDsArtsGrid.Add(new ListaIDs(detalle.idArticulo));
                         resA = iA.actualizarFechaUltimaCompra(lstIDsArtsGrid, sqlConn, sqlTrans);
-                        resOCD = iOCD.actualizarIngresado(lstIDsArtsPre, idMovimientoAlmacen, sqlConn, sqlTrans);
+
+                        resOCDG = iOCD.cotejar(lstIDsArtsPre,lstIDsArtsGrid,lstIDsArtsCant);
+                        resOCD = iOCD.actualizarIngresado(resOCDG.getResult(), idMovimientoAlmacen, sqlConn, sqlTrans);
                         //resOC = iOC.actualizarEstado(lstIDsOri, sqlConn, sqlTrans);
                         resFF = iFF.actualizarRegistrada(idFolioFiscal, sqlConn, sqlTrans);
 

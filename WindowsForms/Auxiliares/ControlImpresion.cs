@@ -2,6 +2,9 @@
 using Core.Interfaces.GeneradorFormatos;
 using Core.Interfaces.Repositorio;
 using Core.Modelos;
+using DocumentFormat.OpenXml.Presentation;
+using GeneradorFormatos.MovimientosAlmacen;
+using iTextSharp.text.pdf;
 using PdfiumViewer;
 using Repositorio.Repositorio;
 using System;
@@ -31,6 +34,7 @@ namespace WindowsForms.Auxiliares
         private ParametrosBanamex formatoBanamex;
         private FormatoPromociones formatoPromociones;
         public Anticipo anti;
+
 
         public ClienteJardines ClienteJardines { get; }
 
@@ -127,6 +131,13 @@ namespace WindowsForms.Auxiliares
             this.iBitacora = iBitacora;
         }
 
+        public ControlImpresion(FormatoPromociones formato, GenerarPDF generador)
+        {
+            formatoPromociones = formato;
+            this.generador = generador;
+            this.tipoImpresion = EsquemaImpresion.Promociones;
+        }
+
         public void imprimirTicketBancomer()
         {
             nombreArchivo = obtenerNombreArchivoTicketBancomer();
@@ -182,6 +193,22 @@ namespace WindowsForms.Auxiliares
                 enviarImprimirDotMatrix(nombreArchivo);
             }
         }
+
+
+        public void imprimirTira()
+        {
+            nombreArchivo = obtenerNombreArchivoPromociones();
+
+            Console.WriteLine("FileName: " + nombreArchivo);
+
+            if (!nombreArchivo.Equals(""))
+            {
+                generarFormatoPromocionesTira(nombreArchivo);
+                //enviarImprimir(nombreArchivo);
+                enviarImprimirDotMatrix(nombreArchivo);
+            }
+        }
+
 
         public void ReimprimirTicketBanamex()
         {
@@ -380,7 +407,7 @@ namespace WindowsForms.Auxiliares
 
         private void enviarImprimir(String fileName)
         {
-            PdfDocument doc = PdfDocument.Load(fileName);
+            PdfiumViewer.PdfDocument doc = PdfiumViewer.PdfDocument.Load(fileName);
             PrintDocument pd = new PrintDocument();
             var docToPrint = doc.CreatePrintDocument();
 
@@ -395,7 +422,7 @@ namespace WindowsForms.Auxiliares
                             String str = sr.ReadToEnd();
                             pd.PrintPage += (Object sender, System.Drawing.Printing.PrintPageEventArgs e) =>
                             {
-                                e.Graphics.DrawString(str, new Font("Arial", 10), Brushes.Black, 100, 10);
+                                e.Graphics.DrawString(str, new System.Drawing.Font("Arial", 10), Brushes.Black, 100, 10);
                             };
                         }
 
@@ -611,7 +638,7 @@ namespace WindowsForms.Auxiliares
 
                                 pd.PrintPage += (Object sender, System.Drawing.Printing.PrintPageEventArgs e) =>
                                 {
-                                    e.Graphics.DrawString(str, new Font(FontFamily.GenericMonospace, 9), Brushes.Black, 10, 10);
+                                    e.Graphics.DrawString(str, new System.Drawing.Font(FontFamily.GenericMonospace, 9), Brushes.Black, 10, 10);
                                 };
 
                                 pd.Print();
@@ -668,7 +695,7 @@ namespace WindowsForms.Auxiliares
 
                             pd.PrintPage += (Object sender, System.Drawing.Printing.PrintPageEventArgs e) =>
                             {
-                                e.Graphics.DrawString(str, new Font(FontFamily.GenericMonospace, 9), Brushes.Black, 10, 10);
+                                e.Graphics.DrawString(str, new System.Drawing.Font(FontFamily.GenericMonospace, 9), Brushes.Black, 10, 10);
                             };
 
                             pd.Print();
@@ -681,7 +708,7 @@ namespace WindowsForms.Auxiliares
                 }
                 else
                 {
-                    PdfDocument doc = PdfDocument.Load(fileName);
+                    PdfiumViewer.PdfDocument doc = PdfiumViewer.PdfDocument.Load(fileName);
                     var docToPrint = doc.CreatePrintDocument();
 
                     try
@@ -1265,6 +1292,17 @@ namespace WindowsForms.Auxiliares
             }
         }
 
+
+
+        private void generarFormatoPromocionesTira(String ruta, bool esReimpresionVale = false)
+        {
+            generador.generarFormatoTira(formatoPromociones, ruta);
+
+        }
+
+
+
+
         private void generarFormatoBoleto(String ruta, bool esReimpresionVale = false)
         {
             generador.configurarGenerador(ruta, tipoImpresion);
@@ -1360,6 +1398,9 @@ namespace WindowsForms.Auxiliares
 
             }
         }
+
+
+
 
         /*private void enviarBitacoraImpresion(String referencia, int idUsuario, int idModulo)
         {

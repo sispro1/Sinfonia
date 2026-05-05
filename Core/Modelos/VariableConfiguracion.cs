@@ -29,7 +29,7 @@ namespace Core.Modelos
         public int idVariableConfiguracion { get; private set; }
         public int idSucursal { get; private set; }
         public int idCaja { get; private set; }
-        public string nombre { get; private set; }
+        public string nombre { get;  set; }
         public string valor { get; private set; }
         public string tipo { get; private set; }
         public string descripcion { get; private set; }

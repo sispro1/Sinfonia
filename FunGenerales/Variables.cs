@@ -35,6 +35,8 @@ namespace FunGenerales
         public static String CveSuc = "";
         public static String Gerente = "";
         public static String Base2 = "";
+        public static String IPWeb = "corporativo.mine.nu";
+        
 
     }
 }

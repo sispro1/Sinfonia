@@ -295,31 +295,78 @@ namespace Repositorio.MovimientosAlmacen
             }
         }
 
-        public List<PreOrden> consultaPreOrdenPendientes()
+        public PreOrdenes consultaPreOrdenPendientes(EsquemaMovimientosAlmacen mov)
         {
+            PreOrdenes lst = new PreOrdenes();
             List<PreOrden> list = new List<PreOrden>();
+            List<PreOrdenT>listT = new List<PreOrdenT>();
             try
             {
+                string query = "spConsultaPreOrdenPendiente";
 
-                using (IDbConnection conn = DatabaseExtensions.GetDefaultDbConnectionFromConfig())
+                using (SqlConnection conn = new SqlConnection(CadenaConexionBD.obtenerCadenaConexion()))
                 {
-                    using (IDataReader reader = conn.ExecuteProcedureReader("spConsultaPreOrdenPendiente"))
+                    using(SqlCommand command = new SqlCommand(query,conn))
                     {
-                        while (reader.Read())
+                        command.CommandType = CommandType.StoredProcedure;
+                        command.Parameters.AddWithValue("@mov",(int)mov);
+                        conn.Open();
+                        using (SqlDataReader reader = command.ExecuteReader())
                         {
-                            list.Add(crearPreOrden(reader));
+                            if((int)mov == 1)
+                            {
+                                while (reader.Read())
+                                {
+                                    list.Add(crearPreOrden(reader));
+                                }
+                                lst.PreOrdenC = list;
+                            }
+                            else
+                            {
+                                while (reader.Read())
+                                {
+                                    listT.Add(crearPreOrdenT(reader));
+                                }
+                                lst.PreOrdenT = listT;
+                            }
                         }
-                        return list;
+
                     }
                 }
             }
             catch (Exception e)
-            {
+            {                
                 //iLogger.LogException("Orden compra: Consulta por proveedor", e);
                 //return new Result<List<OrdenCompra>>(null, new Error(e.Message, ""));
             }
-            return list;
+            return lst;
         }
+
+        //public List<PreOrden> consultaPreOrdenPendientes()
+        //{
+        //    List<PreOrden> list = new List<PreOrden>();
+        //    try
+        //    {
+
+        //        using (IDbConnection conn = DatabaseExtensions.GetDefaultDbConnectionFromConfig())
+        //        {
+        //            using (IDataReader reader = conn.ExecuteProcedureReader("spConsultaPreOrdenPendiente"))
+        //            {
+        //                while (reader.Read())
+        //                {
+        //                    list.Add(crearPreOrden(reader));
+        //                }
+        //                return list;
+        //            }
+        //        }
+        //    }
+        //    catch (Exception e)
+        //    {
+        //        //iLogger.LogException("Orden compra: Consulta por proveedor", e);
+        //        //return new Result<List<OrdenCompra>>(null, new Error(e.Message, ""));
+        //    }
+        //    return list;
+        //}
 
         private PreOrden crearPreOrden(IDataReader dr)
         {
@@ -345,5 +392,31 @@ namespace Repositorio.MovimientosAlmacen
 
             return premovimiento;
         }
+
+        private PreOrdenT crearPreOrdenT(IDataReader dr)
+        {
+            PreOrdenT premovimiento = new PreOrdenT();
+
+            premovimiento.idPreOrden = dr.GetInt32(dr.GetOrdinal("idPremovimiento"));
+            //int id_orden_compra = dr.GetInt32(dr.GetOrdinal("id_orden_compra"));
+            //int id_sucursal = dr.GetInt32(dr.GetOrdinal("id_sucursal"));
+            premovimiento.folio = dr.GetString(dr.GetOrdinal("folio"));
+            premovimiento.fecha = dr.GetDateTime(dr.GetOrdinal("fecha"));
+            premovimiento.Sucursal_Origen = dr.GetString(dr.GetOrdinal("sucursal_origen"));
+            //String observaciones = dr.IsDBNull(dr.GetOrdinal("observaciones")) ? "" : dr.GetString(dr.GetOrdinal("observaciones"));
+            //Decimal subtotal = dr.GetDecimal(dr.GetOrdinal("subtotal"));
+            //Decimal total_neto = dr.GetDecimal(dr.GetOrdinal("total_neto"));
+            //Decimal descuento = dr.GetDecimal(dr.GetOrdinal("descuento"));
+            //DateTime fecha_registro = dr.GetDateTime(dr.GetOrdinal("fecha_registro"));
+            //int id_proveedor = dr.GetInt32(dr.GetOrdinal("id_proveedor"));
+            //DateTime? fecha_cancelado = dr.IsDBNull(dr.GetOrdinal("fecha_cancelado")) ? (DateTime?)null : dr.GetDateTime(dr.GetOrdinal("fecha_cancelado"));
+            //DateTime fecha_fin_vigencia = dr.GetDateTime(dr.GetOrdinal("fecha_fin_vigencia"));
+            //int id_estado = dr.GetInt32(dr.GetOrdinal("id_promovimiento_almacen_estado"));
+
+            //return new OrdenCompra(id_orden_compra, id_sucursal, folio, observaciones, subtotal, total_neto, descuento, fecha_registro, id_proveedor, fecha_cancelado, fecha_fin_vigencia, id_estado);
+
+            return premovimiento;
+        }
+
     }
 }

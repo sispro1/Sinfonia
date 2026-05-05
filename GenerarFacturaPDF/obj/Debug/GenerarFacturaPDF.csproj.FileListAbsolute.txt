@@ -93,3 +93,14 @@ C:\Juan Carlos\Sinfonia\GenerarFacturaPDF\obj\Debug\GenerarFacturaPDF.csproj.Cor
 C:\Juan Carlos\Sinfonia\GenerarFacturaPDF\obj\Debug\GenerarF.44595096.Up2Date
 C:\Juan Carlos\Sinfonia\GenerarFacturaPDF\obj\Debug\GenerarFacturaPDF.dll
 C:\Juan Carlos\Sinfonia\GenerarFacturaPDF\obj\Debug\GenerarFacturaPDF.pdb
+C:\Users\acvca\source\repos\Sinfonia\GenerarFacturaPDF\bin\Debug\GenerarFacturaPDF.dll
+C:\Users\acvca\source\repos\Sinfonia\GenerarFacturaPDF\bin\Debug\GenerarFacturaPDF.pdb
+C:\Users\acvca\source\repos\Sinfonia\GenerarFacturaPDF\bin\Debug\itextsharp.dll
+C:\Users\acvca\source\repos\Sinfonia\GenerarFacturaPDF\bin\Debug\RazorEngine.dll
+C:\Users\acvca\source\repos\Sinfonia\GenerarFacturaPDF\bin\Debug\System.Web.Razor.dll
+C:\Users\acvca\source\repos\Sinfonia\GenerarFacturaPDF\bin\Debug\itextsharp.xml
+C:\Users\acvca\source\repos\Sinfonia\GenerarFacturaPDF\obj\Debug\GenerarFacturaPDF.csproj.AssemblyReference.cache
+C:\Users\acvca\source\repos\Sinfonia\GenerarFacturaPDF\obj\Debug\GenerarFacturaPDF.csproj.CoreCompileInputs.cache
+C:\Users\acvca\source\repos\Sinfonia\GenerarFacturaPDF\obj\Debug\GenerarF.44595096.Up2Date
+C:\Users\acvca\source\repos\Sinfonia\GenerarFacturaPDF\obj\Debug\GenerarFacturaPDF.dll
+C:\Users\acvca\source\repos\Sinfonia\GenerarFacturaPDF\obj\Debug\GenerarFacturaPDF.pdb

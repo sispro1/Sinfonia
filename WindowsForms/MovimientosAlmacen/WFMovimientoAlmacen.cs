@@ -8,6 +8,7 @@ using System.Windows.Forms;
 using WindowsForms.Modelos;
 using WindowsForms.Extensiones;
 using Core.Interfaces.Repositorio;
+using System.Threading.Tasks;
 using Core.Modelos;
 using WindowsForms.Auxiliares;
 using Core.Interfaces.Articulo;
@@ -38,6 +39,12 @@ using System.Runtime.Serialization;
 using System.Net;
 using System.IO;
 using System.Runtime.Serialization.Json;
+using Profact.TimbraCFDI.Complementos.Aerolineas;
+using System.Data;
+using Repositorio.Extensions.DatabaseExtensions;
+using System.Runtime.InteropServices;
+using MySqlX.XDevAPI;
+using Profact.TimbraCFDI.wsReference33;
 
 namespace WindowsForms.MovimientosAlmacen
 {
@@ -229,7 +236,7 @@ namespace WindowsForms.MovimientosAlmacen
                 cmbTipo.Visible = true;
                 llenarComboTipo((int)orgMov.movimiento);
             }
-            ctlDetalle = new ControladorDetalle(iMAE, iMAD, iOC, iOCD, iPretransferencia, iAIG, orgMov, lstControlesDetalle, dgvArticulos, tbClaveArticulo, tbNombreArticulo, tbCantidad, tbCosto, tbDescuento, tbImporte, lblIVA, tbIVA, lblIEPS, tbIEPS, cmbUnidad, btnAgregar, btnEliminar, btnLimpiarDetalle, iArticuloExistencia, _iUM, _iAP, iArticuloAdicionales, PremovimientoSalida,PermiteLibre);
+            ctlDetalle = new ControladorDetalle(iMAE, iMAD, iOC, iOCD, iPretransferencia, iAIG, orgMov, lstControlesDetalle, dgvArticulos, tbClaveArticulo, tbNombreArticulo, tbCantidad, tbCosto, tbDescuento, tbImporte, lblIVA, tbIVA, lblIEPS, tbIEPS, cmbUnidad, btnAgregar, btnEliminar, btnLimpiarDetalle, iArticuloExistencia, _iUM, _iAP, iArticuloAdicionales, PremovimientoSalida,PermiteLibre, tbClave);
             ctlDetalle.articuloAgregado += articuloAgregado;
             ctlDetalle.cambioFila += cambioFila;
             ctlDetalle.gridRepintado += gridRepintado;
@@ -1871,7 +1878,8 @@ namespace WindowsForms.MovimientosAlmacen
             {
 
 
-                if (ValidarTransferenciaCorporativo()) {
+                if (ValidarTransferenciaCorporativo()) 
+                {
 
 
                     esPremovimiento = false;
@@ -2076,142 +2084,135 @@ namespace WindowsForms.MovimientosAlmacen
                             {
                                 MessageBox.Show("Error al guardar.", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
                             }
-                            }
-                            else
-                            {
-                                MessageBox.Show(Errores.SIN_EXISTENCIA_SUFICIENTE, "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
-                            }
                         }
-
-
-
+                        else
+                        {
+                            MessageBox.Show(Errores.SIN_EXISTENCIA_SUFICIENTE, "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                        }
                     }
-                    else
-                    {
-                        MessageBox.Show("Por el momento los movimientos a corporativo estan desactivados.", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
-                    }
-
-
-
                 }
-
-
-            }
-
-            private void Sello()
-            {
-                if ((orgMov.movimiento.Equals(EsquemaMovimientosAlmacen.Compra)))
+                else
                 {
+                    MessageBox.Show("Por el momento los movimientos a corporativo estan desactivados.", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                }
+            }
+        }
 
-                    vieneDeGuardar = true;
+        private void Sello()
+        {
+            if ((orgMov.movimiento.Equals(EsquemaMovimientosAlmacen.Compra)))
+            {
+
+                vieneDeGuardar = true;
 
                 preguntaEtiqueta:
 
-                    DialogResult dRes1 = MessageBox.Show("¿La compra llego COMPLETA?", "Confirmación De Impresión", MessageBoxButtons.YesNo, MessageBoxIcon.Question);
+                DialogResult dRes1 = MessageBox.Show("¿La compra llego COMPLETA?", "Confirmación De Impresión", MessageBoxButtons.YesNo, MessageBoxIcon.Question);
 
-                    if (dRes1 == DialogResult.Yes)
-                    {
-
-                        DialogResult dRes2 = MessageBox.Show("Has seleccionado qu la compra llego COMPLETA, no podras corregir la etiqueta despues de este punto, ¿Confirmas que esta COMPLETA?", "Confirmación De Impresión", MessageBoxButtons.YesNo, MessageBoxIcon.Question);
-                        if (dRes2 == DialogResult.Yes)
-                        {
-                            string respuesta = Microsoft.VisualBasic.Interaction.InputBox("Quien Recibió", "", "");
-
-                            nomRecibo = respuesta;
-                            compraCompleta = true;
-                            printDocument1.PrinterSettings.PrinterName = "SELLO";
-                            printDocument1.Print();
-                            printDocument1.Print();
-                            //printDocument2.PrinterSettings.PrinterName = "SELLO";
-                            //printDocument2.Print();
-                        }
-                        else
-                        {
-                            goto preguntaEtiqueta;
-                        }
-                    }
-                    else
-                    {
-                        DialogResult dRes3 = MessageBox.Show("Has seleccionado qu la compra llego INCOMPLETA, no podras corregir la etiqueta despues de este punto, ¿Confirmas que esta INCOMPLETA?", "Confirmación De Impresión", MessageBoxButtons.YesNo, MessageBoxIcon.Question);
-                        if (dRes3 == DialogResult.Yes)
-                        {
-                            string respuesta = Microsoft.VisualBasic.Interaction.InputBox("Quien Recibió", "", "");
-
-                            nomRecibo = respuesta;
-                            compraCompleta = false;
-
-                            printDocument1.PrinterSettings.PrinterName = "SELLO";
-                            printDocument1.Print();
-                            printDocument1.Print();
-                            printDocument2.PrinterSettings.PrinterName = "SELLO";
-                            printDocument2.Print();
-                            printDocument2.Print();
-
-                        }
-                        else
-                        {
-                            goto preguntaEtiqueta;
-                        }
-                    }
-
-                }
-                else if ((orgMov.movimiento.Equals(EsquemaMovimientosAlmacen.TransferenciaSucursalEntrada)))
+                if (dRes1 == DialogResult.Yes)
                 {
-                preguntaEtiqueta2:
-                    transferCompleta = false;
 
-                    DialogResult dRes1 = MessageBox.Show("¿La Transferencia llego COMPLETA?", "Confirmación De Impresión", MessageBoxButtons.YesNo, MessageBoxIcon.Question);
-
-                    if (dRes1 == DialogResult.Yes)
+                    DialogResult dRes2 = MessageBox.Show("Has seleccionado que la compra llego COMPLETA, no podras corregir la etiqueta despues de este punto, ¿Confirmas que esta COMPLETA?", "Confirmación De Impresión", MessageBoxButtons.YesNo, MessageBoxIcon.Question);
+                    if (dRes2 == DialogResult.Yes)
                     {
+                        string respuesta = Microsoft.VisualBasic.Interaction.InputBox("Quien Recibió", "", "");
 
-                        DialogResult dRes2 = MessageBox.Show("Has seleccionado que la TRANSFERENCIA llego COMPLETA, no podras corregir la etiqueta despues de este punto, ¿Confirmas que esta COMPLETA?", "Confirmación De Impresión", MessageBoxButtons.YesNo, MessageBoxIcon.Question);
-                        if (dRes2 == DialogResult.Yes)
-                        {
-                            transferCompleta = true;
-                            string respuesta = Microsoft.VisualBasic.Interaction.InputBox("Quien Recibió", "", "");
-
-                            nomRecibo = respuesta;
-                            compraCompleta = true;
-                            printDocument1.PrinterSettings.PrinterName = "SELLO";
-                            printDocument1.Print();
-                            //printDocument1.Print();
-                            //printDocument2.PrinterSettings.PrinterName = "SELLO";
-                            //printDocument2.Print();
-                        }
-                        else
-                        {
-                            goto preguntaEtiqueta2;
-                        }
+                        nomRecibo = respuesta;
+                        compraCompleta = true;
+                        printDocument1.PrinterSettings.PrinterName = "SELLO";
+                        printDocument1.Print();
+                        System.Threading.Thread.Sleep(500);
+                        printDocument1.Print();
+                        //printDocument2.PrinterSettings.PrinterName = "SELLO";
+                        //printDocument2.Print();
                     }
                     else
                     {
-                        DialogResult dRes3 = MessageBox.Show("Has seleccionado que la TRANSFERENCIA llego INCOMPLETA, no podras corregir la etiqueta despues de este punto, ¿Confirmas que esta INCOMPLETA?", "Confirmación De Impresión", MessageBoxButtons.YesNo, MessageBoxIcon.Question);
-                        if (dRes3 == DialogResult.Yes)
-                        {
-                            transferCompleta = false;
-                            string respuesta = Microsoft.VisualBasic.Interaction.InputBox("Quien Recibió", "", "");
-
-                            nomRecibo = respuesta;
-                            compraCompleta = false;
-
-                            printDocument1.PrinterSettings.PrinterName = "SELLO";
-                            printDocument1.Print();
-                            //printDocument1.Print();
-                            printDocument2.PrinterSettings.PrinterName = "SELLO";
-                            printDocument2.Print();
-                            //printDocument2.Print();
-
-                        }
-                        else
-                        {
-                            goto preguntaEtiqueta2;
-                        }
+                        goto preguntaEtiqueta;
                     }
                 }
+                else
+                {
+                    DialogResult dRes3 = MessageBox.Show("Has seleccionado qu la compra llego INCOMPLETA, no podras corregir la etiqueta despues de este punto, ¿Confirmas que esta INCOMPLETA?", "Confirmación De Impresión", MessageBoxButtons.YesNo, MessageBoxIcon.Question);
+                    if (dRes3 == DialogResult.Yes)
+                    {
+                        string respuesta = Microsoft.VisualBasic.Interaction.InputBox("Quien Recibió", "", "");
 
+                        nomRecibo = respuesta;
+                        compraCompleta = false;
+
+                        printDocument1.PrinterSettings.PrinterName = "SELLO";
+                        printDocument1.Print();
+                        printDocument1.Print();
+                        printDocument2.PrinterSettings.PrinterName = "SELLO";
+                        printDocument2.Print();
+                        printDocument2.Print();
+
+                    }
+                    else
+                    {
+                        goto preguntaEtiqueta;
+                    }
+                }
 
             }
+            else if ((orgMov.movimiento.Equals(EsquemaMovimientosAlmacen.TransferenciaSucursalEntrada)))
+            {
+            preguntaEtiqueta2:
+                transferCompleta = false;
+
+                DialogResult dRes1 = MessageBox.Show("¿La Transferencia llego COMPLETA?", "Confirmación De Impresión", MessageBoxButtons.YesNo, MessageBoxIcon.Question);
+
+                if (dRes1 == DialogResult.Yes)
+                {
+
+                    DialogResult dRes2 = MessageBox.Show("Has seleccionado que la TRANSFERENCIA llego COMPLETA, no podras corregir la etiqueta despues de este punto, ¿Confirmas que esta COMPLETA?", "Confirmación De Impresión", MessageBoxButtons.YesNo, MessageBoxIcon.Question);
+                    if (dRes2 == DialogResult.Yes)
+                    {
+                        transferCompleta = true;
+                        string respuesta = Microsoft.VisualBasic.Interaction.InputBox("Quien Recibió", "", "");
+
+                        nomRecibo = respuesta;
+                        compraCompleta = true;
+                        printDocument1.PrinterSettings.PrinterName = "SELLO";
+                        printDocument1.Print();
+                        //printDocument1.Print();
+                        //printDocument2.PrinterSettings.PrinterName = "SELLO";
+                        //printDocument2.Print();
+                    }
+                    else
+                    {
+                        goto preguntaEtiqueta2;
+                    }
+                }
+                else
+                {
+                    DialogResult dRes3 = MessageBox.Show("Has seleccionado que la TRANSFERENCIA llego INCOMPLETA, no podras corregir la etiqueta despues de este punto, ¿Confirmas que esta INCOMPLETA?", "Confirmación De Impresión", MessageBoxButtons.YesNo, MessageBoxIcon.Question);
+                    if (dRes3 == DialogResult.Yes)
+                    {
+                        transferCompleta = false;
+                        string respuesta = Microsoft.VisualBasic.Interaction.InputBox("Quien Recibió", "", "");
+
+                        nomRecibo = respuesta;
+                        compraCompleta = false;
+
+                        printDocument1.PrinterSettings.PrinterName = "SELLO";
+                        printDocument1.Print();
+                        //printDocument1.Print();
+                        printDocument2.PrinterSettings.PrinterName = "SELLO";
+                        printDocument2.Print();
+                        //printDocument2.Print();
+
+                    }
+                    else
+                    {
+                        goto preguntaEtiqueta2;
+                    }
+                }
+            }
+
+
+        }
 
             private void verificarTicketDevueltoCredito(int idMovimiento_almacen)
             {
@@ -2229,16 +2230,9 @@ namespace WindowsForms.MovimientosAlmacen
 
             private bool ValidarTransferenciaCorporativo()
             {
-
-
                 bool resultado = false;
-
                 if (Sesion.usuario.idPerfil != 1)
                 {
-
-
-
-
                     if (orgMov.movimiento.Equals(EsquemaMovimientosAlmacen.TransferenciaSucursalSalida))
                     {
 
@@ -2280,9 +2274,13 @@ namespace WindowsForms.MovimientosAlmacen
                             Correo correo = new Correo(Sesion.usuario.nombreUsuario, Sesion.usuario.sucursal, Cuerpo, 1);
 
                             correo.enviarTransferencias();
+
+                        if (Sesion.usuario.idUsuario == 10) resultado = true;
                         }
+
                         else
                         {
+
                             resultado = true;
                         }
 
@@ -2292,7 +2290,8 @@ namespace WindowsForms.MovimientosAlmacen
                         resultado = true;
                     }
                 }
-                else {
+                else 
+                {
                     resultado = true;
                 }
 
@@ -3389,59 +3388,186 @@ namespace WindowsForms.MovimientosAlmacen
                 return titulo;
             }
 
-            private void generarPartitura()
-            {
-                if (orgMov.movimiento.Equals(EsquemaMovimientosAlmacen.TransferenciaSucursalSalida))
+        private  void generarPartitura()
+        {
+            if (orgMov.movimiento.Equals(EsquemaMovimientosAlmacen.TransferenciaSucursalSalida))
+            {                
+                Result<VariableConfiguracion> res = iVC.obtenerVariableSN(Sesion.usuario.idSucursal, "DIAS_VIGENCIA_PARTITURA");
+
+                if (res.isSuccess())
                 {
-                    DialogResult dRes = MessageBox.Show("¿Desea crear Partitura?", "Salir", MessageBoxButtons.YesNo, MessageBoxIcon.Question);
+                    Sucursal destino = ((Sucursal)cmbSucursalDestino.SelectedItem);
+                    string claveSucursal, ClaveSucursalOrigen, ClaveSucursalDestino;
 
-                    if (dRes == DialogResult.Yes)
+                    claveSucursal = Sesion.usuario.cveSucursal.Length == 1 ? "0" + Sesion.usuario.cveSucursal : Sesion.usuario.cveSucursal;
+                    ClaveSucursalOrigen = Sesion.usuario.cveSucursal.Length == 1 ? "0" + Sesion.usuario.cveSucursal : Sesion.usuario.cveSucursal;
+                    ClaveSucursalDestino = destino.ClaveSucursal.Length == 1 ? "0" + destino.ClaveSucursal : destino.ClaveSucursal;
+                    int vigencia = Convert.ToInt32(res.getResult().valor);
+                    ArchivoPretransferencia archivo = new ArchivoPretransferencia(vigencia);
+                    MovimientoAlmacenTotales mat = ctlTotales.obtenerTotales();
+                    List<ArchivoArticulo> detalle = ctlDetalle.obtenerDetallaPartitura();
+
+                    archivo.ClaveSucursal = claveSucursal;
+                    archivo.ClaveSucursalOrigen = ClaveSucursalOrigen;
+                    archivo.ClaveSucursalDestino = destino.ClaveSucursal;
+                    archivo.Descuento = 0;
+                    archivo.Fecha = DateTime.Now;
+                    //archivo.FechaFinVigencia      = pendiente
+                    archivo.Folio = folioGenerado;
+                    archivo.Observaciones = tbObservaciones.Text;
+                    archivo.Subtotal = mat.subtotal;
+                    archivo.TotalNeto = mat.total;
+                    archivo.Articulos = detalle;
+                    archivo.Estado = "PENDIENTE";
+
+                    if (Sesion.usuario.idPerfil == 1 || Sesion.usuario.idPerfil == 14)
                     {
-                        String ruta = obtenerRuta(folioGenerado);
 
-                        if (!string.IsNullOrWhiteSpace(ruta))
+                        DialogResult dRes = MessageBox.Show("¿Desea crear Partitura?", "Salir", MessageBoxButtons.YesNo, MessageBoxIcon.Question);
+
+                        if (dRes == DialogResult.Yes)
                         {
-                            Result<VariableConfiguracion> res = iVC.obtenerVariableSN(Sesion.usuario.idSucursal, "DIAS_VIGENCIA_PARTITURA");
+                            String ruta = obtenerRuta(folioGenerado);
 
-                            if (res.isSuccess())
+                            if (!string.IsNullOrWhiteSpace(ruta))
                             {
-                                Sucursal destino = ((Sucursal)cmbSucursalDestino.SelectedItem);
-                                string claveSucursal, ClaveSucursalOrigen, ClaveSucursalDestino;
-
-                                claveSucursal = Sesion.usuario.cveSucursal.Length == 1 ? "0" + Sesion.usuario.cveSucursal : Sesion.usuario.cveSucursal;
-                                ClaveSucursalOrigen = Sesion.usuario.cveSucursal.Length == 1 ? "0" + Sesion.usuario.cveSucursal : Sesion.usuario.cveSucursal;
-                                ClaveSucursalDestino = destino.ClaveSucursal.Length == 1 ? "0" + destino.ClaveSucursal : destino.ClaveSucursal;
-                                int vigencia = Convert.ToInt32(res.getResult().valor);
-                                ArchivoPretransferencia archivo = new ArchivoPretransferencia(vigencia);
-                                MovimientoAlmacenTotales mat = ctlTotales.obtenerTotales();
-                                List<ArchivoArticulo> detalle = ctlDetalle.obtenerDetallaPartitura();
-
-                                archivo.ClaveSucursal = claveSucursal;
-                                archivo.ClaveSucursalOrigen = ClaveSucursalOrigen;
-                                archivo.ClaveSucursalDestino = destino.ClaveSucursal;
-                                archivo.Descuento = 0;
-                                archivo.Fecha = DateTime.Now;
-                                //archivo.FechaFinVigencia      = pendiente
-                                archivo.Folio = folioGenerado;
-                                archivo.Observaciones = tbObservaciones.Text;
-                                archivo.Subtotal = mat.subtotal;
-                                archivo.TotalNeto = mat.total;
-                                archivo.Articulos = detalle;
-                                archivo.Estado = "PENDIENTE";
-
                                 ArchivoPartitura.generarPartitura(archivo, ruta);
                             }
-                            else
+                        }
+                        else
+                        {
+                            Gen_preOrdenTransfer(archivo);
+                        }                        
+                    }
+                    else
+                    {
+                        Gen_preOrdenTransfer(archivo);
+                    }
+
+                }
+                else
+                {
+                    MessageBox.Show(res.getError()._message, "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                }
+
+            }
+        }
+
+        private async void Gen_preOrdenTransfer(ArchivoPretransferencia archivo)
+        {
+            string cvs = "";
+            string cvsd = "";
+            string ip = "";
+            string cadena = "";
+            string id_pretrans = "";
+            string queryCabeceraString = "";
+            string queryDetalleString = "";
+
+            // 1. Limpieza de clave de sucursal
+            if (archivo.ClaveSucursalDestino.Length < 2) archivo.ClaveSucursalDestino = "0" + archivo.ClaveSucursalDestino;
+            cvs = archivo.ClaveSucursal.StartsWith("0") ? archivo.ClaveSucursal.TrimStart('0') : archivo.ClaveSucursal;
+            cvsd = archivo.ClaveSucursalDestino.StartsWith("0") ? archivo.ClaveSucursalDestino.TrimStart('0') : archivo.ClaveSucursalDestino;
+            try
+            {
+                // --- PASO 1: OBTENER DATOS DE LA SUCURSAL DESTINO ---
+                //using (SqlConnection conn = new SqlConnection(Core.Auxiliares.CadenaConexionBD.obtenerCadenaConexion()))
+                //{
+                //    string queryBusqueda = "SELECT direccion_ip, nombre_bd, contrasena FROM sucursal WHERE clave_sucursal = @cvs";
+                //    using (SqlCommand command = new SqlCommand(queryBusqueda, conn))
+                //    {
+                //        command.Parameters.AddWithValue("@cvs", cvsd);
+                //        conn.Open();
+                //        using (SqlDataReader reader = command.ExecuteReader())
+                //        {
+                //            if (reader.Read())
+                //            {
+                //                ip = reader.GetString(0);
+                //                cadena = $"Data Source={reader[0]};Initial Catalog={reader[1]};Persist Security Info=true;User ID=sa;Password={reader[2]};";
+                //            }
+                //        }
+                //    }
+                //}
+
+                //if (string.IsNullOrEmpty(cadena)) throw new Exception("No se encontró la configuración de la sucursal destino.");
+
+                // --- PASO 2: CONSTRUIR QUERYS DE RESPALDO (FORMATO TEXTO PARA WEB/DIRECTO) ---
+                // Usamos formato ISO y comillas simples para evitar errores de sintaxis
+                queryCabeceraString = $"EXECUTE spGuardarpreOrdentransferencia '{cvs}', '{archivo.Folio}', " +
+                                      $"{archivo.Subtotal.ToString()}, " +
+                                      $"{archivo.Descuento.ToString()}, " +
+                                      $"{archivo.TotalNeto.ToString()}, " +
+                                      $"'{cvs}', '{cvsd}', " +
+                                      $"'{archivo.FechaFinVigencia:yyyy-MM-dd HH:mm:ss}';";
+
+                foreach (var AA in archivo.Articulos)
+                {
+                    // Usamos '**' como marcador para el ID que aún no conocemos
+                    queryDetalleString += $"EXECUTE sp_preOrden_transferencia_detalle_Insert '**', '{AA.ClaveArticulo}', " +
+                                          $"{AA.Cantidad.ToString()}, " +
+                                          $"{AA.CostoUnitario.ToString()}, " +
+                                          $"'{AA.DescripcionUnidadMedida}', " +
+                                          $"{AA.Descuento.ToString()}, " +
+                                          $"{AA.Importe.ToString()}, " +
+                                          $"{AA.Iva.ToString()}, " +
+                                          $"{AA.Ieps.ToString()};";
+                }
+
+
+                //throw new Exception("Simulación de error para probar generación de partitura y envío a web.");
+                // --- PASO 3: INTENTO DE INSERCIÓN DIRECTA (PLAN A) ---
+                if (/*Funciones.Conecta(ip)*/ false)
+                {
+                    using (SqlConnection conn2 = new SqlConnection(cadena))
+                    {
+                        conn2.Open();
+                        using (SqlTransaction tra = conn2.BeginTransaction())
+                        {
+                            try
                             {
-                                MessageBox.Show(res.getError()._message, "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                                // Insertar Cabecera y obtener ID
+                                using (SqlCommand cmdCab = new SqlCommand(queryCabeceraString, conn2, tra))
+                                {
+                                    var res = cmdCab.ExecuteScalar();
+                                    if (res == null || res == DBNull.Value) throw new Exception("DB no generó ID.");
+                                    id_pretrans = res.ToString();
+                                }
+
+                                // Reemplazar marcador en el string de detalles e insertar bloque
+                                string queryDetalleFinal = queryDetalleString.Replace("**", id_pretrans);
+                                using (SqlCommand cmdDet = new SqlCommand(queryDetalleFinal, conn2, tra))
+                                {
+                                    cmdDet.ExecuteNonQuery();
+                                }
+
+                                tra.Commit();
+                                MessageBox.Show("Transferencia guardada exitosamente en sucursal.");
+                            }
+                            catch (Exception ex)
+                            {
+                                tra.Rollback();
+                                await Funciones.EnvWeb(cvsd, queryCabeceraString + queryDetalleString, 3);
                             }
                         }
                     }
                 }
+                else
+                {
+                    //throw new Exception("Sin conexión directa con IP: " + ip);
+                    await Funciones.EnvWeb(archivo.ClaveSucursalDestino, queryCabeceraString + queryDetalleString, 3);
+
+                }
             }
+            catch
+            {
+                string ruta = @"C:\Sinfonia\Colectores_Salida\";
+                if (!Directory.Exists(ruta)) Directory.CreateDirectory(ruta);
+                MessageBox.Show("No fue posible generar el pendiente WEB, se generó la partitura en la carpeta " + ruta + " . Comunicarse con Pogramación");
+                ArchivoPartitura.generarPartitura(archivo, ruta);
+                //await Funciones.EnvWeb(cvsd, queryCabeceraString + queryDetalleString, 3);
+            }
+        }
 
-
-            private void transmitirPreTransferencia()
+        private void transmitirPreTransferencia()
             {
                 if (orgMov.movimiento.Equals(EsquemaMovimientosAlmacen.TransferenciaSucursalSalida))
                 {
@@ -4528,6 +4654,8 @@ namespace WindowsForms.MovimientosAlmacen
             ventana.StartPosition = FormStartPosition.CenterScreen;
             ventana.ShowDialog();
         }
+
+  
     }
 
     [DataContract]

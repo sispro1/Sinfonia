@@ -281,6 +281,7 @@ namespace WindowsForms.PuntoDeVenta
                     }
                     else
                     {
+                        //Va a la tabla de cupones y adquiere dus datos aquí mismo se compara si es valido por fecha de registro
                         CodigoBarraCliente codigo=buscarCodigoBarrasCliente();
 
 
@@ -291,29 +292,30 @@ namespace WindowsForms.PuntoDeVenta
                             MessageBox.Show("Código asignado correctamente", "Aviso", MessageBoxButtons.OK, MessageBoxIcon.Information);
                             VariablesGlobales.multiCodigo = false;
                             int tipo = 0;
+                            //Clasifica el alacance del cupón
                             switch (codigo.Tipo.Substring(codigo.Tipo.Length-1,1))
                             {
-
+                                //Todos los artículos
                                 case "T":
                                     tipo = 1; 
                                     break;    
-                                    case "P":
+                                    case "P"://Por proveedor
                                         tipo = 2;
                                     break;
-                                    case "L": tipo = 3;
+                                    case "L": tipo = 3;//Por línea de Negocio
                                     break;
-                                    case "F": tipo = 4;
+                                    case "F": tipo = 4;//Por familia
                                     break;
-                                    case "A": tipo = 5;
+                                    case "A": tipo = 5;//Por artículo específico mediante la clave
                                     break;
 
                                 default: tipo = 0;
                                     break;
                             }
-
+                            //el codigo.Clave hace referencia a la clave ya sea de artículo (RF202A), familia (AA), linea de negocio (M(mascotas), proveedor (CUA))
                             Result<List<int>> resAP = iAIG.consultaArticulosCodigoBarras(tipo,codigo.Clave);
                             if (resAP.isSuccess())
-                            {
+                            {//Regresa todos los artículos los cuales compla con la condición
                                 VariablesGlobales.listaArticulosCodigoBarras = resAP.getResult();
 
                             }
@@ -725,6 +727,8 @@ namespace WindowsForms.PuntoDeVenta
         {
             if (!esRecarga && !esServicio)
             {
+                
+                
                 textoBusquedaClave                = "";
                 Result<Core.Modelos.Articulo> res = iAIG.consultaPorClaveOCodigoBarras(art.claveArticulo);
 
@@ -1508,6 +1512,8 @@ namespace WindowsForms.PuntoDeVenta
                 decimal cantidad = 0;
                 bool puedeAgregarArticuloPorRecarga = true;
 
+
+                //RESTRICCION RECARGAS GRID
                 if ((listaVentaSuper.Count + listaVentaMayoreo.Count) > 0 && !esEdicion)
                 {
                     if ((adicionalesActual.esRecarga || esRecarga ) ||(adicionalesActual.esServicio))

@@ -48,8 +48,11 @@ namespace WindowsForms.Modelos
                 case EsquemaMovimientosAlmacen.Compra:
                     plantilla = new PlantillaPreselector(tipoMovimiento,"Compras", true,true,true,"Clave Proveedor:","Nombre Proveedor:",true,true,"Ordenes de Compra:", "ORDEN DE COMPRA",136,6,true);
                     break;
+                //case EsquemaMovimientosAlmacen.TransferenciaSucursalEntrada:
+                //    plantilla = new PlantillaPreselector(tipoMovimiento, "Transferencia Sucursal Entrada", true, true, true, "No. Pretransferencia:", "", true, false, "Pretransferencia:", "NO PRETRANSFERENCIA", 412,10,true);
+                //    break;
                 case EsquemaMovimientosAlmacen.TransferenciaSucursalEntrada:
-                    plantilla = new PlantillaPreselector(tipoMovimiento, "Transferencia Sucursal Entrada", true, true, true, "No. Pretransferencia:", "", true, false, "Pretransferencia:", "NO PRETRANSFERENCIA", 412,10,true);
+                    plantilla = new PlantillaPreselector(tipoMovimiento, "Transferencia Sucursal Entrada", true, true, true, "No. Pretransferencia:", "", true, false, "Pretransferencia:", "NO PRETRANSFERENCIA", 412, 10, true);
                     break;
                 case EsquemaMovimientosAlmacen.DevolucionCliente:
                     plantilla = new PlantillaPreselector(tipoMovimiento, "Devolución a Cliente", false, false, true, "No. Ticket o No. Factura:", "", true, false, "Tickets:", "FOLIO TICKET", 412,40,false);

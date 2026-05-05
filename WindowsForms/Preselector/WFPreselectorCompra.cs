@@ -133,7 +133,9 @@ namespace WindowsForms.Preselector
                 btnLibre.Visible = false;
             //}
 
-                llenarDGV();
+            //llenarDGV();
+            llenarDGV(movimiento);
+
         }
 
         private void pintarPlantilla()
@@ -301,30 +303,60 @@ namespace WindowsForms.Preselector
             //selector = EsquemaSelectorOrigen.Origenes;
             if (idPremov > 0)
             {
-
-                try
+                if((int)movimiento == 1)
                 {
-                    
-                
+                    try
+                    {
 
-                OrigenMovimiento om = respuestaCompositor(idPremov);
-                if (om != null)
-                {
-                    MessageBox.Show("La Partitura se ha guardado exitosamente.", "Partitura", MessageBoxButtons.OK, MessageBoxIcon.Asterisk);
-                    enviarPrincipal(om);
+
+
+                        OrigenMovimiento om = respuestaCompositor(idPremov);
+                        if (om != null)
+                        {
+                            MessageBox.Show("La Partitura se ha guardado exitosamente.", "Partitura", MessageBoxButtons.OK, MessageBoxIcon.Asterisk);
+                            enviarPrincipal(om);
+                        }
+                        else
+                        {
+                            selector = 0;
+                            MessageBox.Show(Errores.REGISTRO_PARTITURA, "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                        }
+
+                    }
+                    catch (Exception ex)
+                    {
+                        selector = 0;
+                        iLogger.LogException("Archivo partitura: Cargar partitura", ex.InnerException);
+                        MessageBox.Show(ex.Message, "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                    }
+
                 }
                 else
                 {
-                    selector = 0;
-                    MessageBox.Show(Errores.REGISTRO_PARTITURA, "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
-                }
+                    try
+                    {
 
-                }
-                catch (Exception ex)
-                {
-                    selector = 0;
-                    iLogger.LogException("Archivo partitura: Cargar partitura", ex.InnerException);
-                    MessageBox.Show(ex.Message, "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+
+
+                        OrigenMovimiento om = respuestaCompositorT(idPremov);
+                        if (om != null)
+                        {
+                            MessageBox.Show("La Partitura se ha guardado exitosamente.", "Partitura", MessageBoxButtons.OK, MessageBoxIcon.Asterisk);
+                            enviarPrincipal(om);
+                        }
+                        else
+                        {
+                            selector = 0;
+                            MessageBox.Show(Errores.REGISTRO_PARTITURA, "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                        }
+
+                    }
+                    catch (Exception ex)
+                    {
+                        selector = 0;
+                        iLogger.LogException("Archivo partitura: Cargar partitura", ex.InnerException);
+                        MessageBox.Show(ex.Message, "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                    }
                 }
 
                 //enviarPrincipal(idPremov);
@@ -338,6 +370,16 @@ namespace WindowsForms.Preselector
             om = crearOrigenMovimiento(ArchivoPartitura.cargarPartituraOrdenCompra(idPremov));    
             return om;
         
+        }
+
+        private OrigenMovimiento respuestaCompositorT(int idPremov)
+        {
+
+            OrigenMovimiento om = null;
+            
+            om = crearOrigenMovimiento(ArchivoPartitura.cargarPartituraOrdenTransfer(idPremov));
+            return om;
+
         }
 
         private void libre(object sender, EventArgs e)
@@ -1054,9 +1096,22 @@ namespace WindowsForms.Preselector
             //}
         }
 
-        private void llenarDGV()
+        private void llenarDGV(EsquemaMovimientosAlmacen mov)
         {
-            dgvPremovimiento.DataSource = iOrdenCompra.consultaPreOrdenPendientes();
+
+            if ((int)mov == 1)
+            {
+                dgvPremovimiento.DataSource = iOrdenCompra.consultaPreOrdenPendientes(mov).PreOrdenC;
+            }
+            else
+            {
+                dgvPremovimiento.DataSource = iOrdenCompra.consultaPreOrdenPendientes(mov).PreOrdenT;
+
+            }
+
+            //dgvPremovimiento.DataSource = iOrdenCompra.consultaPreOrdenPendientes();
+
+
             //habilitarBoton(btnContinuar, dt.Rows.Count > 0);
 
             //dgvPremovimiento.Columns["idPremovimiento"].Visible = false;
@@ -1115,7 +1170,7 @@ namespace WindowsForms.Preselector
             }
 
         }
-
+        
         private OrigenMovimiento crearOrigenMovimiento(List<PretransferenciaDetalle> list)
         {
             List<int> articulos = new List<int>();
